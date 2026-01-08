@@ -4062,6 +4062,12 @@
     "description": "Optimize user CLAUDE.md files by applying progressive disclosure principles. This skill should be used when users want to reduce CLAUDE.md bloat, move detailed content to references, extract reusable "
   },
   {
+    "name": "claudekit-media-processing",
+    "category": "data",
+    "path": "skills/data/claudekit-media-processing",
+    "description": "Skill from data"
+  },
+  {
     "name": "clean-architecture-review",
     "category": "data",
     "path": "skills/data/clean-architecture-review",
@@ -4738,6 +4744,12 @@
     "category": "data",
     "path": "skills/data/composable-svelte-maps",
     "description": "Interactive maps and geospatial visualizations for Composable Svelte. Use when implementing maps, geolocation, markers, overlays, or geospatial data visualization. Covers Map component, markers, popup"
+  },
+  {
+    "name": "composio-skill-share",
+    "category": "data",
+    "path": "skills/data/composio-skill-share",
+    "description": "Skill from data"
   },
   {
     "name": "composition-ai-research",
@@ -10902,6 +10914,12 @@
     "description": "Add, review, or update GA4 event tracking on HTML websites using data attributes and a reusable JavaScript tracker. Use when wiring gtag or GTM dataLayer events, choosing event names/parameters, or ex"
   },
   {
+    "name": "game-database",
+    "category": "data",
+    "path": "skills/data/game-database",
+    "description": "Database design for multiplayer games with PostgreSQL. Use when designing schemas, handling game persistence, managing user accounts, implementing lobbies, or optimizing queries. Covers JSONB for game"
+  },
+  {
     "name": "game-generator",
     "category": "data",
     "path": "skills/data/game-generator",
@@ -11308,6 +11326,12 @@
     "category": "data",
     "path": "skills/data/getting-pr-workflow-results",
     "description": "Use when needing workflow job results and log commands from PR - automatically waits for workflows to complete, then returns job summaries with gh commands to retrieve logs without loading large logs "
+  },
+  {
+    "name": "getting-started",
+    "category": "data",
+    "path": "skills/data/getting-started",
+    "description": "Introduction to the design system skills plugin. Use when first installing the plugin, exploring available skills, or planning a design system implementation."
   },
   {
     "name": "getting-started-with-skills",
@@ -14644,6 +14668,12 @@
     "category": "data",
     "path": "skills/data/mcp-server-troubleshooting",
     "description": "Diagnoses and resolves common Model Context Protocol (MCP) server connection issues with OpenAI Agents SDK"
+  },
+  {
+    "name": "mcp-tool-writer",
+    "category": "data",
+    "path": "skills/data/mcp-tool-writer",
+    "description": "Create, modify, and manage MCP tools for the Naki mahjong AI assistant. Use when adding new MCP tools, modifying existing tools, or fixing tool-related issues. This skill understands the Protocol-base"
   },
   {
     "name": "mdm-planning",
@@ -18882,6 +18912,12 @@
     "description": "Expert prompt engineering for LLMs and AI agents. Use when users request help writing, reviewing, or improving prompts for chatbots, AI agents, system prompts, instruction sets, or any LLM-based appli"
   },
   {
+    "name": "prompting",
+    "category": "data",
+    "path": "skills/data/prompting",
+    "description": "Prompt engineering standards and context engineering principles for AI agents based on Anthropic best practices. Covers clarity, structure, progressive discovery, and optimization for signal-to-noise "
+  },
+  {
     "name": "propose-feature-concept",
     "category": "data",
     "path": "skills/data/propose-feature-concept",
@@ -19036,6 +19072,12 @@
     "category": "data",
     "path": "skills/data/pydantic-ai-tool-system",
     "description": "Register and implement PydanticAI tools with proper context handling, type annotations, and docstrings. Use when adding tool capabilities to agents, implementing function calling, or creating agent ac"
+  },
+  {
+    "name": "pydantic-model-scaffolder",
+    "category": "data",
+    "path": "skills/data/pydantic-model-scaffolder",
+    "description": "\"Scaffolds Pydantic models for request/response validation. Use when creating data models for API endpoints or database schemas.\""
   },
   {
     "name": "pydantic-models",
@@ -28368,6 +28410,12 @@
     "description": "Provides comprehensive answers about Ant Design components, documentation, and semantic descriptions using local knowledge base files. Use when asked about Ant Design, React UI components, design syst"
   },
   {
+    "name": "anthropic-algorithmic-art",
+    "category": "design",
+    "path": "skills/design/anthropic-algorithmic-art",
+    "description": "Skill from design"
+  },
+  {
     "name": "anthropic-architect",
     "category": "design",
     "path": "skills/design/anthropic-architect",
@@ -28378,6 +28426,18 @@
     "category": "design",
     "path": "skills/design/anthropic-brand-guidelines",
     "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting"
+  },
+  {
+    "name": "anthropic-frontend-design",
+    "category": "design",
+    "path": "skills/design/anthropic-frontend-design",
+    "description": "Skill from design"
+  },
+  {
+    "name": "anthropic-theme-factory",
+    "category": "design",
+    "path": "skills/design/anthropic-theme-factory",
+    "description": "Skill from design"
   },
   {
     "name": "anthropic-web-artifacts-builder",
@@ -28732,6 +28792,12 @@
     "category": "design",
     "path": "skills/design/arch-v",
     "description": "Video production workflow orchestrator for Veo 3. Guides users through creating professional video prompts via two paths - direct text-to-video OR image-to-video pipeline (Imagen 3/4 → Veo 3). Validat"
+  },
+  {
+    "name": "archaeologist",
+    "category": "design",
+    "path": "skills/design/archaeologist",
+    "description": "Detect legacy patterns and guide compatibility decisions."
   },
   {
     "name": "architechture",
@@ -30628,6 +30694,18 @@
     "category": "design",
     "path": "skills/design/claudeisms-operational-guidelines",
     "description": "Apply strict operational protocols for AI task execution including sequential processing, minimal responses, no destructive operations without confirmation"
+  },
+  {
+    "name": "claudekit-aesthetic",
+    "category": "design",
+    "path": "skills/design/claudekit-aesthetic",
+    "description": "Skill from design"
+  },
+  {
+    "name": "claudekit-frontend-design",
+    "category": "design",
+    "path": "skills/design/claudekit-frontend-design",
+    "description": "Skill from design"
   },
   {
     "name": "clean-architecture-golang",
@@ -36004,6 +36082,12 @@
     "category": "design",
     "path": "skills/design/game-requirements",
     "description": "ゲームの要件定義書を作成するためのスキル。漠然としたゲームアイデアを設計可能な形に変換する。使用タイミング：(1)「ゲームを作りたい」「新しいゲームを企画したい」と言われた時、(2)「ゲームのアイデアを整理したい」「要件をまとめたい」と言われた時、(3)「プレイサイクルを考えたい」「ゲームの仕様を決めたい」と言われた時。出力形式はMarkdownファイル。ジャンル別テンプレート（デッキ構築、ローグ"
+  },
+  {
+    "name": "game-state",
+    "category": "design",
+    "path": "skills/design/game-state",
+    "description": "Game state management for turn-based board games. Use when designing state structure, implementing game logic, validating actions, managing phases/turns, or handling complex game rules. Covers reducer"
   },
   {
     "name": "game-theory-strategist",
@@ -42198,6 +42282,12 @@
     "description": "Estimate project scope, timeline, and resource requirements using multiple estimation techniques including bottom-up, top-down, and analogous estimation methods for accurate project planning."
   },
   {
+    "name": "project-health-checker",
+    "category": "design",
+    "path": "skills/design/project-health-checker",
+    "description": "\"Runs this project's full suite of validation and health checks. Use when 'something is wrong' or for a general checkup.\""
+  },
+  {
     "name": "project-implementation",
     "category": "design",
     "path": "skills/design/project-implementation",
@@ -42976,6 +43066,12 @@
     "category": "design",
     "path": "skills/design/react-component-generator",
     "description": "Generates modern React components with TypeScript, hooks, proper props typing, and best practices. Use when creating React components or scaffolding UI elements."
+  },
+  {
+    "name": "react-component-scaffolder",
+    "category": "design",
+    "path": "skills/design/react-component-scaffolder",
+    "description": "\"Scaffolds a new React component directory (with .tsx, .css, and index files) using a script. Use when asked to create a new component.\""
   },
   {
     "name": "react-components",
@@ -44020,6 +44116,12 @@
     "category": "design",
     "path": "skills/design/rule-identifier",
     "description": "This skill should be used when the user asks to \"create a hookify rule\", \"write a hook rule\", \"configure hookify\", \"add a hookify rule\", or needs guidance on hookify rule syntax and patterns."
+  },
+  {
+    "name": "rulebook-writing",
+    "category": "design",
+    "path": "skills/design/rulebook-writing",
+    "description": "Expert guidance for writing UP SHIP! rulebook content following Euro-style board game best practices. Use when drafting rules sections, reviewing rules clarity, restructuring content, or ensuring cons"
   },
   {
     "name": "ruleset-optimization",
@@ -49872,12 +49974,6 @@
     "description": "Apply ZyntroTest brand guidelines and design system to all UI components. Use this skill when building, modifying, or reviewing any HTML/CSS components, pages, or features for ZyntroTest.com to ensure"
   },
   {
-    "name": "001-jeremy-taskwarrior-integration",
-    "category": "development",
-    "path": "skills/development/001-jeremy-taskwarrior-integration",
-    "description": "Skill from development"
-  },
-  {
     "name": "1-determine-techstack",
     "category": "development",
     "path": "skills/development/1-determine-techstack",
@@ -49926,18 +50022,6 @@
     "description": "Deep knowledge expert for the 33GOD agentic pipeline system, understands component relationships and suggests feature implementations based on actual codebase state"
   },
   {
-    "name": "360-content-converter",
-    "category": "development",
-    "path": "skills/development/360-content-converter",
-    "description": "Skill from development"
-  },
-  {
-    "name": "360-use-cases",
-    "category": "development",
-    "path": "skills/development/360-use-cases",
-    "description": "Skill from development"
-  },
-  {
     "name": "3d-building-mechanics",
     "category": "development",
     "path": "skills/development/3d-building-mechanics",
@@ -49966,12 +50050,6 @@
     "category": "development",
     "path": "skills/development/6-build-instructions",
     "description": "Final step in building instruction context for codebase"
-  },
-  {
-    "name": "990-ez-preparation",
-    "category": "development",
-    "path": "skills/development/990-ez-preparation",
-    "description": "Skill from development"
   },
   {
     "name": "9d-framework",
@@ -50062,12 +50140,6 @@
     "category": "development",
     "path": "skills/development/ac-to-examples",
     "description": "将抽象的Acceptance Criteria（Given-When-Then）转换为具体的数值示例和真实对话，让AC对PM/客户/测试人员更易懂。适合在AC编写完成后、准备测试或向客户展示时使用，当AC格式正确但过于抽象时。帮助不熟悉BDD的PM/BA/测试人员理解测试场景，让AC从抽象规则变成可直接用于手动测试的具体步骤。"
-  },
-  {
-    "name": "academic-pub",
-    "category": "development",
-    "path": "skills/development/academic-pub",
-    "description": "Skill from development"
   },
   {
     "name": "acceptance-criteria-authoring",
@@ -50808,12 +50880,6 @@
     "description": "Expert CLI developer specializing in command-line interface design, developer tools, and terminal applications. Masters user experience, cross-platform compatibility, and building efficient CLI tools "
   },
   {
-    "name": "agent-coach",
-    "category": "development",
-    "path": "skills/development/agent-coach",
-    "description": "Skill from development"
-  },
-  {
     "name": "agent-code-reviewer",
     "category": "development",
     "path": "skills/development/agent-code-reviewer",
@@ -51186,22 +51252,10 @@
     "description": "This skill should be used when the user asks about \"SPAWN REQUEST format\", \"agent reports\", \"agent coordination\", \"parallel agents\", \"report format\", \"agent communication\", or needs to understand how "
   },
   {
-    "name": "agent-performance-logger",
-    "category": "development",
-    "path": "skills/development/agent-performance-logger",
-    "description": "Skill from development"
-  },
-  {
     "name": "agent-php-pro",
     "category": "development",
     "path": "skills/development/agent-php-pro",
     "description": "Expert PHP developer specializing in modern PHP 8.3+ with strong typing, async programming, and enterprise frameworks. Masters Laravel, Symfony, and modern PHP patterns with emphasis on performance an"
-  },
-  {
-    "name": "agent-playbook",
-    "category": "development",
-    "path": "skills/development/agent-playbook",
-    "description": "Skill from development"
   },
   {
     "name": "agent-prompt",
@@ -51780,12 +51834,6 @@
     "description": "AI Omni VSCode Extension 开发指南系统。当需要开发、修改、调试或扩展 AI Omni 插件时使用。优先查阅 ./skills-list.md 确定子模块。支持 Extension 后端开发、Webview Vue3 前端开发、共享层设计、通信机制和 codeXray 功能开发。当用户提到插件开发、webview、extension、命令注册、消息通信、Vue3 组件时使用。"
   },
   {
-    "name": "ai-prompt-crafter",
-    "category": "development",
-    "path": "skills/development/ai-prompt-crafter",
-    "description": "Skill from development"
-  },
-  {
     "name": "ai-prompt-engineering",
     "category": "development",
     "path": "skills/development/ai-prompt-engineering",
@@ -52156,12 +52204,6 @@
     "category": "development",
     "path": "skills/development/analysis-swarm",
     "description": "Multi-perspective code analysis using three AI personas (RYAN methodical analyst, FLASH rapid innovator, SOCRATES questioning facilitator) to balance thoroughness with pragmatism. Use when complex cod"
-  },
-  {
-    "name": "analyste-financier-bancaire",
-    "category": "development",
-    "path": "skills/development/analyste-financier-bancaire",
-    "description": "Skill from development"
   },
   {
     "name": "analytic-philosophy-expert",
@@ -52662,12 +52704,6 @@
     "description": "Generate a minimalist static image from a prompt, then animate it into a short video. Use when users want a concept image with a simple, obvious motion."
   },
   {
-    "name": "animation-library",
-    "category": "development",
-    "path": "skills/development/animation-library",
-    "description": "Skill from development"
-  },
-  {
     "name": "anime-mj-prompt-builder",
     "category": "development",
     "path": "skills/development/anime-mj-prompt-builder",
@@ -52740,15 +52776,39 @@
     "description": "Integrates Anthropic Claude API for chat, tool use, and vision capabilities. Use when building AI-powered features with Claude models including streaming, extended thinking, and multi-turn conversatio"
   },
   {
+    "name": "anthropic-canvas-design",
+    "category": "development",
+    "path": "skills/development/anthropic-canvas-design",
+    "description": "Skill from development"
+  },
+  {
     "name": "anthropic-dev-tools-mcp-builder",
     "category": "development",
     "path": "skills/development/anthropic-dev-tools-mcp-builder",
     "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate externa"
   },
   {
-    "name": "anthropic-sdk",
+    "name": "anthropic-docx",
     "category": "development",
-    "path": "skills/development/anthropic-sdk",
+    "path": "skills/development/anthropic-docx",
+    "description": "Skill from development"
+  },
+  {
+    "name": "anthropic-mcp-builder",
+    "category": "development",
+    "path": "skills/development/anthropic-mcp-builder",
+    "description": "Skill from development"
+  },
+  {
+    "name": "anthropic-pptx",
+    "category": "development",
+    "path": "skills/development/anthropic-pptx",
+    "description": "Skill from development"
+  },
+  {
+    "name": "anthropic-slack-gif-creator",
+    "category": "development",
+    "path": "skills/development/anthropic-slack-gif-creator",
     "description": "Skill from development"
   },
   {
@@ -52756,6 +52816,18 @@
     "category": "development",
     "path": "skills/development/anthropic-streaming-patterns",
     "description": "Use when integrating Claude API with streaming responses, implementing tool execution in streams, tracking API costs, or encountering streaming errors - provides Anthropic SDK 0.30.1+ patterns with ma"
+  },
+  {
+    "name": "anthropic-webapp-testing",
+    "category": "development",
+    "path": "skills/development/anthropic-webapp-testing",
+    "description": "Skill from development"
+  },
+  {
+    "name": "anthropic-xlsx",
+    "category": "development",
+    "path": "skills/development/anthropic-xlsx",
+    "description": "Skill from development"
   },
   {
     "name": "anti-duplication",
@@ -53502,28 +53574,10 @@
     "description": "比较多个架构方案（单体/微服务等），从SOLID原则、成本、复杂度等维度评分，生成对比表和推荐方案。当需要向客户解释架构选择或ADR决策时使用。"
   },
   {
-    "name": "arch-renderer",
-    "category": "development",
-    "path": "skills/development/arch-renderer",
-    "description": "Skill from development"
-  },
-  {
     "name": "arch-review",
     "category": "development",
     "path": "skills/development/arch-review",
     "description": "新機能やコード変更時にアーキテクチャの妥当性を検証する。簡易DDD構成、レイヤー分離、依存方向の正しさをチェック。"
-  },
-  {
-    "name": "arch-scene",
-    "category": "development",
-    "path": "skills/development/arch-scene",
-    "description": "Skill from development"
-  },
-  {
-    "name": "arch-ui",
-    "category": "development",
-    "path": "skills/development/arch-ui",
-    "description": "Skill from development"
   },
   {
     "name": "archaeology-orchestrator",
@@ -53818,12 +53872,6 @@
     "category": "development",
     "path": "skills/development/arkts",
     "description": "ArkTS Language Specification. ArkTS is a statically-typed programming language developed by Huawei for HarmonyOS, extending TypeScript with features from Java and Kotlin. Use for ArkTS syntax, types, "
-  },
-  {
-    "name": "art",
-    "category": "development",
-    "path": "skills/development/art",
-    "description": "Skill from development"
   },
   {
     "name": "art-icon-creator",
@@ -54324,12 +54372,6 @@
     "description": "PROACTIVELY USED when reviewing a PR, branch, or Jira story. Handles code review against requirements and provides actionable feedback."
   },
   {
-    "name": "athena-pr-reviewer-lite",
-    "category": "development",
-    "path": "skills/development/athena-pr-reviewer-lite",
-    "description": "Skill from development"
-  },
-  {
     "name": "atlas-agent-developer",
     "category": "development",
     "path": "skills/development/atlas-agent-developer",
@@ -54510,12 +54552,6 @@
     "description": "전체 SEMO 패키지 통합 품질 감사. Use when (1) 전체 패키지 품질 점검, (2) Agent/Skill/Command 표준 준수 검토, (3) 비효율적 구조 탐지, (4) 정기 감사 수행."
   },
   {
-    "name": "auditeur-qualit-dossier",
-    "category": "development",
-    "path": "skills/development/auditeur-qualit-dossier",
-    "description": "Skill from development"
-  },
-  {
     "name": "auditing-accessibility",
     "category": "development",
     "path": "skills/development/auditing-accessibility",
@@ -54694,12 +54730,6 @@
     "category": "development",
     "path": "skills/development/automated-test-fix-loop",
     "description": "Pattern for automated testing with GitHub issue creation and Claude Code auto-fixing. Creates Test → Fail → Issue → Fix → Repeat cycle until tests pass."
-  },
-  {
-    "name": "automating-mobile-app-testing",
-    "category": "development",
-    "path": "skills/development/automating-mobile-app-testing",
-    "description": "Skill from development"
   },
   {
     "name": "automation-quick-fix",
@@ -56418,18 +56448,6 @@
     "description": "March Madness, playoff brackets, tournament picks. Upset potential, chalk vs contrarian strategies, historical trends, confidence levels."
   },
   {
-    "name": "brain-health-reporting",
-    "category": "development",
-    "path": "skills/development/brain-health-reporting",
-    "description": "Skill from development"
-  },
-  {
-    "name": "braindump-processing",
-    "category": "development",
-    "path": "skills/development/braindump-processing",
-    "description": "Skill from development"
-  },
-  {
     "name": "brainstorm-acceptance-test",
     "category": "development",
     "path": "skills/development/brainstorm-acceptance-test",
@@ -56572,12 +56590,6 @@
     "category": "development",
     "path": "skills/development/brand-strategy",
     "description": "This skill should be used when translating research insights into actionable brand strategy frameworks. Use this when developing positioning statements, messaging architectures, audience strategies, o"
-  },
-  {
-    "name": "brand-strategy-design",
-    "category": "development",
-    "path": "skills/development/brand-strategy-design",
-    "description": "Skill from development"
   },
   {
     "name": "brand-values-development",
@@ -57900,12 +57912,6 @@
     "description": "Skill from development"
   },
   {
-    "name": "capturing-learnings",
-    "category": "development",
-    "path": "skills/development/capturing-learnings",
-    "description": "Skill from development"
-  },
-  {
     "name": "carbonreportgen",
     "category": "development",
     "path": "skills/development/carbonreportgen",
@@ -58524,12 +58530,6 @@
     "description": "ECharts图表配置技能，包括柱状图、折线图、组合图等可视化组件"
   },
   {
-    "name": "charting-rules",
-    "category": "development",
-    "path": "skills/development/charting-rules",
-    "description": "Skill from development"
-  },
-  {
     "name": "chartjs-advanced",
     "category": "development",
     "path": "skills/development/chartjs-advanced",
@@ -58686,12 +58686,6 @@
     "description": "Analyze vault organization by folder structure. Triggers on \"folder health\", \"folder analysis\", \"vault organization\", \"folder structure\"."
   },
   {
-    "name": "check-invoice",
-    "category": "development",
-    "path": "skills/development/check-invoice",
-    "description": "Skill from development"
-  },
-  {
     "name": "check-library",
     "category": "development",
     "path": "skills/development/check-library",
@@ -58728,18 +58722,6 @@
     "description": "Check Mojo code for memory safety issues (ownership violations, use-after-free, etc.). Use to catch memory bugs."
   },
   {
-    "name": "check-order-status",
-    "category": "development",
-    "path": "skills/development/check-order-status",
-    "description": "Skill from development"
-  },
-  {
-    "name": "check-pricing",
-    "category": "development",
-    "path": "skills/development/check-pricing",
-    "description": "Skill from development"
-  },
-  {
     "name": "check-secrets",
     "category": "development",
     "path": "skills/development/check-secrets",
@@ -58756,18 +58738,6 @@
     "category": "development",
     "path": "skills/development/check-skill-conflicts",
     "description": "This skill should be used when checking for naming conflicts between local skills (~/.claude/skills) and plugin-provided skills (~/.claude/plugins). Use to identify duplicate or similarly named skills"
-  },
-  {
-    "name": "check-subscription",
-    "category": "development",
-    "path": "skills/development/check-subscription",
-    "description": "Skill from development"
-  },
-  {
-    "name": "check-system-status",
-    "category": "development",
-    "path": "skills/development/check-system-status",
-    "description": "Skill from development"
   },
   {
     "name": "check-team-codex",
@@ -59718,24 +59688,6 @@
     "description": "Restart Claude Code session to reload new skills, manage context, or start fresh. Use this skill when skills have been added/modified, when needing to compact/clear context, or to reload configuration"
   },
   {
-    "name": "claude-restart-clear",
-    "category": "development",
-    "path": "skills/development/claude-restart-clear",
-    "description": "Skill from development"
-  },
-  {
-    "name": "claude-restart-compact",
-    "category": "development",
-    "path": "skills/development/claude-restart-compact",
-    "description": "Skill from development"
-  },
-  {
-    "name": "claude-restart-resume",
-    "category": "development",
-    "path": "skills/development/claude-restart-resume",
-    "description": "Skill from development"
-  },
-  {
     "name": "claude-sdk",
     "category": "development",
     "path": "skills/development/claude-sdk",
@@ -59814,10 +59766,112 @@
     "description": "Build AI applications with the Anthropic TypeScript SDK. Use when creating Claude integrations, building agents, implementing tool use, streaming responses, or working with the @anthropic-ai/sdk packa"
   },
   {
+    "name": "claudekit-ai-multimodal",
+    "category": "development",
+    "path": "skills/development/claudekit-ai-multimodal",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-backend-development",
+    "category": "development",
+    "path": "skills/development/claudekit-backend-development",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-better-auth",
+    "category": "development",
+    "path": "skills/development/claudekit-better-auth",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-chrome-devtools",
+    "category": "development",
+    "path": "skills/development/claudekit-chrome-devtools",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-claude-code",
+    "category": "development",
+    "path": "skills/development/claudekit-claude-code",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-code-review",
+    "category": "development",
+    "path": "skills/development/claudekit-code-review",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-databases",
+    "category": "development",
+    "path": "skills/development/claudekit-databases",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-devops",
+    "category": "development",
+    "path": "skills/development/claudekit-devops",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-docs-seeker",
+    "category": "development",
+    "path": "skills/development/claudekit-docs-seeker",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-frontend-development",
+    "category": "development",
+    "path": "skills/development/claudekit-frontend-development",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-google-adk-python",
+    "category": "development",
+    "path": "skills/development/claudekit-google-adk-python",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-mcp-builder",
+    "category": "development",
+    "path": "skills/development/claudekit-mcp-builder",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-mermaidjs-v11",
+    "category": "development",
+    "path": "skills/development/claudekit-mermaidjs-v11",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-repomix",
+    "category": "development",
+    "path": "skills/development/claudekit-repomix",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-shopify",
+    "category": "development",
+    "path": "skills/development/claudekit-shopify",
+    "description": "Skill from development"
+  },
+  {
+    "name": "claudekit-ui-styling",
+    "category": "development",
+    "path": "skills/development/claudekit-ui-styling",
+    "description": "Skill from development"
+  },
+  {
     "name": "claudekit-updater",
     "category": "development",
     "path": "skills/development/claudekit-updater",
     "description": "Update ClaudeKit Engineer projects to the latest version. Capabilities include update single projects (safe mode with test branches), batch update multiple projects, find all ClaudeKit projects in hom"
+  },
+  {
+    "name": "claudekit-web-frameworks",
+    "category": "development",
+    "path": "skills/development/claudekit-web-frameworks",
+    "description": "Skill from development"
   },
   {
     "name": "claudemd-optimization",
@@ -60088,30 +60142,6 @@
     "category": "development",
     "path": "skills/development/clickhouse-architect",
     "description": "ClickHouse schema design authority (hub skill). Use when designing schemas, selecting compression codecs, tuning ORDER BY, optimizing queries, or reviewing table structure. **Delegates to**: clickhous"
-  },
-  {
-    "name": "clickhouse-deep-architecture",
-    "category": "development",
-    "path": "skills/development/clickhouse-deep-architecture",
-    "description": "Skill from development"
-  },
-  {
-    "name": "clickhouse-pipeline-optimizer",
-    "category": "development",
-    "path": "skills/development/clickhouse-pipeline-optimizer",
-    "description": "Skill from development"
-  },
-  {
-    "name": "clickhouse-python",
-    "category": "development",
-    "path": "skills/development/clickhouse-python",
-    "description": "Skill from development"
-  },
-  {
-    "name": "client-components",
-    "category": "development",
-    "path": "skills/development/client-components",
-    "description": "Skill from development"
   },
   {
     "name": "client-server-data-flow",
@@ -60496,12 +60526,6 @@
     "category": "development",
     "path": "skills/development/cloudformation-template-creator",
     "description": "Cloudformation Template Creator - Auto-activating skill for AWS Skills.Triggers on: cloudformation template creator, cloudformation template creatorPart of the AWS Skills skill category."
-  },
-  {
-    "name": "cloudinary-media",
-    "category": "development",
-    "path": "skills/development/cloudinary-media",
-    "description": "Skill from development"
   },
   {
     "name": "cloudkit-debugging",
@@ -61506,6 +61530,12 @@
     "description": "Oak AI project TypeScript coding conventions including naming patterns (kebab-case files, PascalCase components, camelCase functions), component structure, error handling with cause, state management "
   },
   {
+    "name": "code-style-enforcer",
+    "category": "development",
+    "path": "skills/development/code-style-enforcer",
+    "description": "Analyzes code for style consistency and applies project-specific formatting conventions beyond what linters catch. Use when reviewing code, ensuring style consistency, or when user requests code style"
+  },
+  {
     "name": "code-style-guides",
     "category": "development",
     "path": "skills/development/code-style-guides",
@@ -61618,6 +61648,12 @@
     "category": "development",
     "path": "skills/development/codebase-analyzer",
     "description": "Analyze codebases to find patterns and anti-patterns, identify code duplication, suggest optimizations, analyze dependencies, and perform automated code reviews"
+  },
+  {
+    "name": "codebase-architect",
+    "category": "development",
+    "path": "skills/development/codebase-architect",
+    "description": "Skill from mmtuentertainment/PayPlan"
   },
   {
     "name": "codebase-architecture-analysis",
@@ -62490,12 +62526,6 @@
     "description": "Create and modify combat system components for SHINOBI WAY game following the dual-system architecture (CombatCalculationSystem + CombatWorkflowSystem). Use when user wants to add new combat mechanics"
   },
   {
-    "name": "comfyui-workflow-builder",
-    "category": "development",
-    "path": "skills/development/comfyui-workflow-builder",
-    "description": "Skill from development"
-  },
-  {
     "name": "comi-orchestrator",
     "category": "development",
     "path": "skills/development/comi-orchestrator",
@@ -62868,12 +62898,6 @@
     "description": "This skill should be used when the user asks to \"commit\", \"create a commit\", \"make a commit\", \"git commit\", \"commit these changes\", or wants to stage and commit changes to git. Handles staging files, "
   },
   {
-    "name": "committing-work",
-    "category": "development",
-    "path": "skills/development/committing-work",
-    "description": "Skill from development"
-  },
-  {
     "name": "common",
     "category": "development",
     "path": "skills/development/common",
@@ -63036,12 +63060,6 @@
     "description": "Optimize functions by generating and analyzing compiler assembly output. Use when asked to optimize a function, analyze generated assembly, or improve performance by examining what the compiler produc"
   },
   {
-    "name": "compilo-design-system",
-    "category": "development",
-    "path": "skills/development/compilo-design-system",
-    "description": "Skill from development"
-  },
-  {
     "name": "complete",
     "category": "development",
     "path": "skills/development/complete",
@@ -63142,12 +63160,6 @@
     "category": "development",
     "path": "skills/development/component-design-reviewer",
     "description": "Reviews React components and provides improvement suggestions. Use when you need code review, component review, structure improvement, refactoring, or component separation."
-  },
-  {
-    "name": "component-gen",
-    "category": "development",
-    "path": "skills/development/component-gen",
-    "description": "Skill from development"
   },
   {
     "name": "component-generator",
@@ -63348,12 +63360,6 @@
     "description": "Refine concept designs using six transformational moves. This skill should be used when improving existing concepts, addressing design trade-offs, or deciding between split/merge, unify/specialise, ti"
   },
   {
-    "name": "concept-scaffolding",
-    "category": "development",
-    "path": "skills/development/concept-scaffolding",
-    "description": "Skill from development"
-  },
-  {
     "name": "concurrency",
     "category": "development",
     "path": "skills/development/concurrency",
@@ -63400,18 +63406,6 @@
     "category": "development",
     "path": "skills/development/conduct-ad-research",
     "description": "Conduct comprehensive advertising research based on confirmed campaign parameters. Use web search tools (DuckDuckGo or Tavily) to gather insights on target audiences, platform trends, competitor strat"
-  },
-  {
-    "name": "conducting-browser-compatibility-tests",
-    "category": "development",
-    "path": "skills/development/conducting-browser-compatibility-tests",
-    "description": "Skill from development"
-  },
-  {
-    "name": "conducting-chaos-engineering",
-    "category": "development",
-    "path": "skills/development/conducting-chaos-engineering",
-    "description": "Skill from development"
   },
   {
     "name": "conducting-code-review",
@@ -63540,12 +63534,6 @@
     "description": "Configure Git CLI with GitHub authentication using environment variables (GITHUB_EMAIL, GITHUB_NAME, GITHUB_PAT)"
   },
   {
-    "name": "configuring-hooks",
-    "category": "development",
-    "path": "skills/development/configuring-hooks",
-    "description": "Skill from development"
-  },
-  {
     "name": "configuring-image-optimization",
     "category": "development",
     "path": "skills/development/configuring-image-optimization",
@@ -63612,12 +63600,6 @@
     "description": "Connecting StickerNest widgets via pipelines and ports. Use when the user asks about widget communication, connecting widgets, ports, inputs, outputs, pipelines, event routing, widget I/O, or making w"
   },
   {
-    "name": "connection-calibrate",
-    "category": "development",
-    "path": "skills/development/connection-calibrate",
-    "description": "Skill from development"
-  },
-  {
     "name": "connection-management",
     "category": "development",
     "path": "skills/development/connection-management",
@@ -63660,22 +63642,10 @@
     "description": "Real-time Constitution compliance checker for devflow documents. Blocks partial implementations and hardcoded secrets during file editing."
   },
   {
-    "name": "constitutional-compliance",
-    "category": "development",
-    "path": "skills/development/constitutional-compliance",
-    "description": "Skill from development"
-  },
-  {
     "name": "consul-service-discovery",
     "category": "development",
     "path": "skills/development/consul-service-discovery",
     "description": "Consul Service Discovery - Auto-activating skill for DevOps Advanced.Triggers on: consul service discovery, consul service discoveryPart of the DevOps Advanced skill category."
-  },
-  {
-    "name": "consult-expert",
-    "category": "development",
-    "path": "skills/development/consult-expert",
-    "description": "Skill from development"
   },
   {
     "name": "consult-llm",
@@ -64054,12 +64024,6 @@
     "category": "development",
     "path": "skills/development/contract-patterns",
     "description": "Common Solidity design patterns and implementations for secure smart contract development. Use when implementing standard functionality like access control, upgradeability, or token standards."
-  },
-  {
-    "name": "contract-version-comparison",
-    "category": "development",
-    "path": "skills/development/contract-version-comparison",
-    "description": "Skill from development"
   },
   {
     "name": "contract-versioning",
@@ -64890,12 +64854,6 @@
     "description": "プロジェクトのブランチ命名規則に従ってGitブランチを作成。「ブランチお願い」「ブランチを作って」「ブランチ作って」「ブランチを切って」「新しいブランチで作業」などと言われた時、または新しい作業・機能開発・バグ修正を開始する前に使用"
   },
   {
-    "name": "create-bug-report",
-    "category": "development",
-    "path": "skills/development/create-bug-report",
-    "description": "Skill from development"
-  },
-  {
     "name": "create-changeset",
     "category": "development",
     "path": "skills/development/create-changeset",
@@ -64986,12 +64944,6 @@
     "description": "Create properly named feature branch from development with remote tracking, following WescoBar naming conventions and git best practices"
   },
   {
-    "name": "create-feature-list",
-    "category": "development",
-    "path": "skills/development/create-feature-list",
-    "description": "Skill from development"
-  },
-  {
     "name": "create-feature-pr",
     "category": "development",
     "path": "skills/development/create-feature-pr",
@@ -65046,22 +64998,10 @@
     "description": "Expert guidance for creating, configuring, and using Claude Code hooks. Use when working with hooks, setting up event listeners, validating commands, automating workflows, adding notifications, or und"
   },
   {
-    "name": "create-init-sh",
-    "category": "development",
-    "path": "skills/development/create-init-sh",
-    "description": "Skill from development"
-  },
-  {
     "name": "create-issue",
     "category": "development",
     "path": "skills/development/create-issue",
     "description": "Create an issue in GitHub or Jira. Automatically detects if GitHub issues are enabled; if so creates a GitHub issue, otherwise creates a Jira issue."
-  },
-  {
-    "name": "create-lead",
-    "category": "development",
-    "path": "skills/development/create-lead",
-    "description": "Skill from development"
   },
   {
     "name": "create-master-skill",
@@ -65134,12 +65074,6 @@
     "category": "development",
     "path": "skills/development/create-presentation",
     "description": "Create or update presentation notebooks with embedded HTML and JavaScript in markdown cells using EDS blocks. Convert executable code cells to informative text. Build presentations, slides, demos, sho"
-  },
-  {
-    "name": "create-progress-log",
-    "category": "development",
-    "path": "skills/development/create-progress-log",
-    "description": "Skill from development"
   },
   {
     "name": "create-pull-request",
@@ -65224,12 +65158,6 @@
     "category": "development",
     "path": "skills/development/create-slidev-presentation",
     "description": "This skill should be used when asked to create or edit Slidev (sli.dev) presentation slide decks."
-  },
-  {
-    "name": "create-spec-doc",
-    "category": "development",
-    "path": "skills/development/create-spec-doc",
-    "description": "Skill from development"
   },
   {
     "name": "create-specs",
@@ -65374,12 +65302,6 @@
     "category": "development",
     "path": "skills/development/creating-claude-hooks",
     "description": "Use when creating or publishing Claude Code hooks - covers executable format, event types, JSON I/O, exit codes, security requirements, and PRPM package structure"
-  },
-  {
-    "name": "creating-claude-skills",
-    "category": "development",
-    "path": "skills/development/creating-claude-skills",
-    "description": "Skill from development"
   },
   {
     "name": "creating-commands",
@@ -65742,18 +65664,6 @@
     "description": "A conceptual skill for implementing CRUD features driven by Spec-Kit and Claude Code"
   },
   {
-    "name": "cryptotribes-game-logic-developer",
-    "category": "development",
-    "path": "skills/development/cryptotribes-game-logic-developer",
-    "description": "Skill from development"
-  },
-  {
-    "name": "cryptotribes-mongodb-api-developer",
-    "category": "development",
-    "path": "skills/development/cryptotribes-mongodb-api-developer",
-    "description": "Skill from development"
-  },
-  {
     "name": "crystal-concurrency",
     "category": "development",
     "path": "skills/development/crystal-concurrency",
@@ -65880,21 +65790,9 @@
     "description": "Optimize CSS performance - critical CSS, code splitting, purging, bundle analysis"
   },
   {
-    "name": "css-uiux-audit",
-    "category": "development",
-    "path": "skills/development/css-uiux-audit",
-    "description": "Skill from development"
-  },
-  {
     "name": "css-variables",
     "category": "development",
     "path": "skills/development/css-variables",
-    "description": "Skill from development"
-  },
-  {
-    "name": "csv-cleaner",
-    "category": "development",
-    "path": "skills/development/csv-cleaner",
     "description": "Skill from development"
   },
   {
@@ -65902,12 +65800,6 @@
     "category": "development",
     "path": "skills/development/csv-data-auditor",
     "description": "Validate and audit CSV data for quality, consistency, and completeness. Use when you need to check CSV files for data issues, missing values, or format inconsistencies."
-  },
-  {
-    "name": "csv-normalizer",
-    "category": "development",
-    "path": "skills/development/csv-normalizer",
-    "description": "Skill from development"
   },
   {
     "name": "ct-debug-skill",
@@ -66474,12 +66366,6 @@
     "description": "Reference for how I like to dance and call square dances."
   },
   {
-    "name": "danish-ux",
-    "category": "development",
-    "path": "skills/development/danish-ux",
-    "description": "Skill from development"
-  },
-  {
     "name": "daoagent",
     "category": "development",
     "path": "skills/development/daoagent",
@@ -66546,12 +66432,6 @@
     "description": "To format Dart code consistently, run `dart format .` on the given roots to apply standard formatting."
   },
   {
-    "name": "dart-format-coverage",
-    "category": "development",
-    "path": "skills/development/dart-format-coverage",
-    "description": "Skill from development"
-  },
-  {
     "name": "dart-get-active-location",
     "category": "development",
     "path": "skills/development/dart-get-active-location",
@@ -66612,12 +66492,6 @@
     "description": "To see function or method signatures at a cursor position, get signature help for the API being called."
   },
   {
-    "name": "dartboard-rendering",
-    "category": "development",
-    "path": "skills/development/dartboard-rendering",
-    "description": "Skill from development"
-  },
-  {
     "name": "dashboard",
     "category": "development",
     "path": "skills/development/dashboard",
@@ -66628,12 +66502,6 @@
     "category": "development",
     "path": "skills/development/dashboard-symbol-discovery",
     "description": "Auto-discover dashboard symbols from loaded RL models. Trigger when: (1) dashboard shows old/wrong symbols, (2) symbols mismatch between live trader and dashboard, (3) adding new models to system, (4)"
-  },
-  {
-    "name": "data-access",
-    "category": "development",
-    "path": "skills/development/data-access",
-    "description": "Skill from development"
   },
   {
     "name": "data-analysis-repl",
@@ -66663,12 +66531,6 @@
     "name": "data-poisoning",
     "category": "development",
     "path": "skills/development/data-poisoning",
-    "description": "Skill from development"
-  },
-  {
-    "name": "data-presentation",
-    "category": "development",
-    "path": "skills/development/data-presentation",
     "description": "Skill from development"
   },
   {
@@ -67230,12 +67092,6 @@
     "description": "Investigate why code was written a certain way. Use when tracing decision history through git blame, commit logs, PRs, and issues to understand the reasoning behind code changes."
   },
   {
-    "name": "decision-documentation",
-    "category": "development",
-    "path": "skills/development/decision-documentation",
-    "description": "Skill from development"
-  },
-  {
     "name": "decision-graph-analyzer",
     "category": "development",
     "path": "skills/development/decision-graph-analyzer",
@@ -67402,12 +67258,6 @@
     "category": "development",
     "path": "skills/development/default-workflow",
     "description": "Development workflow for features, bugs, refactoring. Auto-activates for multi-file implementations."
-  },
-  {
-    "name": "defensive-coding",
-    "category": "development",
-    "path": "skills/development/defensive-coding",
-    "description": "Skill from development"
   },
   {
     "name": "deferred-finding",
@@ -67758,22 +67608,10 @@
     "description": "Software design principles and patterns. This skill should be used when making architectural decisions, designing classes or modules, or evaluating code structure."
   },
   {
-    "name": "design-audit",
-    "category": "development",
-    "path": "skills/development/design-audit",
-    "description": "Skill from development"
-  },
-  {
     "name": "design-handoff",
     "category": "development",
     "path": "skills/development/design-handoff",
     "description": "Prepare designs for development handoff. Document specifications, interactions, and assets to enable efficient development and maintain design quality."
-  },
-  {
-    "name": "design-module-implementation",
-    "category": "development",
-    "path": "skills/development/design-module-implementation",
-    "description": "Skill from development"
   },
   {
     "name": "design-patterns",
@@ -68640,12 +68478,6 @@
     "description": "Provides expertise on development practices and code quality standards for this repo"
   },
   {
-    "name": "development-assistant",
-    "category": "development",
-    "path": "skills/development/development-assistant",
-    "description": "Skill from development"
-  },
-  {
     "name": "development-brainstorming",
     "category": "development",
     "path": "skills/development/development-brainstorming",
@@ -69004,30 +68836,6 @@
     "category": "development",
     "path": "skills/development/dialogue",
     "description": "Diagnose flat dialogue, same-voice characters, and lack of subtext. Use when conversations feel wooden, characters sound alike, or dialogue only does one thing at a time."
-  },
-  {
-    "name": "dialogue-assess",
-    "category": "development",
-    "path": "skills/development/dialogue-assess",
-    "description": "Skill from development"
-  },
-  {
-    "name": "dialogue-convene",
-    "category": "development",
-    "path": "skills/development/dialogue-convene",
-    "description": "Skill from development"
-  },
-  {
-    "name": "dialogue-synthesize",
-    "category": "development",
-    "path": "skills/development/dialogue-synthesize",
-    "description": "Skill from development"
-  },
-  {
-    "name": "dialogue-turn",
-    "category": "development",
-    "path": "skills/development/dialogue-turn",
-    "description": "Skill from development"
   },
   {
     "name": "dialyzer-analysis",
@@ -69594,12 +69402,6 @@
     "description": "Guide for implementing sortable and droppable components using dnd-kit library. Use this skill when building React applications that require drag-and-drop functionality with both container reordering "
   },
   {
-    "name": "dnd5e-feature-implementation",
-    "category": "development",
-    "path": "skills/development/dnd5e-feature-implementation",
-    "description": "Skill from development"
-  },
-  {
     "name": "dndtale",
     "category": "development",
     "path": "skills/development/dndtale",
@@ -69978,12 +69780,6 @@
     "description": "Deep dive into the Docusaurus configuration, plugins, and custom fields."
   },
   {
-    "name": "docusaurus-conventions",
-    "category": "development",
-    "path": "skills/development/docusaurus-conventions",
-    "description": "Skill from development"
-  },
-  {
     "name": "docusaurus-plugin-dev",
     "category": "development",
     "path": "skills/development/docusaurus-plugin-dev",
@@ -70030,12 +69826,6 @@
     "category": "development",
     "path": "skills/development/domain-assessment",
     "description": "Domain reconnaissance coordinator that orchestrates subdomain discovery and port scanning to build comprehensive domain attack surface inventory"
-  },
-  {
-    "name": "domain-detection",
-    "category": "development",
-    "path": "skills/development/domain-detection",
-    "description": "Skill from development"
   },
   {
     "name": "domain-driven-design",
@@ -70782,12 +70572,6 @@
     "description": "Verify educational credentials, degrees, and academic history"
   },
   {
-    "name": "ef-core",
-    "category": "development",
-    "path": "skills/development/ef-core",
-    "description": "Skill from development"
-  },
-  {
     "name": "effect-config-schema",
     "category": "development",
     "path": "skills/development/effect-config-schema",
@@ -71088,12 +70872,6 @@
     "description": "Top 1% development standard for OC Pipeline and federal-grade construction software. Use when Bill asks to build features, fix bugs, write code, create components, or do any software development work."
   },
   {
-    "name": "elite-ui-ux-design",
-    "category": "development",
-    "path": "skills/development/elite-ui-ux-design",
-    "description": "Skill from development"
-  },
-  {
     "name": "elixir",
     "category": "development",
     "path": "skills/development/elixir",
@@ -71254,18 +71032,6 @@
     "category": "development",
     "path": "skills/development/email-delivery",
     "description": "Email delivery patterns including single, batch, scheduled emails and attachment handling. Use when building transactional email systems, batch communication workflows, scheduled delivery, or implemen"
-  },
-  {
-    "name": "email-handling",
-    "category": "development",
-    "path": "skills/development/email-handling",
-    "description": "Skill from development"
-  },
-  {
-    "name": "email-handling-for-jesse",
-    "category": "development",
-    "path": "skills/development/email-handling-for-jesse",
-    "description": "Skill from development"
   },
   {
     "name": "email-sender",
@@ -71754,12 +71520,6 @@
     "description": "Environment Variables Handler - Auto-activating skill for DevOps Basics.Triggers on: environment variables handler, environment variables handlerPart of the DevOps Basics skill category."
   },
   {
-    "name": "environments",
-    "category": "development",
-    "path": "skills/development/environments",
-    "description": "Skill from development"
-  },
-  {
     "name": "envoy-proxy-config",
     "category": "development",
     "path": "skills/development/envoy-proxy-config",
@@ -71944,12 +71704,6 @@
     "category": "development",
     "path": "skills/development/ert",
     "description": "A guide to using ERT (Emacs Lisp Regression Testing) for testing Emacs Lisp code."
-  },
-  {
-    "name": "esa",
-    "category": "development",
-    "path": "skills/development/esa",
-    "description": "Skill from development"
   },
   {
     "name": "esbuild",
@@ -72270,12 +72024,6 @@
     "description": "An example skill to demonstrate the OpenSkill format"
   },
   {
-    "name": "example-documentation-skill",
-    "category": "development",
-    "path": "skills/development/example-documentation-skill",
-    "description": "Skill from development"
-  },
-  {
     "name": "example-helper",
     "category": "development",
     "path": "skills/development/example-helper",
@@ -72514,12 +72262,6 @@
     "category": "development",
     "path": "skills/development/expert-debugging-and-lint-fixing",
     "description": "Systematic debugging workflow to reproduce, isolate, and fix hard software bugs, resolve related lint issues, and add tests and guardrails to prevent regressions. This skill should be used for complex"
-  },
-  {
-    "name": "expert-march-vtrinaire",
-    "category": "development",
-    "path": "skills/development/expert-march-vtrinaire",
-    "description": "Skill from development"
   },
   {
     "name": "expert-nextjs-15-development",
@@ -72786,12 +72528,6 @@
     "description": "Hypera infrastructure URLs and endpoints reference. Use when user asks about URLs, domains, ingress endpoints, cluster API servers, application URLs, Helm repositories, Git repositories, or needs to c"
   },
   {
-    "name": "extract-activations",
-    "category": "development",
-    "path": "skills/development/extract-activations",
-    "description": "Skill from development"
-  },
-  {
     "name": "extract-api-info",
     "category": "development",
     "path": "skills/development/extract-api-info",
@@ -72834,12 +72570,6 @@
     "description": "Parse and validate semantic version strings from various formats. Use for extracting versions from text, validating semver compliance, or comparing version numbers."
   },
   {
-    "name": "extracteur-emails-gmail",
-    "category": "development",
-    "path": "skills/development/extracteur-emails-gmail",
-    "description": "Skill from development"
-  },
-  {
     "name": "extracting-code-structure",
     "category": "development",
     "path": "skills/development/extracting-code-structure",
@@ -72880,12 +72610,6 @@
     "category": "development",
     "path": "skills/development/faber-hooks",
     "description": "Execute FABER phase hooks (pre/post phase boundaries)"
-  },
-  {
-    "name": "facade-layer",
-    "category": "development",
-    "path": "skills/development/facade-layer",
-    "description": "Skill from development"
   },
   {
     "name": "face-alignment",
@@ -74616,12 +74340,6 @@
     "description": "Production-ready React form patterns using React Hook Form (default) and TanStack Form with Zod integration. Use when building forms in React applications. Implements reward-early-punish-late validati"
   },
   {
-    "name": "form-system",
-    "category": "development",
-    "path": "skills/development/form-system",
-    "description": "Skill from development"
-  },
-  {
     "name": "form-validation",
     "category": "development",
     "path": "skills/development/form-validation",
@@ -75366,12 +75084,6 @@
     "description": "Gatsby e-commerce starter with styled components for Netlify."
   },
   {
-    "name": "gazebo-world-builder",
-    "category": "development",
-    "path": "skills/development/gazebo-world-builder",
-    "description": "Skill from development"
-  },
-  {
     "name": "gcalcli",
     "category": "development",
     "path": "skills/development/gcalcli",
@@ -75618,12 +75330,6 @@
     "description": "This skill orchestrates code review and plan validation using Google Gemini CLI. It should be used when users want to validate implementation plans, review completed code, or discuss architecture deci"
   },
   {
-    "name": "gemini-spec-architect",
-    "category": "development",
-    "path": "skills/development/gemini-spec-architect",
-    "description": "Skill from development"
-  },
-  {
     "name": "gemini-token-optimization",
     "category": "development",
     "path": "skills/development/gemini-token-optimization",
@@ -75846,28 +75552,10 @@
     "description": "Generates conventional commit messages using AI. It analyzes code changes and suggests a commit message adhering to the conventional commits specification. Use this skill when you need help writing cl"
   },
   {
-    "name": "generating-database-documentation",
-    "category": "development",
-    "path": "skills/development/generating-database-documentation",
-    "description": "Skill from development"
-  },
-  {
-    "name": "generating-end-to-end-tests",
-    "category": "development",
-    "path": "skills/development/generating-end-to-end-tests",
-    "description": "Skill from development"
-  },
-  {
     "name": "generating-grpc-services",
     "category": "development",
     "path": "skills/development/generating-grpc-services",
     "description": "Generate gRPC service definitions, stubs, and implementations from Protocol Buffers.Use when creating high-performance gRPC services.Trigger with phrases like \"generate gRPC service\", \"create gRPC API"
-  },
-  {
-    "name": "generating-help",
-    "category": "development",
-    "path": "skills/development/generating-help",
-    "description": "Skill from development"
   },
   {
     "name": "generating-jj-commit-messages",
@@ -76090,12 +75778,6 @@
     "category": "development",
     "path": "skills/development/gh-grep",
     "description": "Search real-world code examples across millions of GitHub repositories using grep.app. This skill should be used when looking for implementation patterns, API usage examples, library integration patte"
-  },
-  {
-    "name": "gh-issue",
-    "category": "development",
-    "path": "skills/development/gh-issue",
-    "description": "Skill from development"
   },
   {
     "name": "gh-issue-close",
@@ -76660,6 +76342,12 @@
     "category": "development",
     "path": "skills/development/git-commits",
     "description": "Create well-structured git commits. ALWAYS use this skill when committing - even for simple single-file commits. Triggers: \"commit\", \"stage\", \"add and commit\", or after completing any code changes."
+  },
+  {
+    "name": "git-convention",
+    "category": "development",
+    "path": "skills/development/git-convention",
+    "description": "Skill from development"
   },
   {
     "name": "git-conventions",
@@ -77676,12 +77364,6 @@
     "description": "Extract and review GitHub Pull Requests with comprehensive analysis"
   },
   {
-    "name": "github-pr-review-operation",
-    "category": "development",
-    "path": "skills/development/github-pr-review-operation",
-    "description": "Skill from development"
-  },
-  {
     "name": "github-pr-unresolved-review-fetcher",
     "category": "development",
     "path": "skills/development/github-pr-unresolved-review-fetcher",
@@ -78228,18 +77910,6 @@
     "description": "Use when (1) building mobile app via EAS for distribution, (2) submitting to App Store or Google Play, (3) managing mobile release workflow. Handles Expo EAS build and submission process."
   },
   {
-    "name": "gnrateur-documents-markdown",
-    "category": "development",
-    "path": "skills/development/gnrateur-documents-markdown",
-    "description": "Skill from development"
-  },
-  {
-    "name": "gnrateur-plan-html-elite",
-    "category": "development",
-    "path": "skills/development/gnrateur-plan-html-elite",
-    "description": "Skill from development"
-  },
-  {
     "name": "go",
     "category": "development",
     "path": "skills/development/go",
@@ -78624,46 +78294,16 @@
     "description": "Provides idiomatic Go programming expertise and best practices. Ensures clean, efficient, and maintainable code following official Go conventions. Specializes in concurrent programming patterns, inter"
   },
   {
-    "name": "golang-cli-cobra-viper",
-    "category": "development",
-    "path": "skills/development/golang-cli-cobra-viper",
-    "description": "Skill from development"
-  },
-  {
-    "name": "golang-database-patterns",
-    "category": "development",
-    "path": "skills/development/golang-database-patterns",
-    "description": "Skill from development"
-  },
-  {
-    "name": "golang-dev-guidelines",
-    "category": "development",
-    "path": "skills/development/golang-dev-guidelines",
-    "description": "Skill from development"
-  },
-  {
     "name": "golang-expert",
     "category": "development",
     "path": "skills/development/golang-expert",
     "description": "Expert Go/Golang development guidance enforcing best practices, functional programming principles,KISS, DRY, and idiomatic patterns. Use when: (1) Writing new Go code, (2) Reviewing Go code forquality"
   },
   {
-    "name": "golang-http-frameworks",
-    "category": "development",
-    "path": "skills/development/golang-http-frameworks",
-    "description": "Skill from development"
-  },
-  {
     "name": "golang-lo",
     "category": "development",
     "path": "skills/development/golang-lo",
     "description": "Go >= 1.18 项目中希望用 samber/lo（Lodash 风格泛型库）简化集合/映射/字符串、错误处理、重试/节流/防抖、通道并发或指针空值场景时使用。"
-  },
-  {
-    "name": "golang-observability-opentelemetry",
-    "category": "development",
-    "path": "skills/development/golang-observability-opentelemetry",
-    "description": "Skill from development"
   },
   {
     "name": "golang-performance",
@@ -78694,12 +78334,6 @@
     "category": "development",
     "path": "skills/development/golang-style",
     "description": "Use this skill BEFORE writing or editing any Go (.go) files. Triggers when about to create, modify, or add code to .go files. Enforces happy path coding, error wrapping, sentinel errors, and godoc-sty"
-  },
-  {
-    "name": "golang-testing-strategies",
-    "category": "development",
-    "path": "skills/development/golang-testing-strategies",
-    "description": "Skill from development"
   },
   {
     "name": "golangci-lint",
@@ -78892,12 +78526,6 @@
     "category": "development",
     "path": "skills/development/gpu-cli",
     "description": "Run code on cloud GPUs with GPU CLI. Use when user wants to run Python/ML code on remote GPUs, install GPU CLI, configure gpu.toml, troubleshoot pods, or manage cloud GPU resources via RunPod."
-  },
-  {
-    "name": "gpu-environment",
-    "category": "development",
-    "path": "skills/development/gpu-environment",
-    "description": "Skill from development"
   },
   {
     "name": "gpu-parallel-scheduling",
@@ -79260,12 +78888,6 @@
     "description": "Auto-scaffold Designer Guides learning paths by analyzing existing guides (Claude Code, Cursor) and generating new guides for other tools"
   },
   {
-    "name": "guided-input",
-    "category": "development",
-    "path": "skills/development/guided-input",
-    "description": "Skill from development"
-  },
-  {
     "name": "guix",
     "category": "development",
     "path": "skills/development/guix",
@@ -79492,12 +79114,6 @@
     "category": "development",
     "path": "skills/development/handoff-receiver",
     "description": "Parse and execute incoming handoffs from Cursor following the normalized handoff schema with mixed-capability phases (analysis and write-capable)"
-  },
-  {
-    "name": "handoff-to-human",
-    "category": "development",
-    "path": "skills/development/handoff-to-human",
-    "description": "Skill from development"
   },
   {
     "name": "handoff-writer",
@@ -80028,12 +79644,6 @@
     "description": "Create event-driven hooks for Claude Code automation. Use when the user wants to create hooks, automate tool validation, add pre/post processing, enforce security policies, or configure settings.json "
   },
   {
-    "name": "hooks-creator",
-    "category": "development",
-    "path": "skills/development/hooks-creator",
-    "description": "Skill from development"
-  },
-  {
     "name": "hooks-development",
     "category": "development",
     "path": "skills/development/hooks-development",
@@ -80110,12 +79720,6 @@
     "category": "development",
     "path": "skills/development/hpe-copyright",
     "description": ">"
-  },
-  {
-    "name": "hta-journal-generator",
-    "category": "development",
-    "path": "skills/development/hta-journal-generator",
-    "description": "Skill from development"
   },
   {
     "name": "html-markup",
@@ -80532,12 +80136,6 @@
     "description": "Advanced product idea validation through comprehensive market research, competitive analysis, demand verification, technical feasibility assessment, and monetization potential analysis. Use when evalu"
   },
   {
-    "name": "ideas-capture",
-    "category": "development",
-    "path": "skills/development/ideas-capture",
-    "description": "Skill from development"
-  },
-  {
     "name": "ideate",
     "category": "development",
     "path": "skills/development/ideate",
@@ -80650,12 +80248,6 @@
     "category": "development",
     "path": "skills/development/image-prompt-engineering",
     "description": "Craft effective prompts for Gemini image generation - MUST READ before any generate_image call"
-  },
-  {
-    "name": "imageneon-poster",
-    "category": "development",
-    "path": "skills/development/imageneon-poster",
-    "description": "Skill from development"
   },
   {
     "name": "imgix",
@@ -81120,12 +80712,6 @@
     "description": "Use when implementing features or refactoring with TDD - enforces writing ONE test at a time, implementing minimal code to pass, then repeating, preventing batch test writing that defeats incremental "
   },
   {
-    "name": "index-manager",
-    "category": "development",
-    "path": "skills/development/index-manager",
-    "description": "Skill from development"
-  },
-  {
     "name": "industry-pulse",
     "category": "development",
     "path": "skills/development/industry-pulse",
@@ -81510,30 +81096,6 @@
     "description": "Use when adding forms to static websites using Formspree - provides contact forms, newsletter signups, validation, and spam protection without backend code"
   },
   {
-    "name": "integrating-mcp",
-    "category": "development",
-    "path": "skills/development/integrating-mcp",
-    "description": "Skill from development"
-  },
-  {
-    "name": "integrity-bound-scope",
-    "category": "development",
-    "path": "skills/development/integrity-bound-scope",
-    "description": "Skill from development"
-  },
-  {
-    "name": "integrity-signal-confidence",
-    "category": "development",
-    "path": "skills/development/integrity-signal-confidence",
-    "description": "Skill from development"
-  },
-  {
-    "name": "integrity-surface-assumptions",
-    "category": "development",
-    "path": "skills/development/integrity-surface-assumptions",
-    "description": "Skill from development"
-  },
-  {
     "name": "intelligence",
     "category": "development",
     "path": "skills/development/intelligence",
@@ -81622,12 +81184,6 @@
     "category": "development",
     "path": "skills/development/internal-comms",
     "description": "一組資源,幫助我使用公司喜歡的格式撰寫各種內部溝通文件。當被要求撰寫某種內部溝通文件(狀態報告、領導層更新、3P 更新、公司通訊、常見問題、事件報告、專案更新等)時,Claude 應該使用此技能。"
-  },
-  {
-    "name": "internal-comms-3p-updates",
-    "category": "development",
-    "path": "skills/development/internal-comms-3p-updates",
-    "description": "Skill from development"
   },
   {
     "name": "internal-developer-platform",
@@ -81846,12 +81402,6 @@
     "description": "Build and deploy iOS app to connected iPhone via USB. Fast deployment (~8-10 seconds) for development iteration. Use when deploying, installing, or building apps to physical iPhone."
   },
   {
-    "name": "ios-design-guidelines",
-    "category": "development",
-    "path": "skills/development/ios-design-guidelines",
-    "description": "Skill from development"
-  },
-  {
     "name": "ios-dev",
     "category": "development",
     "path": "skills/development/ios-dev",
@@ -82030,12 +81580,6 @@
     "category": "development",
     "path": "skills/development/ispc-lit-tests",
     "description": "Best practices for creating ISPC lit tests. Use when writing regression tests, verifying code generation, or checking compiler diagnostics."
-  },
-  {
-    "name": "israeli-tech-career-consultant",
-    "category": "development",
-    "path": "skills/development/israeli-tech-career-consultant",
-    "description": "Skill from development"
   },
   {
     "name": "issue-agent",
@@ -82246,12 +81790,6 @@
     "category": "development",
     "path": "skills/development/iterative-development",
     "description": "Load when adding features or analyzing impact on existing framework. Supports progressive development without requiring everything upfront. Used by /add-feature and /analyze-impact commands."
-  },
-  {
-    "name": "iterative-development-practices",
-    "category": "development",
-    "path": "skills/development/iterative-development-practices",
-    "description": "Skill from development"
   },
   {
     "name": "jadx",
@@ -82564,12 +82102,6 @@
     "category": "development",
     "path": "skills/development/jira-search",
     "description": "Search Jira issues using JQL queries. Use when filtering issues by project, status, assignee, date, or building reports."
-  },
-  {
-    "name": "jira-syncer",
-    "category": "development",
-    "path": "skills/development/jira-syncer",
-    "description": "Skill from development"
   },
   {
     "name": "jira-ticket",
@@ -83322,12 +82854,6 @@
     "description": "Configure webhooks for Kling AI job completion notifications. Use when building event-driven videopipelines or need real-time job status updates. Trigger with phrases like 'klingai webhook','kling ai "
   },
   {
-    "name": "klipper",
-    "category": "development",
-    "path": "skills/development/klipper",
-    "description": "Skill from development"
-  },
-  {
     "name": "knowledge-base",
     "category": "development",
     "path": "skills/development/knowledge-base",
@@ -83784,12 +83310,6 @@
     "description": "Generate structured landing page copy with hero, body, proof, and CTA sections. Framework-agnostic - adapts approach based on awareness level and offer type."
   },
   {
-    "name": "landing-page-hot-tips",
-    "category": "development",
-    "path": "skills/development/landing-page-hot-tips",
-    "description": "Skill from development"
-  },
-  {
     "name": "landing-page-steal",
     "category": "development",
     "path": "skills/development/landing-page-steal",
@@ -83980,12 +83500,6 @@
     "category": "development",
     "path": "skills/development/langgraph-routing",
     "description": "LangGraph conditional routing patterns. Use when implementing dynamic routing based on state, creating branching workflows, or building retry loops with conditional edges."
-  },
-  {
-    "name": "langgraph-sitnova",
-    "category": "development",
-    "path": "skills/development/langgraph-sitnova",
-    "description": "Skill from development"
   },
   {
     "name": "langgraph-supervisor",
@@ -84340,12 +83854,6 @@
     "category": "development",
     "path": "skills/development/leap-year-analyzer",
     "description": "Analyze leap year calculations, calendar systems, and date validation logic. Use this when the user asks about leap year rules, calendar types (Gregorian, Julian, Hebrew, Chinese), year range validati"
-  },
-  {
-    "name": "learn-extraction",
-    "category": "development",
-    "path": "skills/development/learn-extraction",
-    "description": "Skill from development"
   },
   {
     "name": "learn-from-mistake",
@@ -84814,6 +84322,18 @@
     "category": "development",
     "path": "skills/development/lightweight-implementation-analysis-protocol",
     "description": "This skill should be used when fixing bugs, implementing features, debugging issues, or making code changes. Ensures understanding of code flow before implementation by: (1) Tracing execution path wit"
+  },
+  {
+    "name": "lindquist-chrome-devtools",
+    "category": "development",
+    "path": "skills/development/lindquist-chrome-devtools",
+    "description": "Skill from development"
+  },
+  {
+    "name": "lindquist-review",
+    "category": "development",
+    "path": "skills/development/lindquist-review",
+    "description": "Skill from development"
   },
   {
     "name": "line-chart",
@@ -85524,12 +85044,6 @@
     "description": "Development server and build commands for Oak AI project including running dev server on port 2525, production and development builds, and running scripts with environment variables. Use when starting"
   },
   {
-    "name": "local-rag",
-    "category": "development",
-    "path": "skills/development/local-rag",
-    "description": "Skill from development"
-  },
-  {
     "name": "local-registry",
     "category": "development",
     "path": "skills/development/local-registry",
@@ -85552,12 +85066,6 @@
     "category": "development",
     "path": "skills/development/local-skills-mcp-guide",
     "description": "Expert guide for understanding the Local Skills MCP server repository - its structure, architecture, and implementation. Use when exploring this MCP server's codebase, understanding how Local Skills M"
-  },
-  {
-    "name": "localization",
-    "category": "development",
-    "path": "skills/development/localization",
-    "description": "Skill from development"
   },
   {
     "name": "localization-engineer",
@@ -85680,12 +85188,6 @@
     "description": "Lists and filters logs by type, status, date range, and work item with frontmatter parsing"
   },
   {
-    "name": "log-technical-issue",
-    "category": "development",
-    "path": "skills/development/log-technical-issue",
-    "description": "Skill from development"
-  },
-  {
     "name": "log-viewer",
     "category": "development",
     "path": "skills/development/log-viewer",
@@ -85752,22 +85254,10 @@
     "description": "File descriptor abuse, race conditions, and TOCTOU vulnerabilities"
   },
   {
-    "name": "logo-designer",
-    "category": "development",
-    "path": "skills/development/logo-designer",
-    "description": "Skill from development"
-  },
-  {
     "name": "logo-management",
     "category": "development",
     "path": "skills/development/logo-management",
     "description": "Manage car logo fetching, scraping, and Vercel Blob storage in the logos package. Use when updating logo sources, debugging brand name normalization, or managing logo cache."
-  },
-  {
-    "name": "logo-prompt-generator",
-    "category": "development",
-    "path": "skills/development/logo-prompt-generator",
-    "description": "Skill from development"
   },
   {
     "name": "logo-with-variants",
@@ -86082,12 +85572,6 @@
     "description": "Maintaining code quality and standards in StickerNest. Use when refactoring code, checking file sizes, splitting large files, reviewing code structure, or when files exceed length limits. Covers file "
   },
   {
-    "name": "maintaining-jesse-knowledge",
-    "category": "development",
-    "path": "skills/development/maintaining-jesse-knowledge",
-    "description": "Skill from development"
-  },
-  {
     "name": "maintenance-support-packages",
     "category": "development",
     "path": "skills/development/maintenance-support-packages",
@@ -86152,6 +85636,12 @@
     "category": "development",
     "path": "skills/development/malware-patterns",
     "description": "Common malware behaviors and analysis patterns"
+  },
+  {
+    "name": "manage-artifact",
+    "category": "development",
+    "path": "skills/development/manage-artifact",
+    "description": "Skill from development"
   },
   {
     "name": "manage-client-state",
@@ -86242,12 +85732,6 @@
     "category": "development",
     "path": "skills/development/managing-commits",
     "description": "Git commit quality and conventional commits expertise with automatic issue tracking integration. Auto-invokes when the user explicitly asks about commit message format, commit quality, conventional co"
-  },
-  {
-    "name": "managing-database-testing",
-    "category": "development",
-    "path": "skills/development/managing-database-testing",
-    "description": "Skill from development"
   },
   {
     "name": "managing-dev-migrations",
@@ -86374,12 +85858,6 @@
     "category": "development",
     "path": "skills/development/managing-sc-packages",
     "description": "List, install, or uninstall Synaptic Canvas packages. Use with the `/sc-manage` command."
-  },
-  {
-    "name": "managing-secrets-varlock",
-    "category": "development",
-    "path": "skills/development/managing-secrets-varlock",
-    "description": "Skill from development"
   },
   {
     "name": "managing-session-continuity",
@@ -86604,12 +86082,6 @@
     "description": "Guide for creating and managing Claude Code marketplaces. Use when creating a new marketplace, updating marketplace configuration, adding plugins to a marketplace, or validating marketplace.json files"
   },
   {
-    "name": "marketplace-manager",
-    "category": "development",
-    "path": "skills/development/marketplace-manager",
-    "description": "Skill from development"
-  },
-  {
     "name": "marketplace-publishing",
     "category": "development",
     "path": "skills/development/marketplace-publishing",
@@ -86692,12 +86164,6 @@
     "category": "development",
     "path": "skills/development/match",
     "description": "Set up Match for iOS code signing certificate management"
-  },
-  {
-    "name": "maternal-chat-helper",
-    "category": "development",
-    "path": "skills/development/maternal-chat-helper",
-    "description": "Skill from development"
   },
   {
     "name": "math-calculator",
@@ -86830,12 +86296,6 @@
     "category": "development",
     "path": "skills/development/mcp-builder",
     "description": "Build MCP (Model Context Protocol) servers that give Claude new capabilities. Use when user wants to create an MCP server, add tools to Claude, or integrate external services."
-  },
-  {
-    "name": "mcp-builder-evaluation",
-    "category": "development",
-    "path": "skills/development/mcp-builder-evaluation",
-    "description": "Skill from development"
   },
   {
     "name": "mcp-builder-rust",
@@ -87070,12 +86530,6 @@
     "category": "development",
     "path": "skills/development/mcp-server-patterns",
     "description": "MCPサーバー設計パターンとアーキテクチャベストプラクティス。ツール組織化、エラーハンドリング、状態管理、サーバーライフサイクル管理の実証済みパターンを提供。Anchors:• Clean Architecture / 適用: サーバー構造と依存関係管理 / 目的: テスト可能で保守性の高いコード• Domain-Driven Design / 適用: ツールドメインモデリングと境界付きコンテキス"
-  },
-  {
-    "name": "mcp-server-setup",
-    "category": "development",
-    "path": "skills/development/mcp-server-setup",
-    "description": "Skill from development"
   },
   {
     "name": "mcp-servers",
@@ -87402,22 +86856,10 @@
     "description": "Use and troubleshoot the Memory MCP server for episodic memory retrieval and pattern analysis. Use this skill when working with MCP server tools (query_memory, analyze_patterns, advanced_pattern_analy"
   },
   {
-    "name": "memory-recall",
-    "category": "development",
-    "path": "skills/development/memory-recall",
-    "description": "Skill from development"
-  },
-  {
     "name": "memory-safety-patterns",
     "category": "development",
     "path": "skills/development/memory-safety-patterns",
     "description": "Implement memory-safe programming with RAII, ownership, smart pointers, and resource management across Rust, C++, and C. Use when writing safe systems code, managing resources, or preventing memory bu"
-  },
-  {
-    "name": "memory-structure-design",
-    "category": "development",
-    "path": "skills/development/memory-structure-design",
-    "description": "Skill from development"
   },
   {
     "name": "memory-systems",
@@ -87532,12 +86974,6 @@
     "category": "development",
     "path": "skills/development/message-dispatcher",
     "description": "이메일 및 카카오톡 알림톡 통합 발송 관리"
-  },
-  {
-    "name": "message-preflight",
-    "category": "development",
-    "path": "skills/development/message-preflight",
-    "description": "Skill from development"
   },
   {
     "name": "message-queues",
@@ -87702,12 +87138,6 @@
     "description": "提供微服务分布式架构思考框架，涵盖服务拆分、通信机制、基础设施、治理策略、可观测性五大维度。当需要设计微服务系统、评审分布式架构、或需要全局视角审视服务边界与协同时使用。支持 DDD 领域建模、同步/异步通信、API Gateway、服务网格、熔断降级等分布式系统关键决策。"
   },
   {
-    "name": "microservices",
-    "category": "development",
-    "path": "skills/development/microservices",
-    "description": "Skill from development"
-  },
-  {
     "name": "microservices-expert",
     "category": "development",
     "path": "skills/development/microservices-expert",
@@ -87718,6 +87148,12 @@
     "category": "development",
     "path": "skills/development/microsim-add-icons",
     "description": "Add clickable Creative Commons license and fullscreen icons to an existing MicroSim's control region. Use this skill when enhancing a MicroSim with navigation icons in the lower right corner. Adds app"
+  },
+  {
+    "name": "microsim-vis-network",
+    "category": "development",
+    "path": "skills/development/microsim-vis-network",
+    "description": "Skill from development"
   },
   {
     "name": "microsims-index-generator",
@@ -88146,6 +87582,12 @@
     "description": "Generate Hindi vocabulary mnemonics using strong visual imagery and sound matching"
   },
   {
+    "name": "moai-alfred-agent-factory",
+    "category": "development",
+    "path": "skills/development/moai-alfred-agent-factory",
+    "description": "Agent Factory master skill for intelligent Claude Code agent generation.Includes requirement analysis, domain detection, model selection, template system,validation framework, and advanced features. C"
+  },
+  {
     "name": "moai-alfred-clone-pattern",
     "category": "development",
     "path": "skills/development/moai-alfred-clone-pattern",
@@ -88456,12 +87898,6 @@
     "category": "development",
     "path": "skills/development/moai-workflow-testing",
     "description": "Comprehensive development workflow specialist combining TDD, debugging, performance optimization, code review, and quality assurance into unified development workflows"
-  },
-  {
-    "name": "mobile-accessibility",
-    "category": "development",
-    "path": "skills/development/mobile-accessibility",
-    "description": "Skill from development"
   },
   {
     "name": "mobile-app-debugging",
@@ -89160,12 +88596,6 @@
     "description": "Assemble a canonical wf_cycle winner_pack from compare artifacts (deterministic copy, replay check)."
   },
   {
-    "name": "mpep-search",
-    "category": "development",
-    "path": "skills/development/mpep-search",
-    "description": "Skill from development"
-  },
-  {
     "name": "mql5-indicator-patterns",
     "category": "development",
     "path": "skills/development/mql5-indicator-patterns",
@@ -89272,12 +88702,6 @@
     "category": "development",
     "path": "skills/development/multi-dockerfile-build",
     "description": "This skill should be used when the user asks to \"build multiple Dockerfiles\", \"compile varios dockerfiles\", \"multi-container build\", \"multiple Docker images in GitLab\", \"parallel Docker builds\", \"mono"
-  },
-  {
-    "name": "multi-factor-signal",
-    "category": "development",
-    "path": "skills/development/multi-factor-signal",
-    "description": "Skill from development"
   },
   {
     "name": "multi-llm",
@@ -89436,6 +88860,12 @@
     "description": "Analyzes MVP codebases and recommends prioritized next steps for product development. Use when the user asks \"what should I build next?\", \"how do I improve my MVP?\", \"what features should I add?\", or "
   },
   {
+    "name": "mxcp-expert",
+    "category": "development",
+    "path": "skills/development/mxcp-expert",
+    "description": "Expert guidance for building production MCP servers using MXCP (Model Context Protocol eXtension Platform), an enterprise framework with SQL and Python endpoints, security, testing, and deployment. Us"
+  },
+  {
     "name": "my-environment",
     "category": "development",
     "path": "skills/development/my-environment",
@@ -89458,6 +88888,12 @@
     "category": "development",
     "path": "skills/development/my-pr-comments",
     "description": "Loads the pr review comments for the current branch."
+  },
+  {
+    "name": "my-skill-name",
+    "category": "development",
+    "path": "skills/development/my-skill-name",
+    "description": "Skill from development"
   },
   {
     "name": "mymind-coding-patterns",
@@ -89628,46 +89064,16 @@
     "description": "Educational GPT implementation in ~300 lines. Reproduces GPT-2 (124M) on OpenWebText. Clean, hackable code for learning transformers. By Andrej Karpathy. Perfect for understanding GPT architecture fro"
   },
   {
-    "name": "narrative-arc",
-    "category": "development",
-    "path": "skills/development/narrative-arc",
-    "description": "Skill from development"
-  },
-  {
     "name": "narrative-conductor",
     "category": "development",
     "path": "skills/development/narrative-conductor",
     "description": "Définit l'arc narratif complet et valide la cohérence narrative pour les épisodes NEW TEMPS X. Utilise ce Skill quand tu dois créer ou valider un arc narratif structuré en 7 actes, ou vérifier qu'un é"
   },
   {
-    "name": "narrative-diction",
-    "category": "development",
-    "path": "skills/development/narrative-diction",
-    "description": "Skill from development"
-  },
-  {
-    "name": "narrative-rhythm",
-    "category": "development",
-    "path": "skills/development/narrative-rhythm",
-    "description": "Skill from development"
-  },
-  {
-    "name": "narrative-tone",
-    "category": "development",
-    "path": "skills/development/narrative-tone",
-    "description": "Skill from development"
-  },
-  {
     "name": "narrative-validator",
     "category": "development",
     "path": "skills/development/narrative-validator",
     "description": "Valide la cohérence narrative complète d'un épisode NEW TEMPS X, y compris la validation des liens web. Utilise ce Skill quand tu dois vérifier qu'un épisode respecte la structure en 7 actes, valider "
-  },
-  {
-    "name": "narrative-voice",
-    "category": "development",
-    "path": "skills/development/narrative-voice",
-    "description": "Skill from development"
   },
   {
     "name": "narsil",
@@ -89722,12 +89128,6 @@
     "category": "development",
     "path": "skills/development/nativephp-quickstart",
     "description": "This skill should be used when the user asks to \"start a nativephp app\", \"create nativephp project\", \"setup nativephp mobile\", \"install nativephp\", \"new mobile app with laravel\", \"nativephp prerequisi"
-  },
-  {
-    "name": "nativewind-styling",
-    "category": "development",
-    "path": "skills/development/nativewind-styling",
-    "description": "Skill from development"
   },
   {
     "name": "nats-vigil-messaging",
@@ -89952,22 +89352,10 @@
     "description": "Use this skill whenever the user wants to set up, configure, or refactor TypeORM within a NestJS TypeScript project, including data sources, entities, migrations, repositories, relations, and transact"
   },
   {
-    "name": "nestjs-validation-and-pipes",
-    "category": "development",
-    "path": "skills/development/nestjs-validation-and-pipes",
-    "description": "Skill from development"
-  },
-  {
     "name": "netlify-api",
     "category": "development",
     "path": "skills/development/netlify-api",
     "description": "Netlify API を使用したコードを書く際に使用。ZIPデプロイ、サイト作成、ky/fflate/zod を使った実装パターンを提供。"
-  },
-  {
-    "name": "netlify-deployment-platform",
-    "category": "development",
-    "path": "skills/development/netlify-deployment-platform",
-    "description": "Skill from development"
   },
   {
     "name": "nette-forms",
@@ -90066,12 +89454,6 @@
     "description": "conventions for new columns"
   },
   {
-    "name": "new-features-planner",
-    "category": "development",
-    "path": "skills/development/new-features-planner",
-    "description": "Skill from development"
-  },
-  {
     "name": "new-file",
     "category": "development",
     "path": "skills/development/new-file",
@@ -90160,36 +89542,6 @@
     "category": "development",
     "path": "skills/development/news-research",
     "description": "Conduct comprehensive news research and generate professional newsletters. Use when user submits topics for news analysis, sentiment tracking, or competitive media coverage research."
-  },
-  {
-    "name": "newsflow-architecture",
-    "category": "development",
-    "path": "skills/development/newsflow-architecture",
-    "description": "Skill from development"
-  },
-  {
-    "name": "newsflow-koin",
-    "category": "development",
-    "path": "skills/development/newsflow-koin",
-    "description": "Skill from development"
-  },
-  {
-    "name": "newsflow-mvi",
-    "category": "development",
-    "path": "skills/development/newsflow-mvi",
-    "description": "Skill from development"
-  },
-  {
-    "name": "newsflow-naming",
-    "category": "development",
-    "path": "skills/development/newsflow-naming",
-    "description": "Skill from development"
-  },
-  {
-    "name": "newsflow-testing",
-    "category": "development",
-    "path": "skills/development/newsflow-testing",
-    "description": "Skill from development"
   },
   {
     "name": "newsletter-events-list-sources",
@@ -90286,12 +89638,6 @@
     "category": "development",
     "path": "skills/development/nextjs-configuration",
     "description": "Next.js 15 configuration with App Router. Use when setting up or configuring Next.js projects."
-  },
-  {
-    "name": "nextjs-core",
-    "category": "development",
-    "path": "skills/development/nextjs-core",
-    "description": "Skill from development"
   },
   {
     "name": "nextjs-developer",
@@ -90394,12 +89740,6 @@
     "category": "development",
     "path": "skills/development/nextjs-use-search-params-suspense",
     "description": "Pattern for using useSearchParams hook with Suspense boundary in Next.js. Covers the required combination of 'use client' directive and Suspense wrapper when accessing URL query parameters in client c"
-  },
-  {
-    "name": "nextjs-v16",
-    "category": "development",
-    "path": "skills/development/nextjs-v16",
-    "description": "Skill from development"
   },
   {
     "name": "nft-standards",
@@ -90570,60 +89910,6 @@
     "description": "Update nixpkgs packages with nix-update and nixpkgs-review. Activate when user wants to bump a package version, contribute to nixpkgs, update Nix packages, or mentions nix-update, nixpkgs-review, or n"
   },
   {
-    "name": "nixtla-baseline-review",
-    "category": "development",
-    "path": "skills/development/nixtla-baseline-review",
-    "description": "Skill from development"
-  },
-  {
-    "name": "nixtla-experiment-architect",
-    "category": "development",
-    "path": "skills/development/nixtla-experiment-architect",
-    "description": "Skill from development"
-  },
-  {
-    "name": "nixtla-prod-pipeline-generator",
-    "category": "development",
-    "path": "skills/development/nixtla-prod-pipeline-generator",
-    "description": "Skill from development"
-  },
-  {
-    "name": "nixtla-schema-mapper",
-    "category": "development",
-    "path": "skills/development/nixtla-schema-mapper",
-    "description": "Skill from development"
-  },
-  {
-    "name": "nixtla-skills-bootstrap",
-    "category": "development",
-    "path": "skills/development/nixtla-skills-bootstrap",
-    "description": "Skill from development"
-  },
-  {
-    "name": "nixtla-skills-index",
-    "category": "development",
-    "path": "skills/development/nixtla-skills-index",
-    "description": "Skill from development"
-  },
-  {
-    "name": "nixtla-timegpt-finetune-lab",
-    "category": "development",
-    "path": "skills/development/nixtla-timegpt-finetune-lab",
-    "description": "Skill from development"
-  },
-  {
-    "name": "nixtla-timegpt-lab",
-    "category": "development",
-    "path": "skills/development/nixtla-timegpt-lab",
-    "description": "Skill from development"
-  },
-  {
-    "name": "nixtla-usage-optimizer",
-    "category": "development",
-    "path": "skills/development/nixtla-usage-optimizer",
-    "description": "Skill from development"
-  },
-  {
     "name": "nlp-basics",
     "category": "development",
     "path": "skills/development/nlp-basics",
@@ -90700,12 +89986,6 @@
     "category": "development",
     "path": "skills/development/nodejs",
     "description": "Core Node.js backend patterns for TypeScript applications including async/await error handling, middleware concepts, configuration management, testing strategies, and layered architecture principles. "
-  },
-  {
-    "name": "nodejs-backend-typescript",
-    "category": "development",
-    "path": "skills/development/nodejs-backend-typescript",
-    "description": "Skill from development"
   },
   {
     "name": "nodejs-development",
@@ -91234,6 +90514,66 @@
     "category": "development",
     "path": "skills/development/oblique",
     "description": "This skill should be used when the user asks to \"/oblique\", \"oblique strategy\", \"give me an oblique strategy\", \"give me a creative prompt\", or wants lateral thinking inspiration for their coding sessi"
+  },
+  {
+    "name": "obra-dispatching-parallel-agents",
+    "category": "development",
+    "path": "skills/development/obra-dispatching-parallel-agents",
+    "description": "Skill from development"
+  },
+  {
+    "name": "obra-finishing-a-development-branch",
+    "category": "development",
+    "path": "skills/development/obra-finishing-a-development-branch",
+    "description": "Skill from development"
+  },
+  {
+    "name": "obra-receiving-code-review",
+    "category": "development",
+    "path": "skills/development/obra-receiving-code-review",
+    "description": "Skill from development"
+  },
+  {
+    "name": "obra-requesting-code-review",
+    "category": "development",
+    "path": "skills/development/obra-requesting-code-review",
+    "description": "Skill from development"
+  },
+  {
+    "name": "obra-systematic-debugging",
+    "category": "development",
+    "path": "skills/development/obra-systematic-debugging",
+    "description": "Skill from development"
+  },
+  {
+    "name": "obra-using-git-worktrees",
+    "category": "development",
+    "path": "skills/development/obra-using-git-worktrees",
+    "description": "Skill from development"
+  },
+  {
+    "name": "obra-using-superpowers",
+    "category": "development",
+    "path": "skills/development/obra-using-superpowers",
+    "description": "Skill from development"
+  },
+  {
+    "name": "obra-verification-before-completion",
+    "category": "development",
+    "path": "skills/development/obra-verification-before-completion",
+    "description": "Skill from development"
+  },
+  {
+    "name": "obra-writing-plans",
+    "category": "development",
+    "path": "skills/development/obra-writing-plans",
+    "description": "Skill from development"
+  },
+  {
+    "name": "obra-writing-skills",
+    "category": "development",
+    "path": "skills/development/obra-writing-skills",
+    "description": "Skill from development"
   },
   {
     "name": "observability",
@@ -92160,12 +91500,6 @@
     "description": "Handle team confirmation with automatic bypass mode detection for /orca"
   },
   {
-    "name": "orcaslicer",
-    "category": "development",
-    "path": "skills/development/orcaslicer",
-    "description": "Skill from development"
-  },
-  {
     "name": "orchestrate",
     "category": "development",
     "path": "skills/development/orchestrate",
@@ -92188,12 +91522,6 @@
     "category": "development",
     "path": "skills/development/orchestrating-spec-first-tdd-development",
     "description": "Guides agents through SPEC-First TDD workflow with context engineering, TRUST principles, and @TAG traceability. Essential for /alfred:1-plan, /alfred:2-run, /alfred:3-sync commands. Covers EARS requi"
-  },
-  {
-    "name": "orchestrating-test-workflows",
-    "category": "development",
-    "path": "skills/development/orchestrating-test-workflows",
-    "description": "Skill from development"
   },
   {
     "name": "orchestrating-tmux-claudes",
@@ -92464,12 +91792,6 @@
     "category": "development",
     "path": "skills/development/output-workflow-runs-list",
     "description": "List Output SDK workflow execution history. Use when finding failed runs, reviewing past executions, identifying workflow IDs for debugging, filtering runs by workflow type, or investigating recent wo"
-  },
-  {
-    "name": "outsourcing-core",
-    "category": "development",
-    "path": "skills/development/outsourcing-core",
-    "description": "Skill from development"
   },
   {
     "name": "overflow",
@@ -92898,12 +92220,6 @@
     "description": "Create patent-style technical diagrams including flowcharts, block diagrams, and system architectures using Graphviz with reference numbering"
   },
   {
-    "name": "patent-diagrams",
-    "category": "development",
-    "path": "skills/development/patent-diagrams",
-    "description": "Skill from development"
-  },
-  {
     "name": "patent-search",
     "category": "development",
     "path": "skills/development/patent-search",
@@ -92938,12 +92254,6 @@
     "category": "development",
     "path": "skills/development/pattern-analysis",
     "description": "Identify and extract reusable patterns from repeated behaviors, workflows, and outcomes. Use when recognizing recurring themes, codifying best practices, extracting workflows from experience, or when "
-  },
-  {
-    "name": "pattern-application",
-    "category": "development",
-    "path": "skills/development/pattern-application",
-    "description": "Skill from development"
   },
   {
     "name": "pattern-design",
@@ -93240,18 +92550,6 @@
     "description": "Cross-platform Python library for quantum computing, quantum machine learning, and quantum chemistry. Enables building and training quantum circuits with automatic differentiation, seamless integratio"
   },
   {
-    "name": "pepmetrics-dev",
-    "category": "development",
-    "path": "skills/development/pepmetrics-dev",
-    "description": "Skill from development"
-  },
-  {
-    "name": "pepmetrics-testing",
-    "category": "development",
-    "path": "skills/development/pepmetrics-testing",
-    "description": "Skill from development"
-  },
-  {
     "name": "perf",
     "category": "development",
     "path": "skills/development/perf",
@@ -93424,12 +92722,6 @@
     "category": "development",
     "path": "skills/development/performing-systematic-debugging-for-stubborn-problems",
     "description": "Applies a modified Fagan Inspection methodology to systematically resolve persistent bugs and complex issues. Use when multiple previous fix attempts have failed repeatedly, when dealing with intricat"
-  },
-  {
-    "name": "performing-visual-regression-testing",
-    "category": "development",
-    "path": "skills/development/performing-visual-regression-testing",
-    "description": "Skill from development"
   },
   {
     "name": "perigon-agent",
@@ -93640,12 +92932,6 @@
     "category": "development",
     "path": "skills/development/phoenix-advanced-forecasting",
     "description": "Architecture for the 'living model': graduation rates, multi-MOIC analysis, reserves ranking, scenarios, and Monte Carlo. Always sits on top of the deterministic core."
-  },
-  {
-    "name": "phoenix-api-channels",
-    "category": "development",
-    "path": "skills/development/phoenix-api-channels",
-    "description": "Skill from development"
   },
   {
     "name": "phoenix-capital-exit-investigator",
@@ -94150,12 +93436,6 @@
     "category": "development",
     "path": "skills/development/plang",
     "description": "Expert guidance for Plang programming language (plang.is). Use when the user asks about Plang syntax, wants to generate Plang code, needs help debugging Plang goals, wants to understand Plang patterns"
-  },
-  {
-    "name": "planning-agent",
-    "category": "development",
-    "path": "skills/development/planning-agent",
-    "description": "Skill from development"
   },
   {
     "name": "planning-agents",
@@ -94686,40 +93966,10 @@
     "description": "Simulate the tester workflow step-by-step with real ticket system. Executes test loading, running, verification, and merging with explicit ENTER/EXIT stage declarations. Use this skill to debug, under"
   },
   {
-    "name": "pmo-prioritizer",
-    "category": "development",
-    "path": "skills/development/pmo-prioritizer",
-    "description": "Skill from development"
-  },
-  {
     "name": "pocketbase",
     "category": "development",
     "path": "skills/development/pocketbase",
     "description": "Comprehensive PocketBase development and deployment skill providing setup guides, schema templates, security patterns, API examples, data management scripts, and real-time integration patterns for bui"
-  },
-  {
-    "name": "pod-design-review",
-    "category": "development",
-    "path": "skills/development/pod-design-review",
-    "description": "Skill from development"
-  },
-  {
-    "name": "pod-listing-seo",
-    "category": "development",
-    "path": "skills/development/pod-listing-seo",
-    "description": "Skill from development"
-  },
-  {
-    "name": "pod-pricing",
-    "category": "development",
-    "path": "skills/development/pod-pricing",
-    "description": "Skill from development"
-  },
-  {
-    "name": "pod-research",
-    "category": "development",
-    "path": "skills/development/pod-research",
-    "description": "Skill from development"
   },
   {
     "name": "pod-scaffold-contract",
@@ -95074,12 +94324,6 @@
     "category": "development",
     "path": "skills/development/post-prompt-finetune",
     "description": "Run automatically after completing any code changes. Validates TypeScript build, auto-fixes prettier and linting, then manually fixes any remaining issues."
-  },
-  {
-    "name": "postgres-aiminder",
-    "category": "development",
-    "path": "skills/development/postgres-aiminder",
-    "description": "Skill from development"
   },
   {
     "name": "postgres-helper",
@@ -95538,12 +94782,6 @@
     "description": "Best practices for writing clear, effective pull request descriptions. Use when creating PRs to ensure they communicate changes effectively to reviewers."
   },
   {
-    "name": "practical-ui",
-    "category": "development",
-    "path": "skills/development/practical-ui",
-    "description": "Skill from development"
-  },
-  {
     "name": "practice-writer",
     "category": "development",
     "path": "skills/development/practice-writer",
@@ -95874,12 +95112,6 @@
     "description": "Prism checkout orchestration context"
   },
   {
-    "name": "prisma-orm",
-    "category": "development",
-    "path": "skills/development/prisma-orm",
-    "description": "Skill from development"
-  },
-  {
     "name": "prisma-query-optimizer",
     "category": "development",
     "path": "skills/development/prisma-query-optimizer",
@@ -95986,12 +95218,6 @@
     "category": "development",
     "path": "skills/development/process-meeting-transcript",
     "description": "Process raw meeting transcripts from Granola or other sources into structured notes with frontmatter, action items, summary, and formatted transcript. Use this skill when the user asks to process a me"
-  },
-  {
-    "name": "process-refund",
-    "category": "development",
-    "path": "skills/development/process-refund",
-    "description": "Skill from development"
   },
   {
     "name": "process-task-list",
@@ -96270,12 +95496,6 @@
     "description": "Overview of the project's tech stack, directory structure, and architectural patterns."
   },
   {
-    "name": "project-auditor",
-    "category": "development",
-    "path": "skills/development/project-auditor",
-    "description": "Skill from development"
-  },
-  {
     "name": "project-board",
     "category": "development",
     "path": "skills/development/project-board",
@@ -96378,12 +95598,6 @@
     "description": "Use this skill when starting a new project or adding SynthesisFlow to an existing project. Scaffolds the directory structure (docs/specs, docs/changes) and configuration files needed for the spec-driv"
   },
   {
-    "name": "project-initialization",
-    "category": "development",
-    "path": "skills/development/project-initialization",
-    "description": "Skill from development"
-  },
-  {
     "name": "project-interview",
     "category": "development",
     "path": "skills/development/project-interview",
@@ -96406,12 +95620,6 @@
     "category": "development",
     "path": "skills/development/project-manager",
     "description": "Expert project management guidance for complex software projects including planning, scheduling, risk management, team coordination, stakeholder communication, agile methodologies, and delivery. Use w"
-  },
-  {
-    "name": "project-manifest",
-    "category": "development",
-    "path": "skills/development/project-manifest",
-    "description": "Skill from development"
   },
   {
     "name": "project-maps",
@@ -96780,12 +95988,6 @@
     "description": "Deep dive into prompt-tsx patterns used in vscode-copilot-chat, including component lifecycle, async rendering, priority system, and token budget management"
   },
   {
-    "name": "prompting",
-    "category": "development",
-    "path": "skills/development/prompting",
-    "description": "Skill from development"
-  },
-  {
     "name": "prompting-patterns",
     "category": "development",
     "path": "skills/development/prompting-patterns",
@@ -97036,12 +96238,6 @@
     "category": "development",
     "path": "skills/development/publishing-astro-websites",
     "description": "Comprehensive guidance for building and deploying static websites with the Astro framework.This skill should be used when asked to \"create astro site\", \"deploy astro to firebase\",\"set up content colle"
-  },
-  {
-    "name": "publishing-plugins",
-    "category": "development",
-    "path": "skills/development/publishing-plugins",
-    "description": "Skill from development"
   },
   {
     "name": "publishing-stories",
@@ -97344,12 +96540,6 @@
     "description": "Foundational knowledge for writing PyMC 5 models including syntax, distributions, sampling, and ArviZ diagnostics. Use when creating or reviewing PyMC models."
   },
   {
-    "name": "pyodide-exercise",
-    "category": "development",
-    "path": "skills/development/pyodide-exercise",
-    "description": "Skill from development"
-  },
-  {
     "name": "pyomo",
     "category": "development",
     "path": "skills/development/pyomo",
@@ -97366,12 +96556,6 @@
     "category": "development",
     "path": "skills/development/pypi-server",
     "description": "Guide for setting up local PyPI servers to host and serve Python packages. This skill should be used when tasks involve creating a local PyPI repository, serving Python packages over HTTP, building di"
-  },
-  {
-    "name": "pyright-type-checker",
-    "category": "development",
-    "path": "skills/development/pyright-type-checker",
-    "description": "Skill from development"
   },
   {
     "name": "pytest-code-review",
@@ -97926,12 +97110,6 @@
     "description": "Manage QA test case workflows, status transitions, and verification checklists. Use when working with QA status states (Reviewing, DevError, ProdError, DevDone, ProdDone, Hold, Rejected, Duplicate), p"
   },
   {
-    "name": "qaa11y",
-    "category": "development",
-    "path": "skills/development/qaa11y",
-    "description": "Skill from development"
-  },
-  {
     "name": "qcc-debug",
     "category": "development",
     "path": "skills/development/qcc-debug",
@@ -98284,12 +97462,6 @@
     "category": "development",
     "path": "skills/development/queue-worker",
     "description": "Bull queue setup, worker processes, job lifecycle, error handling, retries, progress reporting, Redis connection management, and queue patterns for OCR and knowledge processing"
-  },
-  {
-    "name": "quick-descriptive-stats",
-    "category": "development",
-    "path": "skills/development/quick-descriptive-stats",
-    "description": "Skill from development"
   },
   {
     "name": "quick-fix",
@@ -98760,12 +97932,6 @@
     "description": "Use when implementing rate limiting, throttling, or API quotas. Covers algorithms like token bucket and sliding window, plus distributed rate limiting patterns."
   },
   {
-    "name": "raw-image-processor",
-    "category": "development",
-    "path": "skills/development/raw-image-processor",
-    "description": "Skill from development"
-  },
-  {
     "name": "raw-tool-creator",
     "category": "development",
     "path": "skills/development/raw-tool-creator",
@@ -98802,12 +97968,6 @@
     "description": "远程代码执行漏洞检测与利用。当目标存在命令执行、代码执行、反序列化、模板注入、文件上传时使用。"
   },
   {
-    "name": "rdacteur-plan-daffaires",
-    "category": "development",
-    "path": "skills/development/rdacteur-plan-daffaires",
-    "description": "Skill from development"
-  },
-  {
     "name": "rdra-notion",
     "category": "development",
     "path": "skills/development/rdra-notion",
@@ -98842,18 +98002,6 @@
     "category": "development",
     "path": "skills/development/react-code-review-patterns",
     "description": "Review checklists and patterns for React/TypeScript frontend code reviews. Use when: (1) reviewing React components, (2) checking TypeScript type safety, (3) validating hooks usage, (4) checking acces"
-  },
-  {
-    "name": "react-code-style",
-    "category": "development",
-    "path": "skills/development/react-code-style",
-    "description": "Skill from development"
-  },
-  {
-    "name": "react-coding-conventions",
-    "category": "development",
-    "path": "skills/development/react-coding-conventions",
-    "description": "Skill from development"
   },
   {
     "name": "react-component",
@@ -99042,40 +98190,16 @@
     "description": "Creates navigation structures following the app's nested navigator pattern. Handles type-safe navigation, stack and tab setup, and screen parameter management in Purrsuit Mobile App."
   },
   {
-    "name": "react-native-patterns",
-    "category": "development",
-    "path": "skills/development/react-native-patterns",
-    "description": "Skill from development"
-  },
-  {
-    "name": "react-native-reviewer",
-    "category": "development",
-    "path": "skills/development/react-native-reviewer",
-    "description": "Skill from development"
-  },
-  {
     "name": "react-native-setup",
     "category": "development",
     "path": "skills/development/react-native-setup",
     "description": "Expert in React Native 0.83+ and Expo SDK 54+ environment setup. Helps with Node.js 20+, Xcode 16.1+, Android Studio, watchman, CocoaPods, EAS Build, simulators, emulators, and troubleshooting. Activa"
   },
   {
-    "name": "react-native-three-fiber-globe",
-    "category": "development",
-    "path": "skills/development/react-native-three-fiber-globe",
-    "description": "Skill from development"
-  },
-  {
     "name": "react-native-web-performance",
     "category": "development",
     "path": "skills/development/react-native-web-performance",
     "description": "Use when optimizing React Native Web performance. Provides patterns for code splitting, bundle optimization, memoization, and web-specific performance improvements."
-  },
-  {
-    "name": "react-navigation-patterns",
-    "category": "development",
-    "path": "skills/development/react-navigation-patterns",
-    "description": "Skill from development"
   },
   {
     "name": "react-next-modern",
@@ -99088,6 +98212,12 @@
     "category": "development",
     "path": "skills/development/react-observability",
     "description": "Logging, error messages, and debugging patterns for React. Use when adding logging, designing error messages, debugging production issues, or improving code observability. Works for both React web and"
+  },
+  {
+    "name": "react-page-scaffolder",
+    "category": "development",
+    "path": "skills/development/react-page-scaffolder",
+    "description": "\"Scaffolds a complete React page directory in 'src/pages/' using a script. Use when asked to create a new page or view.\""
   },
   {
     "name": "react-patterns",
@@ -99108,12 +98238,6 @@
     "description": "React performance optimization patterns using memoization, code splitting, and efficient rendering strategies. Use when optimizing slow React applications, reducing bundle size, or improving user expe"
   },
   {
-    "name": "react-quality",
-    "category": "development",
-    "path": "skills/development/react-quality",
-    "description": "Skill from development"
-  },
-  {
     "name": "react-router-code-review",
     "category": "development",
     "path": "skills/development/react-router-code-review",
@@ -99130,12 +98254,6 @@
     "category": "development",
     "path": "skills/development/react-state-flows",
     "description": "Complex multi-step operations in React. Use when implementing flows with multiple async steps, state machine patterns, or debugging flow ordering issues. Works for both React web and React Native."
-  },
-  {
-    "name": "react-state-machines",
-    "category": "development",
-    "path": "skills/development/react-state-machines",
-    "description": "Skill from development"
   },
   {
     "name": "react-state-management",
@@ -99222,12 +98340,6 @@
     "description": "Create chapter readings for CSC-113 with proper structure, voice, and pedagogy"
   },
   {
-    "name": "reading-list",
-    "category": "development",
-    "path": "skills/development/reading-list",
-    "description": "Skill from development"
-  },
-  {
     "name": "reading-notion",
     "category": "development",
     "path": "skills/development/reading-notion",
@@ -99270,24 +98382,6 @@
     "description": "Write READMEs for software projects. The skill should be used when writing or revising a README or README.md file."
   },
   {
-    "name": "real-estate-image-enhancer",
-    "category": "development",
-    "path": "skills/development/real-estate-image-enhancer",
-    "description": "Skill from development"
-  },
-  {
-    "name": "real-estate-listing-analyzer",
-    "category": "development",
-    "path": "skills/development/real-estate-listing-analyzer",
-    "description": "Skill from development"
-  },
-  {
-    "name": "real-estate-market-analyzer",
-    "category": "development",
-    "path": "skills/development/real-estate-market-analyzer",
-    "description": "Skill from development"
-  },
-  {
     "name": "real-time-features",
     "category": "development",
     "path": "skills/development/real-time-features",
@@ -99306,16 +98400,16 @@
     "description": "Build, debug, and optimize RealityKit scenes for visionOS, including entity/component setup, rendering, animation, physics, audio, input, attachments, and custom systems. Use when implementing Reality"
   },
   {
+    "name": "realtime-multiplayer",
+    "category": "development",
+    "path": "skills/development/realtime-multiplayer",
+    "description": "Real-time multiplayer game networking with Socket.io. Use when implementing WebSocket connections, game state synchronization, room management, reconnection handling, or optimistic updates. Covers lat"
+  },
+  {
     "name": "realtime-systems",
     "category": "development",
     "path": "skills/development/realtime-systems",
     "description": "WebSocket, real-time communication, and event-driven architectures"
-  },
-  {
-    "name": "reanimated-library",
-    "category": "development",
-    "path": "skills/development/reanimated-library",
-    "description": "Skill from development"
   },
   {
     "name": "reasoning",
@@ -100842,18 +99936,6 @@
     "description": "Research GitHub, GitLab, and Bitbucket repositories using DeepWiki MCP server. Use when exploringunfamiliar codebases, understanding project architecture, or asking questions about how a specificopen-"
   },
   {
-    "name": "resend-email",
-    "category": "development",
-    "path": "skills/development/resend-email",
-    "description": "Skill from development"
-  },
-  {
-    "name": "reset-password",
-    "category": "development",
-    "path": "skills/development/reset-password",
-    "description": "Skill from development"
-  },
-  {
     "name": "resilience-analysis",
     "category": "development",
     "path": "skills/development/resilience-analysis",
@@ -101868,24 +100950,6 @@
     "description": "Generate working Python/rclpy code examples for Physical AI & Humanoid Robotics textbook with tier-specific variants (Simulation/Jetson/Robot)."
   },
   {
-    "name": "ros2-custom-interfaces",
-    "category": "development",
-    "path": "skills/development/ros2-custom-interfaces",
-    "description": "Skill from development"
-  },
-  {
-    "name": "ros2-gazebo-bridge",
-    "category": "development",
-    "path": "skills/development/ros2-gazebo-bridge",
-    "description": "Skill from development"
-  },
-  {
-    "name": "ros2-launch-system",
-    "category": "development",
-    "path": "skills/development/ros2-launch-system",
-    "description": "Skill from development"
-  },
-  {
     "name": "ros2-node-patterns",
     "category": "development",
     "path": "skills/development/ros2-node-patterns",
@@ -101896,18 +100960,6 @@
     "category": "development",
     "path": "skills/development/ros2-patterns",
     "description": "ROS 2 node templates and message types for robotics development. Use when creating ROS 2 nodes, understanding message types, or writing publisher/subscriber patterns."
-  },
-  {
-    "name": "ros2-publisher-subscriber",
-    "category": "development",
-    "path": "skills/development/ros2-publisher-subscriber",
-    "description": "Skill from development"
-  },
-  {
-    "name": "ros2-service-pattern",
-    "category": "development",
-    "path": "skills/development/ros2-service-pattern",
-    "description": "Skill from development"
   },
   {
     "name": "roslyn-source-generators",
@@ -102028,12 +101080,6 @@
     "category": "development",
     "path": "skills/development/rpg-ruleset-cli",
     "description": "Manage and query tabletop RPG rulesets using the rpg-ruleset-cli tool with category theory-inspired categorical architecture. Use when users want to create, organize, search, or validate RPG rules, or"
-  },
-  {
-    "name": "rpg-toolkit-development",
-    "category": "development",
-    "path": "skills/development/rpg-toolkit-development",
-    "description": "Skill from development"
   },
   {
     "name": "rr-debugger",
@@ -103494,12 +102540,6 @@
     "description": "Validate WCAG compliance and accessibility standards (ARIA, keyboard navigation).Use when auditing WCAG compliance or screen reader compatibility.Trigger with phrases like \"scan accessibility\", \"check"
   },
   {
-    "name": "scanning-for-accessibility-issues",
-    "category": "development",
-    "path": "skills/development/scanning-for-accessibility-issues",
-    "description": "Skill from development"
-  },
-  {
     "name": "scanning-for-data-privacy-issues",
     "category": "development",
     "path": "skills/development/scanning-for-data-privacy-issues",
@@ -103558,12 +102598,6 @@
     "category": "development",
     "path": "skills/development/scglue-complete",
     "description": "scGLUE 单细胞多组学数据整合工具包 - 100%覆盖文档（完整API+教程+数据整合+图谱分析）"
-  },
-  {
-    "name": "schedule-demo",
-    "category": "development",
-    "path": "skills/development/schedule-demo",
-    "description": "Skill from development"
   },
   {
     "name": "schedule-optimization",
@@ -103630,12 +102664,6 @@
     "category": "development",
     "path": "skills/development/schemelike-metacircular-eval",
     "description": "Guide for building metacircular evaluators in Scheme-like languages. This skill applies when implementing interpreters that can interpret themselves, handling tasks involving eval/apply loops, environ"
-  },
-  {
-    "name": "science",
-    "category": "development",
-    "path": "skills/development/science",
-    "description": "Skill from development"
   },
   {
     "name": "scientific-brainstorming",
@@ -103740,12 +102768,6 @@
     "description": "Implement fullscreen functionality using screenfull library for cross-browser fullscreen support in ng-lin project"
   },
   {
-    "name": "screening",
-    "category": "development",
-    "path": "skills/development/screening",
-    "description": "Skill from development"
-  },
-  {
     "name": "screenshot",
     "category": "development",
     "path": "skills/development/screenshot",
@@ -103848,12 +102870,6 @@
     "description": "Plan-first development methodology that creates detailed specifications before coding. Use when building features, refactoring code, or implementing complex changes. Creates structured plans with phas"
   },
   {
-    "name": "sdd-planning",
-    "category": "development",
-    "path": "skills/development/sdd-planning",
-    "description": "Skill from development"
-  },
-  {
     "name": "sdd-refactor",
     "category": "development",
     "path": "skills/development/sdd-refactor",
@@ -103864,18 +102880,6 @@
     "category": "development",
     "path": "skills/development/sdd-review",
     "description": "Review implementation fidelity against specifications by comparing actual code to spec requirements. Identifies deviations, assesses impact, and generates compliance reports for tasks, phases, or enti"
-  },
-  {
-    "name": "sdd-specification",
-    "category": "development",
-    "path": "skills/development/sdd-specification",
-    "description": "Skill from development"
-  },
-  {
-    "name": "sdd-tasks",
-    "category": "development",
-    "path": "skills/development/sdd-tasks",
-    "description": "Skill from development"
   },
   {
     "name": "sdd-tdd-workflow",
@@ -103926,18 +102930,6 @@
     "description": "Elasticsearch and full-text search implementation. Use when implementing search functionality, autocomplete, faceted search, relevance tuning, or working with search indexes. Keywords: elasticsearch, "
   },
   {
-    "name": "search-core",
-    "category": "development",
-    "path": "skills/development/search-core",
-    "description": "Skill from development"
-  },
-  {
-    "name": "search-docs",
-    "category": "development",
-    "path": "skills/development/search-docs",
-    "description": "Skill from development"
-  },
-  {
     "name": "search-enhancer",
     "category": "development",
     "path": "skills/development/search-enhancer",
@@ -103954,12 +102946,6 @@
     "category": "development",
     "path": "skills/development/search-interceptor",
     "description": "⛔ INTERCEPT TRIGGER: Automatically invoked BEFORE Read 3+ files OR Glob with broad patterns. Validates whether bulk file operations should be replaced with semantic search. Prevents token waste from s"
-  },
-  {
-    "name": "search-knowledge",
-    "category": "development",
-    "path": "skills/development/search-knowledge",
-    "description": "Skill from development"
   },
   {
     "name": "search-notes",
@@ -104020,12 +103006,6 @@
     "category": "development",
     "path": "skills/development/searching-library-reference",
     "description": "Context7 API を利用して外部ライブラリのAPIドキュメントとコードスニペットを検索・取得します。"
-  },
-  {
-    "name": "searching-notes-and-granola",
-    "category": "development",
-    "path": "skills/development/searching-notes-and-granola",
-    "description": "Skill from development"
   },
   {
     "name": "searching-slack-history",
@@ -104212,12 +103192,6 @@
     "category": "development",
     "path": "skills/development/security-django",
     "description": "Django security audit patterns. Load when reviewing Django apps (settings.py or manage.py present). Covers SECRET_KEY, ALLOWED_HOSTS, DEBUG, CSRF, SecurityMiddleware, and Django-specific issues."
-  },
-  {
-    "name": "security-guidelines",
-    "category": "development",
-    "path": "skills/development/security-guidelines",
-    "description": "Skill from development"
   },
   {
     "name": "security-pr-checklist-skill",
@@ -104442,12 +103416,6 @@
     "description": "Comprehensive guide for integrating Semaphore V4 zero-knowledge protocol. Use when developing anonymous voting systems, privacy-preserving authentication, ZK proofs, smart contracts with group members"
   },
   {
-    "name": "semi-structuring",
-    "category": "development",
-    "path": "skills/development/semi-structuring",
-    "description": "Skill from development"
-  },
-  {
     "name": "semo-architecture-checker",
     "category": "development",
     "path": "skills/development/semo-architecture-checker",
@@ -104562,12 +103530,6 @@
     "description": "Generate production-quality Python code for sensor integration, sensor fusion, and perceptionsystems that run in Pyodide (browser). Creates educational code for teaching IMU sensors,LiDAR simulation, "
   },
   {
-    "name": "sensor-simulation",
-    "category": "development",
-    "path": "skills/development/sensor-simulation",
-    "description": "Skill from development"
-  },
-  {
     "name": "sentencepiece",
     "category": "development",
     "path": "skills/development/sentencepiece",
@@ -104602,12 +103564,6 @@
     "category": "development",
     "path": "skills/development/sentry-cli",
     "description": "Sentry CLI tool for error tracking and monitoring workflows. Use when working with Sentry for (1) Creating and managing releases, (2) Uploading debug symbols (dSYMs) for iOS/mobile crash reporting, (3"
-  },
-  {
-    "name": "sentry-client",
-    "category": "development",
-    "path": "skills/development/sentry-client",
-    "description": "Skill from development"
   },
   {
     "name": "sentry-code-review",
@@ -104694,12 +103650,6 @@
     "description": "Best practices for using Sentry SDK in TypeScript and Python.Use when implementing error handling patterns, structuring Sentry code,or optimizing SDK usage.Trigger with phrases like \"sentry best pract"
   },
   {
-    "name": "sentry-server",
-    "category": "development",
-    "path": "skills/development/sentry-server",
-    "description": "Skill from development"
-  },
-  {
     "name": "sentry-upgrade-migration",
     "category": "development",
     "path": "skills/development/sentry-upgrade-migration",
@@ -104728,12 +103678,6 @@
     "category": "development",
     "path": "skills/development/seo-meta-generator",
     "description": "Seo Meta Generator - Auto-activating skill for Frontend Development.Triggers on: seo meta generator, seo meta generatorPart of the Frontend Development skill category."
-  },
-  {
-    "name": "seojsonld",
-    "category": "development",
-    "path": "skills/development/seojsonld",
-    "description": "Skill from development"
   },
   {
     "name": "separate-monolithic-python",
@@ -104866,12 +103810,6 @@
     "category": "development",
     "path": "skills/development/server-actions-vs-api-optimizer",
     "description": "Analyze routes and recommend whether to use Server Actions or API routes based on use case patterns including authentication, revalidation, external API calls, and client requirements. Use this skill "
-  },
-  {
-    "name": "server-components",
-    "category": "development",
-    "path": "skills/development/server-components",
-    "description": "Skill from development"
   },
   {
     "name": "server-side-rendering",
@@ -105288,12 +104226,6 @@
     "description": "Configura linting automático com pre-commit hooks e CI/CD para projetos Python"
   },
   {
-    "name": "setup-maintenance-manager",
-    "category": "development",
-    "path": "skills/development/setup-maintenance-manager",
-    "description": "Skill from development"
-  },
-  {
     "name": "setup-mcp",
     "category": "development",
     "path": "skills/development/setup-mcp",
@@ -105360,22 +104292,10 @@
     "description": "Salesforce debugging and troubleshooting skill with log analysis, governor limit detection, and agentic fix suggestions. Parse debug logs, identify performance bottlenecks, analyze stack traces, and a"
   },
   {
-    "name": "sf-deployment",
-    "category": "development",
-    "path": "skills/development/sf-deployment",
-    "description": "Skill from development"
-  },
-  {
     "name": "sf-flow",
     "category": "development",
     "path": "skills/development/sf-flow",
     "description": "Creates and validates Salesforce flows with 110-point scoring and Winter '26 best practices. Use when building record-triggered flows, screen flows, autolaunched flows, scheduled flows, or reviewing e"
-  },
-  {
-    "name": "sf-flow-builder",
-    "category": "development",
-    "path": "skills/development/sf-flow-builder",
-    "description": "Skill from development"
   },
   {
     "name": "sf-imagen",
@@ -105762,12 +104682,6 @@
     "description": "Shopify CLI commands, development workflow, and essential tools for theme development"
   },
   {
-    "name": "shopifybuild",
-    "category": "development",
-    "path": "skills/development/shopifybuild",
-    "description": "Skill from development"
-  },
-  {
     "name": "shortcut-system",
     "category": "development",
     "path": "skills/development/shortcut-system",
@@ -106086,12 +105000,6 @@
     "description": "Catholic liturgical CLI tool"
   },
   {
-    "name": "skill-checker",
-    "category": "development",
-    "path": "skills/development/skill-checker",
-    "description": "Skill from development"
-  },
-  {
     "name": "skill-coach",
     "category": "development",
     "path": "skills/development/skill-coach",
@@ -106302,12 +105210,6 @@
     "description": "\"What it does + when to use (activation triggers).\""
   },
   {
-    "name": "skill-name-gerund",
-    "category": "development",
-    "path": "skills/development/skill-name-gerund",
-    "description": "Skill from development"
-  },
-  {
     "name": "skill-ollama-deepseek-ocr-tool",
     "category": "development",
     "path": "skills/development/skill-ollama-deepseek-ocr-tool",
@@ -106414,6 +105316,18 @@
     "category": "development",
     "path": "skills/development/skill-writing",
     "description": "Creates effective Claude Code skills following best practices. Use when the user asks to create a skill, write a SKILL.md, or needs help authoring agent instructions."
+  },
+  {
+    "name": "skillforge",
+    "category": "development",
+    "path": "skills/development/skillforge",
+    "description": "Skill from development"
+  },
+  {
+    "name": "skillforge-meta",
+    "category": "development",
+    "path": "skills/development/skillforge-meta",
+    "description": "Skill from development"
   },
   {
     "name": "skillmeat-cli",
@@ -106942,12 +105856,6 @@
     "category": "development",
     "path": "skills/development/sms-text-optimizer",
     "description": "Condense messages to 160 characters without losing meaning. Remove unnecessary words while keeping tone."
-  },
-  {
-    "name": "smukfest-sync",
-    "category": "development",
-    "path": "skills/development/smukfest-sync",
-    "description": "Skill from development"
   },
   {
     "name": "snapshot",
@@ -107874,12 +106782,6 @@
     "description": "Reviews SQLAlchemy code for session management, relationships, N+1 queries, and migration patterns. Use when reviewing SQLAlchemy 2.0 code, checking session lifecycle, relationship() usage, or Alembic"
   },
   {
-    "name": "sqlalchemy-orm",
-    "category": "development",
-    "path": "skills/development/sqlalchemy-orm",
-    "description": "Skill from development"
-  },
-  {
     "name": "sqlite-with-gcov",
     "category": "development",
     "path": "skills/development/sqlite-with-gcov",
@@ -108108,12 +107010,6 @@
     "description": "启动Chrome DevTools mcp服务器并加载到Claude Code"
   },
   {
-    "name": "start-project",
-    "category": "development",
-    "path": "skills/development/start-project",
-    "description": "Skill from development"
-  },
-  {
     "name": "start-reddit-server",
     "category": "development",
     "path": "skills/development/start-reddit-server",
@@ -108306,12 +107202,6 @@
     "description": "Display project status and backlog overview. Use when user asks about current status, what's in progress, what to work on next, or wants a summary of the backlog. Read-only skill that formats backlog."
   },
   {
-    "name": "status-elicitation",
-    "category": "development",
-    "path": "skills/development/status-elicitation",
-    "description": "Skill from development"
-  },
-  {
     "name": "status-line-customization",
     "category": "development",
     "path": "skills/development/status-line-customization",
@@ -108366,12 +107256,6 @@
     "description": "steering skillTrigger terms: steering, project memory, codebase analysis, auto-update context, generate steering, architecture patterns, tech stack analysis, project structure, analyze codebase, under"
   },
   {
-    "name": "steering-hook",
-    "category": "development",
-    "path": "skills/development/steering-hook",
-    "description": "Skill from development"
-  },
-  {
     "name": "steps-skill",
     "category": "development",
     "path": "skills/development/steps-skill",
@@ -108382,12 +107266,6 @@
     "category": "development",
     "path": "skills/development/stepwise-executor",
     "description": ">"
-  },
-  {
-    "name": "sticker-design-guide",
-    "category": "development",
-    "path": "skills/development/sticker-design-guide",
-    "description": "Skill from development"
   },
   {
     "name": "stimulus-coder",
@@ -108430,12 +107308,6 @@
     "category": "development",
     "path": "skills/development/stop",
     "description": "Anti-premature-coding protocol. MANDATORY pre-coding checkpoint: execute BEFORE writing ANY code (new features, bug fixes, refactoring, optimization, tests). Use when user requests: \"implement/add/fix"
-  },
-  {
-    "name": "stop-project",
-    "category": "development",
-    "path": "skills/development/stop-project",
-    "description": "Skill from development"
   },
   {
     "name": "storage-agreement-expert",
@@ -108562,6 +107434,12 @@
     "category": "development",
     "path": "skills/development/storybook-generator",
     "description": "Reactコンポーネントを作成または修正した際に、対応するStorybookストーリーファイルを自動的に作成します。コンポーネント作成時、コンポーネント修正時に使用されます。"
+  },
+  {
+    "name": "storybook-scaffolder",
+    "category": "development",
+    "path": "skills/development/storybook-scaffolder",
+    "description": "\"Scaffolds a new, M3-token-aware Storybook file (*.stories.tsx).\""
   },
   {
     "name": "storybook-story-writing",
@@ -109936,12 +108814,6 @@
     "category": "development",
     "path": "skills/development/tacosdedatos-editor",
     "description": "Use this skill to perform comprehensive editorial reviews of tacosdedatos content. Provides developmental editing (structure, flow, argument strength, pacing) and voice authenticity editing (ensuring "
-  },
-  {
-    "name": "taffy-docs",
-    "category": "development",
-    "path": "skills/development/taffy-docs",
-    "description": "Skill from development"
   },
   {
     "name": "tag-manager",
@@ -111414,12 +110286,6 @@
     "description": "Prevent common testing anti-patterns that undermine test effectiveness and code quality by ensuring tests verify real behavior rather than mock behavior, keeping production code free from test-only po"
   },
   {
-    "name": "testing-base",
-    "category": "development",
-    "path": "skills/development/testing-base",
-    "description": "Skill from development"
-  },
-  {
     "name": "testing-browser-compatibility",
     "category": "development",
     "path": "skills/development/testing-browser-compatibility",
@@ -111544,12 +110410,6 @@
     "category": "development",
     "path": "skills/development/thegraph",
     "description": "TheGraph subgraph development with AssemblyScript handlers, schema definitions, and Matchstick testing. Triggers on subgraph, thegraph, graphql, mapping.ts."
-  },
-  {
-    "name": "theme-checker",
-    "category": "development",
-    "path": "skills/development/theme-checker",
-    "description": "Skill from development"
   },
   {
     "name": "theme-color-validator",
@@ -112398,12 +111258,6 @@
     "description": "Universal patterns for tree-sitter code parsing. Covers AST visitors, query patterns, and language plugin development. Framework-agnostic."
   },
   {
-    "name": "tremor-components",
-    "category": "development",
-    "path": "skills/development/tremor-components",
-    "description": "Skill from development"
-  },
-  {
     "name": "trend-analyst",
     "category": "development",
     "path": "skills/development/trend-analyst",
@@ -112488,12 +111342,6 @@
     "description": "Diagnose and resolve common issues during spec-driven development and implementation. Learn strategies for handling spec-reality divergence, dependency blocks, unclear requirements, and other executio"
   },
   {
-    "name": "troubleshooting-assistant",
-    "category": "development",
-    "path": "skills/development/troubleshooting-assistant",
-    "description": "Skill from development"
-  },
-  {
     "name": "troubleshooting-gpt-oss-and-vllm-errors",
     "category": "development",
     "path": "skills/development/troubleshooting-gpt-oss-and-vllm-errors",
@@ -112546,12 +111394,6 @@
     "category": "development",
     "path": "skills/development/trpc-scaffolder",
     "description": "Scaffolds tRPC routers, procedures, and Zod schemas with full type safety following DevPrep AI patterns"
-  },
-  {
-    "name": "trpc-type-safety",
-    "category": "development",
-    "path": "skills/development/trpc-type-safety",
-    "description": "Skill from development"
   },
   {
     "name": "trunk-based-development",
@@ -113052,12 +111894,6 @@
     "description": "TypeScript configuration (tsconfig.json) for MetaSaver projects with no-barrel architecture support. Use when creating or auditing tsconfig.json files to ensure proper path aliases (baseUrl, paths wit"
   },
   {
-    "name": "typescript-core",
-    "category": "development",
-    "path": "skills/development/typescript-core",
-    "description": "Skill from development"
-  },
-  {
     "name": "typescript-core-development",
     "category": "development",
     "path": "skills/development/typescript-core-development",
@@ -113380,12 +112216,6 @@
     "category": "development",
     "path": "skills/development/ui-components",
     "description": "UI component generation patterns for IntelliFill. Replaces magic/21st.dev MCP to save ~3.4k tokens."
-  },
-  {
-    "name": "ui-consistency",
-    "category": "development",
-    "path": "skills/development/ui-consistency",
-    "description": "Skill from development"
   },
   {
     "name": "ui-creator",
@@ -113718,6 +112548,12 @@
     "description": "Algebra-Driven Design (ADD): model domains via minimal algebra + laws; encode in types; test laws."
   },
   {
+    "name": "unknown",
+    "category": "development",
+    "path": "skills/development/unknown",
+    "description": "Skill from development"
+  },
+  {
     "name": "unnamed-mcp-server",
     "category": "development",
     "path": "skills/development/unnamed-mcp-server",
@@ -113868,12 +112704,6 @@
     "description": "Update the status of all parent issues (tracked in issues) when a child issue status changes. (project)"
   },
   {
-    "name": "update-payment",
-    "category": "development",
-    "path": "skills/development/update-payment",
-    "description": "Skill from development"
-  },
-  {
     "name": "update-state",
     "category": "development",
     "path": "skills/development/update-state",
@@ -113944,18 +112774,6 @@
     "category": "development",
     "path": "skills/development/upstream-tarballs",
     "description": "Use when maintaining a fork of a Python package without GitHub access, importing upstream releases from PyPI tarballs, or merging upstream updates into a fork using vendor branch strategy"
-  },
-  {
-    "name": "urdf-robot-model",
-    "category": "development",
-    "path": "skills/development/urdf-robot-model",
-    "description": "Skill from development"
-  },
-  {
-    "name": "urdu-translator",
-    "category": "development",
-    "path": "skills/development/urdu-translator",
-    "description": "Skill from development"
   },
   {
     "name": "us-tax-code",
@@ -114126,12 +112944,6 @@
     "description": "Routes to appropriate deep-RL skills based on problem type and algorithm family"
   },
   {
-    "name": "using-droids",
-    "category": "development",
-    "path": "skills/development/using-droids",
-    "description": "Skill from development"
-  },
-  {
     "name": "using-elixir-skills",
     "category": "development",
     "path": "skills/development/using-elixir-skills",
@@ -114172,12 +112984,6 @@
     "category": "development",
     "path": "skills/development/using-jax",
     "description": "Applies JAX patterns for scientific Python development. Use when working with JAX, distrax, numpyro, blackjax, or scientific computing. Covers vmap, JIT, RNG handling."
-  },
-  {
-    "name": "using-jesse-knowledge",
-    "category": "development",
-    "path": "skills/development/using-jesse-knowledge",
-    "description": "Skill from development"
   },
   {
     "name": "using-lt-cli",
@@ -114498,12 +113304,6 @@
     "description": "Check all external inputs for validity - garbage in, nothing out, never garbage out"
   },
   {
-    "name": "validating-plugins",
-    "category": "development",
-    "path": "skills/development/validating-plugins",
-    "description": "Skill from development"
-  },
-  {
     "name": "validating-pre-commit",
     "category": "development",
     "path": "skills/development/validating-pre-commit",
@@ -114562,12 +113362,6 @@
     "category": "development",
     "path": "skills/development/validation-phase",
     "description": "Quality validation after execution. Runs confidence-check skill (if complexity ≥15), spawns code-quality-validator for build verification, and reviewer agent for quality assessment. Scales checks base"
-  },
-  {
-    "name": "validation-schemas",
-    "category": "development",
-    "path": "skills/development/validation-schemas",
-    "description": "Skill from development"
   },
   {
     "name": "validation-standards",
@@ -114786,12 +113580,6 @@
     "description": "Automatically deploys to Vercel production, uses Vercel MCP to fetch build logs, analyzes errors, fixes them, and retries until successful deployment. Use when deploying to production or fixing deploy"
   },
   {
-    "name": "vercel-deployment-platform",
-    "category": "development",
-    "path": "skills/development/vercel-deployment-platform",
-    "description": "Skill from development"
-  },
-  {
     "name": "vercel-known-pitfalls",
     "category": "development",
     "path": "skills/development/vercel-known-pitfalls",
@@ -114954,12 +113742,6 @@
     "description": "Automatically handles semantic version updates across plugin.json and marketplace catalog when user mentions version bump, update version, or release. ensures version consistency in AI assistant-code-"
   },
   {
-    "name": "version-bumping",
-    "category": "development",
-    "path": "skills/development/version-bumping",
-    "description": "Skill from development"
-  },
-  {
     "name": "version-control",
     "category": "development",
     "path": "skills/development/version-control",
@@ -115024,12 +113806,6 @@
     "category": "development",
     "path": "skills/development/vexor-cli",
     "description": "Semantic file discovery via `vexor`. Use whenever locating where something is implemented/loaded/defined in a medium or large repo, or when the file location is unclear. Prefer this over manual browsi"
-  },
-  {
-    "name": "vianeo-persona-builder",
-    "category": "development",
-    "path": "skills/development/vianeo-persona-builder",
-    "description": "Skill from development"
   },
   {
     "name": "vibe-coder",
@@ -115284,12 +114060,6 @@
     "description": "这个技能接收用户给出的图片文件，按照用户的要求进行文字提取、图片描述、图片内容综述、图片内容解释、界面截图复刻等功能。"
   },
   {
-    "name": "visual-asset-workflow",
-    "category": "development",
-    "path": "skills/development/visual-asset-workflow",
-    "description": "Skill from development"
-  },
-  {
     "name": "visualization-algorithms",
     "category": "development",
     "path": "skills/development/visualization-algorithms",
@@ -115300,12 +114070,6 @@
     "category": "development",
     "path": "skills/development/vite",
     "description": "Expert knowledge for Vite build tool. Use when configuring Vite, creating plugins, managing HMR, or handling asset bundling."
-  },
-  {
-    "name": "vite-build-tool",
-    "category": "development",
-    "path": "skills/development/vite-build-tool",
-    "description": "Skill from development"
   },
   {
     "name": "vite-config-generator",
@@ -115384,12 +114148,6 @@
     "category": "development",
     "path": "skills/development/voice-interface-builder",
     "description": "Expert in building voice interfaces, speech recognition, and text-to-speech systems"
-  },
-  {
-    "name": "voice-memos",
-    "category": "development",
-    "path": "skills/development/voice-memos",
-    "description": "Skill from development"
   },
   {
     "name": "voice-processing",
@@ -115890,12 +114648,6 @@
     "description": "モダンWeb開発の基礎。React、Vue、Next.jsなどのフレームワーク選定、プロジェクト構成、状態管理、ルーティング、ビルドツールなど、Web開発全般のベストプラクティス。"
   },
   {
-    "name": "web-directory-seo",
-    "category": "development",
-    "path": "skills/development/web-directory-seo",
-    "description": "Skill from development"
-  },
-  {
     "name": "web-frameworks",
     "category": "development",
     "path": "skills/development/web-frameworks",
@@ -115972,12 +114724,6 @@
     "category": "development",
     "path": "skills/development/webapp-debugger",
     "description": "Chrome DevTools MCPを使用したWebアプリのデバッグ支援スキル。ブラウザ操作、コンソールログ監視、ネットワークリクエスト分析、パフォーマンス計測を行う。使用タイミング: (1) Webアプリの動作確認・デバッグ (2) UIの自動操作テスト (3) ネットワークエラーの調査 (4) コンソールエラーの確認 (5) パフォーマンス問題の診断 (6) フォーム入力の自動化 (7) ス"
-  },
-  {
-    "name": "webapp-testing-patterns",
-    "category": "development",
-    "path": "skills/development/webapp-testing-patterns",
-    "description": "Skill from development"
   },
   {
     "name": "webapp-wow-mechanic-creator",
@@ -116082,16 +114828,16 @@
     "description": "WebSocket real-time updates, SSE broadcasting, event buffering"
   },
   {
-    "name": "websocket-realtime",
-    "category": "development",
-    "path": "skills/development/websocket-realtime",
-    "description": "Skill from development"
-  },
-  {
     "name": "websockets",
     "category": "development",
     "path": "skills/development/websockets",
     "description": "Implement real-time bidirectional communication with Socket.io and ws library for chat, notifications, and live dashboards"
+  },
+  {
+    "name": "webui-tester",
+    "category": "development",
+    "path": "skills/development/webui-tester",
+    "description": "Test, debug, and modify Majsoul WebUI (Laya engine) within the Naki app. Use when the user asks to adjust \"the screen\" or \"UI\" - clarify whether they mean Naki's SwiftUI app or Majsoul's WebUI. This s"
   },
   {
     "name": "webviewbridge-guide",
@@ -116146,12 +114892,6 @@
     "category": "development",
     "path": "skills/development/weibo",
     "description": "获取微博热搜榜实时数据。当需要查看微博热点、热门话题、实时舆情时使用该技能。"
-  },
-  {
-    "name": "wgpu-docs",
-    "category": "development",
-    "path": "skills/development/wgpu-docs",
-    "description": "Skill from development"
   },
   {
     "name": "whalefall-version-update",
@@ -116562,12 +115302,6 @@
     "description": "Generate styled word clouds from text with custom shapes, colors, fonts, and stopword filtering. Supports PNG/SVG export and frequency dictionaries."
   },
   {
-    "name": "wordpress-block-editor-fse",
-    "category": "development",
-    "path": "skills/development/wordpress-block-editor-fse",
-    "description": "Skill from development"
-  },
-  {
     "name": "wordpress-blocks",
     "category": "development",
     "path": "skills/development/wordpress-blocks",
@@ -116608,12 +115342,6 @@
     "category": "development",
     "path": "skills/development/wordpress-pro",
     "description": "Use when developing WordPress themes, plugins, customizing Gutenberg blocks, implementing WooCommerce features, or optimizing WordPress performance and security."
-  },
-  {
-    "name": "wordpress-testing-qa",
-    "category": "development",
-    "path": "skills/development/wordpress-testing-qa",
-    "description": "Skill from development"
   },
   {
     "name": "wordpress-themes",
@@ -117438,12 +116166,6 @@
     "description": "Write code to implement features or fix issues."
   },
   {
-    "name": "writing-commands",
-    "category": "development",
-    "path": "skills/development/writing-commands",
-    "description": "Skill from development"
-  },
-  {
     "name": "writing-comments",
     "category": "development",
     "path": "skills/development/writing-comments",
@@ -117472,12 +116194,6 @@
     "category": "development",
     "path": "skills/development/writing-dockerfiles",
     "description": "Guides Dockerfile creation and optimization. Use when Dockerfile or Docker Compose is detected. Supports multi-stage builds, cache optimization, security hardening, and image size minimization."
-  },
-  {
-    "name": "writing-email-for-jesse",
-    "category": "development",
-    "path": "skills/development/writing-email-for-jesse",
-    "description": "Skill from development"
   },
   {
     "name": "writing-git-commits",
@@ -117514,12 +116230,6 @@
     "category": "development",
     "path": "skills/development/writing-lib-functions",
     "description": "Use this skill when you need to write lib functions in `srs/lib` for the Next.js app"
-  },
-  {
-    "name": "writing-manifests",
-    "category": "development",
-    "path": "skills/development/writing-manifests",
-    "description": "Skill from development"
   },
   {
     "name": "writing-module",
@@ -117846,22 +116556,10 @@
     "description": "Advanced yargs patterns for Node.js CLI argument parsing with subcommands, options, middleware, and validation"
   },
   {
-    "name": "year-migration",
-    "category": "development",
-    "path": "skills/development/year-migration",
-    "description": "Skill from development"
-  },
-  {
     "name": "ykc-parser",
     "category": "development",
     "path": "skills/development/ykc-parser",
     "description": "解析云快充充电桩通信协议报文,支持CRC16校验、多种帧类型解析、错误诊断,返回标准JSON格式。用于处理云快充协议V1.6的报文数据。"
-  },
-  {
-    "name": "youtube-analyzer",
-    "category": "development",
-    "path": "skills/development/youtube-analyzer",
-    "description": "Skill from development"
   },
   {
     "name": "youtube-download",
@@ -117982,12 +116680,6 @@
     "category": "development",
     "path": "skills/development/zenn-article-writer",
     "description": "Write technical articles for Zenn in Oikon's distinctive writing style. This skill should be used when creating articles about AI tools, development workflows, tool integrations, updates/new features,"
-  },
-  {
-    "name": "zenotika-kolb-immersive",
-    "category": "development",
-    "path": "skills/development/zenotika-kolb-immersive",
-    "description": "Skill from development"
   },
   {
     "name": "zensical-debug",
@@ -130968,6 +129660,12 @@
     "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori"
   },
   {
+    "name": "anthropic-internal-comms",
+    "category": "documents",
+    "path": "skills/documents/anthropic-internal-comms",
+    "description": "Skill from documents"
+  },
+  {
     "name": "anthropic-office-docx",
     "category": "documents",
     "path": "skills/documents/anthropic-office-docx",
@@ -130984,6 +129682,18 @@
     "category": "documents",
     "path": "skills/documents/anthropic-office-pptx",
     "description": "\"Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layout"
+  },
+  {
+    "name": "anthropic-pdf",
+    "category": "documents",
+    "path": "skills/documents/anthropic-pdf",
+    "description": "Skill from documents"
+  },
+  {
+    "name": "anthropic-skill-creator",
+    "category": "documents",
+    "path": "skills/documents/anthropic-skill-creator",
+    "description": "Skill from documents"
   },
   {
     "name": "api-contract-sync-manager",
@@ -132102,6 +130812,18 @@
     "description": "Apply comprehensive bash scripting standards including main function pattern, usage documentation, argument parsing, dependency checking, and error handling. Triggers when creating/editing .sh files, "
   },
   {
+    "name": "claudekit-skill-creator",
+    "category": "documents",
+    "path": "skills/documents/claudekit-skill-creator",
+    "description": "Skill from documents"
+  },
+  {
+    "name": "claudekit-template-skill",
+    "category": "documents",
+    "path": "skills/documents/claudekit-template-skill",
+    "description": "Skill from documents"
+  },
+  {
     "name": "clean-comments",
     "category": "documents",
     "path": "skills/documents/clean-comments",
@@ -132400,6 +131122,12 @@
     "category": "documents",
     "path": "skills/documents/composewebview-documentation",
     "description": "Manages MkDocs documentation site and API references for ComposeWebView. Use when creating, updating, or building documentation, adding guides, or generating API docs. Handles mkdocs serve, build, and"
+  },
+  {
+    "name": "composio-skill-creator",
+    "category": "documents",
+    "path": "skills/documents/composio-skill-creator",
+    "description": "Skill from documents"
   },
   {
     "name": "compound-docs",
@@ -138334,6 +137062,12 @@
     "category": "documents",
     "path": "skills/documents/o365-manager",
     "description": "Expert in managing Office 365 professional emails and calendar. **Use this skill ONLY for professional emails when the user explicitly mentions 'mail professionnel', 'email professionnel', , 'professi"
+  },
+  {
+    "name": "obra-brainstorming",
+    "category": "documents",
+    "path": "skills/documents/obra-brainstorming",
+    "description": "Skill from documents"
   },
   {
     "name": "obsidian",
@@ -150348,6 +149082,12 @@
     "description": "Ansible automation workflow guidelines. Activate when working with Ansible playbooks, ansible-playbook, inventory files (.yml, .ini), or Ansible-specific patterns."
   },
   {
+    "name": "anthropic-doc-coauthoring",
+    "category": "productivity",
+    "path": "skills/productivity/anthropic-doc-coauthoring",
+    "description": "Skill from productivity"
+  },
+  {
     "name": "apify",
     "category": "productivity",
     "path": "skills/productivity/apify",
@@ -151186,6 +149926,18 @@
     "category": "productivity",
     "path": "skills/productivity/claudecraft",
     "description": "Spec-driven development workflow skill. Auto-loads when working on:- Specification creation or editing- Technical planning- Task decomposition- Implementation within ClaudeCraft context"
+  },
+  {
+    "name": "claudekit-context-engineering",
+    "category": "productivity",
+    "path": "skills/productivity/claudekit-context-engineering",
+    "description": "Skill from productivity"
+  },
+  {
+    "name": "claudekit-sequential-thinking",
+    "category": "productivity",
+    "path": "skills/productivity/claudekit-sequential-thinking",
+    "description": "Skill from productivity"
   },
   {
     "name": "claudy-orchestration",
@@ -153204,6 +151956,12 @@
     "description": "Move Jira issues through workflow states. Use when transitioning issues (To Do, In Progress, Done) or setting resolutions."
   },
   {
+    "name": "jira-workflow",
+    "category": "productivity",
+    "path": "skills/productivity/jira-workflow",
+    "description": "Manage J4C project tasks via Jira API. Use for ALL Jira project management tasks including creating tasks, checking ready work, linking dependencies, transitioning status, or adding comments."
+  },
+  {
     "name": "jira-workflow-creator",
     "category": "productivity",
     "path": "skills/productivity/jira-workflow-creator",
@@ -153382,6 +152140,18 @@
     "category": "productivity",
     "path": "skills/productivity/lightweight-task-workflow",
     "description": "FOLLOW THE STATE MACHINE IN SKILL.MD. When user says 'continue': (1) FIRST: Run pwd, (2) Announce STATE: CHECK_STATUS, (3) Read .claude/session.md to check Status field, (4) Route based on Status. NEV"
+  },
+  {
+    "name": "lindquist-diagram",
+    "category": "productivity",
+    "path": "skills/productivity/lindquist-diagram",
+    "description": "Skill from productivity"
+  },
+  {
+    "name": "lindquist-github",
+    "category": "productivity",
+    "path": "skills/productivity/lindquist-github",
+    "description": "Skill from productivity"
   },
   {
     "name": "linear",
@@ -154098,6 +152868,18 @@
     "description": "Use when OAuth tokens expire frequently, need automatic token refresh, YouTube/Google API integration, or when workflows fail due to expired credentials"
   },
   {
+    "name": "obra-executing-plans",
+    "category": "productivity",
+    "path": "skills/productivity/obra-executing-plans",
+    "description": "Skill from productivity"
+  },
+  {
+    "name": "obra-subagent-driven-development",
+    "category": "productivity",
+    "path": "skills/productivity/obra-subagent-driven-development",
+    "description": "Skill from productivity"
+  },
+  {
     "name": "observability-monitor",
     "category": "productivity",
     "path": "skills/productivity/observability-monitor",
@@ -154114,6 +152896,12 @@
     "category": "productivity",
     "path": "skills/productivity/obsidian-tasks",
     "description": "Manage tasks in the Obsidian vault - add, complete, reorder tasks"
+  },
+  {
+    "name": "odoo-specialist",
+    "category": "productivity",
+    "path": "skills/productivity/odoo-specialist",
+    "description": "Expert Odoo ERP specialist for module development, customization, configuration, and troubleshooting. Activated for Odoo-specific tasks including custom module creation, XML views, Python models, busi"
   },
   {
     "name": "officeonboarding",
@@ -156124,6 +154912,12 @@
     "category": "productivity",
     "path": "skills/productivity/task-delegation",
     "description": "Delegate user stories with complete context, clear acceptance criteria, and validation"
+  },
+  {
+    "name": "task-delegator",
+    "category": "productivity",
+    "path": "skills/productivity/task-delegator",
+    "description": "\"Delegate tasks to specialized agents and coordinate multi-agent workflows for parallel test generation\""
   },
   {
     "name": "task-effective-git",
@@ -166008,6 +164802,12 @@
     "description": "Implement accessible UI components using semantic HTML elements, keyboard navigation support, sufficient color contrast ratios, alternative text for images, ARIA attributes when needed, logical headin"
   },
   {
+    "name": "frontend-backend-mapper",
+    "category": "testing",
+    "path": "skills/testing/frontend-backend-mapper",
+    "description": "\"Analyzes and maps frontend API calls to backend endpoints. Detects missing endpoints, unused endpoints, and integration gaps.\""
+  },
+  {
     "name": "frontend-developer",
     "category": "testing",
     "path": "skills/testing/frontend-developer",
@@ -167652,6 +166452,12 @@
     "description": "Jest Test Generator - Auto-activating skill for Test Automation.Triggers on: jest test generator, jest test generatorPart of the Test Automation skill category."
   },
   {
+    "name": "jest-test-scaffolder",
+    "category": "testing",
+    "path": "skills/testing/jest-test-scaffolder",
+    "description": "\"Scaffolds Jest unit tests for React components and hooks. Use when creating tests for frontend components.\""
+  },
+  {
     "name": "jest-testing",
     "category": "testing",
     "path": "skills/testing/jest-testing",
@@ -167860,6 +166666,12 @@
     "category": "testing",
     "path": "skills/testing/keyword-research",
     "description": "Identify high-value, low-competition keywords for Ontario therapy practice. Analyzes Ahrefs/GSC data to find opportunities, calculates priority scores (volume + difficulty + intent), identifies quick "
+  },
+  {
+    "name": "killbill-admin",
+    "category": "testing",
+    "path": "skills/testing/killbill-admin",
+    "description": "Expert KillBill administrator for managing billing, subscriptions, invoices, and overdue states. Provides ready-to-use commands via Traefik DNS for tenant management, catalog uploads, test clock manip"
   },
   {
     "name": "kindle-capture",
@@ -169846,6 +168658,12 @@
     "category": "testing",
     "path": "skills/testing/objection-handling",
     "description": "Use when preparing responses to prospect objections during outbound, discovery, or follow-up conversations."
+  },
+  {
+    "name": "obra-test-driven-development",
+    "category": "testing",
+    "path": "skills/testing/obra-test-driven-development",
+    "description": "Skill from testing"
   },
   {
     "name": "observability-logging",
