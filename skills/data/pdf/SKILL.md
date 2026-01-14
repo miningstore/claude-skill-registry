@@ -1,542 +1,294 @@
 ---
 name: pdf
-description: "Comprehensive PDF manipulation, extraction, and generation with support for text extraction, form filling, merging, splitting, annotations, and creation. Use when working with .pdf files for: (1) Extracting text and tables, (2) Filling PDF forms, (3) Merging/splitting PDFs, (4) Creating PDFs programmatically, (5) Adding watermarks/annotations, (6) PDF metadata management"
+description: Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.
+license: Proprietary. LICENSE.txt has complete terms
 ---
 
-# PDF Manipulation Skill
+# PDF Processing Guide
 
-Comprehensive guide for working with PDF files in Python, covering extraction, manipulation, creation, and advanced operations using progressive disclosure for efficiency.
+## Overview
 
-## Core Capabilities
-
-Extract and manipulate PDF content:
-- Extract text with layout preservation
-- Extract tables and parse structured data
-- Fill PDF forms programmatically
-- Merge multiple PDFs into a single document
-- Split PDFs by pages or ranges
-- Create PDFs from scratch with text, images, and graphics
-- Add watermarks and annotations
-- Extract and modify metadata (author, title, keywords)
-- Add password protection and encryption
-- Perform OCR on scanned documents
-- Convert images to PDF
-- Compress and optimize PDF files
-- Extract images from PDFs
-- Rotate and reorder pages
+This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced features, JavaScript libraries, and detailed examples, see reference.md. If you need to fill out a PDF form, read forms.md and follow its instructions.
 
 ## Quick Start
 
-Install required libraries:
-
-```bash
-pip install pypdf pdfplumber reportlab PyMuPDF pdf2image pytesseract pillow
-```
-
-For detailed installation instructions including system dependencies, see:
-- [Library Installation Guide](./references/library-installation.md)
-
-## Python Libraries Overview
-
-**pypdf**: Basic operations (merge, split, rotate, metadata)
-**pdfplumber**: Advanced text/table extraction with layout awareness
-**reportlab**: Create PDFs from scratch (reports, invoices, documents)
-**PyMuPDF (fitz)**: Advanced manipulation, annotations, compression
-**pdf2image**: Convert PDF pages to images (requires poppler)
-**pytesseract**: OCR for scanned documents (requires tesseract)
-
-## Text Extraction Workflow
-
-### Basic Extraction
-
-```python
-from pypdf import PdfReader
-
-reader = PdfReader("document.pdf")
-for page in reader.pages:
-    text = page.extract_text()
-    print(text)
-```
-
-### Layout-Aware Extraction
-
-```python
-import pdfplumber
-
-with pdfplumber.open("document.pdf") as pdf:
-    for page in pdf.pages:
-        text = page.extract_text()
-        words = page.extract_words()  # With positioning
-        print(text)
-```
-
-### Extract from Specific Region
-
-```python
-with pdfplumber.open("document.pdf") as pdf:
-    page = pdf.pages[0]
-    bbox = (0, 0, 612, 100)  # x0, y0, x1, y1
-    header = page.crop(bbox).extract_text()
-```
-
-For detailed text extraction methods including OCR fallback and encoding handling, see:
-- [Text Extraction Reference](./references/text-extraction.md)
-
-## Table Extraction Workflow
-
-### Extract All Tables
-
-```python
-import pdfplumber
-
-with pdfplumber.open("report.pdf") as pdf:
-    for page in pdf.pages:
-        tables = page.extract_tables()
-        for table in tables:
-            print(table)
-```
-
-### Advanced Table Detection
-
-```python
-table_settings = {
-    "vertical_strategy": "lines",
-    "horizontal_strategy": "lines",
-    "snap_tolerance": 3
-}
-
-tables = page.extract_tables(table_settings=table_settings)
-```
-
-For detailed table extraction strategies and data cleaning, see:
-- [Table Extraction Reference](./references/table-extraction.md)
-
-## PDF Form Operations
-
-### Fill Form Fields
-
-```python
-import fitz
-
-doc = fitz.open("form.pdf")
-for page in doc:
-    for widget in page.widgets():
-        if widget.field_name == "name":
-            widget.field_value = "John Doe"
-            widget.update()
-doc.save("filled.pdf")
-doc.close()
-```
-
-### Extract Form Field Names
-
-```python
-doc = fitz.open("form.pdf")
-for page in doc:
-    for widget in page.widgets():
-        print(f"{widget.field_name}: {widget.field_type_string}")
-doc.close()
-```
-
-For form filling, flattening, and debugging, see:
-- [PDF Operations Reference](./references/pdf-operations.md)
-
-## Merging and Splitting
-
-### Merge PDFs
-
-```python
-from pypdf import PdfMerger
-
-merger = PdfMerger()
-for pdf in ["file1.pdf", "file2.pdf", "file3.pdf"]:
-    merger.append(pdf)
-merger.write("merged.pdf")
-merger.close()
-```
-
-### Merge with Page Ranges
-
-```python
-merger = PdfMerger()
-merger.append("doc1.pdf", pages=(0, 3))  # First 3 pages
-merger.append("doc2.pdf")  # All pages
-merger.write("compiled.pdf")
-merger.close()
-```
-
-### Split into Individual Pages
-
 ```python
 from pypdf import PdfReader, PdfWriter
 
+# Read a PDF
 reader = PdfReader("document.pdf")
+print(f"Pages: {len(reader.pages)}")
+
+# Extract text
+text = ""
+for page in reader.pages:
+    text += page.extract_text()
+```
+
+## Python Libraries
+
+### pypdf - Basic Operations
+
+#### Merge PDFs
+```python
+from pypdf import PdfWriter, PdfReader
+
+writer = PdfWriter()
+for pdf_file in ["doc1.pdf", "doc2.pdf", "doc3.pdf"]:
+    reader = PdfReader(pdf_file)
+    for page in reader.pages:
+        writer.add_page(page)
+
+with open("merged.pdf", "wb") as output:
+    writer.write(output)
+```
+
+#### Split PDF
+```python
+reader = PdfReader("input.pdf")
 for i, page in enumerate(reader.pages):
     writer = PdfWriter()
     writer.add_page(page)
-    with open(f"page_{i+1}.pdf", 'wb') as f:
-        writer.write(f)
+    with open(f"page_{i+1}.pdf", "wb") as output:
+        writer.write(output)
 ```
 
-For merging with bookmarks and splitting by size, see:
-- [PDF Operations Reference](./references/pdf-operations.md)
-
-## Creating PDFs
-
-### Simple Text PDF
-
+#### Extract Metadata
 ```python
-from reportlab.pdfgen import canvas
-from reportlab.lib.pagesizes import letter
+reader = PdfReader("document.pdf")
+meta = reader.metadata
+print(f"Title: {meta.title}")
+print(f"Author: {meta.author}")
+print(f"Subject: {meta.subject}")
+print(f"Creator: {meta.creator}")
+```
 
-c = canvas.Canvas("output.pdf", pagesize=letter)
-c.setFont("Helvetica", 12)
-c.drawString(50, 750, "Hello, World!")
+#### Rotate Pages
+```python
+reader = PdfReader("input.pdf")
+writer = PdfWriter()
+
+page = reader.pages[0]
+page.rotate(90)  # Rotate 90 degrees clockwise
+writer.add_page(page)
+
+with open("rotated.pdf", "wb") as output:
+    writer.write(output)
+```
+
+### pdfplumber - Text and Table Extraction
+
+#### Extract Text with Layout
+```python
+import pdfplumber
+
+with pdfplumber.open("document.pdf") as pdf:
+    for page in pdf.pages:
+        text = page.extract_text()
+        print(text)
+```
+
+#### Extract Tables
+```python
+with pdfplumber.open("document.pdf") as pdf:
+    for i, page in enumerate(pdf.pages):
+        tables = page.extract_tables()
+        for j, table in enumerate(tables):
+            print(f"Table {j+1} on page {i+1}:")
+            for row in table:
+                print(row)
+```
+
+#### Advanced Table Extraction
+```python
+import pandas as pd
+
+with pdfplumber.open("document.pdf") as pdf:
+    all_tables = []
+    for page in pdf.pages:
+        tables = page.extract_tables()
+        for table in tables:
+            if table:  # Check if table is not empty
+                df = pd.DataFrame(table[1:], columns=table[0])
+                all_tables.append(df)
+
+# Combine all tables
+if all_tables:
+    combined_df = pd.concat(all_tables, ignore_index=True)
+    combined_df.to_excel("extracted_tables.xlsx", index=False)
+```
+
+### reportlab - Create PDFs
+
+#### Basic PDF Creation
+```python
+from reportlab.lib.pagesizes import letter
+from reportlab.pdfgen import canvas
+
+c = canvas.Canvas("hello.pdf", pagesize=letter)
+width, height = letter
+
+# Add text
+c.drawString(100, height - 100, "Hello World!")
+c.drawString(100, height - 120, "This is a PDF created with reportlab")
+
+# Add a line
+c.line(100, height - 140, 400, height - 140)
+
+# Save
 c.save()
 ```
 
-### Styled Report
-
+#### Create PDF with Multiple Pages
 ```python
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
+from reportlab.lib.pagesizes import letter
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak
 from reportlab.lib.styles import getSampleStyleSheet
 
-doc = SimpleDocTemplate("report.pdf")
+doc = SimpleDocTemplate("report.pdf", pagesize=letter)
 styles = getSampleStyleSheet()
 story = []
 
-story.append(Paragraph("Report Title", styles['Title']))
+# Add content
+title = Paragraph("Report Title", styles['Title'])
+story.append(title)
 story.append(Spacer(1, 12))
-story.append(Paragraph("Content here", styles['BodyText']))
 
+body = Paragraph("This is the body of the report. " * 20, styles['Normal'])
+story.append(body)
+story.append(PageBreak())
+
+# Page 2
+story.append(Paragraph("Page 2", styles['Heading1']))
+story.append(Paragraph("Content for page 2", styles['Normal']))
+
+# Build PDF
 doc.build(story)
 ```
 
-### PDF with Table
+## Command-Line Tools
 
-```python
-from reportlab.platypus import Table, TableStyle
-from reportlab.lib import colors
+### pdftotext (poppler-utils)
+```bash
+# Extract text
+pdftotext input.pdf output.txt
 
-data = [
-    ['Product', 'Quantity', 'Price'],
-    ['Widget A', '10', '$50'],
-    ['Widget B', '5', '$75']
-]
+# Extract text preserving layout
+pdftotext -layout input.pdf output.txt
 
-table = Table(data)
-table.setStyle(TableStyle([
-    ('BACKGROUND', (0, 0), (-1, 0), colors.grey),
-    ('GRID', (0, 0), (-1, -1), 1, colors.black)
-]))
+# Extract specific pages
+pdftotext -f 1 -l 5 input.pdf output.txt  # Pages 1-5
 ```
 
-For complete PDF creation workflows including images, multi-column layouts, and custom fonts, see:
-- [PDF Creation Reference](./references/pdf-creation.md)
+### qpdf
+```bash
+# Merge PDFs
+qpdf --empty --pages file1.pdf file2.pdf -- merged.pdf
 
-For practical examples:
-- [Invoice Generator](./examples/invoice-generator.md)
-- [Report Automation](./examples/report-automation.md)
+# Split pages
+qpdf input.pdf --pages . 1-5 -- pages1-5.pdf
+qpdf input.pdf --pages . 6-10 -- pages6-10.pdf
 
-## Metadata and Security
+# Rotate pages
+qpdf input.pdf output.pdf --rotate=+90:1  # Rotate page 1 by 90 degrees
 
-### Extract Metadata
-
-```python
-from pypdf import PdfReader
-
-reader = PdfReader("document.pdf")
-metadata = reader.metadata
-print(f"Title: {metadata.get('/Title')}")
-print(f"Author: {metadata.get('/Author')}")
+# Remove password
+qpdf --password=mypassword --decrypt encrypted.pdf decrypted.pdf
 ```
 
-### Modify Metadata
+### pdftk (if available)
+```bash
+# Merge
+pdftk file1.pdf file2.pdf cat output merged.pdf
 
-```python
-from pypdf import PdfWriter
+# Split
+pdftk input.pdf burst
 
-writer = PdfWriter()
-for page in reader.pages:
-    writer.add_page(page)
-
-writer.add_metadata({
-    '/Title': 'New Title',
-    '/Author': 'John Doe'
-})
-
-with open("updated.pdf", 'wb') as f:
-    writer.write(f)
+# Rotate
+pdftk input.pdf rotate 1east output rotated.pdf
 ```
 
-### Add Password Protection
+## Common Tasks
 
+### Extract Text from Scanned PDFs
 ```python
-writer.encrypt(
-    user_password="user123",
-    owner_password="owner456",
-    algorithm="AES-256"
-)
-```
-
-For detailed security operations and comprehensive metadata management, see:
-- [Metadata, Security, and OCR Reference](./references/metadata-security-ocr.md)
-
-## OCR for Scanned Documents
-
-### Basic OCR
-
-```python
-from pdf2image import convert_from_path
+# Requires: pip install pytesseract pdf2image
 import pytesseract
+from pdf2image import convert_from_path
 
-images = convert_from_path("scanned.pdf")
+# Convert PDF to images
+images = convert_from_path('scanned.pdf')
+
+# OCR each page
+text = ""
 for i, image in enumerate(images):
-    text = pytesseract.image_to_string(image)
-    print(f"Page {i+1}:\n{text}")
+    text += f"Page {i+1}:\n"
+    text += pytesseract.image_to_string(image)
+    text += "\n\n"
+
+print(text)
 ```
 
-### Multi-Language OCR
-
-```python
-text = pytesseract.image_to_string(image, lang='eng+fra+deu')
-```
-
-For searchable PDF creation and OCR preprocessing, see:
-- [Metadata, Security, and OCR Reference](./references/metadata-security-ocr.md)
-
-## Watermarks and Annotations
-
-### Add Text Watermark
-
-```python
-import fitz
-
-doc = fitz.open("document.pdf")
-for page in doc:
-    page.insert_textbox(
-        page.rect,
-        "CONFIDENTIAL",
-        fontsize=50,
-        rotate=45,
-        opacity=0.3,
-        color=(0.7, 0.7, 0.7)
-    )
-doc.save("watermarked.pdf")
-doc.close()
-```
-
-### Add Annotations
-
-```python
-page.add_highlight_annot(rect)  # Highlight
-page.add_text_annot(point, "Note")  # Text note
-page.add_underline_annot(rect)  # Underline
-```
-
-For stamps and image watermarks, see:
-- [Metadata, Security, and OCR Reference](./references/metadata-security-ocr.md)
-
-## Page Operations
-
-### Rotate Pages
-
+### Add Watermark
 ```python
 from pypdf import PdfReader, PdfWriter
 
+# Create watermark (or load existing)
+watermark = PdfReader("watermark.pdf").pages[0]
+
+# Apply to all pages
 reader = PdfReader("document.pdf")
 writer = PdfWriter()
 
 for page in reader.pages:
-    page.rotate(90)
+    page.merge_page(watermark)
     writer.add_page(page)
 
-with open("rotated.pdf", 'wb') as f:
-    writer.write(f)
+with open("watermarked.pdf", "wb") as output:
+    writer.write(output)
 ```
 
 ### Extract Images
+```bash
+# Using pdfimages (poppler-utils)
+pdfimages -j input.pdf output_prefix
 
-```python
-import fitz
-
-doc = fitz.open("document.pdf")
-for page_num in range(len(doc)):
-    page = doc[page_num]
-    for img_index, img in enumerate(page.get_images()):
-        xref = img[0]
-        base_image = doc.extract_image(xref)
-        with open(f"image_{page_num}_{img_index}.png", "wb") as f:
-            f.write(base_image["image"])
-doc.close()
+# This extracts all images as output_prefix-000.jpg, output_prefix-001.jpg, etc.
 ```
 
-### Convert Images to PDF
-
+### Password Protection
 ```python
-from PIL import Image
-from reportlab.pdfgen import canvas
+from pypdf import PdfReader, PdfWriter
 
-c = canvas.Canvas("output.pdf")
-for img_path in ["img1.jpg", "img2.jpg"]:
-    img = Image.open(img_path)
-    c.setPageSize(img.size)
-    c.drawImage(img_path, 0, 0, width=img.width, height=img.height)
-    c.showPage()
-c.save()
+reader = PdfReader("input.pdf")
+writer = PdfWriter()
+
+for page in reader.pages:
+    writer.add_page(page)
+
+# Add password
+writer.encrypt("userpassword", "ownerpassword")
+
+with open("encrypted.pdf", "wb") as output:
+    writer.write(output)
 ```
-
-For detailed page operations, see:
-- [PDF Operations Reference](./references/pdf-operations.md)
-
-## Optimization
-
-### Compress PDF
-
-```python
-import fitz
-
-doc = fitz.open("large.pdf")
-doc.save(
-    "optimized.pdf",
-    garbage=4,
-    deflate=True,
-    clean=True
-)
-doc.close()
-```
-
-## Best Practices
-
-### Memory Management
-
-Process large PDFs in chunks:
-
-```python
-from pypdf import PdfReader
-import gc
-
-reader = PdfReader("large.pdf")
-for i, page in enumerate(reader.pages):
-    text = page.extract_text()
-    # Process text
-    if i % 10 == 0:
-        gc.collect()
-```
-
-### Error Handling
-
-Always handle encryption and errors:
-
-```python
-from pypdf import PdfReader
-
-try:
-    reader = PdfReader("document.pdf")
-
-    if reader.is_encrypted:
-        reader.decrypt(password)
-
-    for page in reader.pages:
-        text = page.extract_text()
-except Exception as e:
-    print(f"Error: {e}")
-```
-
-### OCR Fallback
-
-Detect and handle scanned documents:
-
-```python
-import fitz
-
-doc = fitz.open("document.pdf")
-text = doc[0].get_text()
-
-if not text.strip():
-    # Use OCR for scanned document
-    from pdf2image import convert_from_path
-    import pytesseract
-
-    images = convert_from_path("document.pdf")
-    text = pytesseract.image_to_string(images[0])
-```
-
-For comprehensive best practices, common pitfalls, and troubleshooting, see:
-- [Best Practices and Common Pitfalls](./references/best-practices.md)
-
-## Common Pitfalls
-
-**Scanned Documents**: Text extraction returns empty for scanned PDFs. Use OCR (pytesseract).
-
-**Table Detection**: Tables not detected correctly. Adjust table_settings strategies.
-
-**Encrypted PDFs**: Operations fail. Check and decrypt with password first.
-
-**Form Fields**: Can't find field names. Use debug helper to list all fields.
-
-**Memory Issues**: Large PDFs cause crashes. Process in chunks with garbage collection.
-
-**Encoding Issues**: Special characters corrupted. Handle with UTF-8 encoding explicitly.
-
-For detailed solutions and debugging strategies, see:
-- [Best Practices and Common Pitfalls](./references/best-practices.md)
 
 ## Quick Reference
 
-**Text Extraction**:
-- Simple: `pypdf` - `page.extract_text()`
-- Advanced: `pdfplumber` - `page.extract_text()` + `page.extract_words()`
+| Task | Best Tool | Command/Code |
+|------|-----------|--------------|
+| Merge PDFs | pypdf | `writer.add_page(page)` |
+| Split PDFs | pypdf | One page per file |
+| Extract text | pdfplumber | `page.extract_text()` |
+| Extract tables | pdfplumber | `page.extract_tables()` |
+| Create PDFs | reportlab | Canvas or Platypus |
+| Command line merge | qpdf | `qpdf --empty --pages ...` |
+| OCR scanned PDFs | pytesseract | Convert to image first |
+| Fill PDF forms | pdf-lib or pypdf (see forms.md) | See forms.md |
 
-**Table Extraction**:
-- Always use: `pdfplumber` - `page.extract_tables()`
+## Next Steps
 
-**PDF Creation**:
-- Use: `reportlab` - `canvas.Canvas()` or `SimpleDocTemplate()`
-
-**Advanced Operations**:
-- Use: `PyMuPDF (fitz)` - forms, annotations, compression
-
-**OCR**:
-- Use: `pytesseract` + `pdf2image`
-
-**Merging/Splitting**:
-- Use: `pypdf` - `PdfMerger()` and `PdfWriter()`
-
-## Helper Scripts
-
-The skill includes helper scripts for common operations:
-
-```bash
-# See scripts directory for utilities
-python scripts/pdf_helper.py --help
-```
-
-## Additional Resources
-
-**Comprehensive References**:
-- [Library Installation](./references/library-installation.md) - Setup and dependencies
-- [Text Extraction](./references/text-extraction.md) - All extraction methods
-- [Table Extraction](./references/table-extraction.md) - Table detection strategies
-- [PDF Operations](./references/pdf-operations.md) - Forms, merge, split, pages
-- [PDF Creation](./references/pdf-creation.md) - Creating PDFs from scratch
-- [Metadata, Security, OCR](./references/metadata-security-ocr.md) - Advanced operations
-- [Best Practices](./references/best-practices.md) - Pitfalls and solutions
-
-**Practical Examples**:
-- [Invoice Generator](./examples/invoice-generator.md) - Professional invoice templates
-- [Report Automation](./examples/report-automation.md) - Automated report generation
-
-## Implementation Guidelines
-
-When working with PDFs:
-
-1. **Choose the right library** for your task (see Quick Reference)
-2. **Handle errors** with try-except blocks
-3. **Check for encryption** before processing
-4. **Use OCR fallback** for scanned documents
-5. **Process large files in chunks** to manage memory
-6. **Validate input files** before operations
-7. **Close documents** to free resources: `doc.close()`
-
-For production use, always implement proper error handling, validate inputs, and test with various PDF types and versions.
+- For advanced pypdfium2 usage, see reference.md
+- For JavaScript libraries (pdf-lib), see reference.md
+- If you need to fill out a PDF form, follow the instructions in forms.md
+- For troubleshooting guides, see reference.md

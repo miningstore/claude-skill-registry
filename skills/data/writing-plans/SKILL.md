@@ -1,91 +1,116 @@
 ---
 name: writing-plans
-description: Create detailed implementation plans before coding (saves tokens later)
-trigger: auto
+description: Use when you have a spec or requirements for a multi-step task, before touching code
 ---
 
-# Writing Implementation Plans
+# Writing Plans
 
-Create clear plans BEFORE coding to save time and tokens:
+## Overview
 
-## Plan Structure
+Write comprehensive implementation plans assuming the engineer has zero context for our codebase and questionable taste. Document everything they need to know: which files to touch for each task, code, testing, docs they might need to check, how to test it. Give them the whole plan as bite-sized tasks. DRY. YAGNI. TDD. Frequent commits.
 
-### 1. GOAL (1-2 sentences)
-```
-What are we building and why?
-```
+Assume they are a skilled developer, but know almost nothing about our toolset or problem domain. Assume they don't know good test design very well.
 
-### 2. CONSTRAINTS
-```
-- Technology limits
-- Time/resource constraints
-- Compatibility requirements
-- Performance targets
-```
+**Announce at start:** "I'm using the writing-plans skill to create the implementation plan."
 
-### 3. APPROACH (High-Level)
-```
-- Architecture pattern
-- Key components
-- Data flow
-- Integration points
-```
+**Context:** This should be run in a dedicated worktree (created by brainstorming skill).
 
-### 4. STEPS (Ordered Tasks)
-```
-1. [Component] - Brief description
-2. [Component] - Brief description
-   - Sub-task if needed
-3. [Testing] - What to test
-4. [Deployment] - How to deploy
-```
+**Save plans to:** `docs/plans/YYYY-MM-DD-<feature-name>.md`
 
-### 5. RISKS & MITIGATIONS
-```
-Risk: Description
-Mitigation: Solution
-```
+## Bite-Sized Task Granularity
 
-### 6. SUCCESS CRITERIA
-```
-- Measurable outcomes
-- Test coverage targets
-- Performance metrics
+**Each step is one action (2-5 minutes):**
+- "Write the failing test" - step
+- "Run it to make sure it fails" - step
+- "Implement the minimal code to make the test pass" - step
+- "Run the tests and make sure they pass" - step
+- "Commit" - step
+
+## Plan Document Header
+
+**Every plan MUST start with this header:**
+
+```markdown
+# [Feature Name] Implementation Plan
+
+> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
+
+**Goal:** [One sentence describing what this builds]
+
+**Architecture:** [2-3 sentences about approach]
+
+**Tech Stack:** [Key technologies/libraries]
+
+---
 ```
 
-## Token Optimization
-- Write plan ONCE, reference during implementation
-- Clear steps prevent back-and-forth
-- Catches issues early (cheaper to fix in planning)
-- Team can review before coding starts
+## Task Structure
 
-## Example Output Format
+```markdown
+### Task N: [Component Name]
+
+**Files:**
+- Create: `exact/path/to/file.py`
+- Modify: `exact/path/to/existing.py:123-145`
+- Test: `tests/exact/path/to/test.py`
+
+**Step 1: Write the failing test**
+
+```python
+def test_specific_behavior():
+    result = function(input)
+    assert result == expected
 ```
-GOAL: Add user authentication with JWT
 
-CONSTRAINTS:
-- Must use existing DB schema
-- Response time < 200ms
-- Support OAuth2
+**Step 2: Run test to verify it fails**
 
-APPROACH:
-- Middleware-based auth layer
-- JWT with refresh tokens
-- Redis session cache
+Run: `pytest tests/path/test.py::test_name -v`
+Expected: FAIL with "function not defined"
 
-STEPS:
-1. Create auth middleware
-2. Implement token generation/validation
-3. Add refresh token logic
-4. Write integration tests
-5. Update API docs
+**Step 3: Write minimal implementation**
 
-RISKS:
-- Token expiry handling → Use refresh tokens
-- Concurrency issues → Use Redis locks
-
-SUCCESS:
-- All endpoints secured
-- 95%+ test coverage
-- Load test passes (1000 req/s)
+```python
+def function(input):
+    return expected
 ```
+
+**Step 4: Run test to verify it passes**
+
+Run: `pytest tests/path/test.py::test_name -v`
+Expected: PASS
+
+**Step 5: Commit**
+
+```bash
+git add tests/path/test.py src/path/file.py
+git commit -m "feat: add specific feature"
+```
+```
+
+## Remember
+- Exact file paths always
+- Complete code in plan (not "add validation")
+- Exact commands with expected output
+- Reference relevant skills with @ syntax
+- DRY, YAGNI, TDD, frequent commits
+
+## Execution Handoff
+
+After saving the plan, offer execution choice:
+
+**"Plan complete and saved to `docs/plans/<filename>.md`. Two execution options:**
+
+**1. Subagent-Driven (this session)** - I dispatch fresh subagent per task, review between tasks, fast iteration
+
+**2. Parallel Session (separate)** - Open new session with executing-plans, batch execution with checkpoints
+
+**Which approach?"**
+
+**If Subagent-Driven chosen:**
+- **REQUIRED SUB-SKILL:** Use superpowers:subagent-driven-development
+- Stay in this session
+- Fresh subagent per task + code review
+
+**If Parallel Session chosen:**
+- Guide them to open new session in worktree
+- **REQUIRED SUB-SKILL:** New session uses superpowers:executing-plans

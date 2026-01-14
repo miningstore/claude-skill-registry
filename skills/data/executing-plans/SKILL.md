@@ -1,67 +1,76 @@
 ---
 name: executing-plans
-description: Execute implementation plans step-by-step with quality guardrails (ask when unclear, minimal-change bias, readability checklist, verification). Use when the user asks to execute or follow a plan, run tasks sequentially from a plan file (e.g., docs/plans/*.md), or continue plan steps.
+description: Use when you have a written implementation plan to execute in a separate session with review checkpoints
 ---
 
 # Executing Plans
 
 ## Overview
 
-Execute an existing plan task-by-task with strong clarity, minimal change, and verification. The plan is the source of truth; do not improvise or refactor beyond it without asking.
+Load plan, review critically, execute tasks in batches, report for review between batches.
 
-## Quick Start
+**Core principle:** Batch execution with checkpoints for architect review.
 
-- **Announce:** "I'm using the executing-plans skill to run the plan."
-- **Locate plan:** Use the provided file path or inline plan text; ask if missing.
-- **Confirm start:** Ask which task to begin with if not explicit.
+**Announce at start:** "I'm using the executing-plans skill to implement this plan."
 
-## Execution Workflow
+## The Process
 
-### Pre-flight
+### Step 1: Load and Review Plan
+1. Read plan file
+2. Review critically - identify any questions or concerns about the plan
+3. If concerns: Raise them with your human partner before starting
+4. If no concerns: Create TodoWrite and proceed
 
-- Read the target plan section.
-- Identify any unclear items (missing files, ambiguous commands, unclear intent).
-- Ask a single, precise question if anything is unclear. Do not guess.
+### Step 2: Execute Batch
+**Default: First 3 tasks**
 
-### Task Loop (for each Task N)
+For each task:
+1. Mark as in_progress
+2. Follow each step exactly (plan has bite-sized steps)
+3. Run verifications as specified
+4. Mark as completed
 
-- Restate the step goal in plain language.
-- Open/inspect only the files listed in the task.
-- Follow the plan steps in order (test → run → implement → run → checklist).
-- **Do not commit.** If the plan includes commit steps, skip them and note the skip.
-- Use minimal changes to satisfy the step; avoid refactors unless explicitly required.
-- If a new file or modification seems necessary but not listed, ask first.
+### Step 3: Report
+When batch complete:
+- Show what was implemented
+- Show verification output
+- Say: "Ready for feedback."
 
-### Ambiguity Rule
+### Step 4: Continue
+Based on feedback:
+- Apply changes if needed
+- Execute next batch
+- Repeat until complete
 
-- Ask whenever something is unclear, regardless of the step.
-- Ask one question at a time with concrete options when possible.
+### Step 5: Complete Development
 
-### Minimal-Change Bias
+After all tasks complete and verified:
+- Announce: "I'm using the finishing-a-development-branch skill to complete this work."
+- **REQUIRED SUB-SKILL:** Use superpowers:finishing-a-development-branch
+- Follow that skill to verify tests, present options, execute choice
 
-- Preserve existing style, structure, and formatting.
-- Touch only the files listed in the task.
-- Avoid reformatting or cleanup unless the plan says so.
+## When to Stop and Ask for Help
 
-### Readability/Style Checklist (after each task or file edit)
+**STOP executing immediately when:**
+- Hit a blocker mid-batch (missing dependency, test fails, instruction unclear)
+- Plan has critical gaps preventing starting
+- You don't understand an instruction
+- Verification fails repeatedly
 
-- **Naming:** Clear, explicit names; no ambiguity.
-- **Structure:** Minimal and localized; no unnecessary nesting or indirection.
-- **Readability:** Intent is obvious to a new reader.
-- **Errors:** Failure modes are explicit; no silent failure unless intended.
-- **Consistency:** Matches existing patterns in the file.
-- **Docs/Comments:** Add only if intent is not obvious from code.
+**Ask for clarification rather than guessing.**
 
-If the checklist suggests changes beyond the plan, ask before doing them.
+## When to Revisit Earlier Steps
 
-### Verification and Failures
+**Return to Review (Step 1) when:**
+- Partner updates the plan based on your feedback
+- Fundamental approach needs rethinking
 
-- Run the exact commands specified in the plan when possible.
-- Do not claim completion without verification.
-- If tests fail or behavior is unexpected, switch to the systematic-debugging skill (if available).
-- If verification is blocked (permissions or environment), explain and ask for next steps.
+**Don't force through blockers** - stop and ask.
 
-### Reporting and Progress
-
-- After each task: summarize changes with file paths and tests run (plus results).
-- Ask to proceed to the next task.
+## Remember
+- Review plan critically first
+- Follow plan steps exactly
+- Don't skip verifications
+- Reference skills when plan says to
+- Between batches: just report and wait
+- Stop when blocked, don't guess
