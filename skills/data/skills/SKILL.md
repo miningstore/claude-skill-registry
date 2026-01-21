@@ -1,219 +1,209 @@
 ---
-document_name: "gtm-planning.skill.md"
-location: ".claude/skills/gtm-planning.skill.md"
-codebook_id: "CB-SKILL-GTM-001"
-version: "1.0.0"
-date_created: "2026-01-04"
-date_last_edited: "2026-01-04"
-document_type: "skill"
-purpose: "Procedures for go-to-market planning"
-skill_metadata:
-  category: "marketing"
-  complexity: "advanced"
-  estimated_time: "varies"
-  prerequisites:
-    - "Positioning complete"
-    - "Messaging framework"
-category: "skills"
-status: "active"
-tags:
-  - "skill"
-  - "marketing"
-  - "gtm"
-  - "launch"
-ai_parser_instructions: |
-  This skill defines procedures for GTM planning.
-  Used by Product Marketing Manager agent.
+name: senior-fullstack
+description: Comprehensive fullstack development skill for building complete web applications with React, Next.js, Node.js, GraphQL, and PostgreSQL. Includes project scaffolding, code quality analysis, architecture patterns, and complete tech stack guidance. Use when building new projects, analyzing code quality, implementing design patterns, or setting up development workflows.
 ---
 
-# GTM Planning Skill
+# Senior Fullstack
 
-=== PURPOSE ===
+Complete toolkit for senior fullstack with modern tools and best practices.
 
-Procedures for go-to-market strategy and launch planning.
+## Quick Start
 
-=== USED BY ===
+### Main Capabilities
 
-| Agent | Purpose |
-|-------|---------|
-| @agent(pmm) @ref(CB-AGENT-PMM-001) | Primary skill for GTM |
+This skill provides three core capabilities through automated scripts:
 
-=== PROCEDURE: GTM Strategy ===
+```bash
+# Script 1: Fullstack Scaffolder
+python scripts/fullstack_scaffolder.py [options]
 
-**Components:**
-1. Target market definition
-2. Value proposition
-3. Pricing strategy
-4. Distribution channels
-5. Launch timeline
-6. Success metrics
+# Script 2: Project Scaffolder
+python scripts/project_scaffolder.py [options]
 
-=== PROCEDURE: Launch Tiers ===
-
-**Tier Definitions:**
-| Tier | Scope | Activities |
-|------|-------|------------|
-| Tier 1 | Major release | Full campaign, PR, events |
-| Tier 2 | Significant feature | Blog, email, social |
-| Tier 3 | Minor feature | Changelog, documentation |
-| Tier 4 | Bug fix/patch | Release notes only |
-
-**Tier Selection Criteria:**
-- Market impact
-- Revenue potential
-- Competitive response
-- Customer demand
-- Strategic importance
-
-=== PROCEDURE: Launch Checklist ===
-
-**Pre-Launch (T-30 days):**
-- [ ] Positioning finalized
-- [ ] Messaging approved
-- [ ] Pricing confirmed
-- [ ] Launch tier determined
-- [ ] Assets list created
-
-**Pre-Launch (T-14 days):**
-- [ ] Landing page ready
-- [ ] Documentation complete
-- [ ] Demo/video ready
-- [ ] Email templates drafted
-- [ ] Social content planned
-
-**Pre-Launch (T-7 days):**
-- [ ] Sales enablement complete
-- [ ] Support briefed
-- [ ] Press release ready
-- [ ] Blog post drafted
-- [ ] Final QA of materials
-
-**Launch Day:**
-- [ ] Feature deployed
-- [ ] Documentation live
-- [ ] Landing page live
-- [ ] Email sent
-- [ ] Social posts published
-- [ ] Monitoring in place
-
-**Post-Launch (T+7 days):**
-- [ ] Metrics reviewed
-- [ ] Customer feedback gathered
-- [ ] Issues addressed
-- [ ] Retro completed
-
-=== PROCEDURE: GTM Document ===
-
-**Location:** `devdocs/marketing/gtm-plan.md`
-
-**Structure:**
-```markdown
-# Go-to-Market Plan: [Feature/Product]
-
-## Overview
-- Feature: [name]
-- Launch Date: [date]
-- Launch Tier: [1-4]
-- Owner: @pmm
-
-## Target Audience
-[Who this is for]
-
-## Key Messages
-[From messaging framework]
-
-## Launch Activities
-
-### Marketing
-- [ ] Blog post
-- [ ] Email campaign
-- [ ] Social media
-- [ ] Landing page
-
-### Sales
-- [ ] Sales deck updated
-- [ ] Battlecard created
-- [ ] Demo script ready
-
-### Support
-- [ ] Documentation
-- [ ] FAQ
-- [ ] Training
-
-## Timeline
-| Date | Activity | Owner | Status |
-|------|----------|-------|--------|
-| T-14 | Assets ready | PMM | Pending |
-| T-7 | Final review | All | Pending |
-| T-0 | Launch | DevOps | Pending |
-
-## Success Metrics
-| Metric | Target | Measurement |
-|--------|--------|-------------|
-| Signups | X | Analytics |
-| Activation | Y% | Product |
-| Revenue | $Z | Finance |
-
-## Risks
-| Risk | Impact | Mitigation |
-|------|--------|------------|
-| [Risk] | [Impact] | [Plan] |
+# Script 3: Code Quality Analyzer
+python scripts/code_quality_analyzer.py [options]
 ```
 
-=== PROCEDURE: Channel Strategy ===
+## Core Capabilities
 
-**Channel Mix:**
-```markdown
-## Distribution Channels
+### 1. Fullstack Scaffolder
 
-### Owned
-- Website
-- Blog
-- Email list
-- Documentation
+Automated tool for fullstack scaffolder tasks.
 
-### Earned
-- PR/Press
-- Reviews
-- Word of mouth
-- Community
+**Features:**
+- Automated scaffolding
+- Best practices built-in
+- Configurable templates
+- Quality checks
 
-### Paid (if applicable)
-- Ads
-- Sponsorships
-- Events
+**Usage:**
+```bash
+python scripts/fullstack_scaffolder.py <project-path> [options]
 ```
 
-**Channel Prioritization:**
-| Channel | Reach | Cost | Effort | Priority |
-|---------|-------|------|--------|----------|
-| Blog | Medium | Low | Low | High |
-| Email | High | Low | Medium | High |
-| Social | Medium | Low | Medium | Medium |
-| PR | High | Medium | High | For Tier 1 |
+### 2. Project Scaffolder
 
-=== PROCEDURE: Metrics Framework ===
+Comprehensive analysis and optimization tool.
 
-**Funnel Metrics:**
-```
-Awareness → Visits → Signups → Activation → Revenue
-    |          |        |          |           |
-  Impressions  Unique   Conv.     Active     MRR/ARR
-              visitors  rate      users
+**Features:**
+- Deep analysis
+- Performance metrics
+- Recommendations
+- Automated fixes
+
+**Usage:**
+```bash
+python scripts/project_scaffolder.py <target-path> [--verbose]
 ```
 
-**Launch KPIs:**
-| Phase | Metric | Definition |
-|-------|--------|------------|
-| Awareness | Reach | Unique impressions |
-| Interest | Traffic | Website visits |
-| Consideration | Signups | New accounts |
-| Decision | Activation | First value achieved |
-| Advocacy | NPS | Net promoter score |
+### 3. Code Quality Analyzer
 
-=== RELATED SKILLS ===
+Advanced tooling for specialized tasks.
 
-| Skill | Relationship |
-|-------|--------------|
-| @skill(positioning) | Strategy foundation |
-| @skill(messaging) | Content creation |
+**Features:**
+- Expert-level automation
+- Custom configurations
+- Integration ready
+- Production-grade output
+
+**Usage:**
+```bash
+python scripts/code_quality_analyzer.py [arguments] [options]
+```
+
+## Reference Documentation
+
+### Tech Stack Guide
+
+Comprehensive guide available in `references/tech_stack_guide.md`:
+
+- Detailed patterns and practices
+- Code examples
+- Best practices
+- Anti-patterns to avoid
+- Real-world scenarios
+
+### Architecture Patterns
+
+Complete workflow documentation in `references/architecture_patterns.md`:
+
+- Step-by-step processes
+- Optimization strategies
+- Tool integrations
+- Performance tuning
+- Troubleshooting guide
+
+### Development Workflows
+
+Technical reference guide in `references/development_workflows.md`:
+
+- Technology stack details
+- Configuration examples
+- Integration patterns
+- Security considerations
+- Scalability guidelines
+
+## Tech Stack
+
+**Languages:** TypeScript, JavaScript, Python, Go, Swift, Kotlin
+**Frontend:** React, Next.js, React Native, Flutter
+**Backend:** Node.js, Express, GraphQL, REST APIs
+**Database:** PostgreSQL, Prisma, NeonDB, Supabase
+**DevOps:** Docker, Kubernetes, Terraform, GitHub Actions, CircleCI
+**Cloud:** AWS, GCP, Azure
+
+## Development Workflow
+
+### 1. Setup and Configuration
+
+```bash
+# Install dependencies
+npm install
+# or
+pip install -r requirements.txt
+
+# Configure environment
+cp .env.example .env
+```
+
+### 2. Run Quality Checks
+
+```bash
+# Use the analyzer script
+python scripts/project_scaffolder.py .
+
+# Review recommendations
+# Apply fixes
+```
+
+### 3. Implement Best Practices
+
+Follow the patterns and practices documented in:
+- `references/tech_stack_guide.md`
+- `references/architecture_patterns.md`
+- `references/development_workflows.md`
+
+## Best Practices Summary
+
+### Code Quality
+- Follow established patterns
+- Write comprehensive tests
+- Document decisions
+- Review regularly
+
+### Performance
+- Measure before optimizing
+- Use appropriate caching
+- Optimize critical paths
+- Monitor in production
+
+### Security
+- Validate all inputs
+- Use parameterized queries
+- Implement proper authentication
+- Keep dependencies updated
+
+### Maintainability
+- Write clear code
+- Use consistent naming
+- Add helpful comments
+- Keep it simple
+
+## Common Commands
+
+```bash
+# Development
+npm run dev
+npm run build
+npm run test
+npm run lint
+
+# Analysis
+python scripts/project_scaffolder.py .
+python scripts/code_quality_analyzer.py --analyze
+
+# Deployment
+docker build -t app:latest .
+docker-compose up -d
+kubectl apply -f k8s/
+```
+
+## Troubleshooting
+
+### Common Issues
+
+Check the comprehensive troubleshooting section in `references/development_workflows.md`.
+
+### Getting Help
+
+- Review reference documentation
+- Check script output messages
+- Consult tech stack documentation
+- Review error logs
+
+## Resources
+
+- Pattern Reference: `references/tech_stack_guide.md`
+- Workflow Guide: `references/architecture_patterns.md`
+- Technical Guide: `references/development_workflows.md`
+- Tool Scripts: `scripts/` directory
