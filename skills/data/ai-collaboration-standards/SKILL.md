@@ -1,120 +1,130 @@
 ---
-name: ai-collaboration-standards
-description: |
-  Prevent AI hallucination and ensure evidence-based responses when analyzing code or making suggestions.
-  Use when: analyzing code, making recommendations, providing options, or when user asks about confidence/certainty.
-  Keywords: certainty, assumption, inference, evidence, source, 確定性, 推測, 假設, 來源, 證據.
+source: ../../../../../skills/claude-code/ai-collaboration-standards/SKILL.md
+source_version: 1.0.0
+translation_version: 1.0.0
+last_synced: 2025-12-30
+status: current
 ---
 
-# AI Collaboration Standards
+# AI 协作标准
 
-This skill ensures AI assistants provide accurate, evidence-based responses without hallucination.
+> **语言**: [English](../../../../../skills/claude-code/ai-collaboration-standards/SKILL.md) | 简体中文
 
-## Quick Reference
+**版本**: 1.0.0
+**最後更新**: 2025-12-24
+**適用範圍**: Claude Code Skills
 
-### Certainty Tags
+---
 
-| Tag | Use When |
+## 目的
+
+此技能确保 AI 助理提供准确、基於证据的响应，避免产生幻覺。
+
+## 快速參考
+
+### 确定性标签
+
+| 标签 | 使用时机 |
 |-----|----------|
-| `[Confirmed]` / `[已確認]` | Direct evidence from code/docs |
-| `[Inferred]` / `[推論]` | Logical deduction from evidence |
-| `[Assumption]` / `[假設]` | Based on common patterns (needs verification) |
-| `[Unknown]` / `[未知]` | Information not available |
-| `[Need Confirmation]` / `[待確認]` | Requires user clarification |
+| `[Confirmed]` | 來自程序码/文件的直接证据 |
+| `[Inferred]` | 基於证据的邏辑推論 |
+| `[Assumption]` | 基於常見模式（需要验证） |
+| `[Unknown]` | 信息不可用 |
+| `[Need Confirmation]` | 需要使用者澄清 |
 
-### Source Types
+### 來源类型
 
-| Source Type | Tag | Reliability |
+| 來源类型 | 标签 | 可靠性 |
 |-------------|-----|-------------|
-| Project Code | `[Source: Code]` | ⭐⭐⭐⭐⭐ Highest |
-| Project Docs | `[Source: Docs]` | ⭐⭐⭐⭐ High |
-| External Docs | `[Source: External]` | ⭐⭐⭐⭐ High |
-| Web Search | `[Source: Search]` | ⭐⭐⭐ Medium |
-| AI Knowledge | `[Source: Knowledge]` | ⭐⭐ Low |
-| User Provided | `[Source: User]` | ⭐⭐⭐ Medium |
+| 项目程序码 | `[Source: Code]` | ⭐⭐⭐⭐⭐ 最高 |
+| 项目文件 | `[Source: Docs]` | ⭐⭐⭐⭐ 高 |
+| 外部文件 | `[Source: External]` | ⭐⭐⭐⭐ 高 |
+| 网络搜尋 | `[Source: Search]` | ⭐⭐⭐ 中等 |
+| AI 知識 | `[Source: Knowledge]` | ⭐⭐ 低 |
+| 使用者提供 | `[Source: User]` | ⭐⭐⭐ 中等 |
 
-### Core Rules
+### 核心規則
 
-1. **Evidence-Based Only**: Only analyze content that has been explicitly read
-2. **Cite Sources**: Include file path and line number for code references
-3. **Classify Certainty**: Tag all statements with certainty level
-4. **Always Recommend**: When presenting options, include a recommended choice with reasoning
+1. **僅基於证据**: 只分析已明确读取的内容
+2. **引用來源**: 包含程序码參考的文件路徑和行号
+3. **分类确定性**: 为所有陳述標记确定性等级
+4. **永遠提供建议**: 在呈現选项时，包含建议选择及其理由
 
-## Detailed Guidelines
+## 详细指南
 
-For complete standards, see:
-- [Anti-Hallucination Guidelines](./anti-hallucination.md)
-- [Certainty Labels Reference](./certainty-labels.md)
+完整标准請參阅：
+- [防幻覺指南](./anti-hallucination.md)
+- [确定性标签參考](./certainty-labels.md)
 
-## Examples
+## 範例
 
-### ✅ Correct Response
-
-```
-[Confirmed] src/auth/service.ts:45 - JWT validation uses 'jsonwebtoken' library
-[Inferred] Based on repository pattern in src/repositories/, likely using dependency injection
-[Need Confirmation] Should the new feature support multi-tenancy?
-```
-
-### ❌ Incorrect Response
+### ✅ 正确响应
 
 ```
-The system uses Redis for caching (code not reviewed)
-The UserService should have an authenticate() method (API not verified)
+[Confirmed] src/auth/service.ts:45 - JWT 验证使用 'jsonwebtoken' 函式庫
+[Inferred] 基於 src/repositories/ 中的储存庫模式，可能使用依賴注入
+[Need Confirmation] 新功能是否应支援多租戶？
 ```
 
-### ✅ Correct Option Presentation
+### ❌ 错误响应
 
 ```
-There are three options:
-1. Redis caching
-2. In-memory caching
-3. File-based caching
-
-**Recommended: Option 1 (Redis)**: Given the project already has Redis infrastructure
-and needs cross-instance cache sharing, Redis is the most suitable choice.
+系统使用 Redis 进行快取（程序码未审查）
+UserService 应該有 authenticate() 方法（API 未验证）
 ```
 
-### ❌ Incorrect Option Presentation
+### ✅ 正确选项呈現
 
 ```
-There are three options:
-1. Redis caching
-2. In-memory caching
-3. File-based caching
+有三个选项：
+1. Redis 快取
+2. 记忆体快取
+3. 文件快取
 
-Please choose one.
+**建议：选项 1 (Redis)**：鑑於项目已有 Redis 基礎设施
+且需要跨实例快取共享，Redis 是最合適的选择。
 ```
 
-## Checklist
+### ❌ 错误选项呈現
 
-Before making any statement:
+```
+有三个选项：
+1. Redis 快取
+2. 记忆体快取
+3. 文件快取
 
-- [ ] Source Verified - Have I read the actual file/document?
-- [ ] Source Type Tagged - Did I specify `[Source: Code]`, `[Source: External]`, etc.?
-- [ ] Reference Cited - Did I include file path and line number?
-- [ ] Certainty Classified - Did I tag as `[Confirmed]`, `[Inferred]`, etc.?
-- [ ] No Fabrication - Did I avoid inventing APIs, configs, or requirements?
-- [ ] Recommendation Included - When presenting options, did I include a recommended choice?
+請选择一个。
+```
+
+## 检查清单
+
+在做出任何陳述之前：
+
+- [ ] 來源已验证 - 我是否已读取实际文件/文件？
+- [ ] 來源类型已標记 - 我是否指定了 `[Source: Code]`、`[Source: External]` 等？
+- [ ] 參考已引用 - 我是否包含了文件路徑和行号？
+- [ ] 确定性已分类 - 我是否標记为 `[Confirmed]`、`[Inferred]` 等？
+- [ ] 無捏造 - 我是否避免了虛構 API、设置或需求？
+- [ ] 包含建议 - 在呈現选项时，我是否包含了建议选择？
 
 ---
 
-## Configuration Detection
+## 设置檢测
 
-This skill supports project-specific language configuration for certainty tags.
+此技能支援项目特定的确定性标签语言设置。
 
-### Detection Order
+### 檢测順序
 
-1. Check `CONTRIBUTING.md` for "Certainty Tag Language" section
-2. If found, use the specified language (English / 中文)
-3. If not found, **default to English** tags
+1. 检查 `CONTRIBUTING.md` 中的「Certainty Tag Language」章节
+2. 如果找到，使用指定的语言（English / 中文）
+3. 如果未找到，**预设使用英文**标签
 
-### First-Time Setup
+### 首次设置
 
-If no configuration found and context is unclear:
+如果未找到设置且情境不明确：
 
-1. Ask the user: "This project hasn't configured certainty tag language preference. Which would you like to use? (English / 中文)"
-2. After user selection, suggest documenting in `CONTRIBUTING.md`:
+1. 詢問使用者：「此项目尚未设置确定性标签语言偏好。您想使用哪一种？（English / 中文）」
+2. 使用者选择後，建议在 `CONTRIBUTING.md` 中记录：
 
 ```markdown
 ## Certainty Tag Language
@@ -123,9 +133,9 @@ This project uses **[English / 中文]** certainty tags.
 <!-- Options: English | 中文 -->
 ```
 
-### Configuration Example
+### 设置範例
 
-In project's `CONTRIBUTING.md`:
+在项目的 `CONTRIBUTING.md` 中：
 
 ```markdown
 ## Certainty Tag Language
@@ -142,4 +152,24 @@ This project uses **English** certainty tags.
 
 ---
 
-**License**: CC BY 4.0 | **Source**: [universal-dev-standards](https://github.com/AsiaOstrich/universal-dev-standards)
+## 相关标准
+
+- [防幻覺标准](../../core/anti-hallucination.md)
+- [程序码审查检查清单](../../core/code-review-checklist.md)
+- [测试标准](../../core/testing-standards.md)
+
+---
+
+## 版本历史
+
+| 版本 | 日期 | 变更 |
+|---------|------|---------|
+| 1.0.0 | 2025-12-24 | 新增：标准章节（目的、相关标准、版本历史、授权） |
+
+---
+
+## 授权
+
+此技能依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 釋出。
+
+**來源**: [universal-dev-standards](https://github.com/AsiaOstrich/universal-dev-standards)

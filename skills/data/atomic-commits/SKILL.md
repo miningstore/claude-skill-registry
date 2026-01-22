@@ -1,148 +1,63 @@
 ---
 name: atomic-commits
-description: Creates semantic atomic commits using Conventional Commits. Use always when committing changes, staging files, or when asked to commit code. Analyzes diffs, suggests scope, and can split changes into granular commits.
-allowed-tools: Bash, Read, Glob, Grep, AskUserQuestion
+description: Create atomic commits grouped by logical features with README.md and CLAUDE.md awareness.
+version: 1.0.0
 ---
 
-# Atomic Commits
+# Atomic Commits with Documentation Awareness
 
-Creates well-structured, semantic commits following [Conventional Commits](https://www.conventionalcommits.org/) specification. Automatically analyzes changes and creates atomic, focused commits.
+Guidelines for creating well-organized commits with README.md and CLAUDE.md awareness.
 
-## Core Principles
+## Documentation Check
 
-1. **Atomic**: Each commit represents ONE logical change
-2. **Semantic**: Type prefix describes the nature of the change
-3. **Scoped**: Optional scope indicates the affected module/component
-4. **Descriptive**: Message explains WHAT and WHY, not HOW
+Before committing, evaluate if changes need documentation updates.
 
-## Workflow
+### README.md (User-facing documentation)
 
-### Step 1: Analyze Changes
+| Change Type | README Section to Update |
+|-------------|-------------------------|
+| New commands or features | Commands/Usage documentation |
+| CLI interface changes | Usage examples |
+| Configuration changes | Configuration/Environment sections |
+| Breaking API changes | Upgrade/migration notes |
+| New features | Feature documentation |
+| Installation changes | Installation section |
 
-Run these commands to understand the current state:
+**Trigger files (project-specific - customize in your .claude/skills/):**
 
-```bash
-git status
-git diff --staged
-git diff
-```
+- `src/cli.ts` or `src/index.ts` - Entry points
+- `.claude-plugin/plugin.json` - Plugin metadata
+- `commands/*.md` - Command definitions
 
-### Step 2: Identify Commit Types
+### CLAUDE.md (Claude Code memory - hierarchical)
 
-For each logical change, determine the appropriate type:
+CLAUDE.md stores context that helps future sessions "do the right thing". Update when:
 
-| Type       | When to Use                                             |
-| ---------- | ------------------------------------------------------- |
-| `feat`     | New feature for the user                                |
-| `fix`      | Bug fix for the user                                    |
-| `docs`     | Documentation only changes                              |
-| `style`    | Formatting, missing semicolons (no code change)         |
-| `refactor` | Code change that neither fixes a bug nor adds a feature |
-| `perf`     | Performance improvement                                 |
-| `test`     | Adding or fixing tests                                  |
-| `build`    | Build system or external dependencies                   |
-| `ci`       | CI configuration files and scripts                      |
-| `chore`    | Other changes that don't modify src or test files       |
-| `revert`   | Reverts a previous commit                               |
+- You struggled with something and the insight would prevent future mistakes
+- Important patterns or conventions that aren't obvious from code alone
+- Workflows or commands that are non-trivial to discover
 
-### Step 3: Determine Scope
+CLAUDE.md is hierarchical - use the directory level matching the changed files. Use `@path/to/file` includes to stay DRY.
 
-Analyze changed files to suggest scope:
+| Change Scope | Which CLAUDE.md |
+|--------------|-----------------|
+| Project-wide (scripts, CI/CD, build) | Root CLAUDE.md |
+| Directory-specific patterns | Subdirectory CLAUDE.md (create if needed) |
 
-- `api/` → scope: `api`
-- `core/database.py` → scope: `db`
-- `agents/faq_agent/` → scope: `faq-agent`
-- `tests/` → scope: `tests`
-- Multiple areas → consider splitting into multiple commits
+## Grouping Rules
 
-### Step 4: Create Atomic Commits
+Identify logical features by grouping related files:
 
-If changes span multiple concerns, split them:
+- Same feature = same commit
+- Infrastructure/config = separate commit
+- Tests = with their implementation OR separate if test-only
 
-```bash
-git add -p  # Stage hunks interactively (but explain to user)
-```
+## Commit Message Format
 
-Or stage specific files:
-
-```bash
-git add <specific-files>
-git commit -m "<type>(<scope>): <description>"
-```
-
-### Step 5: Validate Message Format
-
-Before committing, validate the message follows the pattern:
-
-```
+```text
 <type>(<scope>): <description>
-
-[optional body]
-
-[optional footer(s)]
 ```
 
-Rules:
+Types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `style`, `build`, `ci`, `perf`
 
-- Type is required and lowercase
-- Scope is optional, lowercase, in parentheses
-- Description starts lowercase, no period at end
-- Max 72 characters for first line
-- Body wrapped at 72 characters
-- Breaking changes: add "!" after type/scope or "BREAKING CHANGE:" in footer
-- **NEVER add auto-generated labels** like "Generated with Claude Code", "Co-Authored-By", or any AI attribution
-- Commit messages must be clean and professional, as if written by the developer
-
-## Commit Message Template
-
-```
-<type>(<scope>): <short description>
-
-<body - explain WHAT and WHY>
-
-<footer>
-```
-
-## Breaking Changes
-
-For breaking changes, use one of:
-
-```bash
-feat(api)!: change authentication method
-
-feat(api): change authentication method
-
-BREAKING CHANGE: API now requires Bearer token instead of API key
-```
-
-## Multi-Commit Strategy
-
-When changes are complex, create separate commits for:
-
-1. **Preparation**: Refactoring needed before the feature
-2. **Core**: The main feature/fix implementation
-3. **Tests**: New or updated tests
-4. **Docs**: Documentation updates
-
-Example sequence:
-
-```
-refactor(auth): extract token validation to separate function
-feat(auth): add OAuth2 support
-test(auth): add OAuth2 integration tests
-docs(auth): update authentication guide
-```
-
-## Interactive Mode
-
-When asked to commit, always:
-
-1. Show the user what will be committed (files and diff summary)
-2. Suggest the commit type and scope
-3. Propose a commit message
-4. Ask for confirmation before executing
-
-## References
-
-See [CONVENTIONS.md](CONVENTIONS.md) for detailed type definitions.
-See [EXAMPLES.md](EXAMPLES.md) for real-world examples.
+**Note:** Commit messages are validated by commitlint (conventional commits format).

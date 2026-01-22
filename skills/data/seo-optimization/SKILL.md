@@ -1,200 +1,130 @@
 ---
 name: seo-optimization
-description: Optimize websites for search engines including on-page SEO, technical SEO, meta tags, schema markup, Core Web Vitals, and keyword optimization. Use when improving search rankings, auditing SEO, or optimizing content for Google.
+description: |
+  SEO最適化の専門スキル。Next.js Metadata APIを活用した検索エンジン対策、ソーシャルメディア最適化、構造化データマークアップを提供する。
+
+  Anchors:
+  • Google SEO Starter Guide / 適用: メタデータ設定と構造化データ / 目的: 検索可視性向上
+  • Web Vitals Guide / 適用: パフォーマンス最適化 / 目的: ユーザー体験向上
+  • Schema.org Documentation / 適用: 構造化データマークアップ / 目的: リッチリザルト対応
+
+  Trigger:
+  Use when implementing SEO optimization, setting up metadata, adding structured data markup, configuring OGP, or optimizing for search engines.
+  SEO, metadata, OGP, Twitter Cards, structured data, JSON-LD, sitemap, robots.txt
+allowed-tools:
+  - Read
+  - Write
+  - Edit
+  - Bash
+  - Glob
+  - Grep
 ---
 
-# SEO Optimization Skill
+# SEO最適化
 
-## Instructions
+## 概要
 
-When optimizing for SEO:
+Next.js Metadata APIを活用したSEO最適化を実装するスキル。メタデータ設定、OGP/Twitter Cards、構造化データ、Sitemap/robots.txtをカバーする。
 
-### 1. On-Page SEO
+## ワークフロー
 
-**Title Tags:**
-- 50-60 characters max
-- Primary keyword near the beginning
-- Include brand name at end
-- Make it compelling and clickable
-
-```html
-<title>Primary Keyword - Secondary Keyword | Brand Name</title>
+```
+analyze-requirements → implement-metadata → validate-seo
 ```
 
-**Meta Descriptions:**
-- 150-160 characters
-- Include primary keyword
-- Call-to-action
-- Unique for each page
+### Phase 1: 要件分析
 
-```html
-<meta name="description" content="Compelling description with keyword that encourages clicks. Learn more about X today!">
-```
+**目的**: SEO要件と対象ページを特定する
 
-**Heading Structure:**
-```html
-<h1>One H1 per page with primary keyword</h1>
-<h2>Section headings with secondary keywords</h2>
-<h3>Subsections for organization</h3>
-```
+**Task**: `agents/requirements-analysis.md` を参照
 
-### 2. Technical SEO
+**アクション**:
 
-**Essential Meta Tags:**
-```html
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://example.com/page/">
-```
+1. 対象ページの特定
+2. 実装範囲の決定（Metadata/OGP/構造化データ）
+3. 競合分析（任意）
 
-**Open Graph (Social Sharing):**
-```html
-<meta property="og:title" content="Page Title">
-<meta property="og:description" content="Description">
-<meta property="og:image" content="https://example.com/image.jpg">
-<meta property="og:url" content="https://example.com/page/">
-<meta property="og:type" content="website">
-```
+### Phase 2: メタデータ実装
 
-**Twitter Cards:**
-```html
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Page Title">
-<meta name="twitter:description" content="Description">
-<meta name="twitter:image" content="https://example.com/image.jpg">
-```
+**目的**: SEO要素を実装する
 
-### 3. Schema Markup (JSON-LD)
+**Task**: `agents/metadata-implementation.md` を参照
 
-**Organization:**
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Company Name",
-  "url": "https://example.com",
-  "logo": "https://example.com/logo.png",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+1-xxx-xxx-xxxx",
-    "contactType": "customer service"
-  },
-  "sameAs": [
-    "https://facebook.com/company",
-    "https://twitter.com/company"
-  ]
-}
-```
+**アクション**:
 
-**Product:**
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": "Product Name",
-  "image": "https://example.com/product.jpg",
-  "description": "Product description",
-  "brand": {"@type": "Brand", "name": "Brand"},
-  "offers": {
-    "@type": "Offer",
-    "price": "49.99",
-    "priceCurrency": "USD",
-    "availability": "https://schema.org/InStock"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "124"
-  }
-}
-```
+1. Next.js Metadata API設定
+2. OGP/Twitter Cardsメタタグ設定
+3. JSON-LD構造化データ実装
+4. Sitemap/robots.txt設定
 
-**Article/Blog Post:**
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Article Title",
-  "author": {"@type": "Person", "name": "Author Name"},
-  "datePublished": "2025-01-15",
-  "dateModified": "2025-01-20",
-  "image": "https://example.com/article-image.jpg"
-}
-```
+### Phase 3: 検証と記録
 
-**FAQ:**
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "Question text?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Answer text."
-    }
-  }]
-}
-```
+**目的**: SEO設定の検証と記録
 
-### 4. Core Web Vitals
+**アクション**:
 
-**LCP (Largest Contentful Paint) < 2.5s:**
-- Optimize images (WebP, lazy loading)
-- Preload critical assets
-- Use CDN
+1. メタデータの正確性を確認
+2. Google Rich Results Testで構造化データを検証
+3. `scripts/log_usage.mjs` で記録
 
-**FID (First Input Delay) < 100ms:**
-- Minimize JavaScript
-- Break up long tasks
-- Use web workers
+## Task仕様ナビ
 
-**CLS (Cumulative Layout Shift) < 0.1:**
-- Set image dimensions
-- Reserve space for ads/embeds
-- Avoid inserting content above existing content
+| Task                    | 責務           | 入力       | 出力               |
+| ----------------------- | -------------- | ---------- | ------------------ |
+| requirements-analysis   | 要件分析       | ページ情報 | SEO要件定義        |
+| metadata-implementation | メタデータ実装 | SEO要件    | 実装済みメタデータ |
 
-### 5. Image SEO
+**詳細仕様**: 各Taskの詳細は `agents/` ディレクトリを参照
 
-```html
-<img
-  src="image.webp"
-  alt="Descriptive alt text with keyword"
-  width="800"
-  height="600"
-  loading="lazy"
-  decoding="async"
->
-```
+## ベストプラクティス
 
-### 6. URL Structure
+### すべきこと
 
-**Good:**
-- `example.com/category/product-name`
-- `example.com/blog/how-to-do-something`
+| 推奨事項                        | 理由                     |
+| ------------------------------- | ------------------------ |
+| 各ページにユニークなtitleを設定 | 検索結果での識別性向上   |
+| descriptionは160文字以内に      | 検索結果での切り捨て防止 |
+| OGP画像は1200x630pxで用意       | SNS共有時の最適表示      |
+| canonicalタグを設定する         | 重複コンテンツ問題の回避 |
+| 構造化データを検証する          | エラーのない実装を保証   |
 
-**Avoid:**
-- `example.com/p?id=123`
-- `example.com/category/sub/sub/page`
+### 避けるべきこと
 
-### 7. Internal Linking
+| 禁止事項                   | 問題点               |
+| -------------------------- | -------------------- |
+| タイトルの重複             | 検索エンジンの混乱   |
+| キーワードスタッフィング   | ペナルティのリスク   |
+| robots.txtでの完全ブロック | インデックス除外     |
+| 構造化データのエラー放置   | リッチリザルト非表示 |
 
-- Use descriptive anchor text
-- Link to related content
-- Create topic clusters
-- Maintain reasonable link depth (3 clicks max)
+## リソース参照
 
-### 8. SEO Checklist
+### references/（詳細知識）
 
-- [ ] Unique title tag with keyword
-- [ ] Meta description with CTA
-- [ ] One H1 with primary keyword
-- [ ] Schema markup implemented
-- [ ] Images optimized with alt text
-- [ ] Internal links added
-- [ ] Mobile-friendly
-- [ ] Page speed optimized
-- [ ] Canonical URL set
-- [ ] XML sitemap updated
+| リソース       | パス                                                                 | 読込条件         |
+| -------------- | -------------------------------------------------------------------- | ---------------- |
+| Metadata API   | [references/metadata-api-guide.md](references/metadata-api-guide.md) | メタデータ実装時 |
+| OGP/Twitter    | [references/ogp-twitter-cards.md](references/ogp-twitter-cards.md)   | OGP設定時        |
+| 構造化データ   | [references/structured-data.md](references/structured-data.md)       | JSON-LD実装時    |
+| Sitemap/robots | [references/sitemap-robots.md](references/sitemap-robots.md)         | クローラー対策時 |
+
+### scripts/（決定論的処理）
+
+| スクリプト                | 機能               |
+| ------------------------- | ------------------ |
+| `scripts/log_usage.mjs`   | 使用記録と自動評価 |
+| `scripts/analyze-seo.mjs` | SEO分析            |
+
+### assets/（テンプレート）
+
+| アセット                             | 用途                     |
+| ------------------------------------ | ------------------------ |
+| `assets/metadata-template.md`        | Metadata設定テンプレート |
+| `assets/structured-data-template.md` | JSON-LDテンプレート      |
+
+## 変更履歴
+
+| Version | Date       | Changes                                            |
+| ------- | ---------- | -------------------------------------------------- |
+| 2.0.0   | 2026-01-02 | 18-skills仕様完全準拠、agents/を責務ベースに再構成 |
+| 1.0.0   | 2025-12-31 | 初版                                               |

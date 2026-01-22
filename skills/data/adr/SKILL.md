@@ -1,69 +1,121 @@
 ---
 name: adr
-description: Creates Architecture Decision Records (ADRs) using the AI-driven MADR template. Use this when the user wants to document architectural decisions, create ADRs, or record technical design choices.
+description: "Create Architecture Decision Records for important technical decisions. Guides you through trade-off analysis, fact-checks claims, and generates a structured ADR document. Triggers on: create adr, architecture decision, document decision, record decision, technical decision, adr for."
 ---
 
-# ADR (Architecture Decision Record) Creator
+# Architecture Decision Record (ADR)
 
-This skill helps create comprehensive Architecture Decision Records using the AI-driven MADR template from o3-cloud/madr.
+Create structured documentation for important architectural and technical decisions. This skill guides you through the decision-making process, clarifies trade-offs with the user, and fact-checks technical claims before generating the ADR.
 
-## Instructions
+## When to Use
 
-When creating an ADR, follow these steps:
+Create an ADR when:
+- Choosing between frameworks, libraries, or tools
+- Defining architectural patterns (monolith vs microservices, sync vs async)
+- Selecting databases, message queues, or infrastructure
+- Making security or compliance decisions
+- Establishing coding conventions or patterns
+- Any decision that will be hard to reverse later
 
-1. **Ask for key information** if not provided:
-   - What architectural decision needs to be documented?
-   - What problem are you trying to solve?
-   - What options have you considered?
-   - What decision was made (or needs to be made)?
+## ADR Location
 
-2. **Determine the ADR number**:
-   - Check for existing ADRs in `docs/decisions/` or similar directories
-   - Use the next sequential number (e.g., if last ADR is 0003, use 0004)
+Store ADRs in: `docs/adr/`
 
-3. **Create the ADR file** with the naming pattern: `XXXX-short-title.md` (where XXXX is the zero-padded number)
+Naming convention: `NNNN-short-title.md` (e.g., `0001-use-nats-for-messaging.md`)
 
-4. **Fill in all relevant sections** of the template below, adapting based on the information provided
+## Workflow
 
-5. **Ask clarifying questions** for any sections that need more detail
+### Step 1: Gather Context
 
-## ADR Template Structure
+Before writing the ADR, ask the user clarifying questions:
 
-Use this template when creating ADRs:
+**Required information:**
+1. What problem are you trying to solve?
+2. What constraints or requirements must be met?
+3. What options have you considered?
+4. What is your current preference (if any)?
+
+**Probe for decision drivers:**
+- Performance requirements?
+- Team expertise?
+- Cost constraints?
+- Timeline pressures?
+- Compliance/security needs?
+- Integration requirements?
+
+### Step 2: Clarify Trade-offs
+
+For each option, explicitly ask:
+- "What do you see as the main advantages of [option]?"
+- "What concerns do you have about [option]?"
+- "How does [option] compare to [other option] for your use case?"
+
+**Important:** Don't assume trade-offs. Different contexts change which trade-offs matter.
+
+### Step 3: Fact-Check Claims
+
+Before finalizing the ADR, verify technical claims:
+
+**Use WebSearch to validate:**
+- Performance benchmarks cited
+- Scalability claims
+- Security properties
+- Compatibility statements
+- Community/support status
+- License implications
+
+**Use Context7 to check:**
+- Current documentation for libraries/frameworks
+- API capabilities and limitations
+- Best practices and anti-patterns
+
+**Flag uncertain claims:**
+If a claim cannot be verified, note it in the ADR:
+```markdown
+* Good, because {claim} *(Note: Unable to independently verify)*
+```
+
+### Step 4: Generate ADR
+
+Use the template below, filling in all sections based on gathered information.
+
+## ADR Template
 
 ```markdown
 # {short title of solved problem and solution}
 
 ## Context and Problem Statement
 
-{Describe the context and problem statement, e.g., in free form using two to three sentences or in the form of an illustrative story.}
+{Describe the context and problem statement, e.g., in free form using two to three sentences or in the form of an illustrative story.
+ You may want to articulate the problem in form of a question and add links to collaboration boards or issue management systems.}
 
 ## Decision Drivers
 
-- {decision driver 1, e.g., a force, facing concern, …}
-- {decision driver 2, e.g., a force, facing concern, …}
-- … <!-- numbers of drivers can vary -->
+* {decision driver 1, e.g., a force, facing concern, …}
+* {decision driver 2, e.g., a force, facing concern, …}
 
 ## Considered Options
 
-- {title of option 1}
-- {title of option 2}
-- {title of option 3}
-- … <!-- numbers of options can vary -->
+* {title of option 1}
+* {title of option 2}
+* {title of option 3}
 
 ## Decision Outcome
 
-Chosen option: "{title of option 1}", because {justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force {force} | … | comes out best (see below)}.
+Chosen option: "{title of option 1}", because
+{justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force {force} | … | comes out best (see below)}.
 
-### Consequences
+### Positive Consequences
 
-- Good, because {positive consequence, e.g., improvement of one or more desired qualities, …}
-- Bad, because {negative consequence, e.g., compromising one or more desired qualities, …}
-- … <!-- numbers of consequences can vary -->
+* {e.g., improvement of one or more desired qualities, …}
 
-### Confirmation
+### Negative Consequences
 
-{Describe how the implementation of this ADR will be validated. This could include fitness functions, metrics to monitor, or specific design reviews.}
+* {e.g., compromising one or more desired qualities, …}
+
+## Validation
+
+{describe how the implementation of/compliance with the ADR is validated. E.g., by a review or an ArchUnit test}
 
 ## Pros and Cons of the Options
 
@@ -71,139 +123,106 @@ Chosen option: "{title of option 1}", because {justification. e.g., only option,
 
 {example | description | pointer to more information | …}
 
-- Good, because {argument a}
-- Good, because {argument b}
-- Neutral, because {argument c}
-- Bad, because {argument d}
-- … <!-- numbers of pros and cons can vary -->
+* Good, because {argument a}
+* Good, because {argument b}
+* Neutral, because {argument c}
+* Bad, because {argument d}
 
 ### {title of option 2}
 
 {example | description | pointer to more information | …}
 
-- Good, because {argument a}
-- Good, because {argument b}
-- Neutral, because {argument c}
-- Bad, because {argument d}
-- … <!-- numbers of pros and cons can vary -->
-
-### {title of option 3}
-
-{example | description | pointer to more information | …}
-
-- Good, because {argument a}
-- Good, because {argument b}
-- Neutral, because {argument c}
-- Bad, because {argument d}
-- … <!-- numbers of pros and cons can vary -->
+* Good, because {argument a}
+* Good, because {argument b}
+* Neutral, because {argument c}
+* Bad, because {argument d}
 
 ## More Information
 
-{You might want to provide additional evidence/confidence for the decision outcome here and/or document the team agreement on the decision and/or define when this decision when and how the decision should be realized and if/when it should be re-visited and/or how the decision is validated. Links to other decisions and resources might here appear as well.}
-
----
-
-## AI-Specific Extensions
-
-### AI Guidance Level
-
-{Specify how much autonomy AI agents have when implementing this decision:}
-
-- **Strict**: Follow the decision exactly as specified with minimal deviation
-- **Flexible**: Adapt implementation details while maintaining core principles
-- **Exploratory**: Research and propose alternative approaches if better options emerge
-
-{Chosen level: [strict|flexible|exploratory]}
-
-### AI Tool Preferences
-
-{Document which AI systems should execute this decision and their configuration:}
-
-- Preferred AI tools: {e.g., Claude Code, GitHub Copilot, etc.}
-- Model parameters: {e.g., temperature, max tokens, etc.}
-- Special instructions: {any specific guidance for AI tools}
-
-### Test Expectations
-
-{Define validation criteria that should be met (TDD-oriented):}
-
-- {Expected test 1}
-- {Expected test 2}
-- {Performance criteria}
-- {Quality metrics}
-
-### Dependencies
-
-{List related ADRs, system components, and external requirements:}
-
-- Related ADRs: {links to other ADRs}
-- System components: {affected modules, services, etc.}
-- External dependencies: {libraries, services, APIs, etc.}
-
-### Timeline
-
-{Implementation deadlines and review dates:}
-
-- Implementation deadline: {date}
-- First review: {date}
-- Revision triggers: {conditions that would require revisiting this decision}
-
-### Risk Assessment
-
-{Identify and assess risks:}
-
-#### Technical Risks
-
-- {Risk 1}: {description and mitigation strategy}
-- {Risk 2}: {description and mitigation strategy}
-
-#### Business Risks
-
-- {Risk 1}: {description and mitigation strategy}
-- {Risk 2}: {description and mitigation strategy}
-
-### Human Review
-
-{Specify approval requirements:}
-
-- Review required: {before implementation | after implementation | both}
-- Reviewers: {list of required approvers}
-- Approval criteria: {what needs to be verified}
-
-### Feedback Log
-
-{Post-implementation notes - fill this out after implementation:}
-
-- Implementation date: {date}
-- Actual outcomes: {what actually happened}
-- Challenges encountered: {issues faced}
-- Lessons learned: {organizational learning}
-- Suggested improvements: {for future similar decisions}
+{Additional evidence, team agreement, timeline for implementation, links to related decisions}
 ```
 
-## Best Practices
+## Clarification Questions Template
 
-1. **Keep it concise**: ADRs should be readable in 5-10 minutes
-2. **Focus on "why"**: Explain the reasoning, not just what was decided
-3. **Document alternatives**: Show what was considered and why it wasn't chosen
-4. **Update when needed**: If a decision is superseded, link to the new ADR
-5. **Use clear language**: Avoid jargon; make it accessible to future team members
-6. **AI sections are optional**: Only fill in AI-specific sections if relevant to the decision
+Use AskUserQuestion to gather structured input:
 
-## Example Usage
+### Initial Context
+```
+Question: "What problem are you trying to solve with this decision?"
+Options:
+- Performance/scalability issue
+- Developer experience improvement
+- Cost optimization
+- Security/compliance requirement
+- Other (describe)
+```
 
-**User request**: "Create an ADR for choosing PostgreSQL as our database"
+### Decision Drivers
+```
+Question: "What are the key factors driving this decision?" (multi-select)
+Options:
+- Performance requirements
+- Team expertise/learning curve
+- Cost (licensing, infrastructure, maintenance)
+- Timeline constraints
+- Integration with existing systems
+```
 
-**Your response should**:
+### Options Comparison
+```
+Question: "For [Option A] vs [Option B], which concern is most important?"
+Options:
+- Performance under load
+- Ease of implementation
+- Long-term maintainability
+- Community support and ecosystem
+```
 
-1. Find the next ADR number
-2. Create a file like `docs/decisions/0005-use-postgresql-for-primary-database.md`
-3. Fill in the template with relevant information
-4. Ask for any missing details (e.g., "What other databases did you consider?", "What are the main decision drivers?")
+## Fact-Checking Checklist
 
-## Notes
+Before finalizing, verify:
 
-- ADRs are typically stored in `docs/decisions/` directories
-- If no directory exists, ask the user where to create it
-- ADRs are immutable once accepted - don't edit old ADRs, create new ones that supersede them
-- The AI-specific sections are extensions to the standard MADR template for AI-assisted development
+- [ ] Performance claims have benchmark sources
+- [ ] "Industry standard" claims are accurate
+- [ ] License type is correctly stated
+- [ ] Maintenance/support status is current
+- [ ] Security properties are documented correctly
+- [ ] Integration capabilities are verified
+- [ ] Cost estimates are realistic
+
+## Example Interaction
+
+**User:** "Create an ADR for choosing between Redis and NATS for caching"
+
+**Claude:** "I'll help create an ADR for this caching decision. First, let me understand the context better."
+
+*Uses AskUserQuestion:*
+1. "What's the primary use case - session storage, API response caching, or distributed state?"
+2. "What's your expected cache size and read/write ratio?"
+3. "Do you need persistence, or is volatile caching acceptable?"
+4. "What's your team's experience with Redis vs NATS?"
+
+*After gathering answers, fact-checks:*
+- Searches for Redis vs NATS performance benchmarks
+- Verifies NATS KV store capabilities via Context7
+- Checks Redis licensing (source-available vs open source)
+
+*Then generates ADR with verified information*
+
+## Key Principles
+
+1. **Never assume trade-offs** - What matters depends on context
+2. **Verify before documenting** - Fact-check technical claims
+3. **Capture the "why"** - Future readers need to understand reasoning
+4. **Include what was rejected** - Knowing why alternatives failed is valuable
+5. **Be honest about unknowns** - Flag uncertain or unverified claims
+6. **Keep it concise** - ADRs should be readable in 5 minutes
+
+## File Numbering
+
+To get the next ADR number:
+```bash
+ls docs/adr/*.md 2>/dev/null | wc -l
+```
+
+Add 1 to get the next number, zero-padded to 4 digits.

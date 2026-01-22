@@ -1,258 +1,266 @@
 ---
 name: youtube
-description: YouTube Data API v3 via curl. Use this skill to search videos, get video/channel info, list playlists, and fetch comments.
-vm0_secrets:
-  - YOUTUBE_API_KEY
+description: Comprehensive YouTube operations using yt-dlp - download videos/audio, extract transcripts and subtitles, get metadata, work with playlists, download thumbnails, and inspect available formats. Use this for any YouTube content processing task.
+license: MIT
 ---
 
-# YouTube Data API
+# YouTube operations
 
-Use the YouTube Data API v3 via direct `curl` calls to **search videos, retrieve video details, get channel information, list playlist items, and fetch comments**.
+This skill provides comprehensive YouTube operations using `yt-dlp`, always using the latest version via `uvx`.
 
-> Official docs: `https://developers.google.com/youtube/v3`
+## Requirements
 
----
+- `uv` - The Python package runner (provides `uvx` command)
 
-## When to Use
+No pre-installation of `yt-dlp` is needed. The `uvx` command automatically fetches and runs the latest version.
 
-Use this skill when you need to:
+## Video downloads
 
-- **Search videos** by keywords or filters
-- **Get video details** (title, description, statistics, duration)
-- **Get channel info** (subscriber count, video count, description)
-- **List playlist items** (videos in a playlist)
-- **Fetch comments** on videos
-- **Get trending videos** by region
-
----
-
-## Prerequisites
-
-### 1. Create Google Cloud Project
-
-1. Go to [Google Cloud Console](https://console.cloud.google.com/)
-2. Create a new project or select existing one
-3. Go to "APIs & Services" > "Library"
-4. Search for "YouTube Data API v3" and enable it
-
-### 2. Get API Key
-
-1. Go to "APIs & Services" > "Credentials"
-2. Click "Create Credentials" > "API Key"
-3. Copy the API key
-
+**Download best quality (default)**:
 ```bash
-export YOUTUBE_API_KEY="AIzaSy..."
+uvx yt-dlp -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
 ```
 
-### 3. (Optional) Restrict API Key
-
-For production use, restrict the key:
-- Application restrictions: HTTP referrers, IP addresses
-- API restrictions: YouTube Data API v3 only
-
----
-
-
-> **Important:** When using `$VAR` in a command that pipes to another command, wrap the command containing `$VAR` in `bash -c '...'`. Due to a Claude Code bug, environment variables are silently cleared when pipes are used directly.
-> ```bash
-> bash -c 'curl -s "https://api.example.com" -H "Authorization: Bearer $API_KEY" | jq .'
-> ```
-
-## How to Use
-
-Base URL: `https://www.googleapis.com/youtube/v3`
-
----
-
-### 1. Search Videos
-
+**Download to custom location**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/search?part=snippet&q=kubernetes+tutorial&type=video&maxResults=5&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {videoId: .id.videoId, title: .snippet.title, channel: .snippet.channelTitle}'
+uvx yt-dlp -o "/path/to/folder/%(title)s.%(ext)s" "VIDEO_URL"
 ```
 
----
-
-### 2. Search with Filters
-
-Search for videos uploaded this year, ordered by view count:
-
+**Download specific quality (e.g., 720p)**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/search?part=snippet&q=react+hooks&type=video&order=viewCount&publishedAfter=2024-01-01T00:00:00Z&maxResults=10&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {videoId: .id.videoId, title: .snippet.title}'
+uvx yt-dlp -f "bestvideo[height<=720]+bestaudio/best[height<=720]" -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
 ```
 
----
-
-### 3. Get Video Details
-
-Replace `<your-video-id>` with an actual video ID:
-
+**List available formats before downloading**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,contentDetails&id=<your-video-id>&key=${YOUTUBE_API_KEY}"' | jq '.items[0] | {title: .snippet.title, views: .statistics.viewCount, likes: .statistics.likeCount, duration: .contentDetails.duration}'
+uvx yt-dlp -F "VIDEO_URL"
 ```
 
----
+## Audio downloads
 
-### 4. Get Multiple Videos
-
-Replace `<your-video-id-1>`, `<your-video-id-2>`, `<your-video-id-3>` with actual video IDs:
-
+**Download audio only (mp3)** - downloads to Synology music folder:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics&id=<your-video-id-1>,<your-video-id-2>,<your-video-id-3>&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {id: .id, title: .snippet.title, views: .statistics.viewCount}'
+uvx yt-dlp -x --audio-format mp3 -o "~/Library/CloudStorage/SynologyDrive-sync/music/%(title)s.%(ext)s" "VIDEO_URL"
 ```
 
----
-
-### 5. Get Trending Videos
-
+**Download audio in other formats**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics&chart=mostPopular&regionCode=US&maxResults=10&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {title: .snippet.title, channel: .snippet.channelTitle, views: .statistics.viewCount}'
+# AAC format
+uvx yt-dlp -x --audio-format aac -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
+
+# Opus format
+uvx yt-dlp -x --audio-format opus -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
+
+# Best quality audio (no conversion)
+uvx yt-dlp -f bestaudio -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
 ```
 
----
+## Transcript and subtitle extraction
 
-### 6. Get Channel by ID
-
-Replace `<your-channel-id>` with an actual channel ID:
-
+**Download subtitles only (no video)**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&id=<your-channel-id>&key=${YOUTUBE_API_KEY}"' | jq '.items[0] | {title: .snippet.title, subscribers: .statistics.subscriberCount, videos: .statistics.videoCount}'
+# Auto-generated or manual subtitles in English
+uvx yt-dlp --skip-download --write-auto-subs --sub-lang en --sub-format vtt -o "~/Downloads/%(title)s" "VIDEO_URL"
+
+# Manual subtitles only (not auto-generated)
+uvx yt-dlp --skip-download --write-subs --sub-lang en --sub-format vtt -o "~/Downloads/%(title)s" "VIDEO_URL"
 ```
 
----
-
-### 7. Get Channel by Handle
-
+**Download subtitles in multiple languages**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&forHandle=@GoogleDevelopers&key=${YOUTUBE_API_KEY}"' | jq '.items[0] | {id: .id, title: .snippet.title, subscribers: .statistics.subscriberCount}'
+uvx yt-dlp --skip-download --write-subs --sub-lang en,es,fr --sub-format vtt -o "~/Downloads/%(title)s" "VIDEO_URL"
 ```
 
----
-
-### 8. Get Channel by Username
-
+**List available subtitles**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&forUsername=GoogleDevelopers&key=${YOUTUBE_API_KEY}"' | jq '.items[0] | {id: .id, title: .snippet.title, description: .snippet.description}'
+uvx yt-dlp --list-subs "VIDEO_URL"
 ```
 
----
-
-### 9. List Playlist Items
-
-Replace `<your-playlist-id>` with an actual playlist ID:
-
+**Convert subtitles to plain text** (remove timestamps):
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=<your-playlist-id>&maxResults=20&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {position: .snippet.position, title: .snippet.title, videoId: .snippet.resourceId.videoId}'
+# Download as SRT first, then process
+uvx yt-dlp --skip-download --write-auto-subs --sub-lang en --sub-format srt -o "~/Downloads/%(title)s" "VIDEO_URL"
+
+# Then use sed or awk to extract just the text
+sed '/^[0-9]*$/d; /^[0-9][0-9]:/d; /^$/d' ~/Downloads/video-title.en.srt > ~/Downloads/transcript.txt
 ```
 
----
-
-### 10. Get Channel Uploads Playlist
-
-First get the channel's uploads playlist ID, then list videos. Replace `<your-channel-id>` with an actual channel ID:
-
+**Download video with embedded subtitles**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/channels?part=contentDetails&id=<your-channel-id>&key=${YOUTUBE_API_KEY}"' | jq -r '.items[0].contentDetails.relatedPlaylists.uploads'
+uvx yt-dlp --write-subs --embed-subs --sub-lang en -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
 ```
 
----
+## Metadata extraction
 
-### 11. Get Video Comments
-
-Replace `<your-video-id>` with an actual video ID:
-
+**Get video information without downloading**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=<your-video-id>&maxResults=20&order=relevance&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {author: .snippet.topLevelComment.snippet.authorDisplayName, text: .snippet.topLevelComment.snippet.textDisplay, likes: .snippet.topLevelComment.snippet.likeCount}'
+# Basic info as JSON
+uvx yt-dlp --dump-json "VIDEO_URL"
+
+# Just the title
+uvx yt-dlp --get-title "VIDEO_URL"
+
+# Just the description
+uvx yt-dlp --get-description "VIDEO_URL"
+
+# Duration
+uvx yt-dlp --get-duration "VIDEO_URL"
+
+# Upload date
+uvx yt-dlp --get-filename -o "%(upload_date)s" "VIDEO_URL"
+
+# Channel/uploader
+uvx yt-dlp --get-filename -o "%(uploader)s" "VIDEO_URL"
 ```
 
----
-
-### 12. Search Comments
-
-Replace `<your-video-id>` with an actual video ID:
-
+**Extract all metadata to JSON file**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=<your-video-id>&searchTerms=great+video&maxResults=10&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {author: .snippet.topLevelComment.snippet.authorDisplayName, text: .snippet.topLevelComment.snippet.textDisplay}'
+uvx yt-dlp --dump-json --skip-download "VIDEO_URL" > video-metadata.json
 ```
 
----
-
-### 13. Get Video Categories
-
+**Get video chapters/timestamps**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/videoCategories?part=snippet&regionCode=US&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {id: .id, title: .snippet.title}'
+# Chapters are included in --dump-json output
+uvx yt-dlp --dump-json "VIDEO_URL" | jq '.chapters'
 ```
 
----
+## Playlist operations
 
-### 14. Search Videos by Category
-
+**Download entire playlist**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&videoCategoryId=28&maxResults=10&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {videoId: .id.videoId, title: .snippet.title}'
+uvx yt-dlp -o "~/Downloads/%(playlist)s/%(playlist_index)s-%(title)s.%(ext)s" "PLAYLIST_URL"
 ```
 
-Note: Category 28 = Science & Technology
-
----
-
-### 15. Get Playlists from Channel
-
-Replace `<your-channel-id>` with an actual channel ID:
-
+**Download playlist as audio only**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/playlists?part=snippet&channelId=<your-channel-id>&maxResults=20&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {id: .id, title: .snippet.title, description: .snippet.description}'
+uvx yt-dlp -x --audio-format mp3 -o "~/Library/CloudStorage/SynologyDrive-sync/music/%(playlist)s/%(title)s.%(ext)s" "PLAYLIST_URL"
 ```
 
----
-
-## Common Video Categories
-
-| ID | Category |
-|----|----------|
-| 1 | Film & Animation |
-| 10 | Music |
-| 17 | Sports |
-| 20 | Gaming |
-| 22 | People & Blogs |
-| 24 | Entertainment |
-| 25 | News & Politics |
-| 26 | Howto & Style |
-| 27 | Education |
-| 28 | Science & Technology |
-
----
-
-## Part Parameter Options
-
-### Videos
-- `snippet` - Title, description, thumbnails, channel
-- `statistics` - Views, likes, comments count
-- `contentDetails` - Duration, definition, caption
-- `status` - Upload status, privacy, license
-- `player` - Embeddable player
-
-### Channels
-- `snippet` - Title, description, thumbnails
-- `statistics` - Subscribers, videos, views
-- `contentDetails` - Related playlists (uploads, likes)
-- `brandingSettings` - Channel customization
-
----
-
-## Pagination
-
-Use `nextPageToken` from response to get more results. Replace `<your-next-page-token>` with the actual token from the previous response:
-
+**Download specific videos from playlist**:
 ```bash
-bash -c 'curl -s "https://www.googleapis.com/youtube/v3/search?part=snippet&q=python&type=video&maxResults=50&pageToken=<your-next-page-token>&key=${YOUTUBE_API_KEY}"' | jq '.items[] | {title: .snippet.title}'
+# Videos 1-5
+uvx yt-dlp --playlist-items 1-5 -o "~/Downloads/%(title)s.%(ext)s" "PLAYLIST_URL"
+
+# Specific videos (1, 3, 5)
+uvx yt-dlp --playlist-items 1,3,5 -o "~/Downloads/%(title)s.%(ext)s" "PLAYLIST_URL"
 ```
 
----
+**Get playlist information without downloading**:
+```bash
+# Full playlist metadata
+uvx yt-dlp --dump-json --flat-playlist "PLAYLIST_URL"
 
-## Guidelines
+# Just list video titles
+uvx yt-dlp --get-filename -o "%(title)s" --flat-playlist "PLAYLIST_URL"
+```
 
-1. **Quota limits**: API has 10,000 units/day quota. Search costs 100 units, most others cost 1 unit
-2. **Rate limits**: Implement exponential backoff on 403/429 errors
-3. **API key security**: Never expose API keys in client-side code
-4. **Caching**: Cache responses to reduce quota usage
-5. **Video IDs**: Extract from URLs like `youtube.com/watch?v=VIDEO_ID` or `youtu.be/VIDEO_ID`
+**Download only new videos from playlist** (useful for subscriptions):
+```bash
+# Creates archive file to track downloaded videos
+uvx yt-dlp --download-archive archive.txt -o "~/Downloads/%(title)s.%(ext)s" "PLAYLIST_URL"
+```
+
+## Thumbnail downloads
+
+**Download thumbnail only**:
+```bash
+uvx yt-dlp --skip-download --write-thumbnail --convert-thumbnails png -o "~/Downloads/%(title)s" "VIDEO_URL"
+```
+
+**Download video with embedded thumbnail**:
+```bash
+uvx yt-dlp --embed-thumbnail -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
+```
+
+**Get all available thumbnails**:
+```bash
+uvx yt-dlp --list-thumbnails "VIDEO_URL"
+```
+
+## Advanced options
+
+**Download with speed limit**:
+```bash
+uvx yt-dlp --limit-rate 1M -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
+```
+
+**Download age-restricted content** (requires cookies):
+```bash
+# Export cookies from browser first, then:
+uvx yt-dlp --cookies cookies.txt -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
+```
+
+**Download with custom filename**:
+```bash
+uvx yt-dlp -o "~/Downloads/my-custom-name.%(ext)s" "VIDEO_URL"
+```
+
+**Resume interrupted download**:
+```bash
+# yt-dlp resumes automatically if you run the same command
+uvx yt-dlp -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
+```
+
+**Download with date range filter**:
+```bash
+# Only videos uploaded after date
+uvx yt-dlp --dateafter 20240101 "CHANNEL_URL"
+
+# Only videos uploaded before date
+uvx yt-dlp --datebefore 20241231 "CHANNEL_URL"
+```
+
+## Output filename templates
+
+The `-o` flag uses templates for output filenames. Common variables:
+
+- `%(title)s` - Video title
+- `%(id)s` - Video ID
+- `%(ext)s` - File extension
+- `%(uploader)s` - Channel name
+- `%(upload_date)s` - Upload date (YYYYMMDD)
+- `%(playlist)s` - Playlist name
+- `%(playlist_index)s` - Video position in playlist
+- `%(duration)s` - Video duration in seconds
+- `%(resolution)s` - Video resolution
+
+**Example with multiple variables**:
+```bash
+uvx yt-dlp -o "~/Downloads/%(uploader)s/%(upload_date)s-%(title)s.%(ext)s" "VIDEO_URL"
+```
+
+## Common workflows
+
+**Create audio podcast archive from YouTube channel**:
+```bash
+uvx yt-dlp --download-archive podcast-archive.txt -x --audio-format mp3 -o "~/Music/Podcasts/%(uploader)s/%(title)s.%(ext)s" "CHANNEL_URL"
+```
+
+**Extract transcripts for research**:
+```bash
+# Download all video transcripts from a playlist
+uvx yt-dlp --skip-download --write-auto-subs --sub-lang en --sub-format srt -o "~/Documents/transcripts/%(title)s" "PLAYLIST_URL"
+```
+
+**Download video with all extras**:
+```bash
+# Video + subtitles + thumbnail + metadata
+uvx yt-dlp --write-subs --embed-subs --write-thumbnail --embed-thumbnail --write-info-json -o "~/Downloads/%(title)s.%(ext)s" "VIDEO_URL"
+```
+
+**Monitor and archive a channel**:
+```bash
+# Run periodically to get only new uploads
+uvx yt-dlp --download-archive channel-archive.txt -o "~/Videos/%(uploader)s/%(upload_date)s-%(title)s.%(ext)s" "CHANNEL_URL/videos"
+```
+
+## Notes
+
+- The default video format is **webm** (YouTube's native best quality)
+- The default download location is `~/Downloads` but can be changed
+- **MP3 audio downloads go to `~/Library/CloudStorage/SynologyDrive-sync/music/`** (Synology NAS)
+- `uvx` ensures you always have the latest `yt-dlp` version without manual updates
+- YouTube URLs should be quoted to handle special characters
+- Subtitle formats: `vtt` (WebVTT), `srt` (SubRip), `json3` (timestamped JSON)
+- Auto-generated subtitles are often available even when manual ones aren't
+- Use `--dump-json` to explore all available metadata fields

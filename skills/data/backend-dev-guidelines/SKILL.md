@@ -1,459 +1,302 @@
 ---
 name: backend-dev-guidelines
-description: Backend development guidelines for Node.js/Express/TypeScript applications. Layered architecture (Routes → Controllers → Services → Repositories), error handling, validation, middleware patterns, database access, and testing. Use when creating routes, endpoints, APIs, controllers, services, repositories, middleware, or working with backend code.
+description: Comprehensive backend development guide for Node.js/Express/TypeScript microservices. Use when creating routes, controllers, services, repositories, middleware, or working with Express APIs, Prisma database access, Sentry error tracking, Zod validation, unifiedConfig, dependency injection, or async patterns. Covers layered architecture (routes → controllers → services → repositories), BaseController pattern, error handling, performance monitoring, testing strategies, and migration from legacy patterns.
 ---
 
 # Backend Development Guidelines
 
-## Layered Architecture
+## Purpose
+
+Establish consistency and best practices across backend microservices (blog-api, auth-service, notifications-service) using modern Node.js/Express/TypeScript patterns.
+
+## When to Use This Skill
+
+Automatically activates when working on:
+- Creating or modifying routes, endpoints, APIs
+- Building controllers, services, repositories
+- Implementing middleware (auth, validation, error handling)
+- Database operations with Prisma
+- Error tracking with Sentry
+- Input validation with Zod
+- Configuration management
+- Backend testing and refactoring
+
+---
+
+## Quick Start
+
+### New Backend Feature Checklist
+
+- [ ] **Route**: Clean definition, delegate to controller
+- [ ] **Controller**: Extend BaseController
+- [ ] **Service**: Business logic with DI
+- [ ] **Repository**: Database access (if complex)
+- [ ] **Validation**: Zod schema
+- [ ] **Sentry**: Error tracking
+- [ ] **Tests**: Unit + integration tests
+- [ ] **Config**: Use unifiedConfig
+
+### New Microservice Checklist
+
+- [ ] Directory structure (see [architecture-overview.md](architecture-overview.md))
+- [ ] instrument.ts for Sentry
+- [ ] unifiedConfig setup
+- [ ] BaseController class
+- [ ] Middleware stack
+- [ ] Error boundary
+- [ ] Testing framework
+
+---
+
+## Architecture Overview
+
+### Layered Architecture
 
 ```
-Request Flow:
-Client → Routes → Controllers → Services → Repositories → Database
-
-src/
-├── routes/           # Route definitions
-├── controllers/      # Request handling
-├── services/         # Business logic
-├── repositories/     # Data access
-├── middleware/       # Express middleware
-├── validators/       # Input validation
-├── types/           # TypeScript types
-├── utils/           # Utilities
-└── config/          # Configuration
+HTTP Request
+    ↓
+Routes (routing only)
+    ↓
+Controllers (request handling)
+    ↓
+Services (business logic)
+    ↓
+Repositories (data access)
+    ↓
+Database (Prisma)
 ```
 
-## Layer Responsibilities
+**Key Principle:** Each layer has ONE responsibility.
 
-### Routes Layer
-- Define endpoints
-- Apply middleware
-- Route to controllers
+See [architecture-overview.md](architecture-overview.md) for complete details.
+
+---
+
+## Directory Structure
+
+```
+service/src/
+├── config/              # UnifiedConfig
+├── controllers/         # Request handlers
+├── services/            # Business logic
+├── repositories/        # Data access
+├── routes/              # Route definitions
+├── middleware/          # Express middleware
+├── types/               # TypeScript types
+├── validators/          # Zod schemas
+├── utils/               # Utilities
+├── tests/               # Tests
+├── instrument.ts        # Sentry (FIRST IMPORT)
+├── app.ts               # Express setup
+└── server.ts            # HTTP server
+```
+
+**Naming Conventions:**
+- Controllers: `PascalCase` - `UserController.ts`
+- Services: `camelCase` - `userService.ts`
+- Routes: `camelCase + Routes` - `userRoutes.ts`
+- Repositories: `PascalCase + Repository` - `UserRepository.ts`
+
+---
+
+## Core Principles (7 Key Rules)
+
+### 1. Routes Only Route, Controllers Control
 
 ```typescript
-// routes/users.routes.ts
-import { Router } from 'express';
-import { UserController } from '../controllers/user.controller';
-import { validateRequest } from '../middleware/validate';
-import { createUserSchema, updateUserSchema } from '../validators/user.validator';
+// ❌ NEVER: Business logic in routes
+router.post('/submit', async (req, res) => {
+    // 200 lines of logic
+});
 
-const router = Router();
-const controller = new UserController();
-
-router.get('/', controller.getAll);
-router.get('/:id', controller.getById);
-router.post('/', validateRequest(createUserSchema), controller.create);
-router.put('/:id', validateRequest(updateUserSchema), controller.update);
-router.delete('/:id', controller.delete);
-
-export default router;
+// ✅ ALWAYS: Delegate to controller
+router.post('/submit', (req, res) => controller.submit(req, res));
 ```
 
-### Controllers Layer
-- Handle HTTP request/response
-- Extract and validate input
-- Call services
-- Return responses
+### 2. All Controllers Extend BaseController
 
 ```typescript
-// controllers/user.controller.ts
-import { Request, Response, NextFunction } from 'express';
-import { UserService } from '../services/user.service';
-
-export class UserController {
-  private userService = new UserService();
-
-  getAll = async (req: Request, res: Response, next: NextFunction) => {
-    try {
-      const users = await this.userService.findAll();
-      res.json({ data: users });
-    } catch (error) {
-      next(error);
+export class UserController extends BaseController {
+    async getUser(req: Request, res: Response): Promise<void> {
+        try {
+            const user = await this.userService.findById(req.params.id);
+            this.handleSuccess(res, user);
+        } catch (error) {
+            this.handleError(error, res, 'getUser');
+        }
     }
-  };
-
-  getById = async (req: Request, res: Response, next: NextFunction) => {
-    try {
-      const { id } = req.params;
-      const user = await this.userService.findById(id);
-      
-      if (!user) {
-        return res.status(404).json({ error: 'User not found' });
-      }
-      
-      res.json({ data: user });
-    } catch (error) {
-      next(error);
-    }
-  };
-
-  create = async (req: Request, res: Response, next: NextFunction) => {
-    try {
-      const user = await this.userService.create(req.body);
-      res.status(201).json({ data: user });
-    } catch (error) {
-      next(error);
-    }
-  };
 }
 ```
 
-### Services Layer
-- Business logic
-- Orchestrate operations
-- Transaction management
+### 3. All Errors to Sentry
 
 ```typescript
-// services/user.service.ts
-import { UserRepository } from '../repositories/user.repository';
-import { CreateUserDto, UpdateUserDto } from '../types/user.types';
-import { AppError } from '../utils/errors';
-
-export class UserService {
-  private userRepository = new UserRepository();
-
-  async findAll() {
-    return this.userRepository.findAll();
-  }
-
-  async findById(id: string) {
-    return this.userRepository.findById(id);
-  }
-
-  async create(data: CreateUserDto) {
-    // Business logic
-    const existingUser = await this.userRepository.findByEmail(data.email);
-    if (existingUser) {
-      throw new AppError('Email already exists', 409);
-    }
-
-    // Hash password, etc.
-    const hashedPassword = await hashPassword(data.password);
-    
-    return this.userRepository.create({
-      ...data,
-      password: hashedPassword,
-    });
-  }
-
-  async update(id: string, data: UpdateUserDto) {
-    const user = await this.userRepository.findById(id);
-    if (!user) {
-      throw new AppError('User not found', 404);
-    }
-
-    return this.userRepository.update(id, data);
-  }
+try {
+    await operation();
+} catch (error) {
+    Sentry.captureException(error);
+    throw error;
 }
 ```
 
-### Repositories Layer
-- Database operations
-- Query building
-- Data mapping
+### 4. Use unifiedConfig, NEVER process.env
 
 ```typescript
-// repositories/user.repository.ts
-import { prisma } from '../config/database';
-import { User, CreateUserInput, UpdateUserInput } from '../types/user.types';
+// ❌ NEVER
+const timeout = process.env.TIMEOUT_MS;
 
-export class UserRepository {
-  async findAll(): Promise<User[]> {
-    return prisma.user.findMany({
-      select: {
-        id: true,
-        email: true,
-        name: true,
-        createdAt: true,
-      },
-    });
-  }
-
-  async findById(id: string): Promise<User | null> {
-    return prisma.user.findUnique({
-      where: { id },
-    });
-  }
-
-  async findByEmail(email: string): Promise<User | null> {
-    return prisma.user.findUnique({
-      where: { email },
-    });
-  }
-
-  async create(data: CreateUserInput): Promise<User> {
-    return prisma.user.create({
-      data,
-    });
-  }
-
-  async update(id: string, data: UpdateUserInput): Promise<User> {
-    return prisma.user.update({
-      where: { id },
-      data,
-    });
-  }
-
-  async delete(id: string): Promise<void> {
-    await prisma.user.delete({
-      where: { id },
-    });
-  }
-}
+// ✅ ALWAYS
+import { config } from './config/unifiedConfig';
+const timeout = config.timeouts.default;
 ```
 
-## Middleware Patterns
-
-### Error Handling Middleware
+### 5. Validate All Input with Zod
 
 ```typescript
-// middleware/error.middleware.ts
-import { Request, Response, NextFunction } from 'express';
-import { AppError } from '../utils/errors';
+const schema = z.object({ email: z.string().email() });
+const validated = schema.parse(req.body);
+```
 
-export function errorHandler(
-  error: Error,
-  req: Request,
-  res: Response,
-  next: NextFunction
-) {
-  console.error('[Error]', {
-    message: error.message,
-    stack: error.stack,
-    path: req.path,
-    method: req.method,
-  });
+### 6. Use Repository Pattern for Data Access
 
-  if (error instanceof AppError) {
-    return res.status(error.statusCode).json({
-      error: error.message,
-      code: error.code,
+```typescript
+// Service → Repository → Database
+const users = await userRepository.findActive();
+```
+
+### 7. Comprehensive Testing Required
+
+```typescript
+describe('UserService', () => {
+    it('should create user', async () => {
+        expect(user).toBeDefined();
     });
-  }
-
-  // Don't expose internal errors
-  res.status(500).json({
-    error: 'Internal server error',
-  });
-}
+});
 ```
 
-### Validation Middleware
+---
+
+## Common Imports
 
 ```typescript
-// middleware/validate.middleware.ts
-import { Request, Response, NextFunction } from 'express';
-import { ZodSchema } from 'zod';
+// Express
+import express, { Request, Response, NextFunction, Router } from 'express';
 
-export function validateRequest(schema: ZodSchema) {
-  return (req: Request, res: Response, next: NextFunction) => {
-    try {
-      schema.parse({
-        body: req.body,
-        query: req.query,
-        params: req.params,
-      });
-      next();
-    } catch (error) {
-      res.status(400).json({
-        error: 'Validation failed',
-        details: error.errors,
-      });
-    }
-  };
-}
-```
-
-### Authentication Middleware
-
-```typescript
-// middleware/auth.middleware.ts
-import { Request, Response, NextFunction } from 'express';
-import { verifyToken } from '../utils/jwt';
-
-export async function authenticate(
-  req: Request,
-  res: Response,
-  next: NextFunction
-) {
-  try {
-    const token = req.headers.authorization?.replace('Bearer ', '');
-    
-    if (!token) {
-      return res.status(401).json({ error: 'No token provided' });
-    }
-
-    const payload = await verifyToken(token);
-    req.user = payload;
-    next();
-  } catch (error) {
-    res.status(401).json({ error: 'Invalid token' });
-  }
-}
-```
-
-## Input Validation
-
-```typescript
-// validators/user.validator.ts
+// Validation
 import { z } from 'zod';
 
-export const createUserSchema = z.object({
-  body: z.object({
-    email: z.string().email(),
-    password: z.string().min(8),
-    name: z.string().min(2).max(100),
-  }),
-});
+// Database
+import { PrismaClient } from '@prisma/client';
+import type { Prisma } from '@prisma/client';
 
-export const updateUserSchema = z.object({
-  params: z.object({
-    id: z.string().uuid(),
-  }),
-  body: z.object({
-    name: z.string().min(2).max(100).optional(),
-    email: z.string().email().optional(),
-  }),
-});
+// Sentry
+import * as Sentry from '@sentry/node';
 
-export type CreateUserDto = z.infer<typeof createUserSchema>['body'];
-export type UpdateUserDto = z.infer<typeof updateUserSchema>['body'];
+// Config
+import { config } from './config/unifiedConfig';
+
+// Middleware
+import { SSOMiddlewareClient } from './middleware/SSOMiddleware';
+import { asyncErrorWrapper } from './middleware/errorBoundary';
 ```
 
-## Error Handling
+---
 
-```typescript
-// utils/errors.ts
-export class AppError extends Error {
-  constructor(
-    message: string,
-    public statusCode: number = 500,
-    public code?: string
-  ) {
-    super(message);
-    this.name = 'AppError';
-  }
-}
+## Quick Reference
 
-export class NotFoundError extends AppError {
-  constructor(resource: string) {
-    super(`${resource} not found`, 404, 'NOT_FOUND');
-  }
-}
+### HTTP Status Codes
 
-export class ValidationError extends AppError {
-  constructor(message: string) {
-    super(message, 400, 'VALIDATION_ERROR');
-  }
-}
+| Code | Use Case |
+|------|----------|
+| 200 | Success |
+| 201 | Created |
+| 400 | Bad Request |
+| 401 | Unauthorized |
+| 403 | Forbidden |
+| 404 | Not Found |
+| 500 | Server Error |
 
-export class UnauthorizedError extends AppError {
-  constructor(message = 'Unauthorized') {
-    super(message, 401, 'UNAUTHORIZED');
-  }
-}
-```
+### Service Templates
 
-## Testing
+**Blog API** (✅ Mature) - Use as template for REST APIs
+**Auth Service** (✅ Mature) - Use as template for authentication patterns
 
-### Unit Tests (Services)
+---
 
-```typescript
-// services/user.service.test.ts
-import { UserService } from './user.service';
-import { UserRepository } from '../repositories/user.repository';
+## Anti-Patterns to Avoid
 
-jest.mock('../repositories/user.repository');
+❌ Business logic in routes
+❌ Direct process.env usage
+❌ Missing error handling
+❌ No input validation
+❌ Direct Prisma everywhere
+❌ console.log instead of Sentry
 
-describe('UserService', () => {
-  let service: UserService;
-  let mockRepository: jest.Mocked<UserRepository>;
+---
 
-  beforeEach(() => {
-    mockRepository = new UserRepository() as jest.Mocked<UserRepository>;
-    service = new UserService();
-    (service as any).userRepository = mockRepository;
-  });
+## Navigation Guide
 
-  describe('create', () => {
-    it('should throw if email exists', async () => {
-      mockRepository.findByEmail.mockResolvedValue({ id: '1', email: 'test@test.com' });
+| Need to... | Read this |
+|------------|-----------|
+| Understand architecture | [architecture-overview.md](architecture-overview.md) |
+| Create routes/controllers | [routing-and-controllers.md](routing-and-controllers.md) |
+| Organize business logic | [services-and-repositories.md](services-and-repositories.md) |
+| Validate input | [validation-patterns.md](validation-patterns.md) |
+| Add error tracking | [sentry-and-monitoring.md](sentry-and-monitoring.md) |
+| Create middleware | [middleware-guide.md](middleware-guide.md) |
+| Database access | [database-patterns.md](database-patterns.md) |
+| Manage config | [configuration.md](configuration.md) |
+| Handle async/errors | [async-and-errors.md](async-and-errors.md) |
+| Write tests | [testing-guide.md](testing-guide.md) |
+| See examples | [complete-examples.md](complete-examples.md) |
 
-      await expect(service.create({
-        email: 'test@test.com',
-        password: 'password',
-        name: 'Test',
-      })).rejects.toThrow('Email already exists');
-    });
-
-    it('should create user if email is unique', async () => {
-      mockRepository.findByEmail.mockResolvedValue(null);
-      mockRepository.create.mockResolvedValue({
-        id: '1',
-        email: 'new@test.com',
-        name: 'Test',
-      });
-
-      const result = await service.create({
-        email: 'new@test.com',
-        password: 'password',
-        name: 'Test',
-      });
-
-      expect(result.email).toBe('new@test.com');
-    });
-  });
-});
-```
-
-### Integration Tests (Routes)
-
-```typescript
-// routes/users.routes.test.ts
-import request from 'supertest';
-import { app } from '../app';
-
-describe('Users API', () => {
-  describe('GET /api/users', () => {
-    it('should return all users', async () => {
-      const response = await request(app)
-        .get('/api/users')
-        .expect(200);
-
-      expect(response.body.data).toBeInstanceOf(Array);
-    });
-  });
-
-  describe('POST /api/users', () => {
-    it('should create a user', async () => {
-      const response = await request(app)
-        .post('/api/users')
-        .send({
-          email: 'test@test.com',
-          password: 'password123',
-          name: 'Test User',
-        })
-        .expect(201);
-
-      expect(response.body.data.email).toBe('test@test.com');
-    });
-
-    it('should validate input', async () => {
-      await request(app)
-        .post('/api/users')
-        .send({
-          email: 'invalid-email',
-        })
-        .expect(400);
-    });
-  });
-});
-```
+---
 
 ## Resource Files
 
-For detailed patterns, see:
-- [database-patterns.md](resources/database-patterns.md)
-- [authentication.md](resources/authentication.md)
-- [error-handling.md](resources/error-handling.md)
-- [testing.md](resources/testing.md)
+### [architecture-overview.md](architecture-overview.md)
+Layered architecture, request lifecycle, separation of concerns
+
+### [routing-and-controllers.md](routing-and-controllers.md)
+Route definitions, BaseController, error handling, examples
+
+### [services-and-repositories.md](services-and-repositories.md)
+Service patterns, DI, repository pattern, caching
+
+### [validation-patterns.md](validation-patterns.md)
+Zod schemas, validation, DTO pattern
+
+### [sentry-and-monitoring.md](sentry-and-monitoring.md)
+Sentry init, error capture, performance monitoring
+
+### [middleware-guide.md](middleware-guide.md)
+Auth, audit, error boundaries, AsyncLocalStorage
+
+### [database-patterns.md](database-patterns.md)
+PrismaService, repositories, transactions, optimization
+
+### [configuration.md](configuration.md)
+UnifiedConfig, environment configs, secrets
+
+### [async-and-errors.md](async-and-errors.md)
+Async patterns, custom errors, asyncErrorWrapper
+
+### [testing-guide.md](testing-guide.md)
+Unit/integration tests, mocking, coverage
+
+### [complete-examples.md](complete-examples.md)
+Full examples, refactoring guide
+
+---
+
+## Related Skills
+
+- **database-verification** - Verify column names and schema consistency
+- **error-tracking** - Sentry integration patterns
+- **skill-developer** - Meta-skill for creating and managing skills
+
+---
+
+**Skill Status**: COMPLETE ✅
+**Line Count**: < 500 ✅
+**Progressive Disclosure**: 11 resource files ✅
