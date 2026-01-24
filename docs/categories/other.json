@@ -1,9 +1,513 @@
 {
   "category": "other",
   "code": "oth",
-  "count": 21432,
-  "updated_at": "2026-01-24T15:00:10.756921Z",
+  "count": 21488,
+  "updated_at": "2026-01-24T16:17:38.155616Z",
   "skills": [
+    {
+      "name": "agent",
+      "description": "Use this skill when the user asks to save, remember, recall, or organize memories. Triggers on: 'remember this', 'save this', 'note this', 'what did we discuss about...', 'check your notes', 'clean up",
+      "repo": "yamadashy/repomix",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 21427,
+      "install": "yamadashy/repomix",
+      "source": "github.com/yamadashy/repomix"
+    },
+    {
+      "name": "qiuzhi",
+      "description": "指导Claude按照二哥的风格撰写求职类文章，包括公司薪资爆料、年终奖盘点、求职攻略、offer选择建议等内容。",
+      "repo": "itwanger/toBeBetterJavaer",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 16619,
+      "install": "itwanger/toBeBetterJavaer",
+      "source": "github.com/itwanger/toBeBetterJavaer"
+    },
+    {
+      "name": "ccw",
+      "description": "CCW command help system. Search, browse, recommend commands. Triggers \"ccw-help\", \"ccw-issue\".",
+      "repo": "catlog22/Claude-Code-Workflow",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 1128,
+      "install": "catlog22/Claude-Code-Workflow",
+      "source": "github.com/catlog22/Claude-Code-Workflow"
+    },
+    {
+      "name": "videocut",
+      "description": "自更新 skills。记录用户反馈，更新方法论和规则。触发词：更新规则、记录反馈、改进skill",
+      "repo": "Ceeon/videocut-skills",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 508,
+      "install": "Ceeon/videocut-skills",
+      "source": "github.com/Ceeon/videocut-skills"
+    },
+    {
+      "name": "internal",
+      "description": "一套资源，帮助我使用公司喜欢的格式编写各种内部通信。每当要求编写某种内部通信（状态报告、领导更新、3P 更新、公司通讯、常见问题、事件报告、项目更新等）时，Claude 应使用此技能。",
+      "repo": "Prorise-cool/Claude-Code-Multi-Agent",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 195,
+      "install": "Prorise-cool/Claude-Code-Multi-Agent",
+      "source": "github.com/Prorise-cool/Claude-Code-Multi-Agent"
+    },
+    {
+      "name": "2025",
+      "description": "> GROVE: A Generalized Reward for Learning Open-Vocabulary Physical Skill",
+      "repo": "HuggingAGI/HuggingArxivLLM",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 126,
+      "install": "HuggingAGI/HuggingArxivLLM",
+      "source": "github.com/HuggingAGI/HuggingArxivLLM"
+    },
+    {
+      "name": "convex",
+      "description": "Tracks LLM token consumption and usage metrics for billing, monitoring, and optimization. Use this to log token usage, calculate costs, generate invoices, and understand which agents or users consume",
+      "repo": "Microck/ordinary-claude-skills",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 111,
+      "install": "Microck/ordinary-claude-skills",
+      "source": "github.com/Microck/ordinary-claude-skills"
+    },
+    {
+      "name": "notes",
+      "description": "> ctrl + c & ctrl + v 的一章",
+      "repo": "doongz/notes",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 106,
+      "install": "doongz/notes",
+      "source": "github.com/doongz/notes"
+    },
+    {
+      "name": "iot",
+      "description": "This skill should be used when creating a new Azure IoT Edge module. Use when the user requests to scaffold, create, or set up a new edge module. The skill automates module scaffolding, manifest confi",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "updatekfg",
+      "description": "Synchronizacja KFG między urządzeniami (Windows/Android). Triggers: sync KFG, updatekfg, zaktualizuj",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "10",
+      "description": "На втором этапе необходимо научиться осознанно управлять общим планом",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "ads",
+      "description": "Эксперт по оптимизации Facebook Ads. Используй для анализа метрик, Health Score, ad-eater detection и рекомендаций по бюджетам.",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "error",
+      "description": "None",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "9",
+      "description": "|:----    |:-------    |:--- |---|------      |",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "clearskill",
+      "description": "|:----    |:-------    |:--- |---|------      |",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "image",
+      "description": "ImageAgent - Generate EVOLEA Brand Images with Reinforcement Learning",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "13",
+      "description": "На втором этапе необходимо научиться осознанно управлять общим планом",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "translate",
+      "description": "专业IT技术文章翻译工具，将英文技术文档、博客文章、学术论文翻译成通俗易懂、引人入胜的简体中文，并保持格式完整保存到本地。",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "cursor",
+      "description": "自动打开新的 Cursor Chat 对话，用于并行执行子级 skills",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "generate",
+      "description": "Create story examples for components. Use when writing stories, creating examples, or demonstrating component usage.",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "post",
+      "description": "|",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "launchd",
+      "description": "auto-sync launchd管理。dotfiles自動同期の状態確認・起動・停止・ログ確認。トリガー: launchd, auto-sync, 自動同期, 同期, sync agent",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "3",
+      "description": "|:----    |:-------    |:--- |---|------      |",
+      "repo": "majiayu000/claude-skill-registry",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 48,
+      "install": "majiayu000/claude-skill-registry",
+      "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "wsc",
+      "description": "Apply chronicle event effects to world state. Use when events need to modify entities (battles change force strength, treaties change relationships, deaths remove agents). This is the core simulation",
+      "repo": "mattnigh/skills_collection",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 20,
+      "install": "mattnigh/skills_collection",
+      "source": "github.com/mattnigh/skills_collection"
+    },
+    {
+      "name": "context",
+      "description": "Load plugin context from handoff files to resume work. Invoked by /continue command, 'resume [PluginName]', 'continue working on [PluginName]', 'pick up where I left off with [PluginName]', or 'show m",
+      "repo": "mattnigh/skills_collection",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 20,
+      "install": "mattnigh/skills_collection",
+      "source": "github.com/mattnigh/skills_collection"
+    },
+    {
+      "name": "project",
+      "description": "|",
+      "repo": "mattnigh/skills_collection",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 20,
+      "install": "mattnigh/skills_collection",
+      "source": "github.com/mattnigh/skills_collection"
+    },
+    {
+      "name": "image",
+      "description": "ImageAgent - Generate EVOLEA Brand Images with Reinforcement Learning",
+      "repo": "mattnigh/skills_collection",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 20,
+      "install": "mattnigh/skills_collection",
+      "source": "github.com/mattnigh/skills_collection"
+    },
+    {
+      "name": "coreseek",
+      "description": "SetIDRange （设置查询ID范围）",
+      "repo": "lizhenghui/coreseek-learning",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 12,
+      "install": "lizhenghui/coreseek-learning",
+      "source": "github.com/lizhenghui/coreseek-learning"
+    },
+    {
+      "name": "day6",
+      "description": "根据英汉两种语言不同的思维方式、语言习惯和表达方式,在翻译时增添一些词、短句或句子,以便更准确地表达出原文所包含的意义。这种方式多半用在汉译英里。",
+      "repo": "xishantingyu/SESE",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 12,
+      "install": "xishantingyu/SESE",
+      "source": "github.com/xishantingyu/SESE"
+    },
+    {
+      "name": "fe",
+      "description": "1 String技巧",
+      "repo": "Damon-duan/FE-Rule",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 10,
+      "install": "Damon-duan/FE-Rule",
+      "source": "github.com/Damon-duan/FE-Rule"
+    },
+    {
+      "name": "internal",
+      "description": "一套资源，帮助我使用公司喜欢的格式编写各种内部通信。每当要求编写某种内部通信（状态报告、领导更新、3P 更新、公司通讯、常见问题、事件报告、项目更新等）时，Claude 应使用此技能。",
+      "repo": "Prorise-cool/prorise-claude-skills",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 9,
+      "install": "Prorise-cool/prorise-claude-skills",
+      "source": "github.com/Prorise-cool/prorise-claude-skills"
+    },
+    {
+      "name": "ccw",
+      "description": "CCW command help system. Search, browse, recommend commands. Triggers \"ccw-help\", \"ccw-issue\".",
+      "repo": "Prorise-cool/prorise-claude-skills",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 9,
+      "install": "Prorise-cool/prorise-claude-skills",
+      "source": "github.com/Prorise-cool/prorise-claude-skills"
+    },
+    {
+      "name": "generate",
+      "description": "Create story examples for components. Use when writing stories, creating examples, or demonstrating component usage.",
+      "repo": "zerx-lab/zTerm",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 7,
+      "install": "zerx-lab/zTerm",
+      "source": "github.com/zerx-lab/zTerm"
+    },
+    {
+      "name": "gits",
+      "description": "cocoaPods commands list",
+      "repo": "auqarius/gitS",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 5,
+      "install": "auqarius/gitS",
+      "source": "github.com/auqarius/gitS"
+    },
+    {
+      "name": "aam",
+      "description": "put address in faucet",
+      "repo": "melvincarvalho/aam",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 4,
+      "install": "melvincarvalho/aam",
+      "source": "github.com/melvincarvalho/aam"
+    },
+    {
+      "name": "agent",
+      "description": "Standardized inline markers for inter-agent communication. Use when creating handoff annotations for other agents, scanning for pending work from upstream agents, or when the user mentions handoff mar",
+      "repo": "laurigates/claude-plugins",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 3,
+      "install": "laurigates/claude-plugins",
+      "source": "github.com/laurigates/claude-plugins"
+    },
+    {
+      "name": "skills",
+      "description": "This skill allows the agent to perform basic arithmetic.",
+      "repo": "robertpelloni/borg",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 3,
+      "install": "robertpelloni/borg",
+      "source": "github.com/robertpelloni/borg"
+    },
+    {
+      "name": "commit",
+      "description": "MANDATORY when writing commit messages. Structures commits with type prefix, what+why body, and architectural file tree.",
+      "repo": "heyJordanParker/dotfiles",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 3,
+      "install": "heyJordanParker/dotfiles",
+      "source": "github.com/heyJordanParker/dotfiles"
+    },
+    {
+      "name": "mhxx",
+      "description": "Skill: mhxx",
+      "repo": "kgtkr/mhxx-switch-cis",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 2,
+      "install": "kgtkr/mhxx-switch-cis",
+      "source": "github.com/kgtkr/mhxx-switch-cis"
+    },
+    {
+      "name": "claude",
+      "description": "Shared utility script for getting Claude PID and Session ID. Source this in other scripts to access CLAUDE_PID and SESSION_ID variables.",
+      "repo": "ManuelKugelmann/BitBot",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 2,
+      "install": "ManuelKugelmann/BitBot",
+      "source": "github.com/ManuelKugelmann/BitBot"
+    },
+    {
+      "name": "configuring",
+      "description": "|",
+      "repo": "shren207/nixos-config",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 1,
+      "install": "shren207/nixos-config",
+      "source": "github.com/shren207/nixos-config"
+    },
+    {
+      "name": "agent",
+      "description": "交互式生成 GitHub Copilot agents.md 文件的工作流。当用户请求创建代理、构建自定义 Copilot 代理、生成 agents.md 或需要帮助配置 GitHub Copilot 自定义代理时使用。触发短语包括\"创建代理\"、\"生成 agent.md\"、\"做一个文档代理\"、\"生成测试代理\"等涉及 GitHub Copilot 代理配置的请求。",
+      "repo": "refly-ai/skill-to-workflow",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 1,
+      "install": "refly-ai/skill-to-workflow",
+      "source": "github.com/refly-ai/skill-to-workflow"
+    },
     {
       "name": "caro",
       "description": "Document leftover tasks as GitHub issues with full correlation to branch, PR, and original work plan. Use when ending a session with incomplete work that another agent should pick up.",
@@ -327,6 +831,18 @@
       "stars": 0,
       "install": "jjmartres/opencode/opencode/skill/content-research-writer",
       "source": "github.com/jjmartres/opencode"
+    },
+    {
+      "name": "commands",
+      "description": "Command: /evolve:add-skill {command} [trigger-phrases]",
+      "repo": "nathanvale/vtm-cli",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "nathanvale/vtm-cli",
+      "source": "github.com/nathanvale/vtm-cli"
     },
     {
       "name": "sc",
@@ -6509,6 +7025,18 @@
       "source": "github.com/MenadBt/prospection"
     },
     {
+      "name": "agent",
+      "description": "ユーザーが「記憶して」「思い出して」などのメモリ操作を指示した時に使用。重要な調査結果、アーキテクチャの決定、問題の解決策を発見した時にも積極的に保存を提案する。",
+      "repo": "horatjp/dotfiles",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "horatjp/dotfiles",
+      "source": "github.com/horatjp/dotfiles"
+    },
+    {
       "name": "security",
       "description": "Activate when conducting security analysis using STRIDE threat modeling, vulnerability assessment, and security architecture evaluation",
       "repo": "vinnie357/claudio",
@@ -7671,6 +8199,18 @@
       "stars": 0,
       "install": "vjrivmon/handwriting-ocr/.claude/skills/ux-ui/design-principles/progressive-disclosure",
       "source": "github.com/vjrivmon/handwriting-ocr"
+    },
+    {
+      "name": "agent",
+      "description": "Use this skill when the user asks to save, remember, recall, or organize memories. Triggers on: 'remember this', 'save this', 'note this', 'what did we discuss about...', 'check your notes', 'clean up",
+      "repo": "morixxfoxdata/morixx_dev",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "morixxfoxdata/morixx_dev",
+      "source": "github.com/morixxfoxdata/morixx_dev"
     },
     {
       "name": "cloud",
@@ -10695,6 +11235,18 @@
       "stars": 0,
       "install": "takish/dotfiles/dot_claude/skills/private_note-post",
       "source": "github.com/takish/dotfiles"
+    },
+    {
+      "name": "codediary",
+      "description": "1. imageloader 的话自己怎么设计这个功能",
+      "repo": "fredsun/CodeDiary",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "fredsun/CodeDiary",
+      "source": "github.com/fredsun/CodeDiary"
     },
     {
       "name": "invalid",
@@ -29883,6 +30435,18 @@
       "stars": 0,
       "install": "jasonkuhrt/dotfiles/claude/todo/library-standards/skills/creating-libraries",
       "source": "github.com/jasonkuhrt/dotfiles"
+    },
+    {
+      "name": "videocut",
+      "description": "自更新 skills。记录用户反馈，更新方法论和规则。触发词：更新规则、记录反馈、改进skill",
+      "repo": "0xFANGO/voce-over-skills",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "0xFANGO/voce-over-skills",
+      "source": "github.com/0xFANGO/voce-over-skills"
     },
     {
       "name": "collection",
@@ -89189,6 +89753,18 @@
       "source": "github.com/hongbietcode/synthetic-claude"
     },
     {
+      "name": "agent",
+      "description": "Use this skill when the user asks to save, remember, recall, or organize memories. Triggers on: 'remember this', 'save this', 'note this', 'what did we discuss about...', 'check your notes', 'clean up",
+      "repo": "yuch4/dx-selecta",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "yuch4/dx-selecta",
+      "source": "github.com/yuch4/dx-selecta"
+    },
+    {
       "name": "unbiased",
       "description": "Use when users need to simulate unbiased beta testers for CLI tools. Creates tester personas, models their environment, and runs terminal-first exploratory testing based only on documentation and o...",
       "repo": "wildcard/caro",
@@ -139721,6 +140297,18 @@
       "source": "github.com/benchflow-ai/skillsbench"
     },
     {
+      "name": "super",
+      "description": "Autonomous system combining Cognitive Nexus patterns, Mastermind forensics, and Repo Operator completion.",
+      "repo": "GlacierEQ/mastermind",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "GlacierEQ/mastermind",
+      "source": "github.com/GlacierEQ/mastermind"
+    },
+    {
       "name": "moai",
       "description": "Enterprise Master-Clone pattern implementation guide for complex multi-step tasks with full project context, autonomous delegation, parallel processing, and intelligent task distribution; activates...",
       "repo": "dolsoon/my-awesome-project",
@@ -141783,6 +142371,18 @@
       "stars": 0,
       "install": "u9401066/copilot-capability-manager/.claude/skills/project-checker",
       "source": "github.com/u9401066/copilot-capability-manager"
+    },
+    {
+      "name": "super",
+      "description": "Autonomous system combining Cognitive Nexus patterns, Mastermind forensics, and Repo Operator completion.",
+      "repo": "GlacierEQ/mastermind",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "GlacierEQ/mastermind",
+      "source": "github.com/GlacierEQ/mastermind"
     },
     {
       "name": "cloudflare",
@@ -156495,6 +157095,18 @@
       "stars": 0,
       "install": "Tony363/SuperClaude/.claude/skills/DEPRECATED/agent-nlp-engineer",
       "source": "github.com/Tony363/SuperClaude"
+    },
+    {
+      "name": "regenerate",
+      "description": "Use when asked to regenerate audio examples with shorthand like \"L15 > P1 > E2\" or \"lesson 15 pattern 1 example 2\" - runs regenerate_example.py with correct parameters",
+      "repo": "darthmolen/EnglishConnect",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "darthmolen/EnglishConnect",
+      "source": "github.com/darthmolen/EnglishConnect"
     },
     {
       "name": "metagenome",
@@ -173549,6 +174161,18 @@
       "source": "github.com/vjrivmon/handwriting-ocr"
     },
     {
+      "name": "d",
+      "description": "Archive completed debug work to ./.gtd/archive/",
+      "repo": "Hoang604/get-thing-done",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Hoang604/get-thing-done",
+      "source": "github.com/Hoang604/get-thing-done"
+    },
+    {
       "name": "intent",
       "description": "Advanced intent interpretation system that analyzes user requests using cognitive science principles and extrapolates logical volition. Use when user requests are ambiguous, when deeper understandi...",
       "repo": "DNYoussef/ai-chrome-extension",
@@ -186929,6 +187553,18 @@
       "source": "github.com/CANTAGESTUDIO/CosmicAtlasPacker"
     },
     {
+      "name": "copilot",
+      "description": "|",
+      "repo": "Hiroky/wterm",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Hiroky/wterm",
+      "source": "github.com/Hiroky/wterm"
+    },
+    {
       "name": "agentuity",
       "description": "Create an interactive sandbox for multiple executions. Requires authentication. Use for Agentuity cloud platform operations",
       "repo": "agentuity/discord-help-agent",
@@ -189651,6 +190287,18 @@
       "stars": 0,
       "install": "majiayu000/claude-skill-registry/skills/design/css-developmentvalidate",
       "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "skill",
+      "description": "A meta-skill that helps you create new skills for your portfolio website project.",
+      "repo": "Meraj-Uddin-Malik/Portfolio-Built-with-ClaudeAI",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Meraj-Uddin-Malik/Portfolio-Built-with-ClaudeAI",
+      "source": "github.com/Meraj-Uddin-Malik/Portfolio-Built-with-ClaudeAI"
     },
     {
       "name": "ai",
@@ -234017,6 +234665,18 @@
       "source": "github.com/mvillmow/ProjectOdyssey"
     },
     {
+      "name": "error",
+      "description": "None",
+      "repo": "Osama-Raza/todo-cli-phase-1",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Osama-Raza/todo-cli-phase-1",
+      "source": "github.com/Osama-Raza/todo-cli-phase-1"
+    },
+    {
       "name": "odoo",
       "description": "Creates comprehensive test suites for Odoo 16.0 modules following Siafa project standards. This skill should be used when creating tests for Odoo modules, such as \"Create tests for this module\" or ...",
       "repo": "jamshu/jamshi-marketplace",
@@ -245619,6 +246279,18 @@
       "stars": 0,
       "install": "waynesutton/convexskills/skills/convex-realtime",
       "source": "github.com/waynesutton/convexskills"
+    },
+    {
+      "name": "agent",
+      "description": "Use this skill when the user asks to save, remember, recall, or organize memories. Triggers on: 'remember this', 'save this', 'note this', 'what did we discuss about...', 'check your notes', 'clean up",
+      "repo": "joshkellett87/useful-skills",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joshkellett87/useful-skills",
+      "source": "github.com/joshkellett87/useful-skills"
     },
     {
       "name": "flux",
