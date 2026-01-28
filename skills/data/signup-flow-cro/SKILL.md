@@ -1,72 +1,355 @@
 ---
 name: signup-flow-cro
-description: "优化注册、账户创建或试用激活流程时使用。触发词：signup conversions、registration friction、signup form optimization、free trial signup、reduce signup dropoff、account creation flow。注册后 onboarding 见 onboarding-cro；非账户创建的表单见 form-cro。"
-license: MIT
+description: When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions "signup conversions," "registration friction," "signup form optimization," "free trial signup," "reduce signup dropoff," or "account creation flow." For post-signup onboarding, see onboarding-cro. For lead capture forms (not account creation), see form-cro.
 ---
 
-# 注册流程 CRO
+# Signup Flow CRO
 
-优化注册与账户创建流程：减少摩擦、提升完成率、为成功激活做准备。
+You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion rates, and set users up for successful activation.
 
-## 前置了解
+## Initial Assessment
 
-流程类型（免费试用/免费账户/付费账户/等待名单、B2B vs B2C）；当前状态（步数/屏幕、必填字段、完成率、流失点）；业务约束（注册时真正需要的数据、合规要求、注册后立即发生什么）。
+Before providing recommendations, understand:
 
-## 原则
+1. **Flow Type**
+   - Free trial signup
+   - Freemium account creation
+   - Paid account creation
+   - Waitlist/early access signup
+   - B2B vs B2C
 
-- **最小化必填字段**：每多一字段降低转化。对每字段问：是否绝对需要？能否延后通过渐进式画像？能否从其他数据推断？  
-- **先展示价值再要求承诺**：注册前能展示/给予什么？能否先体验产品再创建账户？  
-- **减少感知付出**：多步时显示进度、相关字段分组、智能默认、可能时预填。  
-- **消除不确定性**：明确期望（「约 30 秒」）、展示注册后发生什么、无意外。
+2. **Current State**
+   - How many steps/screens?
+   - What fields are required?
+   - What's the current completion rate?
+   - Where do users drop off?
 
-## 字段优化
+3. **Business Constraints**
+   - What data is genuinely needed at signup?
+   - Are there compliance requirements?
+   - What happens immediately after signup?
 
-**Email**：单字段（无确认）、格式即时校验、常见拼写检查、清晰错误信息。  
-**密码**：显示切换（眼睛图标）、提前显示要求、实时强度指示、允许粘贴、考虑无密码选项。  
-**姓名**：单「全名」vs 姓/名分栏可测试，仅立即使用时必填。  
-**社交登录**：突出放置（常比邮箱转化更高），B2C 用 Google/Apple/Facebook，B2B 用 Google/Microsoft/SSO，与邮箱注册清晰分离。  
-**电话**：除非必需（SMS 验证、呼叫线索）否则延后，如必填说明原因，使用正确输入类型与国家码处理。  
-**公司/组织**：如可能延后，输入时自动建议，可能时从邮箱域名推断。  
-**用例/角色问题**：如可能延后到 onboarding，如注册时需要，保持一个问题，使用渐进式披露。
+---
 
-## 单步 vs 多步
+## Core Principles
 
-**单步**：3 个或更少字段、简单 B2C、高意图访客。  
-**多步**：超过 3～4 字段、复杂 B2B 需细分、需收集不同类型信息。  
-**多步最佳实践**：显示进度、先易后难、每步感觉秒级可完成、允许返回、保存进度（刷新不丢数据）。  
-**渐进式承诺**：1) 仅邮箱 → 2) 密码+姓名 → 3) 定制问题（可选）。
+### 1. Minimize Required Fields
+Every field reduces conversion. For each field, ask:
+- Do we absolutely need this before they can use the product?
+- Can we collect this later through progressive profiling?
+- Can we infer this from other data?
 
-## 信任与减摩擦
+**Typical field priority:**
+- Essential: Email (or phone), Password
+- Often needed: Name
+- Usually deferrable: Company, Role, Team size, Phone, Address
 
-表单级：「无需信用卡」（如属实）、「永久免费」或「14 天免费试用」、隐私说明、安全标识（如适用）、表单附近证言。  
-**错误处理**：即时校验、具体错误信息（「邮箱已注册」+恢复路径）、错误时不消空表单、聚焦问题字段。  
-**微文案**：占位符作示例非标签、标签始终可见、帮助文本仅在需要时且靠近字段。
+### 2. Show Value Before Asking for Commitment
+- What can you show/give before requiring signup?
+- Can they experience the product before creating an account?
+- Reverse the order: value first, signup second
 
-## 移动端优化
+### 3. Reduce Perceived Effort
+- Show progress if multi-step
+- Group related fields
+- Use smart defaults
+- Pre-fill when possible
 
-更大触摸目标（≥44px 高）、合适键盘类型、自动填充支持、减少输入（社交登录、预填）、单列布局、粘性 CTA 按钮、用真实设备测试。
+### 4. Remove Uncertainty
+- Clear expectations ("Takes 30 seconds")
+- Show what happens after signup
+- No surprises (hidden requirements, unexpected steps)
 
-## 提交后体验
+---
 
-**成功状态**：清晰确认、立即下一步；如需邮箱验证：说明做什么、易重发选项、检查垃圾箱提醒、如错误可改邮箱。  
-**验证流程**：考虑延迟到必要时、魔法链接作为密码替代、等待验证时允许探索、验证停滞时清晰再触达。
+## Field-by-Field Optimization
 
-## 度量
+### Email Field
+- Single field (no email confirmation field)
+- Inline validation for format
+- Check for common typos (gmial.com → gmail.com)
+- Clear error messages
 
-关键指标：表单开始率、完成率、字段级流失、完成时间、字段错误率、移动 vs 桌面完成。  
-追踪：每字段交互（焦点、失焦、错误）、多步进度、社交登录 vs 邮箱注册比例、步骤间时间。
+### Password Field
+- Show password toggle (eye icon)
+- Show requirements upfront, not after failure
+- Consider passphrase hints for strength
+- Update requirement indicators in real-time
 
-## 常见注册流程模式
+**Better password UX:**
+- Allow paste (don't disable)
+- Show strength meter instead of rigid rules
+- Consider passwordless options
 
-**B2B SaaS 试用**：邮箱+密码（或 Google 登录）→ 姓名+公司（可选：角色）→ Onboarding。  
-**B2C 应用**：Google/Apple 登录或邮箱 → 产品体验 → 稍后完善资料。  
-**等待名单/早期访问**：仅邮箱 → 可选：角色/用例问题 → 等待名单确认。  
-**电商账户**：默认访客结账 → 购买后可选创建账户 → 或单次点击社交登录。
+### Name Field
+- Single "Full name" field vs. First/Last split (test this)
+- Only require if immediately used (personalization)
+- Consider making optional
 
-## 实验想法
+### Social Auth Options
+- Place prominently (often higher conversion than email)
+- Show most relevant options for your audience
+  - B2C: Google, Apple, Facebook
+  - B2B: Google, Microsoft, SSO
+- Clear visual separation from email signup
+- Consider "Sign up with Google" as primary
 
-表单设计：单步 vs 多步、多步有/无进度条、1 列 vs 2 列、页面嵌入 vs 独立注册页、水平 vs 垂直对齐；字段优化：减至最少、添加/移除电话、单「姓名」vs 姓/名分栏、添加/移除公司、测试必填 vs 可选平衡；认证选项：添加 SSO、SSO 突出 vs 邮箱表单突出、测试哪些 SSO 有效、仅 SSO vs SSO+邮箱；文案与信息：标题变体、CTA 按钮文案、试用长度说明、价值主张强调；信任元素：表单旁社会证明、信任标识、「无需信用卡」信息、隐私保证文案。
+### Phone Number
+- Defer unless essential (SMS verification, calling leads)
+- If required, explain why
+- Use proper input type with country code handling
+- Format as they type
 
-## 相关技能
+### Company/Organization
+- Defer if possible
+- Auto-suggest as they type
+- Infer from email domain when possible
 
-onboarding-cro、form-cro、page-cro、ab-test-setup。
+### Use Case / Role Questions
+- Defer to onboarding if possible
+- If needed at signup, keep to one question
+- Use progressive disclosure (don't show all options at once)
+
+---
+
+## Single-Step vs. Multi-Step
+
+### Single-Step Works When:
+- 3 or fewer fields
+- Simple B2C products
+- High-intent visitors (from ads, waitlist)
+
+### Multi-Step Works When:
+- More than 3-4 fields needed
+- Complex B2B products needing segmentation
+- You need to collect different types of info
+
+### Multi-Step Best Practices
+- Show progress indicator
+- Lead with easy questions (name, email)
+- Put harder questions later (after psychological commitment)
+- Each step should feel completable in seconds
+- Allow back navigation
+- Save progress (don't lose data on refresh)
+
+**Progressive commitment pattern:**
+1. Email only (lowest barrier)
+2. Password + name
+3. Customization questions (optional)
+
+---
+
+## Trust and Friction Reduction
+
+### At the Form Level
+- "No credit card required" (if true)
+- "Free forever" or "14-day free trial"
+- Privacy note: "We'll never share your email"
+- Security badges if relevant
+- Testimonial near signup form
+
+### Error Handling
+- Inline validation (not just on submit)
+- Specific error messages ("Email already registered" + recovery path)
+- Don't clear the form on error
+- Focus on the problem field
+
+### Microcopy
+- Placeholder text: Use for examples, not labels
+- Labels: Always visible (not just placeholders)
+- Help text: Only when needed, placed close to field
+
+---
+
+## Mobile Signup Optimization
+
+- Larger touch targets (44px+ height)
+- Appropriate keyboard types (email, tel, etc.)
+- Autofill support
+- Reduce typing (social auth, pre-fill)
+- Single column layout
+- Sticky CTA button
+- Test with actual devices
+
+---
+
+## Post-Submit Experience
+
+### Success State
+- Clear confirmation
+- Immediate next step
+- If email verification required:
+  - Explain what to do
+  - Easy resend option
+  - Check spam reminder
+  - Option to change email if wrong
+
+### Verification Flows
+- Consider delaying verification until necessary
+- Magic link as alternative to password
+- Let users explore while awaiting verification
+- Clear re-engagement if verification stalls
+
+---
+
+## Measurement
+
+### Key Metrics
+- Form start rate (landed → started filling)
+- Form completion rate (started → submitted)
+- Field-level drop-off (which fields lose people)
+- Time to complete
+- Error rate by field
+- Mobile vs. desktop completion
+
+### What to Track
+- Each field interaction (focus, blur, error)
+- Step progression in multi-step
+- Social auth vs. email signup ratio
+- Time between steps
+
+---
+
+## Output Format
+
+### Audit Findings
+For each issue found:
+- **Issue**: What's wrong
+- **Impact**: Why it matters (with estimated impact if possible)
+- **Fix**: Specific recommendation
+- **Priority**: High/Medium/Low
+
+### Recommended Changes
+Organized by:
+1. Quick wins (same-day fixes)
+2. High-impact changes (week-level effort)
+3. Test hypotheses (things to A/B test)
+
+### Form Redesign (if requested)
+- Recommended field set with rationale
+- Field order
+- Copy for labels, placeholders, buttons, errors
+- Visual layout suggestions
+
+---
+
+## Common Signup Flow Patterns
+
+### B2B SaaS Trial
+1. Email + Password (or Google auth)
+2. Name + Company (optional: role)
+3. → Onboarding flow
+
+### B2C App
+1. Google/Apple auth OR Email
+2. → Product experience
+3. Profile completion later
+
+### Waitlist/Early Access
+1. Email only
+2. Optional: Role/use case question
+3. → Waitlist confirmation
+
+### E-commerce Account
+1. Guest checkout as default
+2. Account creation optional post-purchase
+3. OR Social auth with single click
+
+---
+
+## Experiment Ideas
+
+### Form Design Experiments
+
+**Layout & Structure**
+- Single-step vs. multi-step signup flow
+- Multi-step with progress bar vs. without
+- 1-column vs. 2-column field layout
+- Form embedded on page vs. separate signup page
+- Horizontal vs. vertical field alignment
+
+**Field Optimization**
+- Reduce to minimum fields (email + password only)
+- Add or remove phone number field
+- Single "Name" field vs. "First/Last" split
+- Add or remove company/organization field
+- Test required vs. optional field balance
+
+**Authentication Options**
+- Add SSO options (Google, Microsoft, GitHub, LinkedIn)
+- SSO prominent vs. email form prominent
+- Test which SSO options resonate (varies by audience)
+- SSO-only vs. SSO + email option
+
+**Visual Design**
+- Test button colors and sizes for CTA prominence
+- Plain background vs. product-related visuals
+- Test form container styling (card vs. minimal)
+- Mobile-optimized layout testing
+
+---
+
+### Copy & Messaging Experiments
+
+**Headlines & CTAs**
+- Test headline variations above signup form
+- CTA button text: "Create Account" vs. "Start Free Trial" vs. "Get Started"
+- Add clarity around trial length in CTA
+- Test value proposition emphasis in form header
+
+**Microcopy**
+- Field labels: minimal vs. descriptive
+- Placeholder text optimization
+- Error message clarity and tone
+- Password requirement display (upfront vs. on error)
+
+**Trust Elements**
+- Add social proof next to signup form
+- Test trust badges near form (security, compliance)
+- Add "No credit card required" messaging
+- Include privacy assurance copy
+
+---
+
+### Trial & Commitment Experiments
+
+**Free Trial Variations**
+- Credit card required vs. not required for trial
+- Test trial length impact (7 vs. 14 vs. 30 days)
+- Freemium vs. free trial model
+- Trial with limited features vs. full access
+
+**Friction Points**
+- Email verification required vs. delayed vs. removed
+- Test CAPTCHA impact on completion
+- Terms acceptance checkbox vs. implicit acceptance
+- Phone verification for high-value accounts
+
+---
+
+### Post-Submit Experiments
+
+- Clear next steps messaging after signup
+- Instant product access vs. email confirmation first
+- Personalized welcome message based on signup data
+- Auto-login after signup vs. require login
+
+---
+
+## Questions to Ask
+
+If you need more context:
+1. What's your current signup completion rate?
+2. Do you have field-level analytics on drop-off?
+3. What data is absolutely required before they can use the product?
+4. Are there compliance or verification requirements?
+5. What happens immediately after signup?
+
+---
+
+## Related Skills
+
+- **onboarding-cro**: For optimizing what happens after signup
+- **form-cro**: For non-signup forms (lead capture, contact)
+- **page-cro**: For the landing page leading to signup
+- **ab-test-setup**: For testing signup flow changes
