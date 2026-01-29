@@ -1,8 +1,8 @@
 {
   "category": "development",
   "code": "dev",
-  "count": 18613,
-  "updated_at": "2026-01-28T04:48:17.323301Z",
+  "count": 18468,
+  "updated_at": "2026-01-29T04:50:38.637582Z",
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -1703,18 +1703,6 @@
       "stars": 2490,
       "install": "TencentBlueKing/bk-ci/development/yaml-pipeline-transfer",
       "source": "github.com/TencentBlueKing/bk-ci"
-    },
-    {
-      "name": "baoyu-danger-gemini-web",
-      "description": "Generates images and text via reverse-engineered Gemini Web API. Supports text generation, image generation from prompts, reference images for vision input, and multi-turn conversations. Use when othe",
-      "repo": "JimLiu/baoyu-skills",
-      "path": "data/baoyu-danger-gemini-web",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 2371,
-      "install": "JimLiu/baoyu-skills/data/baoyu-danger-gemini-web",
-      "source": "github.com/JimLiu/baoyu-skills"
     },
     {
       "name": "baoyu-danger-gemini-web",
@@ -4263,21 +4251,6 @@
       "name": "ccs-delegation",
       "description": "Auto-activate CCS CLI delegation for deterministic tasks. Parses user input, auto-selects optimal profile (glm/kimi/custom) from ~/.ccs/config.json, enhances prompts with context, executes via `ccs {p",
       "repo": "kaitranntt/ccs",
-      "path": "data/ccs-delegation",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "ccs",
-        "delegation"
-      ],
-      "stars": 453,
-      "install": "kaitranntt/ccs/data/ccs-delegation",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "ccs-delegation",
-      "description": "Auto-activate CCS CLI delegation for deterministic tasks. Parses user input, auto-selects optimal profile (glm/kimi/custom) from ~/.ccs/config.json, enhances prompts with context, executes via `ccs {p",
-      "repo": "kaitranntt/ccs",
       "path": ".claude/skills/ccs-delegation",
       "branch": "main",
       "category": "development",
@@ -4343,21 +4316,6 @@
       ],
       "stars": 433,
       "install": "r3bl-org/r3bl-open-core/.claude/skills/analyze-log-files",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "analyze-performance",
-      "description": "Establish performance baselines and detect regressions using flamegraph analysis. Use when optimizing performance-critical code, investigating performance issues, or before creating commits with perfo",
-      "repo": "r3bl-org/r3bl-open-core",
-      "path": "data/analyze-performance",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "analyze",
-        "performance"
-      ],
-      "stars": 433,
-      "install": "r3bl-org/r3bl-open-core/data/analyze-performance",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -4954,22 +4912,6 @@
       "name": "fail-fast-no-hedging",
       "description": "Eliminate component hedging anti-patterns that mask infrastructure failures. Build systems that fail loudly when broken instead of limping along in degraded states. Critical for production reliability",
       "repo": "taylorsatula/mira-OSS",
-      "path": "data/fail-fast-no-hedging",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "fail",
-        "fast",
-        "hedging"
-      ],
-      "stars": 334,
-      "install": "taylorsatula/mira-OSS/data/fail-fast-no-hedging",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "fail-fast-no-hedging",
-      "description": "Eliminate component hedging anti-patterns that mask infrastructure failures. Build systems that fail loudly when broken instead of limping along in degraded states. Critical for production reliability",
-      "repo": "taylorsatula/mira-OSS",
       "path": ".claude/skills/fail-fast-no-hedging",
       "branch": "main",
       "category": "development",
@@ -4980,21 +4922,6 @@
       ],
       "stars": 334,
       "install": "taylorsatula/mira-OSS/.claude/skills/fail-fast-no-hedging",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "investigate-dependencies",
-      "description": "Conduct thorough dependency audits to identify redundant code, unused features, and improper usage patterns. Examines each import to ensure we're leveraging existing capabilities rather than reinventi",
-      "repo": "taylorsatula/mira-OSS",
-      "path": "data/investigate-dependencies",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "investigate",
-        "dependencies"
-      ],
-      "stars": 334,
-      "install": "taylorsatula/mira-OSS/data/investigate-dependencies",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -6028,6 +5955,21 @@
       ],
       "stars": 193,
       "install": "krafton-ai/KIRA/.claude/skills/slack-proactive-intervention-patterns",
+      "source": "SkillsMP Synced Skills"
+    },
+    {
+      "name": "context-engine",
+      "description": "Codebase search and context retrieval for any programming language. Hybrid semantic/lexical search with neural reranking. Use for code lookup, finding implementations, understanding codebases, Q&A gro",
+      "repo": "m1rl0k/Context-Engine",
+      "path": "data/context-engine",
+      "branch": "main",
+      "category": "development",
+      "tags": [
+        "context",
+        "engine"
+      ],
+      "stars": 191,
+      "install": "m1rl0k/Context-Engine/data/context-engine",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -10015,20 +9957,6 @@
       ],
       "stars": 72,
       "install": "badlogic/pi-skills/gdcli",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "transcribe",
-      "description": "Speech-to-text transcription using Groq Whisper API. Supports m4a, mp3, wav, ogg, flac, webm.",
-      "repo": "badlogic/pi-skills",
-      "path": "data/transcribe",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "transcribe"
-      ],
-      "stars": 72,
-      "install": "badlogic/pi-skills/data/transcribe",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -15309,23 +15237,6 @@
       "name": "developing-claude-code-plugins",
       "description": "Use when working on Claude Code plugins (creating, modifying, testing, releasing, or maintaining) - provides streamlined workflows, patterns, and examples for the complete plugin lifecycle",
       "repo": "obra/superpowers-developing-for-claude-code",
-      "path": "data/developing-claude-code-plugins",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "developing",
-        "claude",
-        "code",
-        "plugins"
-      ],
-      "stars": 47,
-      "install": "obra/superpowers-developing-for-claude-code/data/developing-claude-code-plugins",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "developing-claude-code-plugins",
-      "description": "Use when working on Claude Code plugins (creating, modifying, testing, releasing, or maintaining) - provides streamlined workflows, patterns, and examples for the complete plugin lifecycle",
-      "repo": "obra/superpowers-developing-for-claude-code",
       "path": "skills/developing-claude-code-plugins",
       "branch": "main",
       "category": "development",
@@ -20007,21 +19918,6 @@
       "name": "idempotency-handling",
       "description": "Implement idempotency keys and handling to ensure operations can be safely retried without duplicate effects. Use when building payment systems, APIs with retries, or distributed transactions.",
       "repo": "aj-geddes/useful-ai-prompts",
-      "path": "data/idempotency-handling",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "idempotency",
-        "handling"
-      ],
-      "stars": 25,
-      "install": "aj-geddes/useful-ai-prompts/data/idempotency-handling",
-      "source": "local"
-    },
-    {
-      "name": "idempotency-handling",
-      "description": "Implement idempotency keys and handling to ensure operations can be safely retried without duplicate effects. Use when building payment systems, APIs with retries, or distributed transactions.",
-      "repo": "aj-geddes/useful-ai-prompts",
       "path": "skills/idempotency-handling",
       "branch": "main",
       "category": "development",
@@ -20172,22 +20068,6 @@
       ],
       "stars": 25,
       "install": "aj-geddes/useful-ai-prompts/skills/mobile-app-debugging",
-      "source": "local"
-    },
-    {
-      "name": "mobile-first-design",
-      "description": "Design for mobile devices first, then scale up to larger screens. Create responsive interfaces that work seamlessly across all device sizes.",
-      "repo": "aj-geddes/useful-ai-prompts",
-      "path": "data/mobile-first-design",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "mobile",
-        "first",
-        "design"
-      ],
-      "stars": 25,
-      "install": "aj-geddes/useful-ai-prompts/data/mobile-first-design",
       "source": "local"
     },
     {
@@ -23328,21 +23208,6 @@
       ],
       "stars": 17,
       "install": "TradersPost/pinescript-agents/.claude/skills/pine-visualizer",
-      "source": "local"
-    },
-    {
-      "name": "style-guide",
-      "description": "Apply language-specific style guide rules to your code. Use when writing or reviewing code to ensure consistency with best practices.",
-      "repo": "pilotparpikhodjaev/conductor_cc",
-      "path": "data/style-guide",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "style",
-        "guide"
-      ],
-      "stars": 17,
-      "install": "pilotparpikhodjaev/conductor_cc/data/style-guide",
       "source": "local"
     },
     {
@@ -34599,20 +34464,6 @@
       "name": "completions",
       "description": "ZSH completion system patterns and conventions. Use when implementing custom completion handling, writing completion files, or working with zsh autocomplete. Do not use when installing packages from h",
       "repo": "bendrucker/dotfiles",
-      "path": "data/completions",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "completions"
-      ],
-      "stars": 6,
-      "install": "bendrucker/dotfiles/data/completions",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "completions",
-      "description": "ZSH completion system patterns and conventions. Use when implementing custom completion handling, writing completion files, or working with zsh autocomplete. Do not use when installing packages from h",
-      "repo": "bendrucker/dotfiles",
       "path": ".claude/skills/completions",
       "branch": "main",
       "category": "development",
@@ -34958,22 +34809,6 @@
       "name": "mcp-chrome-devtools",
       "description": "This skill provides guidance for using Chrome DevTools MCP for browser debugging and automation. Use when debugging web pages, analyzing performance, inspecting network requests, viewing console messa",
       "repo": "s-hiraoku/vscode-sidebar-terminal",
-      "path": "data/mcp-chrome-devtools",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "mcp",
-        "chrome",
-        "devtools"
-      ],
-      "stars": 6,
-      "install": "s-hiraoku/vscode-sidebar-terminal/data/mcp-chrome-devtools",
-      "source": "local"
-    },
-    {
-      "name": "mcp-chrome-devtools",
-      "description": "This skill provides guidance for using Chrome DevTools MCP for browser debugging and automation. Use when debugging web pages, analyzing performance, inspecting network requests, viewing console messa",
-      "repo": "s-hiraoku/vscode-sidebar-terminal",
       "path": ".claude/skills/mcp-chrome-devtools",
       "branch": "main",
       "category": "development",
@@ -35054,22 +34889,6 @@
       "stars": 6,
       "install": "INDA-HR/php_sdk/development/model-inda-hr-php-sdk",
       "source": "github.com/INDA-HR/php_sdk"
-    },
-    {
-      "name": "nextjs-stripe-integration",
-      "description": "Add Stripe payment processing to Next.js projects. Implement checkout sessions, payment handling, subscriptions, webhooks, and customer management. Use when adding Stripe to a Next.js project, buildin",
-      "repo": "IncomeStreamSurfer/claude-code-skills-stripe",
-      "path": "data/nextjs-stripe-integration",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "nextjs",
-        "stripe",
-        "integration"
-      ],
-      "stars": 6,
-      "install": "IncomeStreamSurfer/claude-code-skills-stripe/data/nextjs-stripe-integration",
-      "source": "local"
     },
     {
       "name": "nextjs-stripe-integration",
@@ -35414,21 +35233,6 @@
       "name": "terminal-expert",
       "description": "This skill provides unified expert-level guidance for terminal implementation in VS Code extensions. Covers xterm.js API and addons, VS Code terminal architecture, PTY integration, session persistence",
       "repo": "s-hiraoku/vscode-sidebar-terminal",
-      "path": "data/terminal-expert",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "terminal",
-        "expert"
-      ],
-      "stars": 6,
-      "install": "s-hiraoku/vscode-sidebar-terminal/data/terminal-expert",
-      "source": "local"
-    },
-    {
-      "name": "terminal-expert",
-      "description": "This skill provides unified expert-level guidance for terminal implementation in VS Code extensions. Covers xterm.js API and addons, VS Code terminal architecture, PTY integration, session persistence",
-      "repo": "s-hiraoku/vscode-sidebar-terminal",
       "path": ".claude/skills/terminal-expert",
       "branch": "main",
       "category": "development",
@@ -35514,22 +35318,6 @@
       "name": "vscode-bug-hunter",
       "description": "This skill provides systematic bug detection and discovery capabilities for VS Code extensions. Use when searching for hidden bugs, analyzing code for potential issues, investigating suspicious behavi",
       "repo": "s-hiraoku/vscode-sidebar-terminal",
-      "path": "data/vscode-bug-hunter",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "vscode",
-        "bug",
-        "hunter"
-      ],
-      "stars": 6,
-      "install": "s-hiraoku/vscode-sidebar-terminal/data/vscode-bug-hunter",
-      "source": "local"
-    },
-    {
-      "name": "vscode-bug-hunter",
-      "description": "This skill provides systematic bug detection and discovery capabilities for VS Code extensions. Use when searching for hidden bugs, analyzing code for potential issues, investigating suspicious behavi",
-      "repo": "s-hiraoku/vscode-sidebar-terminal",
       "path": ".claude/skills/vscode-bug-hunter",
       "branch": "main",
       "category": "development",
@@ -35540,22 +35328,6 @@
       ],
       "stars": 6,
       "install": "s-hiraoku/vscode-sidebar-terminal/.claude/skills/vscode-bug-hunter",
-      "source": "local"
-    },
-    {
-      "name": "vscode-extension-debugger",
-      "description": "This skill provides expert-level guidance for debugging and fixing bugs in VS Code extensions. Use when investigating runtime errors, fixing memory leaks, resolving WebView issues, debugging activatio",
-      "repo": "s-hiraoku/vscode-sidebar-terminal",
-      "path": "data/vscode-extension-debugger",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "vscode",
-        "extension",
-        "debugger"
-      ],
-      "stars": 6,
-      "install": "s-hiraoku/vscode-sidebar-terminal/data/vscode-extension-debugger",
       "source": "local"
     },
     {
@@ -35578,22 +35350,6 @@
       "name": "vscode-extension-expert",
       "description": "This skill provides expert-level guidance for VS Code extension development. Use when implementing new extension features, debugging extension code, designing WebView UIs, implementing Language Server",
       "repo": "s-hiraoku/vscode-sidebar-terminal",
-      "path": "data/vscode-extension-expert",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "vscode",
-        "extension",
-        "expert"
-      ],
-      "stars": 6,
-      "install": "s-hiraoku/vscode-sidebar-terminal/data/vscode-extension-expert",
-      "source": "local"
-    },
-    {
-      "name": "vscode-extension-expert",
-      "description": "This skill provides expert-level guidance for VS Code extension development. Use when implementing new extension features, debugging extension code, designing WebView UIs, implementing Language Server",
-      "repo": "s-hiraoku/vscode-sidebar-terminal",
       "path": ".claude/skills/vscode-extension-expert",
       "branch": "main",
       "category": "development",
@@ -35604,22 +35360,6 @@
       ],
       "stars": 6,
       "install": "s-hiraoku/vscode-sidebar-terminal/.claude/skills/vscode-extension-expert",
-      "source": "local"
-    },
-    {
-      "name": "vscode-extension-refactorer",
-      "description": "This skill provides expert-level guidance for refactoring VS Code extension code. Use when extracting classes or functions, reducing code duplication, improving type safety, reorganizing module struct",
-      "repo": "s-hiraoku/vscode-sidebar-terminal",
-      "path": "data/vscode-extension-refactorer",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "vscode",
-        "extension",
-        "refactorer"
-      ],
-      "stars": 6,
-      "install": "s-hiraoku/vscode-sidebar-terminal/data/vscode-extension-refactorer",
       "source": "local"
     },
     {
@@ -35642,22 +35382,6 @@
       "name": "vscode-tdd-expert",
       "description": "This skill provides expert-level guidance for Test-Driven Development (TDD) in VS Code extension development following t-wada methodology. Use when writing tests before implementation, creating compre",
       "repo": "s-hiraoku/vscode-sidebar-terminal",
-      "path": "data/vscode-tdd-expert",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "vscode",
-        "tdd",
-        "expert"
-      ],
-      "stars": 6,
-      "install": "s-hiraoku/vscode-sidebar-terminal/data/vscode-tdd-expert",
-      "source": "local"
-    },
-    {
-      "name": "vscode-tdd-expert",
-      "description": "This skill provides expert-level guidance for Test-Driven Development (TDD) in VS Code extension development following t-wada methodology. Use when writing tests before implementation, creating compre",
-      "repo": "s-hiraoku/vscode-sidebar-terminal",
       "path": ".claude/skills/vscode-tdd-expert",
       "branch": "main",
       "category": "development",
@@ -35668,22 +35392,6 @@
       ],
       "stars": 6,
       "install": "s-hiraoku/vscode-sidebar-terminal/.claude/skills/vscode-tdd-expert",
-      "source": "local"
-    },
-    {
-      "name": "vscode-webview-expert",
-      "description": "This skill provides expert-level guidance for implementing VS Code WebView features. Use when creating WebView panels, implementing secure CSP policies, handling Extension-WebView communication, manag",
-      "repo": "s-hiraoku/vscode-sidebar-terminal",
-      "path": "data/vscode-webview-expert",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "vscode",
-        "webview",
-        "expert"
-      ],
-      "stars": 6,
-      "install": "s-hiraoku/vscode-sidebar-terminal/data/vscode-webview-expert",
       "source": "local"
     },
     {
@@ -39222,22 +38930,6 @@
       "name": "hammer-build-validate",
       "description": "Runs complete build validation pipeline for SDL3 HammerEngine including Debug build, smoke test execution, core test suite, and summary report generation. Use when the user wants to quickly validate t",
       "repo": "Ronin15/SDL3_HammerEngine_Template",
-      "path": "data/hammer-build-validate",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "hammer",
-        "build",
-        "validate"
-      ],
-      "stars": 4,
-      "install": "Ronin15/SDL3_HammerEngine_Template/data/hammer-build-validate",
-      "source": "local"
-    },
-    {
-      "name": "hammer-build-validate",
-      "description": "Runs complete build validation pipeline for SDL3 HammerEngine including Debug build, smoke test execution, core test suite, and summary report generation. Use when the user wants to quickly validate t",
-      "repo": "Ronin15/SDL3_HammerEngine_Template",
       "path": ".claude/skills/hammer-build-validate",
       "branch": "main",
       "category": "development",
@@ -39254,22 +38946,6 @@
       "name": "hammer-dependency-analyzer",
       "description": "Verify dependency structure and architecture health for SDL3 HammerEngine. Detects circular dependencies, excessive coupling, layer violations, header bloat, and provides dependency graph visualizatio",
       "repo": "Ronin15/SDL3_HammerEngine_Template",
-      "path": "data/hammer-dependency-analyzer",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "hammer",
-        "dependency",
-        "analyzer"
-      ],
-      "stars": 4,
-      "install": "Ronin15/SDL3_HammerEngine_Template/data/hammer-dependency-analyzer",
-      "source": "local"
-    },
-    {
-      "name": "hammer-dependency-analyzer",
-      "description": "Verify dependency structure and architecture health for SDL3 HammerEngine. Detects circular dependencies, excessive coupling, layer violations, header bloat, and provides dependency graph visualizatio",
-      "repo": "Ronin15/SDL3_HammerEngine_Template",
       "path": ".claude/skills/hammer-dependency-analyzer",
       "branch": "main",
       "category": "development",
@@ -39280,22 +38956,6 @@
       ],
       "stars": 4,
       "install": "Ronin15/SDL3_HammerEngine_Template/.claude/skills/hammer-dependency-analyzer",
-      "source": "local"
-    },
-    {
-      "name": "hammer-quality-check",
-      "description": "Runs comprehensive code quality checks for SDL3 HammerEngine including compilation warnings, static analysis (cppcheck), coding standards validation, threading safety verification, and architecture co",
-      "repo": "Ronin15/SDL3_HammerEngine_Template",
-      "path": "data/hammer-quality-check",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "hammer",
-        "quality",
-        "check"
-      ],
-      "stars": 4,
-      "install": "Ronin15/SDL3_HammerEngine_Template/data/hammer-quality-check",
       "source": "local"
     },
     {
@@ -41193,21 +40853,6 @@
       "source": "github.com/ThalesGroup/agilab"
     },
     {
-      "name": "analysis-swarm",
-      "description": "Multi-perspective code analysis using three AI personas (RYAN methodical analyst, FLASH rapid innovator, SOCRATES questioning facilitator) to balance thoroughness with pragmatism. Use when complex cod",
-      "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/analysis-swarm",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "analysis",
-        "swarm"
-      ],
-      "stars": 3,
-      "install": "d-o-hub/rust-self-learning-memory/data/analysis-swarm",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
       "name": "analyze",
       "description": "Invoke IMMEDIATELY via python script when user requests codebase analysis, architecture review, security assessment, or quality evaluation. Do NOT explore first - the script orchestrates exploration.",
       "repo": "rjmurillo/ai-agents",
@@ -41496,21 +41141,6 @@
       "name": "build-compile",
       "description": "Build Rust code with proper error handling and optimization for development, testing, and production. Use when compiling the self-learning memory project or troubleshooting build errors.",
       "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/build-compile",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "build",
-        "compile"
-      ],
-      "stars": 3,
-      "install": "d-o-hub/rust-self-learning-memory/data/build-compile",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "build-compile",
-      "description": "Build Rust code with proper error handling and optimization for development, testing, and production. Use when compiling the self-learning memory project or troubleshooting build errors.",
-      "repo": "d-o-hub/rust-self-learning-memory",
       "path": ".claude/skills/build-compile",
       "branch": "main",
       "category": "development",
@@ -41778,21 +41408,6 @@
       "name": "codebase-consolidation",
       "description": "Analyze, consolidate, and document codebases through multi-perspective analysis. Identifies duplicate code, refactoring opportunities, architectural patterns, and generates comprehensive reports. Use",
       "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/codebase-consolidation",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "codebase",
-        "consolidation"
-      ],
-      "stars": 3,
-      "install": "d-o-hub/rust-self-learning-memory/data/codebase-consolidation",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "codebase-consolidation",
-      "description": "Analyze, consolidate, and document codebases through multi-perspective analysis. Identifies duplicate code, refactoring opportunities, architectural patterns, and generates comprehensive reports. Use",
-      "repo": "d-o-hub/rust-self-learning-memory",
       "path": ".claude/skills/codebase-consolidation",
       "branch": "main",
       "category": "development",
@@ -42009,21 +41624,6 @@
       "stars": 3,
       "install": "laurigates/claude-plugins/development/custom-agent-definitions",
       "source": "github.com/laurigates/claude-plugins"
-    },
-    {
-      "name": "debug-troubleshoot",
-      "description": "Systematic debugging approach for Rust async code with Tokio, Turso, and redb. Use when diagnosing runtime issues, performance problems, async deadlocks, database connection issues, or panics.",
-      "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/debug-troubleshoot",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "debug",
-        "troubleshoot"
-      ],
-      "stars": 3,
-      "install": "d-o-hub/rust-self-learning-memory/data/debug-troubleshoot",
-      "source": "SkillsMP Synced Skills"
     },
     {
       "name": "debug-troubleshoot",
@@ -43180,20 +42780,6 @@
       ],
       "stars": 3,
       "install": "mcclowes/lea/.claude/skills/npm-publishing",
-      "source": "local"
-    },
-    {
-      "name": "nuxt-v4",
-      "description": "Production-ready Nuxt 4 framework development with SSR, composables,data fetching, server routes, and Cloudflare deployment.Use when: building Nuxt 4 applications, implementing SSR patterns,creating c",
-      "repo": "ChrisTowles/blog",
-      "path": "data/nuxt-v4",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "nuxt"
-      ],
-      "stars": 3,
-      "install": "ChrisTowles/blog/data/nuxt-v4",
       "source": "local"
     },
     {
@@ -44739,22 +44325,6 @@
       "name": "api-contract-validation",
       "description": "Detect breaking changes in API contracts (OpenAPI/Swagger specs)",
       "repo": "mehdic/bazinga",
-      "path": "data/api-contract-validation",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "api",
-        "contract",
-        "validation"
-      ],
-      "stars": 2,
-      "install": "mehdic/bazinga/data/api-contract-validation",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "api-contract-validation",
-      "description": "Detect breaking changes in API contracts (OpenAPI/Swagger specs)",
-      "repo": "mehdic/bazinga",
       "path": ".claude/skills/api-contract-validation",
       "branch": "main",
       "category": "development",
@@ -46120,21 +45690,6 @@
       "stars": 2,
       "install": "Koredotcom/docs/development/contact-center",
       "source": "github.com/Koredotcom/docs"
-    },
-    {
-      "name": "context-assembler",
-      "description": "Assembles relevant context for agent spawns with prioritized ranking. Ranks packages by relevance, enforces token budgets with graduated zones, captures error patterns for learning, and supports confi",
-      "repo": "mehdic/bazinga",
-      "path": "data/context-assembler",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "context",
-        "assembler"
-      ],
-      "stars": 2,
-      "install": "mehdic/bazinga/data/context-assembler",
-      "source": "SkillsMP Synced Skills"
     },
     {
       "name": "context-assembler",
@@ -49503,21 +49058,6 @@
       "name": "refine-issue",
       "description": "Refining issues with technical context and structured details. Use when expanding a brief bug, feature, or refactor description into a detailed issue suitable for developers and AI agents.",
       "repo": "bendrucker/claude",
-      "path": "data/refine-issue",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "refine",
-        "issue"
-      ],
-      "stars": 2,
-      "install": "bendrucker/claude/data/refine-issue",
-      "source": "local"
-    },
-    {
-      "name": "refine-issue",
-      "description": "Refining issues with technical context and structured details. Use when expanding a brief bug, feature, or refactor description into a detailed issue suitable for developers and AI agents.",
-      "repo": "bendrucker/claude",
       "path": "plugins/refine-issue/skills/refine-issue",
       "branch": "main",
       "category": "development",
@@ -49786,22 +49326,6 @@
       ],
       "stars": 2,
       "install": "inchan/zettel-memory/.claude/skills/sdd-tdd-workflow",
-      "source": "local"
-    },
-    {
-      "name": "sdv-mp-gamepad-audit",
-      "description": "This skill should be used when the user asks to \"check multiplayer support\", \"audit gamepad navigation\", \"verify split-screen\", or before committing changes to menu code. Also use when working on per-",
-      "repo": "liminalwarmth/StardewOutfitManager",
-      "path": "data/sdv-mp-gamepad-audit",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "sdv",
-        "gamepad",
-        "audit"
-      ],
-      "stars": 2,
-      "install": "liminalwarmth/StardewOutfitManager/data/sdv-mp-gamepad-audit",
       "source": "local"
     },
     {
@@ -50424,21 +49948,6 @@
       "name": "specialization-loader",
       "description": "Compose technology-specific agent identity and patterns. Invoke before spawning agents (Developer, SSE, QA, Tech Lead, RE, Investigator) to enhance expertise based on project stack. Returns composed s",
       "repo": "mehdic/bazinga",
-      "path": "data/specialization-loader",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "specialization",
-        "loader"
-      ],
-      "stars": 2,
-      "install": "mehdic/bazinga/data/specialization-loader",
-      "source": "local"
-    },
-    {
-      "name": "specialization-loader",
-      "description": "Compose technology-specific agent identity and patterns. Invoke before spawning agents (Developer, SSE, QA, Tech Lead, RE, Investigator) to enhance expertise based on project stack. Returns composed s",
-      "repo": "mehdic/bazinga",
       "path": ".claude/skills/specialization-loader",
       "branch": "main",
       "category": "development",
@@ -50598,21 +50107,6 @@
       ],
       "stars": 2,
       "install": "duc01226/EasyPlatform/.claude/skills/tasks-bug-diagnosis",
-      "source": "local"
-    },
-    {
-      "name": "tauri-dev",
-      "description": "Tauri desktop application development patterns. Use when building the SpecFlux desktop app, implementing IPC communication between Rust and React, managing windows, or testing Tauri commands.",
-      "repo": "cliangdev/specflux",
-      "path": "data/tauri-dev",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "tauri",
-        "dev"
-      ],
-      "stars": 2,
-      "install": "cliangdev/specflux/data/tauri-dev",
       "source": "local"
     },
     {
@@ -53357,21 +52851,6 @@
       ],
       "stars": 1,
       "install": "takumi12311123/dotfiles/.claude/skills/backend-go",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "backend-verification",
-      "description": "Automatically runs required Go checks after any backend code changes. Ensures go vet, gofmt, and go test pass before commits. Use whenever modifying files in the backend/ directory.",
-      "repo": "mesbahtanvir/ishkul",
-      "path": "data/backend-verification",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "backend",
-        "verification"
-      ],
-      "stars": 1,
-      "install": "mesbahtanvir/ishkul/data/backend-verification",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -57040,21 +56519,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "doc-flow",
-      "description": "AI-Driven Specification-Driven Development (SDD) workflow orchestrator - guides skill selection and general SDD methodology",
-      "repo": "vladm3105/aidoc-flow-framework",
-      "path": "data/doc-flow",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "doc",
-        "flow"
-      ],
-      "stars": 1,
-      "install": "vladm3105/aidoc-flow-framework/data/doc-flow",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
       "name": "docker-basics",
       "description": "Apply when containerizing applications: writing Dockerfiles, docker-compose configurations, and multi-stage builds.",
       "repo": "CoderMariusz/MonoPilot",
@@ -60579,21 +60043,6 @@
       "name": "home-assistant",
       "description": "This skill should be used when helping with Home Assistant setup, including creating automations, modifying dashboards, checking entity states, debugging automations, and managing the smart home confi",
       "repo": "cullenmcdermott/nix-config",
-      "path": "data/home-assistant",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "home",
-        "assistant"
-      ],
-      "stars": 1,
-      "install": "cullenmcdermott/nix-config/data/home-assistant",
-      "source": "local"
-    },
-    {
-      "name": "home-assistant",
-      "description": "This skill should be used when helping with Home Assistant setup, including creating automations, modifying dashboards, checking entity states, debugging automations, and managing the smart home confi",
-      "repo": "cullenmcdermott/nix-config",
       "path": "skills/home-assistant",
       "branch": "main",
       "category": "development",
@@ -61406,21 +60855,6 @@
       ],
       "stars": 1,
       "install": "pluginagentmarketplace/custom-plugin-kotlin/skills/kotlin-compose",
-      "source": "local"
-    },
-    {
-      "name": "kotlin-coroutines",
-      "description": "Kotlin coroutines - structured concurrency, Flows, exception handling",
-      "repo": "pluginagentmarketplace/custom-plugin-kotlin",
-      "path": "data/kotlin-coroutines",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "kotlin",
-        "coroutines"
-      ],
-      "stars": 1,
-      "install": "pluginagentmarketplace/custom-plugin-kotlin/data/kotlin-coroutines",
       "source": "local"
     },
     {
@@ -66774,20 +66208,6 @@
       "name": "serghei-qa",
       "description": "Sarcastic QA Lead who audits codebases for code smells, anti-patterns, and WTF moments. Provides best-practice fixes with cutting wit. Use for code reviews and quality audits.",
       "repo": "fotescodev/portfolio",
-      "path": "data/serghei-qa",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "serghei"
-      ],
-      "stars": 1,
-      "install": "fotescodev/portfolio/data/serghei-qa",
-      "source": "local"
-    },
-    {
-      "name": "serghei-qa",
-      "description": "Sarcastic QA Lead who audits codebases for code smells, anti-patterns, and WTF moments. Provides best-practice fixes with cutting wit. Use for code reviews and quality audits.",
-      "repo": "fotescodev/portfolio",
       "path": ".claude/skills/serghei-qa",
       "branch": "main",
       "category": "development",
@@ -67892,20 +67312,6 @@
       "name": "subjects",
       "description": "Explore denmark statistics subject hierarchy for all fact tables",
       "repo": "josca42/varro",
-      "path": "data/subjects",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "subjects"
-      ],
-      "stars": 1,
-      "install": "josca42/varro/data/subjects",
-      "source": "local"
-    },
-    {
-      "name": "subjects",
-      "description": "Explore denmark statistics subject hierarchy for all fact tables",
-      "repo": "josca42/varro",
       "path": ".claude/skills/subjects",
       "branch": "main",
       "category": "development",
@@ -68523,22 +67929,6 @@
       ],
       "stars": 1,
       "install": "dkyazzentwatwa/chatgpt-skills/territory-mapper",
-      "source": "local"
-    },
-    {
-      "name": "test-async-guardian",
-      "description": "Flutter/Dart 測試異步資源管理守護者。用於：(1) 診斷測試卡住問題，(2) 審查測試代碼中的異步資源清理，(3) 提供 tearDown 最佳實踐，(4) 掃描潛在的資源洩漏風險。觸發場景：測試卡住、撰寫新測試、Code Review 測試代碼、執行 flutter test 前自動掃描。",
-      "repo": "tarrragon/claude",
-      "path": "data/test-async-guardian",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "test",
-        "async",
-        "guardian"
-      ],
-      "stars": 1,
-      "install": "tarrragon/claude/data/test-async-guardian",
       "source": "local"
     },
     {
@@ -76202,18 +75592,6 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
-      "name": "ansible-role-creator",
-      "description": "Ansible Role Creator - Auto-activating skill for DevOps Advanced.Triggers on: ansible role creator, ansible role creatorPart of the DevOps Advanced skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/ansible-role-creator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/ansible-role-creator",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
       "name": "ansible-role-init",
       "description": "Scaffold a new Ansible role via ansible-galaxy init",
       "repo": "jphetphoumy/skillstack",
@@ -76558,22 +75936,6 @@
       "stars": 0,
       "install": "enuno/claude-command-and-control/INTEGRATION/processed/aos-sqlite",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "apc-code-samples",
-      "description": "TypeScript and Node.js code samples for APC Mini MK2 development. Use when user needs \"code example\", \"implementation\", \"easymidi\", \"@julusian/midi\", \"sample code\", \"how to implement\", or wants workin",
-      "repo": "naporin0624/claude-plugin-apc-mini",
-      "path": "data/apc-code-samples",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "apc",
-        "code",
-        "samples"
-      ],
-      "stars": 0,
-      "install": "naporin0624/claude-plugin-apc-mini/data/apc-code-samples",
-      "source": "SkillsMP Synced Skills"
     },
     {
       "name": "apc-code-samples",
@@ -78821,18 +78183,6 @@
       "tags": [],
       "stars": 0,
       "install": "tuist/claude-marketplace/development/argus-build-diagnostics",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "aria-attribute-helper",
-      "description": "Aria Attribute Helper - Auto-activating skill for Frontend Development.Triggers on: aria attribute helper, aria attribute helperPart of the Frontend Development skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/aria-attribute-helper",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/aria-attribute-helper",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -83343,36 +82693,12 @@
       "name": "bazinga-db-agents",
       "description": "Agent logs, reasoning, and token tracking. Use when logging interactions, saving reasoning, tracking tokens, or managing events.",
       "repo": "mehdic/bazinga",
-      "path": "data/bazinga-db-agents",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "mehdic/bazinga/data/bazinga-db-agents",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "bazinga-db-agents",
-      "description": "Agent logs, reasoning, and token tracking. Use when logging interactions, saving reasoning, tracking tokens, or managing events.",
-      "repo": "mehdic/bazinga",
       "path": ".claude/skills/bazinga-db-agents",
       "branch": "main",
       "category": "development",
       "tags": [],
       "stars": 0,
       "install": "mehdic/bazinga/.claude/skills/bazinga-db-agents",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "bazinga-db-context",
-      "description": "Context packages and learning patterns. Use when managing context packages, error patterns, or strategies.",
-      "repo": "mehdic/bazinga",
-      "path": "data/bazinga-db-context",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "mehdic/bazinga/data/bazinga-db-context",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -88589,18 +87915,6 @@
       "name": "calculating-crypto-taxes",
       "description": "Calculate cryptocurrency tax obligations with cost basis tracking and jurisdiction rules.Use when calculating crypto tax obligations.Trigger with phrases like \"calculate crypto taxes\", \"compute tax li",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/calculating-crypto-taxes",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/calculating-crypto-taxes",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "calculating-crypto-taxes",
-      "description": "Calculate cryptocurrency tax obligations with cost basis tracking and jurisdiction rules.Use when calculating crypto tax obligations.Trigger with phrases like \"calculate crypto taxes\", \"compute tax li",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/crypto/crypto-tax-calculator/skills/calculating-crypto-taxes",
       "branch": "main",
       "category": "development",
@@ -90341,21 +89655,6 @@
       "name": "charm-stack",
       "description": "Build terminal UIs with Bubbletea, Bubbles, Lipgloss, and Huh. Use when creating TUI applications, interactive forms, styled terminal output, or when user mentions Bubbletea, Bubbles, Lipgloss, Huh, C",
       "repo": "yurifrl/cly",
-      "path": "data/charm-stack",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "charm",
-        "stack"
-      ],
-      "stars": 0,
-      "install": "yurifrl/cly/data/charm-stack",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "charm-stack",
-      "description": "Build terminal UIs with Bubbletea, Bubbles, Lipgloss, and Huh. Use when creating TUI applications, interactive forms, styled terminal output, or when user mentions Bubbletea, Bubbles, Lipgloss, Huh, C",
-      "repo": "yurifrl/cly",
       "path": ".claude/skills/charm-stack",
       "branch": "main",
       "category": "development",
@@ -90751,21 +90050,6 @@
       "name": "check-alerts",
       "description": "Check currently firing Grafana alerts, analyze alert status, and investigate alert issues in the Kagenti platform",
       "repo": "redhat-et/kagenti-demo-deployment",
-      "path": "data/check-alerts",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "check",
-        "alerts"
-      ],
-      "stars": 0,
-      "install": "redhat-et/kagenti-demo-deployment/data/check-alerts",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "check-alerts",
-      "description": "Check currently firing Grafana alerts, analyze alert status, and investigate alert issues in the Kagenti platform",
-      "repo": "redhat-et/kagenti-demo-deployment",
       "path": ".claude/skills/check-alerts",
       "branch": "main",
       "category": "development",
@@ -90896,21 +90180,6 @@
       "stars": 0,
       "install": "bencassie/flywheel/development/check-link-strength",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "check-logs",
-      "description": "Query and analyze logs using Grafana Loki for the Kagenti platform, search for errors, and investigate issues",
-      "repo": "redhat-et/kagenti-demo-deployment",
-      "path": "data/check-logs",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "check",
-        "logs"
-      ],
-      "stars": 0,
-      "install": "redhat-et/kagenti-demo-deployment/data/check-logs",
-      "source": "SkillsMP Synced Skills"
     },
     {
       "name": "check-logs",
@@ -93082,18 +92351,6 @@
       "name": "claude-md-authoring",
       "description": "Creating and maintaining CLAUDE.md project memory files that provide non-obvious codebase context. Use when (1) creating a new CLAUDE.md for a project, (2) adding architectural patterns or design deci",
       "repo": "sammcj/agentic-coding",
-      "path": "data/claude-md-authoring",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "sammcj/agentic-coding/data/claude-md-authoring",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "claude-md-authoring",
-      "description": "Creating and maintaining CLAUDE.md project memory files that provide non-obvious codebase context. Use when (1) creating a new CLAUDE.md for a project, (2) adding architectural patterns or design deci",
-      "repo": "sammcj/agentic-coding",
       "path": "Claude/skills/claude-md-authoring",
       "branch": "main",
       "category": "development",
@@ -93839,18 +93096,6 @@
       "name": "clean-code-developer",
       "description": "Assist developers in writing clean, maintainable code following software engineering best practices. Use when conducting code reviews, refactoring code, enforcing coding standards, seeking guidance on",
       "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/clean-code-developer",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "d-o-hub/rust-self-learning-memory/data/clean-code-developer",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "clean-code-developer",
-      "description": "Assist developers in writing clean, maintainable code following software engineering best practices. Use when conducting code reviews, refactoring code, enforcing coding standards, seeking guidance on",
-      "repo": "d-o-hub/rust-self-learning-memory",
       "path": ".opencode/skill/clean-code-developer",
       "branch": "main",
       "category": "development",
@@ -94492,18 +93737,6 @@
       "name": "clippy-lints",
       "description": "Use when applying Clippy lint categories for Rust code including correctness, performance, style, and custom lint configuration.",
       "repo": "TheBushidoCollective/han",
-      "path": "data/clippy-lints",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/clippy-lints",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "clippy-lints",
-      "description": "Use when applying Clippy lint categories for Rust code including correctness, performance, style, and custom lint configuration.",
-      "repo": "TheBushidoCollective/han",
       "path": "jutsu/jutsu-clippy/skills/clippy-lints",
       "branch": "main",
       "category": "development",
@@ -95012,18 +94245,6 @@
       "name": "cloudflare-debug",
       "description": "Debugging patterns for Cloudflare Workers. Activates when troubleshooting errors, checking logs, or investigating production issues.",
       "repo": "CavellTopDev/pitchey-app",
-      "path": "data/cloudflare-debug",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "CavellTopDev/pitchey-app/data/cloudflare-debug",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "cloudflare-debug",
-      "description": "Debugging patterns for Cloudflare Workers. Activates when troubleshooting errors, checking logs, or investigating production issues.",
-      "repo": "CavellTopDev/pitchey-app",
       "path": ".claude/skills/cloudflare-debug",
       "branch": "main",
       "category": "development",
@@ -95386,18 +94607,6 @@
       "name": "cobra-modularity",
       "description": "Build modular CLI applications with Cobra framework. Use when structuring CLI commands, implementing modular command architecture, handling flags and arguments, or when user mentions Cobra, CLI modula",
       "repo": "yurifrl/cly",
-      "path": "data/cobra-modularity",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "yurifrl/cly/data/cobra-modularity",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "cobra-modularity",
-      "description": "Build modular CLI applications with Cobra framework. Use when structuring CLI commands, implementing modular command architecture, handling flags and arguments, or when user mentions Cobra, CLI modula",
-      "repo": "yurifrl/cly",
       "path": ".claude/skills/cobra-modularity",
       "branch": "main",
       "category": "development",
@@ -95543,18 +94752,6 @@
       "stars": 0,
       "install": "AEtherlight-ai/lumina/.claude/skills/code-analyze",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "code-annotation-patterns",
-      "description": "Use when annotating code with structured metadata, tags, and markers for AI-assisted development workflows. Covers annotation formats, semantic tags, and integration with development tools.",
-      "repo": "TheBushidoCollective/han",
-      "path": "data/code-annotation-patterns",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/code-annotation-patterns",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "code-annotation-patterns",
@@ -97616,18 +96813,6 @@
       "name": "code-simplification",
       "description": "Use this skill when you need to review and refactor code to make it simpler, more maintainable, and easier to understand. Helps with identifying overly complex solutions, unnecessary abstractions.",
       "repo": "sammcj/agentic-coding",
-      "path": "data/code-simplification",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "sammcj/agentic-coding/data/code-simplification",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "code-simplification",
-      "description": "Use this skill when you need to review and refactor code to make it simpler, more maintainable, and easier to understand. Helps with identifying overly complex solutions, unnecessary abstractions.",
-      "repo": "sammcj/agentic-coding",
       "path": "Claude/skills/code-simplification",
       "branch": "main",
       "category": "development",
@@ -98336,18 +97521,6 @@
       "name": "codebase-locator",
       "description": "Locates files, directories, and components relevant to a feature or task. Call `codebase-locator` with human language prompt describing what you're looking for. Basically a \"Super Grep/Glob/LS tool\" —",
       "repo": "billlzzz10/bl1nk-mood",
-      "path": "data/codebase-locator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "billlzzz10/bl1nk-mood/data/codebase-locator",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "codebase-locator",
-      "description": "Locates files, directories, and components relevant to a feature or task. Call `codebase-locator` with human language prompt describing what you're looking for. Basically a \"Super Grep/Glob/LS tool\" —",
-      "repo": "billlzzz10/bl1nk-mood",
       "path": ".opencode/skill/codebase-locator",
       "branch": "main",
       "category": "development",
@@ -98395,18 +97568,6 @@
       "stars": 0,
       "install": "doctorduke/claude-config/development/codebase-onboarding-analyzer",
       "source": "local"
-    },
-    {
-      "name": "codebase-overview",
-      "description": "Quickly understand a new codebase's architecture, tech stack, and patterns. Use when user asks \"what is this project\", \"project overview\", \"how is this codebase structured\", \"what tech stack\", or when",
-      "repo": "lis186/SourceAtlas",
-      "path": "data/codebase-overview",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "lis186/SourceAtlas/data/codebase-overview",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "codebase-overview",
@@ -98705,18 +97866,6 @@
       "stars": 0,
       "install": "caiokf/dev-profile/.claude/skills/coderabbit-request",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "coderabbit-review",
-      "description": "Perform code review using CodeRabbit. Must use this skill if instructed to perform a CodeRabbit review.",
-      "repo": "shogogg/dotfiles",
-      "path": "data/coderabbit-review",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "shogogg/dotfiles/data/coderabbit-review",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "coderabbit-review",
@@ -99939,18 +99088,6 @@
       "name": "cognitive-load-assessment",
       "description": "Measure and manage team cognitive load",
       "repo": "melodic-software/claude-code-plugins",
-      "path": "data/cognitive-load-assessment",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "melodic-software/claude-code-plugins/data/cognitive-load-assessment",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "cognitive-load-assessment",
-      "description": "Measure and manage team cognitive load",
-      "repo": "melodic-software/claude-code-plugins",
       "path": "plugins/team-design/skills/cognitive-load-assessment",
       "branch": "main",
       "category": "development",
@@ -100624,18 +99761,6 @@
       "stars": 0,
       "install": "wlfmnstr/agentic-knowledge-base/development/commands-wlfmnstr-agentic-knowledge-bas",
       "source": "github.com/wlfmnstr/agentic-knowledge-base"
-    },
-    {
-      "name": "comment-cleanup",
-      "description": "Guidelines for comments in code. Use when adding, editing, or removing comments.",
-      "repo": "motlin/claude-code-plugins",
-      "path": "data/comment-cleanup",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "motlin/claude-code-plugins/data/comment-cleanup",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "comment-cleanup",
@@ -106166,18 +105291,6 @@
       "name": "cover-letter",
       "description": "Create tailored cover letters that complement your resume. Use after generating a resume with /resume-builder. Requires the generated resume to ensure consistency in achievements and messaging.",
       "repo": "ewurch/bragger",
-      "path": "data/cover-letter",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "ewurch/bragger/data/cover-letter",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "cover-letter",
-      "description": "Create tailored cover letters that complement your resume. Use after generating a resume with /resume-builder. Requires the generated resume to ensure consistency in achievements and messaging.",
-      "repo": "ewurch/bragger",
       "path": "templates/skills/cover-letter",
       "branch": "main",
       "category": "development",
@@ -107398,18 +106511,6 @@
       "name": "create-slidev-presentation",
       "description": "This skill should be used when asked to create or edit Slidev (sli.dev) presentation slide decks.",
       "repo": "AJBcoding/claude-skill-eval",
-      "path": "data/create-slidev-presentation",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "AJBcoding/claude-skill-eval/data/create-slidev-presentation",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "create-slidev-presentation",
-      "description": "This skill should be used when asked to create or edit Slidev (sli.dev) presentation slide decks.",
-      "repo": "AJBcoding/claude-skill-eval",
       "path": "agentic-coding-main/Claude/skills/create-slidev-presentation",
       "branch": "main",
       "category": "development",
@@ -108372,18 +107473,6 @@
       "name": "critical-thinking-logical-reasoning",
       "description": "Critical thinking and logical reasoning analysis skills for when you are explicitly asked to critically analyse written content such as articles, blogs, transcripts and reports (not code).",
       "repo": "sammcj/agentic-coding",
-      "path": "data/critical-thinking-logical-reasoning",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "sammcj/agentic-coding/data/critical-thinking-logical-reasoning",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "critical-thinking-logical-reasoning",
-      "description": "Critical thinking and logical reasoning analysis skills for when you are explicitly asked to critically analyse written content such as articles, blogs, transcripts and reports (not code).",
-      "repo": "sammcj/agentic-coding",
       "path": "Claude/skills/critical-thinking-logical-reasoning",
       "branch": "main",
       "category": "development",
@@ -108578,18 +107667,6 @@
       "name": "crystal-engineer",
       "description": "Use when working with Crystal language development including WebSocket communication, TLS/SSL configuration, HTTP frameworks, ORM operations, and high-performance concurrent systems.",
       "repo": "TheBushidoCollective/han",
-      "path": "data/crystal-engineer",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/crystal-engineer",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "crystal-engineer",
-      "description": "Use when working with Crystal language development including WebSocket communication, TLS/SSL configuration, HTTP frameworks, ORM operations, and high-performance concurrent systems.",
-      "repo": "TheBushidoCollective/han",
       "path": "jutsu/jutsu-crystal/skills/crystal-engineer",
       "branch": "main",
       "category": "development",
@@ -108769,18 +107846,6 @@
       "stars": 0,
       "install": "gitcloneid/extension-collection-geminicli/csharp-dotnet-debugging",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "csharp-nullable-types",
-      "description": "Use when C# nullable reference types and value types for null safety, nullable annotations, and patterns for handling null values.",
-      "repo": "TheBushidoCollective/han",
-      "path": "data/csharp-nullable-types",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/csharp-nullable-types",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "csharp-project-expert",
@@ -114067,18 +113132,6 @@
       "name": "detecting-data-anomalies",
       "description": "Identify anomalies and outliers in datasets using machine learning algorithms.Use when analyzing data for unusual patterns, outliers, or unexpected deviations from normal behavior.Trigger with phrases",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/detecting-data-anomalies",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/detecting-data-anomalies",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "detecting-data-anomalies",
-      "description": "Identify anomalies and outliers in datasets using machine learning algorithms.Use when analyzing data for unusual patterns, outliers, or unexpected deviations from normal behavior.Trigger with phrases",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/ai-ml/anomaly-detection-system/skills/detecting-data-anomalies",
       "branch": "main",
       "category": "development",
@@ -117486,21 +116539,6 @@
       "stars": 0,
       "install": "terraphim/codex-skills/data/disciplined-implementation",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "discord-ops",
-      "description": "Discord 서버 운영 자동화 skill. MCP 서버를 통해 메시지 전송, 채널 관리, 역할 부여 등 수행. Discord 관련 작업, 서버 운영, 커뮤니티 관리 요청 시 사용.",
-      "repo": "stkang9409/ai_discord_bot",
-      "path": "data/discord-ops",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "discord",
-        "ops"
-      ],
-      "stars": 0,
-      "install": "stkang9409/ai_discord_bot/data/discord-ops",
-      "source": "SkillsMP Synced Skills"
     },
     {
       "name": "discord-ops",
@@ -121735,18 +120773,6 @@
       "name": "elixir-pattern-matching",
       "description": "Use when Elixir pattern matching including function clauses, case statements, with statements, and destructuring. Use for elegant control flow.",
       "repo": "TheBushidoCollective/han",
-      "path": "data/elixir-pattern-matching",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/elixir-pattern-matching",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "elixir-pattern-matching",
-      "description": "Use when Elixir pattern matching including function clauses, case statements, with statements, and destructuring. Use for elegant control flow.",
-      "repo": "TheBushidoCollective/han",
       "path": "jutsu/jutsu-elixir/skills/elixir-pattern-matching",
       "branch": "main",
       "category": "development",
@@ -123473,18 +122499,6 @@
       "tags": [],
       "stars": 0,
       "install": "wollfoo/claude-setup/development/equilateral-agents-refactored",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "erlang-concurrency",
-      "description": "Use when erlang's concurrency model including lightweight processes, message passing, process links and monitors, error handling patterns, selective receive, and building massively concurrent systems",
-      "repo": "TheBushidoCollective/han",
-      "path": "data/erlang-concurrency",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/erlang-concurrency",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -128013,18 +127027,6 @@
       "name": "file-issue",
       "description": "File a bug report or feature request to a project's GitHub repository",
       "repo": "tnez/docent",
-      "path": "data/file-issue",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "tnez/docent/data/file-issue",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "file-issue",
-      "description": "File a bug report or feature request to a project's GitHub repository",
-      "repo": "tnez/docent",
       "path": "skills/github/file-issue",
       "branch": "main",
       "category": "development",
@@ -131334,18 +130336,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "form-builder-helper",
-      "description": "Form Builder Helper - Auto-activating skill for Business Automation.Triggers on: form builder helper, form builder helperPart of the Business Automation skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/form-builder-helper",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/form-builder-helper",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
       "name": "form-creator",
       "description": "Create forms, validation schemas, and CRUD API endpoints. Use when building new data entry features or managing existing forms.",
       "repo": "AayushBaniya2006/blinkfund",
@@ -133268,22 +132258,6 @@
       "stars": 0,
       "install": "Deefunxion/pixel-flick-frenzy/development/game-development-deefunxion-pixel-flick-frenzy",
       "source": "github.com/Deefunxion/pixel-flick-frenzy"
-    },
-    {
-      "name": "game-experience-core",
-      "description": "ゲームの「面白さ」を再現可能な構造として言語化するスキル。以下の場面で使用: (1)新規ゲーム設計時に体験コアを定義する (2)既存ゲームの面白さを構造的に分析する (3)「ゲームの面白さを言語化したい」「体験を設計したい」と言われた時。判断・行動・学習ループを中心に、リソース設計と失敗設計を含む包括的な体験定義書を生成する。",
-      "repo": "yaguma/atelier",
-      "path": "data/game-experience-core",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "game",
-        "experience",
-        "core"
-      ],
-      "stars": 0,
-      "install": "yaguma/atelier/data/game-experience-core",
-      "source": "local"
     },
     {
       "name": "game-experience-core",
@@ -138191,18 +137165,6 @@
       "name": "git-worktree-manager",
       "description": "Manage git worktrees for efficient multi-branch development. Use when you need to create worktrees for feature branches, organize worktree directories, clean up unused worktrees, or implement worktree",
       "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/git-worktree-manager",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "d-o-hub/rust-self-learning-memory/data/git-worktree-manager",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "git-worktree-manager",
-      "description": "Manage git worktrees for efficient multi-branch development. Use when you need to create worktrees for feature branches, organize worktree directories, clean up unused worktrees, or implement worktree",
-      "repo": "d-o-hub/rust-self-learning-memory",
       "path": ".opencode/skill/git-worktree-manager",
       "branch": "main",
       "category": "development",
@@ -139112,18 +138074,6 @@
       "source": "local"
     },
     {
-      "name": "github-issue-creation",
-      "description": "Create well-structured GitHub issues using the gh CLI tool. Use when the user wants to create a GitHub issue, track features, bugs, refactoring tasks, or technical debt for the go-crypto-wallet reposi",
-      "repo": "hiromaily/go-crypto-wallet",
-      "path": "data/github-issue-creation",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "hiromaily/go-crypto-wallet/data/github-issue-creation",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
       "name": "github-issue-fetcher",
       "description": "This skill should be used when users need to fetch GitHub issues from the current repository, including getting the next issue to work on, retrieving specific issue fields (body, number, title, labels",
       "repo": "rawveg/skillsforge-marketplace",
@@ -139746,18 +138696,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/planned-skills/generated/20-enterprise-workflows/github-project-setup",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "github-release-best-practices",
-      "description": "Systematic approach to GitHub release preparation following 2025 best practices for Rust workspace projects",
-      "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/github-release-best-practices",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "d-o-hub/rust-self-learning-memory/data/github-release-best-practices",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -142675,18 +141613,6 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
-      "name": "graphql-mutation-builder",
-      "description": "Graphql Mutation Builder - Auto-activating skill for API Development.Triggers on: graphql mutation builder, graphql mutation builderPart of the API Development skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/graphql-mutation-builder",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/graphql-mutation-builder",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
       "name": "graphql-resolver-creator",
       "description": "Graphql Resolver Creator - Auto-activating skill for API Development.Triggers on: graphql resolver creator, graphql resolver creatorPart of the API Development skill category.",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
@@ -145322,18 +144248,6 @@
       "name": "hooks-validator",
       "description": "Validates React code for Rules of Hooks violations. Catches issues like hooks called after conditional returns that cause production crashes (React error",
       "repo": "mesbahtanvir/ishkul",
-      "path": "data/hooks-validator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "mesbahtanvir/ishkul/data/hooks-validator",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "hooks-validator",
-      "description": "Validates React code for Rules of Hooks violations. Catches issues like hooks called after conditional returns that cause production crashes (React error",
-      "repo": "mesbahtanvir/ishkul",
       "path": ".claude/skills/hooks-validator",
       "branch": "main",
       "category": "development",
@@ -145635,22 +144549,6 @@
       "stars": 0,
       "install": "HubbleNetwork/agent-plugins/hubble-cloud-api-skill/skills/hubble-cloud-api",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "hubspot-nango-integration",
-      "description": "Use when writing HubSpot integration code in Nango - HubSpot-specific guidance on Search API for incremental syncs, property name variations, rate limits, and OAuth introspection",
-      "repo": "NangoHQ/ai-ide-prompts",
-      "path": "data/hubspot-nango-integration",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "hubspot",
-        "nango",
-        "integration"
-      ],
-      "stars": 0,
-      "install": "NangoHQ/ai-ide-prompts/data/hubspot-nango-integration",
-      "source": "local"
     },
     {
       "name": "hubspot-nango-integration",
@@ -146251,20 +145149,6 @@
       "name": "ic-curate",
       "description": "Curate external IC10 resources without generating code. Use when user wants to find existing scripts, tutorials, or community solutions for Stationeers automation.",
       "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-curate",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "curate"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-curate",
-      "source": "local"
-    },
-    {
-      "name": "ic-curate",
-      "description": "Curate external IC10 resources without generating code. Use when user wants to find existing scripts, tutorials, or community solutions for Stationeers automation.",
-      "repo": "smileynet/stationeers-companion",
       "path": ".claude/skills/ic-curate",
       "branch": "main",
       "category": "development",
@@ -146273,20 +145157,6 @@
       ],
       "stars": 0,
       "install": "smileynet/stationeers-companion/.claude/skills/ic-curate",
-      "source": "local"
-    },
-    {
-      "name": "ic-debug",
-      "description": "Debug and fix IC10 code issues. Use when user has IC10 code that isn't working, has errors, or behaves unexpectedly in Stationeers.",
-      "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-debug",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "debug"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-debug",
       "source": "local"
     },
     {
@@ -146307,20 +145177,6 @@
       "name": "ic-example",
       "description": "Find example IC10 code for common patterns. Use when user asks for examples, templates, or sample code for Stationeers automation like airlocks, pressure control, solar tracking, or furnace management",
       "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-example",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "example"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-example",
-      "source": "local"
-    },
-    {
-      "name": "ic-example",
-      "description": "Find example IC10 code for common patterns. Use when user asks for examples, templates, or sample code for Stationeers automation like airlocks, pressure control, solar tracking, or furnace management",
-      "repo": "smileynet/stationeers-companion",
       "path": ".claude/skills/ic-example",
       "branch": "main",
       "category": "development",
@@ -146329,20 +145185,6 @@
       ],
       "stars": 0,
       "install": "smileynet/stationeers-companion/.claude/skills/ic-example",
-      "source": "local"
-    },
-    {
-      "name": "ic-explain",
-      "description": "Explain IC10 code behavior in plain English. Use when user pastes IC10 code and asks what it does, how it works, or wants to understand existing Stationeers scripts.",
-      "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-explain",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "explain"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-explain",
       "source": "local"
     },
     {
@@ -146363,20 +145205,6 @@
       "name": "ic-generate",
       "description": "Generate IC10 code from natural language descriptions. Use when user wants to create new IC10 code, asks for automation scripts, or needs IC10 implementation for devices like vents, furnaces, sensors,",
       "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-generate",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "generate"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-generate",
-      "source": "local"
-    },
-    {
-      "name": "ic-generate",
-      "description": "Generate IC10 code from natural language descriptions. Use when user wants to create new IC10 code, asks for automation scripts, or needs IC10 implementation for devices like vents, furnaces, sensors,",
-      "repo": "smileynet/stationeers-companion",
       "path": ".claude/skills/ic-generate",
       "branch": "main",
       "category": "development",
@@ -146385,20 +145213,6 @@
       ],
       "stars": 0,
       "install": "smileynet/stationeers-companion/.claude/skills/ic-generate",
-      "source": "local"
-    },
-    {
-      "name": "ic-lookup",
-      "description": "Look up Stationeers device properties and IC10 instruction syntax. Use when user asks about logic values, device pins, prefab hashes, or IC10 command syntax.",
-      "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-lookup",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "lookup"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-lookup",
       "source": "local"
     },
     {
@@ -146419,20 +145233,6 @@
       "name": "ic-migrate",
       "description": "Migrate old IC10 code to work with current Stationeers version. Use when user has legacy IC10 scripts that don't work due to game updates or breaking changes.",
       "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-migrate",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "migrate"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-migrate",
-      "source": "local"
-    },
-    {
-      "name": "ic-migrate",
-      "description": "Migrate old IC10 code to work with current Stationeers version. Use when user has legacy IC10 scripts that don't work due to game updates or breaking changes.",
-      "repo": "smileynet/stationeers-companion",
       "path": ".claude/skills/ic-migrate",
       "branch": "main",
       "category": "development",
@@ -146441,20 +145241,6 @@
       ],
       "stars": 0,
       "install": "smileynet/stationeers-companion/.claude/skills/ic-migrate",
-      "source": "local"
-    },
-    {
-      "name": "ic-optimize",
-      "description": "Optimize IC10 code for efficiency and line count. Use when user wants to reduce line count, improve performance, or refactor existing Stationeers IC10 code.",
-      "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-optimize",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "optimize"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-optimize",
       "source": "local"
     },
     {
@@ -146475,20 +145261,6 @@
       "name": "ic-refactor",
       "description": "Refactor IC10 code for clarity and structure. Use when user wants to reorganize code, apply design patterns, improve naming, or make code more maintainable without changing functionality.",
       "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-refactor",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "refactor"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-refactor",
-      "source": "local"
-    },
-    {
-      "name": "ic-refactor",
-      "description": "Refactor IC10 code for clarity and structure. Use when user wants to reorganize code, apply design patterns, improve naming, or make code more maintainable without changing functionality.",
-      "repo": "smileynet/stationeers-companion",
       "path": ".claude/skills/ic-refactor",
       "branch": "main",
       "category": "development",
@@ -146497,20 +145269,6 @@
       ],
       "stars": 0,
       "install": "smileynet/stationeers-companion/.claude/skills/ic-refactor",
-      "source": "local"
-    },
-    {
-      "name": "ic-setup",
-      "description": "Generate hardware setup and wiring instructions for IC10 code. Use when user wants to know how to physically connect devices to use their IC10 scripts.",
-      "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-setup",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "setup"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-setup",
       "source": "local"
     },
     {
@@ -146531,20 +145289,6 @@
       "name": "ic-test",
       "description": "Test IC10 code for correctness and logic bugs. Use when user wants to verify IC10 code works through test cases or simulation analysis.",
       "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-test",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "test"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-test",
-      "source": "local"
-    },
-    {
-      "name": "ic-test",
-      "description": "Test IC10 code for correctness and logic bugs. Use when user wants to verify IC10 code works through test cases or simulation analysis.",
-      "repo": "smileynet/stationeers-companion",
       "path": ".claude/skills/ic-test",
       "branch": "main",
       "category": "development",
@@ -146553,20 +145297,6 @@
       ],
       "stars": 0,
       "install": "smileynet/stationeers-companion/.claude/skills/ic-test",
-      "source": "local"
-    },
-    {
-      "name": "ic-validate",
-      "description": "Validate IC10 code for correctness. Use when user wants to check IC10 code for errors, constraint violations, or best practice issues before using it in Stationeers.",
-      "repo": "smileynet/stationeers-companion",
-      "path": "data/ic-validate",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "validate"
-      ],
-      "stars": 0,
-      "install": "smileynet/stationeers-companion/data/ic-validate",
       "source": "local"
     },
     {
@@ -146761,18 +145491,6 @@
       "tags": [],
       "stars": 0,
       "install": "reggiechan74/claude-plugins/plugins/claude-code-metaskill/skills/ide",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "idea-generation",
-      "description": "Work with IdeaForge's AI idea generation system. Triggers: generation flow, AI prompts, scoring system, duplicate detection, real-time logs, generation debugging. Pipeline: API → PromptBuilder → AI →",
-      "repo": "Holo00/IdeaForge",
-      "path": "data/idea-generation",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "Holo00/IdeaForge/data/idea-generation",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -152432,18 +151150,6 @@
       "name": "job-fit-analysis",
       "description": "Analyze fit between job requirements and background using lexicons - identifies gaps, develops reframing strategies, creates cover letter plan",
       "repo": "AJBcoding/claude-skill-eval",
-      "path": "data/job-fit-analysis",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "AJBcoding/claude-skill-eval/data/job-fit-analysis",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "job-fit-analysis",
-      "description": "Analyze fit between job requirements and background using lexicons - identifies gaps, develops reframing strategies, creates cover letter plan",
-      "repo": "AJBcoding/claude-skill-eval",
       "path": ".claude/skills/job-fit-analysis",
       "branch": "main",
       "category": "development",
@@ -152927,18 +151633,6 @@
       "tags": [],
       "stars": 0,
       "install": "vdesjardins/nix-config/development/jujutsu-workflow",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "jules-api",
-      "description": "Delegate asynchronous coding tasks to Jules (Google's AI coding agent) to maximize efficiency. Use for code reviews, refactoring, adding tests, bug fixes, and documentation. Proactively suggest Jules",
-      "repo": "franklinbaldo/egregora",
-      "path": "data/jules-api",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "franklinbaldo/egregora/data/jules-api",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -156915,18 +155609,6 @@
       "stars": 0,
       "install": "andronics/claude-plugin-css-pro/skills/layout-builder",
       "source": "local"
-    },
-    {
-      "name": "lazy-loading-implementer",
-      "description": "Lazy Loading Implementer - Auto-activating skill for Frontend Development.Triggers on: lazy loading implementer, lazy loading implementerPart of the Frontend Development skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/lazy-loading-implementer",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/lazy-loading-implementer",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "lazy-loading-implementer",
@@ -163576,21 +162258,6 @@
       "name": "mastering-typescript",
       "description": "Master enterprise-grade TypeScript development with type-safe patterns, modern tooling, and framework integration. This skill provides comprehensive guidance for TypeScript 5.9+, covering type system",
       "repo": "SpillwaveSolutions/mastering-typescript-skill",
-      "path": "data/mastering-typescript",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "mastering",
-        "typescript"
-      ],
-      "stars": 0,
-      "install": "SpillwaveSolutions/mastering-typescript-skill/data/mastering-typescript",
-      "source": "local"
-    },
-    {
-      "name": "mastering-typescript",
-      "description": "Master enterprise-grade TypeScript development with type-safe patterns, modern tooling, and framework integration. This skill provides comprehensive guidance for TypeScript 5.9+, covering type system",
-      "repo": "SpillwaveSolutions/mastering-typescript-skill",
       "path": "mastering-typescript",
       "branch": "main",
       "category": "development",
@@ -164077,21 +162744,6 @@
       "name": "mcp-client",
       "description": "Universal MCP client for connecting to any MCP server. Bundle scripts/mcp-client.py with your skill to enable dynamic tool discovery and execution without context bloat. Use when creating skills that",
       "repo": "mjunaidca/code-execution-mcp-agent-skills",
-      "path": "data/mcp-client",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "mcp",
-        "client"
-      ],
-      "stars": 0,
-      "install": "mjunaidca/code-execution-mcp-agent-skills/data/mcp-client",
-      "source": "local"
-    },
-    {
-      "name": "mcp-client",
-      "description": "Universal MCP client for connecting to any MCP server. Bundle scripts/mcp-client.py with your skill to enable dynamic tool discovery and execution without context bloat. Use when creating skills that",
-      "repo": "mjunaidca/code-execution-mcp-agent-skills",
       "path": ".claude/skills/mcp-client",
       "branch": "main",
       "category": "development",
@@ -164289,21 +162941,6 @@
       "stars": 0,
       "install": "standardbeagle/standardbeagle-tools/plugins/mcp-architect/skills/mcp-examples",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "mcp-expert",
-      "description": "Expert in Model Context Protocol (MCP) server development. Use when building MCP servers, creating tools for Claude, implementing resources, debugging MCP connections, or integrating databases with Cl",
-      "repo": "fabriciofs/mcp-sql-server",
-      "path": "data/mcp-expert",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "mcp",
-        "expert"
-      ],
-      "stars": 0,
-      "install": "fabriciofs/mcp-sql-server/data/mcp-expert",
-      "source": "local"
     },
     {
       "name": "mcp-expert",
@@ -164631,18 +163268,6 @@
       "tags": [],
       "stars": 0,
       "install": "sandraschi/advanced-memory-mcp/.cursor/skills/mcp-server-developer",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "mcp-server-generator",
-      "description": "Generate complete, production-ready MCP (Model Context Protocol) servers with automatic setup, configuration, and Claude Code integration",
-      "repo": "deve1993/Quickfy-website",
-      "path": "data/mcp-server-generator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "deve1993/Quickfy-website/data/mcp-server-generator",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -165545,18 +164170,6 @@
       "name": "memory-cli-ops",
       "description": "Execute and troubleshoot memory-cli commands for episode management, pattern analysis, and storage operations. Use this skill when running CLI commands, debugging CLI issues, explaining command usage,",
       "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/memory-cli-ops",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "d-o-hub/rust-self-learning-memory/data/memory-cli-ops",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "memory-cli-ops",
-      "description": "Execute and troubleshoot memory-cli commands for episode management, pattern analysis, and storage operations. Use this skill when running CLI commands, debugging CLI issues, explaining command usage,",
-      "repo": "d-o-hub/rust-self-learning-memory",
       "path": ".claude/skills/memory-cli-ops",
       "branch": "main",
       "category": "development",
@@ -165633,18 +164246,6 @@
       "tags": [],
       "stars": 0,
       "install": "Cloudhabil/AGI-Server/development/memory-linker",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "memory-mcp",
-      "description": "Use and troubleshoot the Memory MCP server for episodic memory retrieval and pattern analysis. Use this skill when working with MCP server tools (query_memory, analyze_patterns, advanced_pattern_analy",
-      "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/memory-mcp",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "d-o-hub/rust-self-learning-memory/data/memory-mcp",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -168431,18 +167032,6 @@
       "tags": [],
       "stars": 0,
       "install": "EmilLindfors/claude-marketplace/plugins/rust-testing/skills/mock-strategy-guide",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "mocking-apis",
-      "description": "Generate mock API servers for testing and development with realistic response data.Use when creating mock APIs for development and testing.Trigger with phrases like \"create mock API\", \"generate API mo",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/mocking-apis",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/mocking-apis",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -171666,18 +170255,6 @@
       "name": "nestjs-dependency-injection",
       "description": "Use when nestJS dependency injection with providers, modules, and decorators. Use when building modular NestJS applications.",
       "repo": "TheBushidoCollective/han",
-      "path": "data/nestjs-dependency-injection",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/nestjs-dependency-injection",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "nestjs-dependency-injection",
-      "description": "Use when nestJS dependency injection with providers, modules, and decorators. Use when building modular NestJS applications.",
-      "repo": "TheBushidoCollective/han",
       "path": "jutsu/jutsu-nestjs/skills/nestjs-dependency-injection",
       "branch": "main",
       "category": "development",
@@ -172725,18 +171302,6 @@
       "stars": 0,
       "install": "Eng0AI/eng0-template-skills/nextjs-supabase",
       "source": "local"
-    },
-    {
-      "name": "nextjs-turborepo",
-      "description": "Full-stack web development with Next.js and Turborepo. Stack: Next.js 14+ (App Router, RSC, Server Actions, PPR, SSR, SSG, ISR), Turborepo (monorepo, pipelines, remote caching), RemixIcon (3100+ icons",
-      "repo": "samhvw8/dotfiles",
-      "path": "data/nextjs-turborepo",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "samhvw8/dotfiles/data/nextjs-turborepo",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "nextjs-turborepo",
@@ -176177,18 +174742,6 @@
       "name": "oop-encapsulation",
       "description": "Use when applying encapsulation and information hiding principles in object-oriented design. Use when controlling access to object state and behavior.",
       "repo": "TheBushidoCollective/han",
-      "path": "data/oop-encapsulation",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/oop-encapsulation",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "oop-encapsulation",
-      "description": "Use when applying encapsulation and information hiding principles in object-oriented design. Use when controlling access to object state and behavior.",
-      "repo": "TheBushidoCollective/han",
       "path": "jutsu/jutsu-oop/skills/oop-encapsulation",
       "branch": "main",
       "category": "development",
@@ -177115,18 +175668,6 @@
       "tags": [],
       "stars": 0,
       "install": "ruan-cat/monorepo/claude-code-marketplace/common-tools/skills/openspec",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "openspec-daem0n-bridge",
-      "description": "Bridges OpenSpec (spec-driven development) with Daem0n-MCP memory - auto-imports specs, informs proposals with past outcomes, converts archived changes to learnings",
-      "repo": "DasBluEyedDevil/Daem0n-MCP",
-      "path": "data/openspec-daem0n-bridge",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "DasBluEyedDevil/Daem0n-MCP/data/openspec-daem0n-bridge",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -178967,18 +177508,6 @@
       "tags": [],
       "stars": 0,
       "install": "williballenthin/aiwilli/claude/wb/skills/package-ida-plugin",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "package-json-manager",
-      "description": "Package Json Manager - Auto-activating skill for DevOps Basics.Triggers on: package json manager, package json managerPart of the DevOps Basics skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/package-json-manager",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/package-json-manager",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -181658,21 +180187,6 @@
       "name": "phase-prep",
       "description": "Research Godot source code to prepare critical implementation notes for upcoming phases. Use before implementing phases to avoid debugging sessions and discover Godot quirks upfront.",
       "repo": "TransitionMatrix/godot-dap-mcp-server",
-      "path": "data/phase-prep",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "phase",
-        "prep"
-      ],
-      "stars": 0,
-      "install": "TransitionMatrix/godot-dap-mcp-server/data/phase-prep",
-      "source": "local"
-    },
-    {
-      "name": "phase-prep",
-      "description": "Research Godot source code to prepare critical implementation notes for upcoming phases. Use before implementing phases to avoid debugging sessions and discover Godot quirks upfront.",
-      "repo": "TransitionMatrix/godot-dap-mcp-server",
       "path": ".claude/skills/phase-prep",
       "branch": "main",
       "category": "development",
@@ -182144,18 +180658,6 @@
       "tags": [],
       "stars": 0,
       "install": "sk8metalme/ai-agent-setup/development/php-dev",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "php-modern-features",
-      "description": "Use when modern PHP features including typed properties, union types, match expressions, named arguments, attributes, enums, and patterns for writing type-safe, expressive PHP code with latest languag",
-      "repo": "TheBushidoCollective/han",
-      "path": "data/php-modern-features",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/php-modern-features",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -182957,18 +181459,6 @@
       "tags": [],
       "stars": 0,
       "install": "tommymorgan/claude-plugins/tommymorgan/planning/skills/plan-format",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "plan-gap-analysis",
-      "description": "Analyze gaps between implementation plans and actual codebase implementation for the Rust self-learning memory project",
-      "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/plan-gap-analysis",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "d-o-hub/rust-self-learning-memory/data/plan-gap-analysis",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -187520,18 +186010,6 @@
       "name": "pre-push-validation",
       "description": "Ensures CLAUDE.md, README.md, and CHANGELOG.md are updated before git push operations",
       "repo": "ddttom/allaboutv2",
-      "path": "data/pre-push-validation",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "ddttom/allaboutv2/data/pre-push-validation",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "pre-push-validation",
-      "description": "Ensures CLAUDE.md, README.md, and CHANGELOG.md are updated before git push operations",
-      "repo": "ddttom/allaboutv2",
       "path": ".claude/skills/pre-push-validation",
       "branch": "main",
       "category": "development",
@@ -187832,18 +186310,6 @@
       "stars": 0,
       "install": "ehtbanton/ClaudeSkillsRepo/prettier-config-generator",
       "source": "local"
-    },
-    {
-      "name": "prettier-configuration",
-      "description": "Use when prettier configuration including options, config files, ignore patterns, and formatting rules.",
-      "repo": "TheBushidoCollective/han",
-      "path": "data/prettier-configuration",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/prettier-configuration",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "prettier-configuration",
@@ -191788,18 +190254,6 @@
       "stars": 0,
       "install": "asnar00/miso/.claude/skills/py-server-logs",
       "source": "local"
-    },
-    {
-      "name": "pycharm-refs",
-      "description": "This skill should be used when agents need to provide clickable code references to users in reports, investigations, or bug findings. It ensures file references use the simple path:line_number format",
-      "repo": "djimontyp/task-tracker",
-      "path": "data/pycharm-refs",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "djimontyp/task-tracker/data/pycharm-refs",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "pycharm-refs",
@@ -198784,18 +197238,6 @@
       "name": "release-guard",
       "description": "STRICT GitHub release gatekeeper. Blocks premature releases (from develop, incomplete CI). Verifies PR merged to main + ALL CI passed before allowing tag/release. Triggers on \"release\", \"tag\", \"publis",
       "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/release-guard",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "d-o-hub/rust-self-learning-memory/data/release-guard",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "release-guard",
-      "description": "STRICT GitHub release gatekeeper. Blocks premature releases (from develop, incomplete CI). Verifies PR merged to main + ALL CI passed before allowing tag/release. Triggers on \"release\", \"tag\", \"publis",
-      "repo": "d-o-hub/rust-self-learning-memory",
       "path": ".claude/skills/release-guard",
       "branch": "main",
       "category": "development",
@@ -200800,18 +199242,6 @@
       "name": "response-timestamps",
       "description": "Automatically adds timestamps and execution duration to all Claude responses",
       "repo": "ddttom/allaboutv2",
-      "path": "data/response-timestamps",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "ddttom/allaboutv2/data/response-timestamps",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "response-timestamps",
-      "description": "Automatically adds timestamps and execution duration to all Claude responses",
-      "repo": "ddttom/allaboutv2",
       "path": ".claude/skills/response-timestamps",
       "branch": "main",
       "category": "development",
@@ -201005,18 +199435,6 @@
       "tags": [],
       "stars": 0,
       "install": "mikopbx/Core/.claude/skills/restapi-translations",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "restartability",
-      "description": "STATUS.md format and guidance for tracking progress and resuming work after interruptions.",
-      "repo": "amattas/retail-demo",
-      "path": "data/restartability",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "amattas/retail-demo/data/restartability",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -205192,18 +203610,6 @@
       "name": "rust-code-quality",
       "description": "Perform comprehensive Rust code quality reviews against best practices for async Rust, error handling, testing, and project structure",
       "repo": "d-o-hub/rust-self-learning-memory",
-      "path": "data/rust-code-quality",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "d-o-hub/rust-self-learning-memory/data/rust-code-quality",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "rust-code-quality",
-      "description": "Perform comprehensive Rust code quality reviews against best practices for async Rust, error handling, testing, and project structure",
-      "repo": "d-o-hub/rust-self-learning-memory",
       "path": ".claude/skills/rust-code-quality",
       "branch": "main",
       "category": "development",
@@ -206249,18 +204655,6 @@
       "tags": [],
       "stars": 0,
       "install": "CheekyCodexConjurer/quant-lab/development/safe-refactor-migration",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "safe-refactoring",
-      "description": "Systematic code refactoring while preserving all external behavior.Use when identifying code smells, planning refactoring sequences,executing safe structural improvements, or validating behavior prese",
-      "repo": "rsmdt/the-startup",
-      "path": "data/safe-refactoring",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "rsmdt/the-startup/data/safe-refactoring",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -210421,36 +208815,12 @@
       "name": "sentry-debug-bundle",
       "description": "Collect debug information for Sentry support tickets.Use when preparing support requests, debugging complex issues,or gathering diagnostic information.Trigger with phrases like \"sentry debug info\", \"s",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/sentry-debug-bundle",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/sentry-debug-bundle",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "sentry-debug-bundle",
-      "description": "Collect debug information for Sentry support tickets.Use when preparing support requests, debugging complex issues,or gathering diagnostic information.Trigger with phrases like \"sentry debug info\", \"s",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/sentry-pack/skills/sentry-debug-bundle",
       "branch": "main",
       "category": "development",
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/sentry-pack/skills/sentry-debug-bundle",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "sentry-known-pitfalls",
-      "description": "Common Sentry pitfalls and how to avoid them.Use when troubleshooting Sentry issues, reviewing configurations,or preventing common mistakes.Trigger with phrases like \"sentry mistakes\", \"sentry pitfall",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/sentry-known-pitfalls",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/sentry-known-pitfalls",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -213966,22 +212336,6 @@
       "name": "single-screen-prototype",
       "description": "ゲームの「面白さの仮説」を検証する画面1枚の超簡易プロトタイプを作成するスキル。コンセプトデザインで定義した判断・行動・体験の核心が本当に成立するかを最短で検証する。使用タイミング：(1)「プロトタイプを作りたい」(2)「仮説を検証したい」(3)「最小構成で試したい」(4)「面白さをテストしたい」(5)「1画面で作りたい」と言われた時。見た目・演出は一切不要、「考えてしまうか？」を確認することに特",
       "repo": "yaguma/atelier",
-      "path": "data/single-screen-prototype",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "single",
-        "screen",
-        "prototype"
-      ],
-      "stars": 0,
-      "install": "yaguma/atelier/data/single-screen-prototype",
-      "source": "local"
-    },
-    {
-      "name": "single-screen-prototype",
-      "description": "ゲームの「面白さの仮説」を検証する画面1枚の超簡易プロトタイプを作成するスキル。コンセプトデザインで定義した判断・行動・体験の核心が本当に成立するかを最短で検証する。使用タイミング：(1)「プロトタイプを作りたい」(2)「仮説を検証したい」(3)「最小構成で試したい」(4)「面白さをテストしたい」(5)「1画面で作りたい」と言われた時。見た目・演出は一切不要、「考えてしまうか？」を確認することに特",
-      "repo": "yaguma/atelier",
       "path": ".claude/skills/single-screen-prototype",
       "branch": "main",
       "category": "development",
@@ -216634,18 +214988,6 @@
       "name": "smart-commit",
       "description": "This skill should be used when user asks to commit changes to git repository. Triggers on Ukrainian/English phrases like \"закоміть зміни\", \"commit changes\", \"створи коміт\", \"зроби коміт\", or any reque",
       "repo": "djimontyp/task-tracker",
-      "path": "data/smart-commit",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "djimontyp/task-tracker/data/smart-commit",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "smart-commit",
-      "description": "This skill should be used when user asks to commit changes to git repository. Triggers on Ukrainian/English phrases like \"закоміть зміни\", \"commit changes\", \"створи коміт\", \"зроби коміт\", or any reque",
-      "repo": "djimontyp/task-tracker",
       "path": ".claude/skills/smart-commit",
       "branch": "main",
       "category": "development",
@@ -217479,18 +215821,6 @@
       "name": "solidity-development",
       "description": "Master Solidity smart contract development with patterns, testing, and best practices",
       "repo": "pluginagentmarketplace/custom-plugin-blockchain",
-      "path": "data/solidity-development",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "pluginagentmarketplace/custom-plugin-blockchain/data/solidity-development",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "solidity-development",
-      "description": "Master Solidity smart contract development with patterns, testing, and best practices",
-      "repo": "pluginagentmarketplace/custom-plugin-blockchain",
       "path": "skills/solidity-development",
       "branch": "main",
       "category": "development",
@@ -217833,18 +216163,6 @@
       "tags": [],
       "stars": 0,
       "install": "buckstrdr/claude-workflow-system/development/sp-share",
-      "source": "GitHub Search API"
-    },
-    {
-      "name": "spaarke-conventions",
-      "description": "Apply Spaarke coding standards from CLAUDE.md - naming, structure, file organization, and technology patterns",
-      "repo": "spaarke-dev/spaarke",
-      "path": "data/spaarke-conventions",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "spaarke-dev/spaarke/data/spaarke-conventions",
       "source": "GitHub Search API"
     },
     {
@@ -218979,18 +217297,6 @@
       "tags": [],
       "stars": 0,
       "install": "giuseppe-trisciuoglio/developer-kit/skills/spring-boot/spring-boot-saga-pattern",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "spring-boot-verify",
-      "description": "Verify Spring Boot 4.x projects for correct dependencies, configuration, and migration readiness. Use when analyzing pom.xml, build.gradle, application.yml, discussing Spring Boot project setup, depen",
-      "repo": "joaquimscosta/arkhe-claude-plugins",
-      "path": "data/spring-boot-verify",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "joaquimscosta/arkhe-claude-plugins/data/spring-boot-verify",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -222824,36 +221130,12 @@
       "name": "supabase-known-pitfalls",
       "description": "Identify and avoid Supabase anti-patterns and common integration mistakes.Use when reviewing Supabase code for issues, onboarding new developers,or auditing existing Supabase integrations for best pra",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/supabase-known-pitfalls",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/supabase-known-pitfalls",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "supabase-known-pitfalls",
-      "description": "Identify and avoid Supabase anti-patterns and common integration mistakes.Use when reviewing Supabase code for issues, onboarding new developers,or auditing existing Supabase integrations for best pra",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/supabase-pack/skills/supabase-known-pitfalls",
       "branch": "main",
       "category": "development",
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/supabase-pack/skills/supabase-known-pitfalls",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "supabase-local-dev-loop",
-      "description": "Configure Supabase local development with hot reload and testing.Use when setting up a development environment, configuring test workflows,or establishing a fast iteration cycle with Supabase.Trigger",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/supabase-local-dev-loop",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/supabase-local-dev-loop",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -222914,18 +221196,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/supabase-pack/skills/supabase-policy-guardrails",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "supabase-rate-limits",
-      "description": "Implement Supabase rate limiting, backoff, and idempotency patterns.Use when handling rate limit errors, implementing retry logic,or optimizing API request throughput for Supabase.Trigger with phrases",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/supabase-rate-limits",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/supabase-rate-limits",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -227473,18 +225743,6 @@
       "name": "telegram-bot-builder",
       "description": "Build Telegram bots in Node.js. Use when a request mentions Telegram bot, BotFather, bot token, webhook, long polling, commands, inline keyboards, callback queries, or handling Telegram Bot API update",
       "repo": "paulpham157/cloudFall",
-      "path": "data/telegram-bot-builder",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "paulpham157/cloudFall/data/telegram-bot-builder",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "telegram-bot-builder",
-      "description": "Build Telegram bots in Node.js. Use when a request mentions Telegram bot, BotFather, bot token, webhook, long polling, commands, inline keyboards, callback queries, or handling Telegram Bot API update",
-      "repo": "paulpham157/cloudFall",
       "path": "codex_gpt-5.2-codex/.codex/skills/telegram-bot-builder",
       "branch": "main",
       "category": "development",
@@ -228639,21 +226897,6 @@
       "stars": 0,
       "install": "JackSmack1971/claude-code-learning-flywheel/.claude/skills/test-driven-workflow",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "test-fixer",
-      "description": "Fix failing tests based on failure reports, verify fixes, and iterate until all tests pass. This skill should be used after test-executor generates failure reports, providing systematic debugging and",
-      "repo": "LaizyIO/WorkflowSkills",
-      "path": "data/test-fixer",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "test",
-        "fixer"
-      ],
-      "stars": 0,
-      "install": "LaizyIO/WorkflowSkills/data/test-fixer",
-      "source": "local"
     },
     {
       "name": "test-fixer",
@@ -233472,18 +231715,6 @@
       "name": "typescript-development",
       "description": "Helps build and extend TypeScript Express APIs using Clean Architecture, inversify dependency injection, Prisma ORM, and Railway deployment patterns established in the upkeep-io project.",
       "repo": "daveharmswebdev/upkeep-io",
-      "path": "data/typescript-development",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "daveharmswebdev/upkeep-io/data/typescript-development",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "typescript-development",
-      "description": "Helps build and extend TypeScript Express APIs using Clean Architecture, inversify dependency injection, Prisma ORM, and Railway deployment patterns established in the upkeep-io project.",
-      "repo": "daveharmswebdev/upkeep-io",
       "path": "upkeep-io-plugin/skills/typescript-development",
       "branch": "main",
       "category": "development",
@@ -235932,23 +234163,6 @@
       "stars": 0,
       "install": "asermax/claude-plugins/superpowers/skills/using-browser",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "using-claude-code-cli",
-      "description": "Invoke Claude Code CLI from Python orchestrators and shell scripts. Use when asked to\"spawn claude as subprocess\", \"automate claude cli\", \"run claude headless\",\"configure --allowedTools\", \"set up clau",
-      "repo": "SpillwaveSolutions/using-claude-code-cli-agent-skill",
-      "path": "data/using-claude-code-cli",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "using",
-        "claude",
-        "code",
-        "cli"
-      ],
-      "stars": 0,
-      "install": "SpillwaveSolutions/using-claude-code-cli-agent-skill/data/using-claude-code-cli",
-      "source": "local"
     },
     {
       "name": "using-claude-code-cli",
@@ -239858,21 +238072,6 @@
       "name": "wavecap-alerts",
       "description": "Manage WaveCap alert rules and keyword triggers. Use when the user wants to view, add, update, or remove alert phrases and notification rules.",
       "repo": "TobiasWooldridge/WaveCap",
-      "path": "data/wavecap-alerts",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "wavecap",
-        "alerts"
-      ],
-      "stars": 0,
-      "install": "TobiasWooldridge/WaveCap/data/wavecap-alerts",
-      "source": "local"
-    },
-    {
-      "name": "wavecap-alerts",
-      "description": "Manage WaveCap alert rules and keyword triggers. Use when the user wants to view, add, update, or remove alert phrases and notification rules.",
-      "repo": "TobiasWooldridge/WaveCap",
       "path": ".claude/skills/wavecap-alerts",
       "branch": "main",
       "category": "development",
@@ -239882,21 +238081,6 @@
       ],
       "stars": 0,
       "install": "TobiasWooldridge/WaveCap/.claude/skills/wavecap-alerts",
-      "source": "local"
-    },
-    {
-      "name": "wavecap-health",
-      "description": "Check WaveCap server health and system status. Use when the user asks about server status, wants to diagnose issues, check if the backend is running, or get a system overview.",
-      "repo": "TobiasWooldridge/WaveCap",
-      "path": "data/wavecap-health",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "wavecap",
-        "health"
-      ],
-      "stars": 0,
-      "install": "TobiasWooldridge/WaveCap/data/wavecap-health",
       "source": "local"
     },
     {
@@ -239918,21 +238102,6 @@
       "name": "wavecap-service",
       "description": "Manage WaveCap as a macOS service. Use when the user wants to start, stop, restart the service, check service status, view service logs, or manage the launchd configuration.",
       "repo": "TobiasWooldridge/WaveCap",
-      "path": "data/wavecap-service",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "wavecap",
-        "service"
-      ],
-      "stars": 0,
-      "install": "TobiasWooldridge/WaveCap/data/wavecap-service",
-      "source": "local"
-    },
-    {
-      "name": "wavecap-service",
-      "description": "Manage WaveCap as a macOS service. Use when the user wants to start, stop, restart the service, check service status, view service logs, or manage the launchd configuration.",
-      "repo": "TobiasWooldridge/WaveCap",
       "path": ".claude/skills/wavecap-service",
       "branch": "main",
       "category": "development",
@@ -239942,21 +238111,6 @@
       ],
       "stars": 0,
       "install": "TobiasWooldridge/WaveCap/.claude/skills/wavecap-service",
-      "source": "local"
-    },
-    {
-      "name": "wavecap-streams",
-      "description": "Monitor and manage WaveCap audio streams. Use when the user asks about stream status, wants to list streams, check stream health, view recent transcriptions, or reset a stream.",
-      "repo": "TobiasWooldridge/WaveCap",
-      "path": "data/wavecap-streams",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "wavecap",
-        "streams"
-      ],
-      "stars": 0,
-      "install": "TobiasWooldridge/WaveCap/data/wavecap-streams",
       "source": "local"
     },
     {
@@ -240798,20 +238952,6 @@
       "name": "webresearcher",
       "description": "Also called \"wr\". Optional research agent for broad multi-source research without polluting context. Use when user requests it or when research needs depth across many sites.",
       "repo": "sky-xo/webresearcher",
-      "path": "data/webresearcher",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "webresearcher"
-      ],
-      "stars": 0,
-      "install": "sky-xo/webresearcher/data/webresearcher",
-      "source": "local"
-    },
-    {
-      "name": "webresearcher",
-      "description": "Also called \"wr\". Optional research agent for broad multi-source research without polluting context. Use when user requests it or when research needs depth across many sites.",
-      "repo": "sky-xo/webresearcher",
       "path": ".claude/skills/webresearcher",
       "branch": "main",
       "category": "development",
@@ -240863,18 +239003,6 @@
       "stars": 0,
       "install": "allthriveai/allthriveai/.claude/skills/websocket-debugger",
       "source": "local"
-    },
-    {
-      "name": "websocket-handler-setup",
-      "description": "Websocket Handler Setup - Auto-activating skill for Backend Development.Triggers on: websocket handler setup, websocket handler setupPart of the Backend Development skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/websocket-handler-setup",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/websocket-handler-setup",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "websocket-handler-setup",
@@ -241474,18 +239602,6 @@
       "tags": [],
       "stars": 0,
       "install": "jiunbae/agent-skills/context/whoami",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "whole-group-processor",
-      "description": "Xử lý từng GROUP một cách có hệ thống trong Whole Knowledge Architecture.Hỗ trợ expand, refine, và enrich nội dung từng nhóm khái niệm.v1.1.0: Added --pr, --commit, --dry flags for GitHub workflow aut",
-      "repo": "Goobee811/Whole",
-      "path": "data/whole-group-processor",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "Goobee811/Whole/data/whole-group-processor",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -242225,18 +240341,6 @@
       "name": "woocommerce-code-review",
       "description": "Review WooCommerce code changes for coding standards compliance. Use when reviewing code locally, performing automated PR reviews, or checking code quality.",
       "repo": "woocommerce/woocommerce",
-      "path": "data/woocommerce-code-review",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "woocommerce/woocommerce/data/woocommerce-code-review",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "woocommerce-code-review",
-      "description": "Review WooCommerce code changes for coding standards compliance. Use when reviewing code locally, performing automated PR reviews, or checking code quality.",
-      "repo": "woocommerce/woocommerce",
       "path": ".ai/skills/woocommerce-code-review",
       "branch": "main",
       "category": "development",
@@ -242868,18 +240972,6 @@
       "stars": 0,
       "install": "impactaky/shelffiles-spec/development/workflow-impactaky-shelffiles-spec",
       "source": "github.com/impactaky/shelffiles-spec"
-    },
-    {
-      "name": "workflow-orchestration",
-      "description": "Coordinates multi-step CI/CD pipelines by chaining autonomous-ci, code-review, smart-commit, and jules-integration plugins. Use when executing validation-to-PR workflows or recovering from CI failures",
-      "repo": "ANcpLua/ancplua-claude-plugins",
-      "path": "data/workflow-orchestration",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "ANcpLua/ancplua-claude-plugins/data/workflow-orchestration",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "workflow-orchestration",
@@ -244647,20 +242739,6 @@
       "name": "wt-new",
       "description": "Create a new git worktree and branch for feature development. Use when starting a new feature or story that needs isolated development. Creates worktree in tree/ directory with proper branch setup.",
       "repo": "michael-menard/monorepo",
-      "path": "data/wt-new",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "new"
-      ],
-      "stars": 0,
-      "install": "michael-menard/monorepo/data/wt-new",
-      "source": "local"
-    },
-    {
-      "name": "wt-new",
-      "description": "Create a new git worktree and branch for feature development. Use when starting a new feature or story that needs isolated development. Creates worktree in tree/ directory with proper branch setup.",
-      "repo": "michael-menard/monorepo",
       "path": ".claude/skills/wt-new",
       "branch": "main",
       "category": "development",
@@ -244675,20 +242753,6 @@
       "name": "wt-status",
       "description": "Show comprehensive status of current and all git worktrees. Use when checking uncommitted changes, sync status, or getting overview of all active worktrees.",
       "repo": "michael-menard/monorepo",
-      "path": "data/wt-status",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "status"
-      ],
-      "stars": 0,
-      "install": "michael-menard/monorepo/data/wt-status",
-      "source": "local"
-    },
-    {
-      "name": "wt-status",
-      "description": "Show comprehensive status of current and all git worktrees. Use when checking uncommitted changes, sync status, or getting overview of all active worktrees.",
-      "repo": "michael-menard/monorepo",
       "path": ".claude/skills/wt-status",
       "branch": "main",
       "category": "development",
@@ -244697,20 +242761,6 @@
       ],
       "stars": 0,
       "install": "michael-menard/monorepo/.claude/skills/wt-status",
-      "source": "local"
-    },
-    {
-      "name": "wt-switch",
-      "description": "Switch development context to a different git worktree. Use when moving between different features or stories. Shows all available worktrees and provides navigation commands.",
-      "repo": "michael-menard/monorepo",
-      "path": "data/wt-switch",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "switch"
-      ],
-      "stars": 0,
-      "install": "michael-menard/monorepo/data/wt-switch",
       "source": "local"
     },
     {
@@ -245446,18 +243496,6 @@
       "stars": 0,
       "install": "/development/zapier-workflows",
       "source": "github.com/davila7/claude-code-templates"
-    },
-    {
-      "name": "zaregoto-miko",
-      "description": "将素材转换为戏言系列葵井巫女子的说话风格。触发场景：(1) 用户提供素材并要求「用巫女子风格改写」「巫女子会怎么说」；(2) 用户说「戏言风格」「巫女子口吻」；(3) 需要将普通文字转换为荒诞比喻 + 活泼语气的风格。",
-      "repo": "niracler/skill",
-      "path": "data/zaregoto-miko",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "niracler/skill/data/zaregoto-miko",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "zaregoto-miko",
