@@ -1,8 +1,8 @@
 {
   "category": "development",
   "code": "dev",
-  "count": 18468,
-  "updated_at": "2026-01-29T04:50:38.637582Z",
+  "count": 18359,
+  "updated_at": "2026-01-30T04:55:06.184600Z",
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -3849,20 +3849,6 @@
       "name": "effective-go",
       "description": "\"Apply Go best practices, idioms, and conventions from golang.org/doc/effective_go. Use when writing, reviewing, or refactoring Go code to ensure idiomatic, clean, and efficient implementations.\"",
       "repo": "openshift/hypershift",
-      "path": "data/effective-go",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "effective"
-      ],
-      "stars": 485,
-      "install": "openshift/hypershift/data/effective-go",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "effective-go",
-      "description": "\"Apply Go best practices, idioms, and conventions from golang.org/doc/effective_go. Use when writing, reviewing, or refactoring Go code to ensure idiomatic, clean, and efficient implementations.\"",
-      "repo": "openshift/hypershift",
       "path": ".claude/skills/effective-go",
       "branch": "main",
       "category": "development",
@@ -5492,22 +5478,6 @@
       "name": "gh-issue-fix-flow",
       "description": "End-to-end GitHub issue fix workflow using gh, local code changes, builds/tests, and git push. Use when asked to take an issue number, inspect the issue via gh, implement a fix, run XcodeBuildMCP buil",
       "repo": "Dimillian/Skills",
-      "path": "data/gh-issue-fix-flow",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "issue",
-        "fix",
-        "flow"
-      ],
-      "stars": 283,
-      "install": "Dimillian/Skills/data/gh-issue-fix-flow",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "gh-issue-fix-flow",
-      "description": "End-to-end GitHub issue fix workflow using gh, local code changes, builds/tests, and git push. Use when asked to take an issue number, inspect the issue via gh, implement a fix, run XcodeBuildMCP buil",
-      "repo": "Dimillian/Skills",
       "path": "gh-issue-fix-flow",
       "branch": "main",
       "category": "development",
@@ -5518,22 +5488,6 @@
       ],
       "stars": 283,
       "install": "Dimillian/Skills/gh-issue-fix-flow",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "ios-debugger-agent",
-      "description": "Use XcodeBuildMCP to build, run, launch, and debug the current iOS project on a booted simulator. Trigger when asked to run an iOS app, interact with the simulator UI, inspect on-screen state, capture",
-      "repo": "Dimillian/Skills",
-      "path": "data/ios-debugger-agent",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "ios",
-        "debugger",
-        "agent"
-      ],
-      "stars": 283,
-      "install": "Dimillian/Skills/data/ios-debugger-agent",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -9930,20 +9884,6 @@
       "stars": 74,
       "install": "TheBeardedBearSAS/claude-craft/development/coding-standards-thebeardedbearsas-claude-craft",
       "source": "github.com/TheBeardedBearSAS/claude-craft"
-    },
-    {
-      "name": "gdcli",
-      "description": "Google Drive CLI for listing, searching, uploading, downloading, and sharing files and folders.",
-      "repo": "badlogic/pi-skills",
-      "path": "data/gdcli",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "gdcli"
-      ],
-      "stars": 72,
-      "install": "badlogic/pi-skills/data/gdcli",
-      "source": "SkillsMP Synced Skills"
     },
     {
       "name": "gdcli",
@@ -21603,22 +21543,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "categorizing-bsky-accounts",
-      "description": "Analyze and categorize Bluesky accounts by topic using keyword extraction. Use when users mention Bluesky account analysis, following/follower lists, topic discovery, account curation, or network anal",
-      "repo": "oaustegard/claude-skills",
-      "path": "categorizing-bsky-accounts",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "categorizing",
-        "bsky",
-        "accounts"
-      ],
-      "stars": 21,
-      "install": "oaustegard/claude-skills/categorizing-bsky-accounts",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
       "name": "chrome-debug",
       "description": "Use when debugging web applications in chrome via the remote debugging protocol. Provides capabilities for inspecting DOM, executing JS, taking screenshots, and automating browser interactions.",
       "repo": "zenobi-us/dotfiles",
@@ -21660,21 +21584,6 @@
       ],
       "stars": 21,
       "install": "zenobi-us/dotfiles/ai/files/skills/experts/quality-security/debugger",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "developing-preact",
-      "description": "Specialized Preact development skill for standards-based web applications with native-first architecture and minimal dependency footprint. Use when building Preact projects, particularly those involvi",
-      "repo": "oaustegard/claude-skills",
-      "path": "developing-preact",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "developing",
-        "preact"
-      ],
-      "stars": 21,
-      "install": "oaustegard/claude-skills/developing-preact",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -22729,21 +22638,6 @@
       "name": "debugging-patterns",
       "description": "DO NOT invoke directly - loaded by workflow agents via cc10x-router.Always loaded by: bug-investigator, integration-verifier.Provides systematic debugging patterns: LOG FIRST approach, root cause inve",
       "repo": "romiluz13/cc10x",
-      "path": "data/debugging-patterns",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "debugging",
-        "patterns"
-      ],
-      "stars": 19,
-      "install": "romiluz13/cc10x/data/debugging-patterns",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "debugging-patterns",
-      "description": "DO NOT invoke directly - loaded by workflow agents via cc10x-router.Always loaded by: bug-investigator, integration-verifier.Provides systematic debugging patterns: LOG FIRST approach, root cause inve",
-      "repo": "romiluz13/cc10x",
       "path": "plugins/cc10x/skills/debugging-patterns",
       "branch": "main",
       "category": "development",
@@ -23229,18 +23123,6 @@
       "name": "threejs-builder",
       "description": "Design and implement lightweight Three.js (r150+) ES-module scenes—hero sections, interactive product viewers, particle backdrops, GLTF showcases, or quick prototypes—whenever prompts mention 'three.j",
       "repo": "chongdashu/threejs-forest-census",
-      "path": "data/threejs-builder",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 17,
-      "install": "chongdashu/threejs-forest-census/data/threejs-builder",
-      "source": "github.com/chongdashu/threejs-forest-census"
-    },
-    {
-      "name": "threejs-builder",
-      "description": "Design and implement lightweight Three.js (r150+) ES-module scenes—hero sections, interactive product viewers, particle backdrops, GLTF showcases, or quick prototypes—whenever prompts mention 'three.j",
-      "repo": "chongdashu/threejs-forest-census",
       "path": "development/threejs-builder",
       "branch": "main",
       "category": "development",
@@ -23513,18 +23395,6 @@
       "stars": 16,
       "install": "marcusgoll/Spec-Flow/.claude/skills/dry-run",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "jk",
-      "description": "Jenkins CLI for controllers. Use when users need to manage jobs, pipelines, runs, logs, artifacts, credentials, nodes, or queues in Jenkins. Triggers include \"jenkins\", \"jk\", \"pipeline\", \"build\", \"run",
-      "repo": "avivsinai/jenkins-cli",
-      "path": "data/jk",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 16,
-      "install": "avivsinai/jenkins-cli/data/jk",
-      "source": "github.com/avivsinai/jenkins-cli"
     },
     {
       "name": "jk",
@@ -24767,18 +24637,6 @@
       "name": "bkt",
       "description": "Bitbucket CLI for Data Center and Cloud. Use when users need to manage repositories, pull requests, branches, issues, webhooks, or pipelines in Bitbucket. Triggers include \"bitbucket\", \"bkt\", \"pull re",
       "repo": "avivsinai/bitbucket-cli",
-      "path": "data/bkt",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 13,
-      "install": "avivsinai/bitbucket-cli/data/bkt",
-      "source": "github.com/avivsinai/bitbucket-cli"
-    },
-    {
-      "name": "bkt",
-      "description": "Bitbucket CLI for Data Center and Cloud. Use when users need to manage repositories, pull requests, branches, issues, webhooks, or pipelines in Bitbucket. Triggers include \"bitbucket\", \"bkt\", \"pull re",
-      "repo": "avivsinai/bitbucket-cli",
       "path": "development/bkt",
       "branch": "main",
       "category": "development",
@@ -25356,54 +25214,6 @@
       ],
       "stars": 13,
       "install": "CuriousLearner/devkit/skills/java-maven-helper",
-      "source": "local"
-    },
-    {
-      "name": "ln-150-presentation-creator",
-      "description": "Builds interactive HTML presentation with 6 tabs (Overview, Requirements, Architecture/C4, Tech Spec, Roadmap, Guides). Creates presentation/README.md hub. L2 Worker under ln-100-documents-pipeline.",
-      "repo": "levnikolaevich/claude-code-skills",
-      "path": "ln-150-presentation-creator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "150",
-        "presentation",
-        "creator"
-      ],
-      "stars": 13,
-      "install": "levnikolaevich/claude-code-skills/ln-150-presentation-creator",
-      "source": "local"
-    },
-    {
-      "name": "ln-210-epic-coordinator",
-      "description": "CREATE/REPLAN Epics from scope (3-7 Epics). Batch Preview + Auto-extraction. Decompose-First Pattern. Auto-discovers team ID.",
-      "repo": "levnikolaevich/claude-code-skills",
-      "path": "ln-210-epic-coordinator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "210",
-        "epic",
-        "coordinator"
-      ],
-      "stars": 13,
-      "install": "levnikolaevich/claude-code-skills/ln-210-epic-coordinator",
-      "source": "local"
-    },
-    {
-      "name": "ln-220-story-coordinator",
-      "description": "CREATE/REPLAN Stories for Epic (5-10 Stories). Delegates ln-221-standards-researcher for standards research. Decompose-First Pattern. Auto-discovers team/Epic.",
-      "repo": "levnikolaevich/claude-code-skills",
-      "path": "ln-220-story-coordinator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "220",
-        "story",
-        "coordinator"
-      ],
-      "stars": 13,
-      "install": "levnikolaevich/claude-code-skills/ln-220-story-coordinator",
       "source": "local"
     },
     {
@@ -26194,21 +26004,6 @@
       "name": "goal-setter",
       "description": "Transform objectives into structured goals with plans. Use when user declares intent (\"I want to...\", \"Goal is to...\", \"Achieve X by Y\"). Decomposes into subgoals, milestones, success criteria.",
       "repo": "BellaBe/lean-os",
-      "path": "data/goal-setter",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "goal",
-        "setter"
-      ],
-      "stars": 12,
-      "install": "BellaBe/lean-os/data/goal-setter",
-      "source": "local"
-    },
-    {
-      "name": "goal-setter",
-      "description": "Transform objectives into structured goals with plans. Use when user declares intent (\"I want to...\", \"Goal is to...\", \"Achieve X by Y\"). Decomposes into subgoals, milestones, success criteria.",
-      "repo": "BellaBe/lean-os",
       "path": ".claude/skills/goal-setter",
       "branch": "main",
       "category": "development",
@@ -26856,21 +26651,6 @@
       ],
       "stars": 11,
       "install": "williamzujkowski/standards/skills/coding-standards",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "create-table",
-      "description": "数据库建表规范。创建新表时必须遵循。",
-      "repo": "sail-sail/nest",
-      "path": "data/create-table",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "create",
-        "table"
-      ],
-      "stars": 11,
-      "install": "sail-sail/nest/data/create-table",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -33906,21 +33686,6 @@
       "name": "xcode-build",
       "description": "Build and run iOS/macOS apps using xcodebuild and xcrun simctl directly. Use when building Xcode projects, running iOS simulators, managing devices, compiling Swift code, running UI tests, or automati",
       "repo": "pzep1/xcode-build-skill",
-      "path": "data/xcode-build",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "xcode",
-        "build"
-      ],
-      "stars": 7,
-      "install": "pzep1/xcode-build-skill/data/xcode-build",
-      "source": "local"
-    },
-    {
-      "name": "xcode-build",
-      "description": "Build and run iOS/macOS apps using xcodebuild and xcrun simctl directly. Use when building Xcode projects, running iOS simulators, managing devices, compiling Swift code, running UI tests, or automati",
-      "repo": "pzep1/xcode-build-skill",
       "path": "skills/xcode-build",
       "branch": "main",
       "category": "development",
@@ -34201,22 +33966,6 @@
       "name": "building-ai-agent-on-cloudflare",
       "description": "Builds AI agents on Cloudflare using the Agents SDK with state management,real-time WebSockets, scheduled tasks, tool integration, and chat capabilities.Generates production-ready agent code deployed",
       "repo": "cloudflare/skills",
-      "path": "data/building-ai-agent-on-cloudflare",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "building",
-        "agent",
-        "cloudflare"
-      ],
-      "stars": 6,
-      "install": "cloudflare/skills/data/building-ai-agent-on-cloudflare",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "building-ai-agent-on-cloudflare",
-      "description": "Builds AI agents on Cloudflare using the Agents SDK with state management,real-time WebSockets, scheduled tasks, tool integration, and chat capabilities.Generates production-ready agent code deployed",
-      "repo": "cloudflare/skills",
       "path": "building-ai-agent-on-cloudflare",
       "branch": "main",
       "category": "development",
@@ -34227,23 +33976,6 @@
       ],
       "stars": 6,
       "install": "cloudflare/skills/building-ai-agent-on-cloudflare",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "building-mcp-server-on-cloudflare",
-      "description": "Builds remote MCP (Model Context Protocol) servers on Cloudflare Workerswith tools, OAuth authentication, and production deployment. Generatesserver code, configures auth providers, and deploys to Wor",
-      "repo": "cloudflare/skills",
-      "path": "data/building-mcp-server-on-cloudflare",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "building",
-        "mcp",
-        "server",
-        "cloudflare"
-      ],
-      "stars": 6,
-      "install": "cloudflare/skills/data/building-mcp-server-on-cloudflare",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -40735,20 +40467,6 @@
       "name": "zoom",
       "description": "Create and manage Zoom meetings and access cloud recordings via the Zoom API. Use for queries like \"create a Zoom meeting\", \"list my Zoom meetings\", \"show my Zoom recordings\", or \"schedule a meeting f",
       "repo": "glebis/claude-skills",
-      "path": "data/zoom",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "zoom"
-      ],
-      "stars": 4,
-      "install": "glebis/claude-skills/data/zoom",
-      "source": "local"
-    },
-    {
-      "name": "zoom",
-      "description": "Create and manage Zoom meetings and access cloud recordings via the Zoom API. Use for queries like \"create a Zoom meeting\", \"list my Zoom meetings\", \"show my Zoom recordings\", or \"schedule a meeting f",
-      "repo": "glebis/claude-skills",
       "path": "zoom",
       "branch": "main",
       "category": "development",
@@ -43584,22 +43302,6 @@
       ],
       "stars": 3,
       "install": "mikha08-rgb/VoiceLite/development/transcription-debugger",
-      "source": "local"
-    },
-    {
-      "name": "two-agent-harness",
-      "description": "This skill sets up a complete two-agent development system based on the \"Effective Harnesses for Long-Running Agents\" research. It creates initializer-agent (for project planning) and coding-agent (fo",
-      "repo": "ingpoc/SKILLS",
-      "path": "two-agent-harness",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "two",
-        "agent",
-        "harness"
-      ],
-      "stars": 3,
-      "install": "ingpoc/SKILLS/two-agent-harness",
       "source": "local"
     },
     {
@@ -49698,21 +49400,6 @@
       "name": "skyrim-audio",
       "description": "Handle Skyrim audio files including FUZ, XWM, and WAV formats. Use when the user wants to inspect audio, extract voice files, create FUZ files, or convert audio formats.",
       "repo": "SpookyPirate/spookys-automod-toolkit",
-      "path": "data/skyrim-audio",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "skyrim",
-        "audio"
-      ],
-      "stars": 2,
-      "install": "SpookyPirate/spookys-automod-toolkit/data/skyrim-audio",
-      "source": "local"
-    },
-    {
-      "name": "skyrim-audio",
-      "description": "Handle Skyrim audio files including FUZ, XWM, and WAV formats. Use when the user wants to inspect audio, extract voice files, create FUZ files, or convert audio formats.",
-      "repo": "SpookyPirate/spookys-automod-toolkit",
       "path": ".claude/skills/skyrim-audio",
       "branch": "main",
       "category": "development",
@@ -49752,21 +49439,6 @@
       ],
       "stars": 2,
       "install": "SpookyPirate/spookys-automod-toolkit/.claude/skills/skyrim-mcm",
-      "source": "local"
-    },
-    {
-      "name": "skyrim-nif",
-      "description": "Read and manipulate NIF 3D mesh files. Use when the user wants to inspect meshes, find texture paths, scale models, or troubleshoot invisible items.",
-      "repo": "SpookyPirate/spookys-automod-toolkit",
-      "path": "data/skyrim-nif",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "skyrim",
-        "nif"
-      ],
-      "stars": 2,
-      "install": "SpookyPirate/spookys-automod-toolkit/data/skyrim-nif",
       "source": "local"
     },
     {
@@ -51662,21 +51334,6 @@
       "name": "amq-cli",
       "description": "Coordinate agents via the AMQ CLI for file-based inter-agent messaging. Use when you need to send messages to another agent (Claude/Codex), receive messages from partner agents, set up co-op mode betw",
       "repo": "avivsinai/agent-message-queue",
-      "path": "data/amq-cli",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "amq",
-        "cli"
-      ],
-      "stars": 1,
-      "install": "avivsinai/agent-message-queue/data/amq-cli",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "amq-cli",
-      "description": "Coordinate agents via the AMQ CLI for file-based inter-agent messaging. Use when you need to send messages to another agent (Claude/Codex), receive messages from partner agents, set up co-op mode betw",
-      "repo": "avivsinai/agent-message-queue",
       "path": ".claude/skills/amq-cli",
       "branch": "main",
       "category": "development",
@@ -52370,36 +52027,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "audio-converter",
-      "description": "Convert audio files between formats (MP3, WAV, FLAC, OGG, M4A) with bitrate and sample rate control. Batch processing supported.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "audio-converter",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "audio",
-        "converter"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/audio-converter",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "audio-normalizer",
-      "description": "Use when asked to normalize audio volume, match loudness, or apply peak/RMS normalization to audio files.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "audio-normalizer",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "audio",
-        "normalizer"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/audio-normalizer",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
       "name": "audio-systems",
       "description": "Game audio systems, music, spatial audio, sound effects, and voice implementation.Build immersive audio experiences with professional middleware integration.",
       "repo": "pluginagentmarketplace/custom-plugin-game-developer",
@@ -52427,21 +52054,6 @@
       ],
       "stars": 1,
       "install": "pluginagentmarketplace/custom-plugin-game-developer/skills/audio-systems",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "audio-trimmer",
-      "description": "Cut, trim, and edit audio segments with fade effects, speed control, concatenation, and basic audio manipulations.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "audio-trimmer",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "audio",
-        "trimmer"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/audio-trimmer",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -52911,21 +52523,6 @@
       ],
       "stars": 1,
       "install": "pluginagentmarketplace/custom-plugin-git-github/skills/basic-workflow",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "batch-qr-generator",
-      "description": "Use when asked to generate multiple QR codes from CSV data, create bulk QR codes with tracking, or generate QR codes for events/products.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "batch-qr-generator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "batch",
-        "generator"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/batch-qr-generator",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -54285,21 +53882,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "code-profiler",
-      "description": "Use when asked to profile Python code performance, identify bottlenecks, measure execution time, or analyze function call statistics.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "code-profiler",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "code",
-        "profiler"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/code-profiler",
-      "source": "local"
-    },
-    {
       "name": "code-reuse-enforcement",
       "description": "CRITICAL guardrail for preventing code duplication and magic strings in the AIDB codebase.Enforces discovery of existing constants, enums, and utilities BEFORE writing new code.",
       "repo": "ai-debugger-inc/aidb",
@@ -55511,22 +55093,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "cron-expression-builder",
-      "description": "Build and validate cron expressions from natural language. Convert between human-readable schedules and cron syntax with next run preview.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "cron-expression-builder",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "cron",
-        "expression",
-        "builder"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/cron-expression-builder",
-      "source": "local"
-    },
-    {
       "name": "cross-context",
       "description": "處理跨 Bounded Context 的依賴關係。當需求涉及多個限界上下文（如權限管理、付款、通知）時觸發，設計 Anti-Corruption Layer 和 Context Mapping。",
       "repo": "knowlet/skills",
@@ -55727,21 +55293,6 @@
       ],
       "stars": 1,
       "install": "databricks-solutions/ai-dev-kit/.claude/skills/databricks-python-sdk",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "date-normalizer",
-      "description": "Use when asked to parse, normalize, standardize, or convert dates from various formats to consistent ISO 8601 or custom formats.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "date-normalizer",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "date",
-        "normalizer"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/date-normalizer",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -56426,21 +55977,6 @@
       ],
       "stars": 1,
       "install": "frizzle-chan/mudd/.claude/skills/discord-py",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "distance-calculator",
-      "description": "Calculate distances between geographic coordinates, find nearby points, and compute travel distances. Use for logistics, delivery routing, or location analysis.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "distance-calculator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "distance",
-        "calculator"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/distance-calculator",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -58643,20 +58179,6 @@
       "source": "local"
     },
     {
-      "name": "geocoder",
-      "description": "Convert addresses to coordinates (geocoding) and coordinates to addresses (reverse geocoding). Use for location data enrichment or address validation.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "geocoder",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "geocoder"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/geocoder",
-      "source": "local"
-    },
-    {
       "name": "gh",
       "description": "Use GitHub CLI for searching and working with Ascend repositories.",
       "repo": "lostmygithubaccount/dotfiles",
@@ -59902,21 +59424,6 @@
       "source": "local"
     },
     {
-      "name": "hash-calculator",
-      "description": "Calculate cryptographic hashes (MD5, SHA1, SHA256, SHA512) for text and files. Compare hashes, verify integrity, and batch process directories.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "hash-calculator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "hash",
-        "calculator"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/hash-calculator",
-      "source": "local"
-    },
-    {
       "name": "helm-chart-patterns",
       "description": "Helm chart development patterns for packaging and deploying Kubernetes applications. Use when creating reusable Helm charts, managing multi-environment deployments, or building application catalogs fo",
       "repo": "NickCrew/claude-ctx-plugin",
@@ -60142,22 +59649,6 @@
       ],
       "stars": 1,
       "install": "az9713/ai-co-writing-claude-skills/.claude/skills/icp-creator",
-      "source": "local"
-    },
-    {
-      "name": "image-filter-lab",
-      "description": "Apply artistic filters to images including vintage, sepia, B&W, blur, sharpen, vignette, and color adjustments. Create custom filter presets.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "image-filter-lab",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "image",
-        "filter",
-        "lab"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/image-filter-lab",
       "source": "local"
     },
     {
@@ -60798,21 +60289,6 @@
       "source": "local"
     },
     {
-      "name": "keyword-extractor",
-      "description": "Extract keywords and key phrases from text using TF-IDF, RAKE, and frequency analysis. Generate word clouds and export to various formats.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "keyword-extractor",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "keyword",
-        "extractor"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/keyword-extractor",
-      "source": "local"
-    },
-    {
       "name": "kotlin-android",
       "description": "Modern Android development - Jetpack, Compose, Architecture Components",
       "repo": "pluginagentmarketplace/custom-plugin-kotlin",
@@ -61052,21 +60528,6 @@
       ],
       "stars": 1,
       "install": "ashchupliak/dream-team/skills/kotlin-spring-boot",
-      "source": "local"
-    },
-    {
-      "name": "language-detector",
-      "description": "Detect language of text with confidence scores, support for 50+ languages, and batch text classification.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "language-detector",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "language",
-        "detector"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/language-detector",
       "source": "local"
     },
     {
@@ -63275,38 +62736,6 @@
       "source": "local"
     },
     {
-      "name": "phone-number-formatter",
-      "description": "Standardize and format phone numbers with international support, validation, and multiple output formats.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "phone-number-formatter",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "phone",
-        "number",
-        "formatter"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/phone-number-formatter",
-      "source": "local"
-    },
-    {
-      "name": "photo-collage-maker",
-      "description": "Create photo collages with grid layouts, custom arrangements, borders, and backgrounds. Combine multiple images into single compositions.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "photo-collage-maker",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "photo",
-        "collage",
-        "maker"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/photo-collage-maker",
-      "source": "local"
-    },
-    {
       "name": "php-fundamentals",
       "description": "Modern PHP programming skill - master PHP 8.x syntax, OOP, type system, and Composer",
       "repo": "pluginagentmarketplace/custom-plugin-php",
@@ -63394,22 +62823,6 @@
       ],
       "stars": 1,
       "install": "pluginagentmarketplace/custom-plugin-php/skills/php-wordpress",
-      "source": "local"
-    },
-    {
-      "name": "pivot-table-generator",
-      "description": "Generate pivot tables from CSV/Excel with aggregations, filters, and automatic chart creation.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "pivot-table-generator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "pivot",
-        "table",
-        "generator"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/pivot-table-generator",
       "source": "local"
     },
     {
@@ -63537,21 +62950,6 @@
       "stars": 1,
       "install": "randlee/synaptic-canvas/development/pm",
       "source": "github.com/randlee/synaptic-canvas"
-    },
-    {
-      "name": "podcast-splitter",
-      "description": "Split audio files by detecting silence gaps. Auto-segment podcasts into chapters, remove long silences, and export individual clips.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "podcast-splitter",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "podcast",
-        "splitter"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/podcast-splitter",
-      "source": "local"
     },
     {
       "name": "polkadot-api-patterns",
@@ -64158,21 +63556,6 @@
       "source": "local"
     },
     {
-      "name": "qr-barcode-reader",
-      "description": "Use when asked to scan, decode, read, or extract data from QR codes or barcodes in images.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "qr-barcode-reader",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "barcode",
-        "reader"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/qr-barcode-reader",
-      "source": "local"
-    },
-    {
       "name": "qstash-job-processing",
       "description": "Expert knowledge on QStash async job processing, job lifecycle (pending → processing → completed/error), retry logic, timeout handling, continuation scheduling, and debugging stuck jobs. Use this skil",
       "repo": "Sanchay-T/influencer-platform-app",
@@ -64600,21 +63983,6 @@
       ],
       "stars": 1,
       "install": "1ambda/dataops-platform/.claude/skills/react-testing",
-      "source": "local"
-    },
-    {
-      "name": "receipt-scanner",
-      "description": "Extract vendor, date, items, amounts, and total from receipt images using OCR and pattern matching with structured JSON output.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "receipt-scanner",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "receipt",
-        "scanner"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/receipt-scanner",
       "source": "local"
     },
     {
@@ -65929,24 +65297,6 @@
       "name": "scrcpy-cli-argument-to-code-mapper",
       "description": "This skill should generate classes for scrcpy CLI arguments. This skill should be used when adding support for new scrcpy CLI arguments to the app.",
       "repo": "Codertainment/scrcpy_buddy",
-      "path": "data/scrcpy-cli-argument-to-code-mapper",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "scrcpy",
-        "cli",
-        "argument",
-        "code",
-        "mapper"
-      ],
-      "stars": 1,
-      "install": "Codertainment/scrcpy_buddy/data/scrcpy-cli-argument-to-code-mapper",
-      "source": "local"
-    },
-    {
-      "name": "scrcpy-cli-argument-to-code-mapper",
-      "description": "This skill should generate classes for scrcpy CLI arguments. This skill should be used when adding support for new scrcpy CLI arguments to the app.",
-      "repo": "Codertainment/scrcpy_buddy",
       "path": ".claude/skills/scrcpy-cli-argument-to-code-mapper",
       "branch": "main",
       "category": "development",
@@ -66715,22 +66065,6 @@
       "source": "local"
     },
     {
-      "name": "sound-effects-generator",
-      "description": "Generate audio tones, noise, DTMF signals, and simple sound effects programmatically. Export to WAV or MP3 format.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "sound-effects-generator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "sound",
-        "effects",
-        "generator"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/sound-effects-generator",
-      "source": "local"
-    },
-    {
       "name": "sound-engineer",
       "description": "Use this skill when we need to generate sounds or run sound engineering",
       "repo": "cdilga/multiplayer-racer",
@@ -67075,22 +66409,6 @@
       ],
       "stars": 1,
       "install": "cliangdev/specflux-backend/.claude/skills/springboot-patterns",
-      "source": "local"
-    },
-    {
-      "name": "sprite-sheet-generator",
-      "description": "Combine multiple images into sprite sheets with customizable grid layouts and generate CSS sprite maps for web development.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "sprite-sheet-generator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "sprite",
-        "sheet",
-        "generator"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/sprite-sheet-generator",
       "source": "local"
     },
     {
@@ -67917,21 +67235,6 @@
       "source": "local"
     },
     {
-      "name": "territory-mapper",
-      "description": "Use when asked to visualize sales territories, coverage areas, service regions, or geographic boundaries on interactive maps.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "territory-mapper",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "territory",
-        "mapper"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/territory-mapper",
-      "source": "local"
-    },
-    {
       "name": "test-async-guardian",
       "description": "Flutter/Dart 測試異步資源管理守護者。用於：(1) 診斷測試卡住問題，(2) 審查測試代碼中的異步資源清理，(3) 提供 tearDown 最佳實踐，(4) 掃描潛在的資源洩漏風險。觸發場景：測試卡住、撰寫新測試、Code Review 測試代碼、執行 flutter test 前自動掃描。",
       "repo": "tarrragon/claude",
@@ -68058,37 +67361,6 @@
       ],
       "stars": 1,
       "install": "ovachiever/droid-tings/skills/threejs-graphics-optimizer",
-      "source": "local"
-    },
-    {
-      "name": "time-series-decomposer",
-      "description": "Decompose time series into trend, seasonal, and residual components. Use for forecasting, pattern analysis, and seasonality detection.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "time-series-decomposer",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "time",
-        "series",
-        "decomposer"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/time-series-decomposer",
-      "source": "local"
-    },
-    {
-      "name": "timelapse-creator",
-      "description": "Create timelapse videos from image sequences with frame rate control, transitions, and quality optimization.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "timelapse-creator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "timelapse",
-        "creator"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/timelapse-creator",
       "source": "local"
     },
     {
@@ -68778,22 +68050,6 @@
       "source": "local"
     },
     {
-      "name": "video-metadata-inspector",
-      "description": "Use when asked to inspect video file metadata, get video duration, resolution, codec information, frame rate, or bitrate.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "video-metadata-inspector",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "video",
-        "metadata",
-        "inspector"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/video-metadata-inspector",
-      "source": "local"
-    },
-    {
       "name": "voc-research",
       "description": "Extract Voice of Customer quotes from forums, reviews, and social media. Use when gathering customer language for copywriting, understanding pain points, or building messaging frameworks.",
       "repo": "CleanExpo/Unite-Hub",
@@ -69071,22 +68327,6 @@
       ],
       "stars": 1,
       "install": "ThomasRohde/windows15/.claude/skills/windows15-app-development",
-      "source": "local"
-    },
-    {
-      "name": "word-cloud-generator",
-      "description": "Generate styled word clouds from text with custom shapes, colors, fonts, and stopword filtering. Supports PNG/SVG export and frequency dictionaries.",
-      "repo": "dkyazzentwatwa/chatgpt-skills",
-      "path": "word-cloud-generator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "word",
-        "cloud",
-        "generator"
-      ],
-      "stars": 1,
-      "install": "dkyazzentwatwa/chatgpt-skills/word-cloud-generator",
       "source": "local"
     },
     {
@@ -71125,18 +70365,6 @@
       "tags": [],
       "stars": 0,
       "install": "mathias-nielsen/co-doctor-skills/development/administrative-health-platform",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "ado-multi-project",
-      "description": "Expert at organizing specs and splitting tasks across multiple Azure DevOps projects. Handles project-per-team, area-path-based, and team-based architectures. Intelligently maps increments and specs t",
-      "repo": "anton-abyzov/specweave",
-      "path": "data/ado-multi-project",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave/data/ado-multi-project",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -80848,23 +80076,6 @@
       "source": "github.com/zxkane/aws-skills"
     },
     {
-      "name": "aws-sigv4-req-builder",
-      "description": "Generate Python code to call undocumented AWS APIs using SigV4 authentication from cURL requests captured in browser dev tools. This skill should be used when users need to create Python functions tha",
-      "repo": "DiscreteTom/aws-sigv4-req-builder-skill",
-      "path": "aws-sigv4-req-builder",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "aws",
-        "sigv4",
-        "req",
-        "builder"
-      ],
-      "stars": 0,
-      "install": "DiscreteTom/aws-sigv4-req-builder-skill/aws-sigv4-req-builder",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
       "name": "aws-solution-architect",
       "description": "Expert AWS solution architecture for startups focusing on serverless, scalable, and cost-effective cloud infrastructure with modern DevOps practices and infrastructure-as-code",
       "repo": "alirezarezvani/claude-code-skill-factory",
@@ -86566,18 +85777,6 @@
       "name": "building-neural-networks",
       "description": "This skill allows AI assistant to construct and configure neural network architectures using the neural-network-builder plugin. it should be used when the user requests the creation of a new neural ne",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/building-neural-networks",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/building-neural-networks",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "building-neural-networks",
-      "description": "This skill allows AI assistant to construct and configure neural network architectures using the neural-network-builder plugin. it should be used when the user requests the creation of a new neural ne",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/ai-ml/neural-network-builder/skills/building-neural-networks",
       "branch": "main",
       "category": "development",
@@ -87495,18 +86694,6 @@
       "tags": [],
       "stars": 0,
       "install": "TheBushidoCollective/han/jutsu/jutsu-c/skills/c-memory-management",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "c-systems-programming",
-      "description": "Use when c systems programming including file I/O, processes, signals, and system calls for low-level system interaction.",
-      "repo": "TheBushidoCollective/han",
-      "path": "data/c-systems-programming",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/c-systems-programming",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -90290,18 +89477,6 @@
       "tags": [],
       "stars": 0,
       "install": "semicolon-devteam/semo/semo-system/semo-skills/check-team-codex",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "check-tools",
-      "description": "Validates development tool installations across Python, Node.js, Java, Go, Rust, C/C++, Git, and system utilities. Use when verifying environments or troubleshooting dependencies.",
-      "repo": "oaustegard/claude-skills",
-      "path": "check-tools",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "oaustegard/claude-skills/check-tools",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -93230,18 +92405,6 @@
       "tags": [],
       "stars": 0,
       "install": "rawe/claude-dev-skills/cli-agent-runner/skills/cli-agent-runner",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "cli-builder",
-      "description": "Guide for building TypeScript CLIs with Bun. Use when creating command-line tools, adding subcommands to existing CLIs, or building developer tooling. Covers argument parsing, subcommand patterns, out",
-      "repo": "joelhooks/swarm-tools",
-      "path": "data/cli-builder",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "joelhooks/swarm-tools/data/cli-builder",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -100538,18 +99701,6 @@
       "name": "common",
       "description": "全ロール共通で使用できる基本ツール",
       "repo": "Shin0205go/Aegis-skills",
-      "path": "data/common",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "Shin0205go/Aegis-skills/data/common",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "common",
-      "description": "全ロール共通で使用できる基本ツール",
-      "repo": "Shin0205go/Aegis-skills",
       "path": "skills/common",
       "branch": "main",
       "category": "development",
@@ -102906,21 +102057,6 @@
       "stars": 0,
       "install": "AgentSecOps/SecOpsAgentKit/skills/devsecops/container-hadolint",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "container-manage",
-      "description": "Container management skill for development and operations containers. Use this when managing system resources, processes, services, environment configuration, Docker containers, logs, or performing sy",
-      "repo": "hsudatalks/univers-container",
-      "path": "data/container-manage",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "container",
-        "manage"
-      ],
-      "stars": 0,
-      "install": "hsudatalks/univers-container/data/container-manage",
-      "source": "SkillsMP Synced Skills"
     },
     {
       "name": "container-manage",
@@ -106994,18 +106130,6 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
-      "name": "creating-mcp-servers",
-      "description": "Creates production-ready MCP servers using FastMCP v2. Use when building MCP servers, optimizing tool descriptions for context efficiency, implementing progressive disclosure for multiple capabilities",
-      "repo": "oaustegard/claude-skills",
-      "path": "creating-mcp-servers",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "oaustegard/claude-skills/creating-mcp-servers",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
       "name": "creating-new-plugins",
       "description": "Follow a structured approach to create new Claude Code plugins and register them in your marketplace. Use when building plugins for commands, skills, hooks, or MCP servers.",
       "repo": "jack-michaud/faire",
@@ -108310,18 +107434,6 @@
       "tags": [],
       "stars": 0,
       "install": "cuioss/cui-llm-rules/claude/marketplace/bundles/cui-java-expert/skills/cui-java-core",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "cui-javascript",
-      "description": "Core JavaScript development standards covering ES modules, modern patterns, code quality, async programming, and tooling",
-      "repo": "cuioss/cui-llm-rules",
-      "path": "data/cui-javascript",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "cuioss/cui-llm-rules/data/cui-javascript",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -117444,18 +116556,6 @@
       "name": "docker-hadolint",
       "description": "Docker & Hadolint - Atoll Tourisme. Use when working with Docker or containers.",
       "repo": "TheBeardedBearSAS/claude-craft",
-      "path": "data/docker-hadolint",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBeardedBearSAS/claude-craft/data/docker-hadolint",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "docker-hadolint",
-      "description": "Docker & Hadolint - Atoll Tourisme. Use when working with Docker or containers.",
-      "repo": "TheBeardedBearSAS/claude-craft",
       "path": "Dev/i18n/pt/Symfony/skills/docker-hadolint",
       "branch": "main",
       "category": "development",
@@ -122517,18 +121617,6 @@
       "name": "erlang-distribution",
       "description": "Use when erlang distributed systems including node connectivity, distributed processes, global name registration, distributed supervision, network partitions, and building fault-tolerant multi-node ap",
       "repo": "TheBushidoCollective/han",
-      "path": "data/erlang-distribution",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/erlang-distribution",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "erlang-distribution",
-      "description": "Use when erlang distributed systems including node connectivity, distributed processes, global name registration, distributed supervision, network partitions, and building fault-tolerant multi-node ap",
-      "repo": "TheBushidoCollective/han",
       "path": "jutsu/jutsu-erlang/skills/erlang-distribution",
       "branch": "main",
       "category": "development",
@@ -125783,18 +124871,6 @@
       "name": "fastapi-router-creator",
       "description": "Fastapi Router Creator - Auto-activating skill for Backend Development.Triggers on: fastapi router creator, fastapi router creatorPart of the Backend Development skill category.",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/fastapi-router-creator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/fastapi-router-creator",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "fastapi-router-creator",
-      "description": "Fastapi Router Creator - Auto-activating skill for Backend Development.Triggers on: fastapi router creator, fastapi router creatorPart of the Backend Development skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "planned-skills/generated/06-backend-dev/fastapi-router-creator",
       "branch": "main",
       "category": "development",
@@ -127079,18 +126155,6 @@
       "name": "file-reader",
       "description": "Read a small snippet of a text file using file_read.",
       "repo": "eanzhao/aevatar-agent-framework",
-      "path": "data/file-reader",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "eanzhao/aevatar-agent-framework/data/file-reader",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "file-reader",
-      "description": "Read a small snippet of a text file using file_read.",
-      "repo": "eanzhao/aevatar-agent-framework",
       "path": "examples/SkillsMCPUnifiedDemo/agent_skills/file-reader",
       "branch": "main",
       "category": "development",
@@ -127331,18 +126395,6 @@
       "stars": 0,
       "install": "amit-sw/mcp_skills/skills/filesystem-maintenance",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "filtering-query-builder",
-      "description": "Filtering Query Builder - Auto-activating skill for API Development.Triggers on: filtering query builder, filtering query builderPart of the API Development skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/filtering-query-builder",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/filtering-query-builder",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "filters-building",
@@ -138714,18 +137766,6 @@
       "name": "github-release-swarm",
       "description": "Orchestrate complex software releases using AI swarms that handle everything from changelog generation to multi-platform deployment. Use for release planning, automated versioning, artifact building,",
       "repo": "vamseeachanta/workspace-hub",
-      "path": "data/github-release-swarm",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "vamseeachanta/workspace-hub/data/github-release-swarm",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "github-release-swarm",
-      "description": "Orchestrate complex software releases using AI swarms that handle everything from changelog generation to multi-platform deployment. Use for release planning, automated versioning, artifact building,",
-      "repo": "vamseeachanta/workspace-hub",
       "path": ".claude/skills/development/github/github-release-swarm",
       "branch": "main",
       "category": "development",
@@ -138948,18 +137988,6 @@
       "tags": [],
       "stars": 0,
       "install": "vamseeachanta/workspace-hub/.claude/skills/development/github/github-swarm-issue",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "github-swarm-pr",
-      "description": "Pull request swarm management for multi-agent code review and validation. Use for coordinated PR reviews, automated validation, PR-based swarm creation, and intelligent merge workflows.",
-      "repo": "vamseeachanta/workspace-hub",
-      "path": "data/github-swarm-pr",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "vamseeachanta/workspace-hub/data/github-swarm-pr",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -143041,20 +142069,6 @@
       "name": "health",
       "description": "Soul system health check with remediation. Use to verify setup or diagnose issues.",
       "repo": "genomewalker/cc-soul",
-      "path": "data/health",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "health"
-      ],
-      "stars": 0,
-      "install": "genomewalker/cc-soul/data/health",
-      "source": "local"
-    },
-    {
-      "name": "health",
-      "description": "Soul system health check with remediation. Use to verify setup or diagnose issues.",
-      "repo": "genomewalker/cc-soul",
       "path": "skills/health",
       "branch": "main",
       "category": "development",
@@ -144663,21 +143677,6 @@
       "source": "github.com/mercurialsolo/mercurialsolo.github.io"
     },
     {
-      "name": "hummbl-framework",
-      "description": "Complete HUMMBL Base120 mental models framework with all 120 models across 6 transformations (Perspective, Inversion, Composition, Decomposition, Recursion, Meta-Systems). Includes model selection gui",
-      "repo": "hummbl-dev/HUMMBL-Unified-Tier-Framework",
-      "path": "hummbl-framework",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "hummbl",
-        "framework"
-      ],
-      "stars": 0,
-      "install": "hummbl-dev/HUMMBL-Unified-Tier-Framework/hummbl-framework",
-      "source": "local"
-    },
-    {
       "name": "husky",
       "description": "Generates Husky Git hooks configuration with pre-commit checks. Creates .husky/pre-commit file for running linting, testing, and formatting before commits.",
       "repo": "sayali-ingle-pdl/adusa-ai-vuejs-app-template",
@@ -145053,18 +144052,6 @@
       "tags": [],
       "stars": 0,
       "install": "patricio0312rev/skillset/templates/frontend/i18n-frontend-implementer",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "ia-presenter-themes",
-      "description": "This skill should be used when creating, modifying, or troubleshooting custom themes for iA Presenter.",
-      "repo": "AJBcoding/claude-skill-eval",
-      "path": "data/ia-presenter-themes",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "AJBcoding/claude-skill-eval/data/ia-presenter-themes",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -147008,18 +145995,6 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
-      "name": "increment-work-router",
-      "description": "Smart work continuation system that detects implementation intent and routes to active increment or creates new one. Activates for implement, complete, build, add, develop, work on, continue, resume,",
-      "repo": "anton-abyzov/specweave",
-      "path": "data/increment-work-router",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave/data/increment-work-router",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
       "name": "incremental-development",
       "description": "Structured incremental development workflow that enforces explicit scoping before implementation. Use when: (1) User says 'build', 'implement', 'develop', 'create feature', or 'add functionality', (2)",
       "repo": "even-wei/incremental-development",
@@ -148047,18 +147022,6 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
-      "name": "installing-skills",
-      "description": "Install skills from github.com/oaustegard/claude-skills into /mnt/skills/user. Use when user mentions \"install skills\", \"load skills\", \"add skills\", \"update skills\", \"refresh skills\", or references a",
-      "repo": "oaustegard/claude-skills",
-      "path": "installing-skills",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "oaustegard/claude-skills/installing-skills",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
       "name": "installing-skills-system",
       "description": "Fork, clone to ~/.clank, run installer, edit CLAUDE.md",
       "repo": "barrydobson/dotfiles_extra",
@@ -148910,18 +147873,6 @@
       "stars": 0,
       "install": "ashleytower/claude-skills-collection/skills/invoice-organizer",
       "source": "local"
-    },
-    {
-      "name": "invoking-github",
-      "description": "Enables GitHub repository operations (read/write/commit/PR) for Claude.ai chat environments. Use when users request GitHub commits, repository updates, DEVLOG persistence, or cross-session state manag",
-      "repo": "oaustegard/claude-skills",
-      "path": "invoking-github",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "oaustegard/claude-skills/invoking-github",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "io-utilities",
@@ -150098,18 +149049,6 @@
       "tags": [],
       "stars": 0,
       "install": "qtnx/qtnx-claude-plugin/qtnx-plugin/skills/iterate-review-with-codex",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "iterating",
-      "description": "Multi-conversation methodology for iterative stateful work with context accumulation. Use when users request work that spans multiple sessions (research, debugging, refactoring, feature development),",
-      "repo": "oaustegard/claude-skills",
-      "path": "iterating",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "oaustegard/claude-skills/iterating",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -152511,18 +151450,6 @@
       "name": "kafka-producer-consumer",
       "description": "Kafka Producer Consumer - Auto-activating skill for Backend Development.Triggers on: kafka producer consumer, kafka producer consumerPart of the Backend Development skill category.",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/kafka-producer-consumer",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/kafka-producer-consumer",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "kafka-producer-consumer",
-      "description": "Kafka Producer Consumer - Auto-activating skill for Backend Development.Triggers on: kafka producer consumer, kafka producer consumerPart of the Backend Development skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "planned-skills/generated/06-backend-dev/kafka-producer-consumer",
       "branch": "main",
       "category": "development",
@@ -152718,18 +151645,6 @@
       "stars": 0,
       "install": "asvskartheek/awesome-claude-skills/kartheeks-skill-creator",
       "source": "local"
-    },
-    {
-      "name": "kb",
-      "description": "知识库管理完整规则；~init命令或知识库缺失时读取；包含创建、同步、审计、上下文获取规则",
-      "repo": "hellowind777/helloagents",
-      "path": "data/kb",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "hellowind777/helloagents/data/kb",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "kb",
@@ -153020,18 +151935,6 @@
       "tags": [],
       "stars": 0,
       "install": "ldclabs/KIP/skill/kip-cognitive-nexus",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "kiss-dry-yagni",
-      "description": "Principes KISS, DRY, YAGNI. Use when reviewing code quality or refactoring.",
-      "repo": "TheBeardedBearSAS/claude-craft",
-      "path": "data/kiss-dry-yagni",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBeardedBearSAS/claude-craft/data/kiss-dry-yagni",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -153781,18 +152684,6 @@
       "tags": [],
       "stars": 0,
       "install": "channingwalton/dotfiles/development/kotlin-development",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "kotlin-null-safety",
-      "description": "Use when kotlin's null safety system including nullable types, safe calls, Elvis operator, smart casts, and patterns for eliminating NullPointerExceptions while maintaining code expressiveness and cla",
-      "repo": "TheBushidoCollective/han",
-      "path": "data/kotlin-null-safety",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/kotlin-null-safety",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -154555,18 +153446,6 @@
       "tags": [],
       "stars": 0,
       "install": "joncrangle/.dotfiles/dot_config/opencode/skills/lang-rust",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "lang-typescript",
-      "description": "TypeScript 5.9+ development specialist covering SolidJS, TanStack Start, Valibot validation, and modern TypeScript patterns. Use when developing TypeScript applications, SolidJS components, TanStack S",
-      "repo": "joncrangle/.dotfiles",
-      "path": "data/lang-typescript",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "joncrangle/.dotfiles/data/lang-typescript",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -161202,18 +160081,6 @@
       "name": "managing-permissions",
       "description": "Guide for configuring Claude Code permissions in settings.json with security best practices for allow, ask, and deny rules. Use when: (1) Setting up or modifying permissions in settings.json, (2) Disc",
       "repo": "wombat9000/claude-plugins",
-      "path": "data/managing-permissions",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "wombat9000/claude-plugins/data/managing-permissions",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "managing-permissions",
-      "description": "Guide for configuring Claude Code permissions in settings.json with security best practices for allow, ask, and deny rules. Use when: (1) Setting up or modifying permissions in settings.json, (2) Disc",
-      "repo": "wombat9000/claude-plugins",
       "path": "plugins/config-wizard/skills/managing-permissions",
       "branch": "main",
       "category": "development",
@@ -162080,18 +160947,6 @@
       "name": "marketplace-publishing",
       "description": "Expert Claude Code marketplace publishing covering npm publishing, GitHub releases, semantic versioning, plugin packaging, README documentation, CHANGELOG management, marketplace submission, and plugi",
       "repo": "anton-abyzov/specweave",
-      "path": "data/marketplace-publishing",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave/data/marketplace-publishing",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "marketplace-publishing",
-      "description": "Expert Claude Code marketplace publishing covering npm publishing, GitHub releases, semantic versioning, plugin packaging, README documentation, CHANGELOG management, marketplace submission, and plugi",
-      "repo": "anton-abyzov/specweave",
       "path": "plugins/specweave-plugin-dev/skills/marketplace-publishing",
       "branch": "main",
       "category": "development",
@@ -162869,18 +161724,6 @@
       "stars": 0,
       "install": "drillan/note-mcp/.claude/skills/mcp-development",
       "source": "local"
-    },
-    {
-      "name": "mcp-dynamic-orchestrator",
-      "description": "Dynamic MCP server discovery and code-mode execution via central registry. Use for multiple MCP integrations, tool discovery, progressive disclosure, or encountering MCP context bloat, changing server",
-      "repo": "secondsky/claude-skills",
-      "path": "data/mcp-dynamic-orchestrator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "secondsky/claude-skills/data/mcp-dynamic-orchestrator",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "mcp-dynamic-orchestrator",
@@ -166822,18 +165665,6 @@
       "tags": [],
       "stars": 0,
       "install": "zenobi-us/dotfiles/ai/files/skills/experts/specialized-domains/mobile-app-developer",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "mobile-debugging",
-      "description": "Expert in debugging React Native and Expo mobile applications. Covers React DevTools, Flipper, Chrome DevTools, network debugging, crash analysis, error boundaries, debugging native modules, remote de",
-      "repo": "anton-abyzov/specweave",
-      "path": "data/mobile-debugging",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave/data/mobile-debugging",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -171243,22 +170074,6 @@
       "stars": 0,
       "install": "jovermier/cc-stack-marketplace/plugins/cc-nextjs/skills/nextjs-performance",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "nextjs-project-manager",
-      "description": "Expert guide for Next.js 14+ App Router projects. Use when building features, routing, server/client components, forms, layouts, or debugging Next.js-specific issues.",
-      "repo": "eddiebe147/claude-settings",
-      "path": "data/nextjs-project-manager",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "nextjs",
-        "project",
-        "manager"
-      ],
-      "stars": 0,
-      "install": "eddiebe147/claude-settings/data/nextjs-project-manager",
-      "source": "local"
     },
     {
       "name": "nextjs-project-manager",
@@ -181178,18 +179993,6 @@
       "name": "pitch-deck-builder",
       "description": "Comprehensive pitch deck creation with conversational discovery, narrative structuring, and context-aware chunking strategies. This skill should be used when users request help creating pitch decks, i",
       "repo": "Exploration-labs/Nates-Substack-Skills",
-      "path": "data/pitch-deck-builder",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "Exploration-labs/Nates-Substack-Skills/data/pitch-deck-builder",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "pitch-deck-builder",
-      "description": "Comprehensive pitch deck creation with conversational discovery, narrative structuring, and context-aware chunking strategies. This skill should be used when users request help creating pitch decks, i",
-      "repo": "Exploration-labs/Nates-Substack-Skills",
       "path": "pitch-deck-builder",
       "branch": "main",
       "category": "development",
@@ -181472,18 +180275,6 @@
       "stars": 0,
       "install": "d-o-hub/rust-self-learning-memory/.claude/skills/plan-gap-analysis",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "plan-generator",
-      "description": "Generates 14–21 day running plans tailored to onboarding data and recent performance.",
-      "repo": "nadavyigal/Running-coach-",
-      "path": "data/plan-generator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "nadavyigal/Running-coach-/data/plan-generator",
-      "source": "github.com/nadavyigal/Running-coach-"
     },
     {
       "name": "plan-generator",
@@ -184847,21 +183638,6 @@
       "name": "pr-create-skill",
       "description": "明示的に呼び出されたときにのみ読み込みます。エージェントが自律的に呼び出す必要はありません。",
       "repo": "rimanem18/hoxt-backlog",
-      "path": "data/pr-create-skill",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "create",
-        "skill"
-      ],
-      "stars": 0,
-      "install": "rimanem18/hoxt-backlog/data/pr-create-skill",
-      "source": "local"
-    },
-    {
-      "name": "pr-create-skill",
-      "description": "明示的に呼び出されたときにのみ読み込みます。エージェントが自律的に呼び出す必要はありません。",
-      "repo": "rimanem18/hoxt-backlog",
       "path": ".claude/skills/pr-create-skill",
       "branch": "main",
       "category": "development",
@@ -186321,18 +185097,6 @@
       "tags": [],
       "stars": 0,
       "install": "TheBushidoCollective/han/jutsu/jutsu-prettier/skills/prettier-configuration",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "prettier-integration",
-      "description": "Use when prettier integration with editors, pre-commit hooks, ESLint, and CI/CD pipelines.",
-      "repo": "TheBushidoCollective/han",
-      "path": "data/prettier-integration",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/prettier-integration",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -187850,21 +186614,6 @@
       "name": "project-knowledge",
       "description": "Load project architecture and structure knowledge. Use when you need to understand how this project is organized.",
       "repo": "Clouder0/dotagent",
-      "path": "data/project-knowledge",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "project",
-        "knowledge"
-      ],
-      "stars": 0,
-      "install": "Clouder0/dotagent/data/project-knowledge",
-      "source": "local"
-    },
-    {
-      "name": "project-knowledge",
-      "description": "Load project architecture and structure knowledge. Use when you need to understand how this project is organized.",
-      "repo": "Clouder0/dotagent",
       "path": ".claude/skills/project-knowledge",
       "branch": "main",
       "category": "development",
@@ -188657,18 +187406,6 @@
       "stars": 0,
       "install": "/development/prompt-hacking",
       "source": "local"
-    },
-    {
-      "name": "prompt-injection",
-      "description": "Prompt injection attack prevention and defense",
-      "repo": "pluginagentmarketplace/custom-plugin-prompt-engineering",
-      "path": "data/prompt-injection",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "pluginagentmarketplace/custom-plugin-prompt-engineering/data/prompt-injection",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "prompt-injection",
@@ -194930,18 +193667,6 @@
       "name": "react-native-web-performance",
       "description": "Use when optimizing React Native Web performance. Provides patterns for code splitting, bundle optimization, memoization, and web-specific performance improvements.",
       "repo": "TheBushidoCollective/han",
-      "path": "data/react-native-web-performance",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/react-native-web-performance",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "react-native-web-performance",
-      "description": "Use when optimizing React Native Web performance. Provides patterns for code splitting, bundle optimization, memoization, and web-specific performance improvements.",
-      "repo": "TheBushidoCollective/han",
       "path": "jutsu/jutsu-react-native-web/skills/react-native-web-performance",
       "branch": "main",
       "category": "development",
@@ -197118,18 +195843,6 @@
       "name": "relay-mutations-patterns",
       "description": "Use when relay mutations with optimistic updates, connections, declarative mutations, and error handling.",
       "repo": "TheBushidoCollective/han",
-      "path": "data/relay-mutations-patterns",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/relay-mutations-patterns",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "relay-mutations-patterns",
-      "description": "Use when relay mutations with optimistic updates, connections, declarative mutations, and error handling.",
-      "repo": "TheBushidoCollective/han",
       "path": "jutsu/jutsu-relay/skills/relay-mutations-patterns",
       "branch": "main",
       "category": "development",
@@ -197868,18 +196581,6 @@
       "name": "render-output",
       "description": "Renders structured data to terminal with optimal formatting. Use when presenting agent results, displaying data to users, formatting command output, or showing validation reports. Transforms raw data",
       "repo": "rayk/lucid-toolkit",
-      "path": "data/render-output",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "rayk/lucid-toolkit/data/render-output",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "render-output",
-      "description": "Renders structured data to terminal with optimal formatting. Use when presenting agent results, displaying data to users, formatting command output, or showing validation reports. Transforms raw data",
-      "repo": "rayk/lucid-toolkit",
       "path": "plugins/luc/skills/render-output",
       "branch": "main",
       "category": "development",
@@ -198467,18 +197168,6 @@
       "tags": [],
       "stars": 0,
       "install": "GenerativeAgents/claude-code-book-chapter8/.claude/skills/repository-structure",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "request-body-validator",
-      "description": "Request Body Validator - Auto-activating skill for API Development.Triggers on: request body validator, request body validatorPart of the API Development skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/request-body-validator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/request-body-validator",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -201693,18 +200382,6 @@
       "name": "role-orchestrator",
       "description": "Multi-agent orchestration system that coordinates specialized agents (PM, Architect, DevOps, QA, Tech Lead, Security) to work together on complex tasks. Implements hierarchical orchestrator-worker pat",
       "repo": "anton-abyzov/specweave",
-      "path": "data/role-orchestrator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave/data/role-orchestrator",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "role-orchestrator",
-      "description": "Multi-agent orchestration system that coordinates specialized agents (PM, Architect, DevOps, QA, Tech Lead, Security) to work together on complex tasks. Implements hierarchical orchestrator-worker pat",
-      "repo": "anton-abyzov/specweave",
       "path": "plugins/specweave/skills/role-orchestrator",
       "branch": "main",
       "category": "development",
@@ -202491,18 +201168,6 @@
       "name": "rubocop-integration",
       "description": "Use when ruboCop CI integration including GitHub Actions, plugins, and performance optimization.",
       "repo": "TheBushidoCollective/han",
-      "path": "data/rubocop-integration",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/rubocop-integration",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "rubocop-integration",
-      "description": "Use when ruboCop CI integration including GitHub Actions, plugins, and performance optimization.",
-      "repo": "TheBushidoCollective/han",
       "path": "jutsu/jutsu-rubocop/skills/rubocop-integration",
       "branch": "main",
       "category": "development",
@@ -202801,18 +201466,6 @@
       "tags": [],
       "stars": 0,
       "install": "esparkman/claude-rubycritic-skill/development/rubycritic-code-quality-analysis",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "ruff",
-      "description": "This skill should be used when users need to lint, format, or validate Python code using the Ruff command-line tool. Use this skill for tasks involving Python code quality checks, automatic code forma",
-      "repo": "PovertyAction/ipa-stata-template",
-      "path": "data/ruff",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "PovertyAction/ipa-stata-template/data/ruff",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -205779,18 +204432,6 @@
       "stars": 0,
       "install": "Asmayaseen/hackathon-2/.claude/skills/scaffolding-openai-agents",
       "source": "local"
-    },
-    {
-      "name": "scala-collections",
-      "description": "Use when scala collections including immutable/mutable variants, List, Vector, Set, Map operations, collection transformations, lazy evaluation with views, parallel collections, and custom collection",
-      "repo": "TheBushidoCollective/han",
-      "path": "data/scala-collections",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/scala-collections",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "scala-collections",
@@ -209025,18 +207666,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/sentry-pack/skills/sentry-sdk-patterns",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "sentry-upgrade-migration",
-      "description": "Upgrade Sentry SDK and migrate between versions.Use when upgrading Sentry SDK, handling breaking changes,or migrating from legacy versions.Trigger with phrases like \"upgrade sentry\", \"sentry migration",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/sentry-upgrade-migration",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/sentry-upgrade-migration",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -212376,18 +211005,6 @@
       "name": "sip-protocol-fundamentals",
       "description": "Use when working with SIP messages, methods, call flows, and protocol fundamentals for VoIP applications.",
       "repo": "TheBushidoCollective/han",
-      "path": "data/sip-protocol-fundamentals",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han/data/sip-protocol-fundamentals",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "sip-protocol-fundamentals",
-      "description": "Use when working with SIP messages, methods, call flows, and protocol fundamentals for VoIP applications.",
-      "repo": "TheBushidoCollective/han",
       "path": "jutsu/jutsu-sip/skills/sip-protocol-fundamentals",
       "branch": "main",
       "category": "development",
@@ -213461,15 +212078,15 @@
     },
     {
       "name": "SKILL.md",
-      "description": "Core development standards, patterns, and best practices for React and React Native projects. Use this when users need guidance on code quality (Biome, TypeScript), testing (Jest), project structure (",
-      "repo": "leovido/leo-skills",
-      "path": "skills/development",
+      "description": "Provides expertise on development practices and code quality standards for this repo",
+      "repo": "inocan-group/inferred-types",
+      "path": "development",
       "branch": "main",
       "category": "development",
       "tags": [],
       "stars": 0,
-      "install": "leovido/leo-skills/skills/development",
-      "source": "github.com/leovido/leo-skills"
+      "install": "inocan-group/inferred-types/development",
+      "source": "github.com/inocan-group/inferred-types"
     },
     {
       "name": "skillforge",
@@ -222015,18 +220632,6 @@
       "name": "swift-composable-architecture",
       "description": "The Composable Architecture (TCA) - A library for building Swift applications with state management, composition, and testability",
       "repo": "nonameplum/agent-skills",
-      "path": "data/swift-composable-architecture",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "nonameplum/agent-skills/data/swift-composable-architecture",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "swift-composable-architecture",
-      "description": "The Composable Architecture (TCA) - A library for building Swift applications with state management, composition, and testability",
-      "repo": "nonameplum/agent-skills",
       "path": "swift-composable-architecture",
       "branch": "main",
       "category": "development",
@@ -226281,22 +224886,6 @@
       "name": "terraform-iac-helper",
       "description": "Expert helper for Terraform and infrastructure-as-code best practices",
       "repo": "jackspace/ClaudeSkillz",
-      "path": "data/terraform-iac-helper",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "terraform",
-        "iac",
-        "helper"
-      ],
-      "stars": 0,
-      "install": "jackspace/ClaudeSkillz/data/terraform-iac-helper",
-      "source": "local"
-    },
-    {
-      "name": "terraform-iac-helper",
-      "description": "Expert helper for Terraform and infrastructure-as-code best practices",
-      "repo": "jackspace/ClaudeSkillz",
       "path": "skills/terraform-iac-helper",
       "branch": "main",
       "category": "development",
@@ -229306,18 +227895,6 @@
       "tags": [],
       "stars": 0,
       "install": "IgorWarzocha/agentic-job-search-vault/.opencode/skill/track-application",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "tracker",
-      "description": "Portfolio-level project tracker for ID8Labs. Tracks all projects through lifecycle states, enforces stage gates, calculates decay, and coordinates review rituals. The nervous system of the ID8Labs pip",
-      "repo": "eddiebe147/claude-settings",
-      "path": "data/tracker",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "eddiebe147/claude-settings/data/tracker",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -233980,18 +232557,6 @@
       "name": "use-toon",
       "description": "Use TOON (Token-Oriented Object Notation) with schema.org vocabulary for prompting and instructing subagents and builtin agents. Use when delegating tasks to agents, structuring agent prompts, or spec",
       "repo": "rayk/lucid-toolkit",
-      "path": "data/use-toon",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "rayk/lucid-toolkit/data/use-toon",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "use-toon",
-      "description": "Use TOON (Token-Oriented Object Notation) with schema.org vocabulary for prompting and instructing subagents and builtin agents. Use when delegating tasks to agents, structuring agent prompts, or spec",
-      "repo": "rayk/lucid-toolkit",
       "path": "plugins/luc/skills/use-toon",
       "branch": "main",
       "category": "development",
@@ -235691,18 +234256,6 @@
       "name": "vercel-ci-integration",
       "description": "Configure Vercel CI/CD integration with GitHub Actions and testing.Use when setting up automated testing, configuring CI pipelines,or integrating Vercel tests into your build process.Trigger with phra",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/vercel-ci-integration",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/vercel-ci-integration",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "vercel-ci-integration",
-      "description": "Configure Vercel CI/CD integration with GitHub Actions and testing.Use when setting up automated testing, configuring CI pipelines,or integrating Vercel tests into your build process.Trigger with phra",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/vercel-pack/skills/vercel-ci-integration",
       "branch": "main",
       "category": "development",
@@ -235855,18 +234408,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/vercel-pack/skills/vercel-known-pitfalls",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "vercel-local-dev-loop",
-      "description": "Configure Vercel local development with hot reload and testing.Use when setting up a development environment, configuring test workflows,or establishing a fast iteration cycle with Vercel.Trigger with",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/vercel-local-dev-loop",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/vercel-local-dev-loop",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -237094,18 +235635,6 @@
       "name": "visualization-algorithms",
       "description": "Evaluate and implement visualization algorithms for ocean/foam rendering. Use when discussing rendering techniques, contour algorithms, performance optimization for graphics, or evaluating algorithm t",
       "repo": "surfdeeper/surfing-game",
-      "path": "data/visualization-algorithms",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "surfdeeper/surfing-game/data/visualization-algorithms",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "visualization-algorithms",
-      "description": "Evaluate and implement visualization algorithms for ocean/foam rendering. Use when discussing rendering techniques, contour algorithms, performance optimization for graphics, or evaluating algorithm t",
-      "repo": "surfdeeper/surfing-game",
       "path": ".claude/skills/visualization-algorithms",
       "branch": "main",
       "category": "development",
@@ -238048,18 +236577,6 @@
       "name": "wave-physics",
       "description": "Apply wave physics principles when working on simulation code. Use this skill when editing files in src/waves/, src/simulation/, or when the user mentions wave behavior, shoaling, breaking, or foam ph",
       "repo": "surfdeeper/surfing-game",
-      "path": "data/wave-physics",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "surfdeeper/surfing-game/data/wave-physics",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "wave-physics",
-      "description": "Apply wave physics principles when working on simulation code. Use this skill when editing files in src/waves/, src/simulation/, or when the user mentions wave behavior, shoaling, breaking, or foam ph",
-      "repo": "surfdeeper/surfing-game",
       "path": ".claude/skills/wave-physics",
       "branch": "main",
       "category": "development",
@@ -238831,18 +237348,6 @@
       "stars": 0,
       "install": "openwebf/webf/skills/webf-native-ui-dev",
       "source": "GitHub Search API"
-    },
-    {
-      "name": "webgpu-canvas",
-      "description": "WebGPU fundamentals for high-performance canvas rendering. Covers device initialization, buffer management, WGSL shaders, render pipelines, compute shaders, and web component integration. Use when bui",
-      "repo": "matthewharwood/fantasy-phonics",
-      "path": "data/webgpu-canvas",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "matthewharwood/fantasy-phonics/data/webgpu-canvas",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "webgpu-canvas",
