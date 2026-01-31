@@ -1,8 +1,8 @@
 {
   "category": "other",
   "code": "oth",
-  "count": 18812,
-  "updated_at": "2026-01-30T04:55:07.314719Z",
+  "count": 18719,
+  "updated_at": "2026-01-31T04:54:07.193860Z",
   "skills": [
     {
       "name": "agent-memory-yamadashy-repomix",
@@ -4431,18 +4431,6 @@
       "stars": 0,
       "install": "Sun-Lab-NBB/sl-experiment/.claude/skills/acquisition-system-setup",
       "source": "github.com/Sun-Lab-NBB/sl-experiment"
-    },
-    {
-      "name": "acsets",
-      "description": "ACSets (Attributed C-Sets): Algebraic databases as in-memory data structures. Category-theoretic formalism for relational databases generalizing graphs and data frames.",
-      "repo": "plurigrid/asi",
-      "path": "data/acsets",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/acsets",
-      "source": "github.com/plurigrid/asi"
     },
     {
       "name": "acsets",
@@ -17588,18 +17576,6 @@
       "name": "architecture-decision",
       "description": "Systematically evaluate architecture decisions, document trade-offs, and select appropriate patterns. This skill should be used when the user asks about 'architecture decision', 'ADR', 'design pattern",
       "repo": "jwynia/agent-skills",
-      "path": "data/architecture-decision",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jwynia/agent-skills/data/architecture-decision",
-      "source": "github.com/jwynia/agent-skills"
-    },
-    {
-      "name": "architecture-decision",
-      "description": "Systematically evaluate architecture decisions, document trade-offs, and select appropriate patterns. This skill should be used when the user asks about 'architecture decision', 'ADR', 'design pattern",
-      "repo": "jwynia/agent-skills",
       "path": "skills/development/architecture/architecture-decision",
       "branch": "main",
       "category": "other",
@@ -17921,18 +17897,6 @@
       "source": "github.com/athola/claude-night-market"
     },
     {
-      "name": "architecture-paradigms",
-      "description": "Interactive selector and router for architecture paradigms.  Triggers: architecture selection, pattern comparison, system design, ADR creation, architecture decision, paradigm evaluation, new system a",
-      "repo": "athola/claude-night-market",
-      "path": "data/architecture-paradigms",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "athola/claude-night-market/data/architecture-paradigms",
-      "source": "github.com/athola/claude-night-market"
-    },
-    {
       "name": "architecture-patterns",
       "description": "Master software architecture patterns for scalable, maintainable systems. From monoliths to microservices, from MVC to hexagonal - choose the right structure for every challenge.",
       "repo": "frankxai/arcanea",
@@ -18075,18 +18039,6 @@
       "stars": 0,
       "install": "jovermier/claude-code-plugins-ip-labs/plugins/dev/agents/review/architecture-strategist",
       "source": "github.com/jovermier/claude-code-plugins-ip-labs"
-    },
-    {
-      "name": "architecture-tech-lead",
-      "description": "Expert architectural review and refactoring guidance for Java/Spring Boot and Next.js/TypeScript codebases. Use when: (1) implementing features needing architectural validation, (2) refactoring for te",
-      "repo": "peterstorm/.dotfiles",
-      "path": "data/architecture-tech-lead",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "peterstorm/.dotfiles/data/architecture-tech-lead",
-      "source": "github.com/peterstorm/.dotfiles"
     },
     {
       "name": "architecture-tech-lead",
@@ -18615,18 +18567,6 @@
       "stars": 0,
       "install": "dawiddutoit/custom-claude/skills/artifacts-creating-and-managing",
       "source": "github.com/dawiddutoit/custom-claude"
-    },
-    {
-      "name": "artillery-config-generator",
-      "description": "Generate artillery config generator operations. Auto-activating skill for Performance Testing. Triggers on: artillery config generator, artillery config generator Part of the Performance Testing skill",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/artillery-config-generator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/artillery-config-generator",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
       "name": "arweave-bridge",
@@ -29852,18 +29792,6 @@
       "name": "bluesky-jetstream",
       "description": "Bluesky Jetstream Firehose Skill",
       "repo": "plurigrid/asi",
-      "path": "data/bluesky-jetstream",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/bluesky-jetstream",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "bluesky-jetstream",
-      "description": "Bluesky Jetstream Firehose Skill",
-      "repo": "plurigrid/asi",
       "path": "skills/bluesky-jetstream",
       "branch": "main",
       "category": "other",
@@ -29930,18 +29858,6 @@
       "tags": [],
       "stars": 0,
       "install": "plurigrid/asi/skills/bmorphism-diagrams",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "bmorphism-interactome",
-      "description": "GitHub interactome explorer for bmorphism/plurigrid ecosystem. Maps collaborations across AlgebraicJulia, Topos Institute, Anthropic, and MCP servers. Use for discovering cobordisms between research c",
-      "repo": "plurigrid/asi",
-      "path": "data/bmorphism-interactome",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/bmorphism-interactome",
       "source": "github.com/plurigrid/asi"
     },
     {
@@ -37688,18 +37604,6 @@
       "name": "cider-clojure",
       "description": "CIDER integration for Clojure development with nREPL",
       "repo": "plurigrid/asi",
-      "path": "data/cider-clojure",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/cider-clojure",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "cider-clojure",
-      "description": "CIDER integration for Clojure development with nREPL",
-      "repo": "plurigrid/asi",
       "path": "ies/music-topos/.ruler/skills/cider-clojure",
       "branch": "main",
       "category": "other",
@@ -38463,18 +38367,6 @@
       "stars": 0,
       "install": "vasic-digital/SuperAgent/skills/plugins/community/claude-reflect/claude-reflect",
       "source": "github.com/vasic-digital/SuperAgent"
-    },
-    {
-      "name": "claude-reflection",
-      "description": "Self-improvement and learning skill that helps Claude learn from user interactions, corrections, and preferences",
-      "repo": "vamseeachanta/workspace-hub",
-      "path": "data/claude-reflection",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "vamseeachanta/workspace-hub/data/claude-reflection",
-      "source": "github.com/vamseeachanta/workspace-hub"
     },
     {
       "name": "claude-reflection",
@@ -39375,18 +39267,6 @@
       "stars": 0,
       "install": "vasic-digital/SuperAgent/skills/plugins/saas-packs/clerk-pack/clerk-cost-tuning",
       "source": "github.com/vasic-digital/SuperAgent"
-    },
-    {
-      "name": "clerk-data-handling",
-      "description": "Handle user data, privacy, and GDPR compliance with Clerk. Use when implementing data export, user deletion, or privacy compliance features. Trigger with phrases like \"clerk user data\", \"clerk GDPR\",",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/clerk-data-handling",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/clerk-data-handling",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
       "name": "clerk-data-handling",
@@ -46256,18 +46136,6 @@
       "name": "computer-use",
       "description": "Browser automation with Playwright for computer use. Click, type, scroll, screenshot, and execute JavaScript. Use for web testing, automation, and visual verification tasks.",
       "repo": "oimiragieo/agent-studio",
-      "path": "data/computer-use",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "oimiragieo/agent-studio/data/computer-use",
-      "source": "github.com/oimiragieo/agent-studio"
-    },
-    {
-      "name": "computer-use",
-      "description": "Browser automation with Playwright for computer use. Click, type, scroll, screenshot, and execute JavaScript. Use for web testing, automation, and visual verification tasks.",
-      "repo": "oimiragieo/agent-studio",
       "path": ".claude/skills/computer-use",
       "branch": "main",
       "category": "other",
@@ -46287,18 +46155,6 @@
       "stars": 0,
       "install": "aj-geddes/useful-ai-prompts/skills/computer-vision",
       "source": "github.com/aj-geddes/useful-ai-prompts"
-    },
-    {
-      "name": "concatenative",
-      "description": "Forth/Factor/Joy: stack-based concatenative programming where composition replaces application.",
-      "repo": "plurigrid/asi",
-      "path": "data/concatenative",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/concatenative",
-      "source": "github.com/plurigrid/asi"
     },
     {
       "name": "concatenative",
@@ -46695,18 +46551,6 @@
       "stars": 0,
       "install": "audunstrand/status-app/.github/skills/confidence-honesty",
       "source": "github.com/audunstrand/status-app"
-    },
-    {
-      "name": "confidence-scoring",
-      "description": "See the main Model Explainability skill for comprehensive coverage of confidence scoring and calibration.",
-      "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
-      "path": "data/confidence-scoring",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "AmnadTaowsoam/cerebratechai-claude-skills/data/confidence-scoring",
-      "source": "github.com/AmnadTaowsoam/cerebratechai-claude-skills"
     },
     {
       "name": "confidence-scoring",
@@ -47391,18 +47235,6 @@
       "stars": 0,
       "install": "nikhilvallishayee/universal-pattern-space/.claude/skills/pattern-space/archaeology/consciousness-operations",
       "source": "github.com/nikhilvallishayee/universal-pattern-space"
-    },
-    {
-      "name": "consensus",
-      "description": "Agreement protocol in multi-agent systems",
-      "repo": "plurigrid/asi",
-      "path": "data/consensus",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/consensus",
-      "source": "github.com/plurigrid/asi"
     },
     {
       "name": "consensus",
@@ -51644,18 +51476,6 @@
       "name": "cqrs-pattern",
       "description": "Implementing Command Query Responsibility Segregation for separating read and write operations in distributed systems.",
       "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
-      "path": "data/cqrs-pattern",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "AmnadTaowsoam/cerebratechai-claude-skills/data/cqrs-pattern",
-      "source": "github.com/AmnadTaowsoam/cerebratechai-claude-skills"
-    },
-    {
-      "name": "cqrs-pattern",
-      "description": "Implementing Command Query Responsibility Segregation for separating read and write operations in distributed systems.",
-      "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
       "path": "09-microservices/cqrs-pattern",
       "branch": "main",
       "category": "other",
@@ -55455,18 +55275,6 @@
       "stars": 0,
       "install": "CyangZhou/-2--Project-Yunshu-/.trae/skills/cyber_security_expert",
       "source": "github.com/CyangZhou/-2--Project-Yunshu-"
-    },
-    {
-      "name": "cynara-policy-checker",
-      "description": "Queries Cynara database and validates runtime privilege policies. Coordinates access control decisions across system services.",
-      "repo": "plurigrid/asi",
-      "path": "data/cynara-policy-checker",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/cynara-policy-checker",
-      "source": "github.com/plurigrid/asi"
     },
     {
       "name": "cynara-policy-checker",
@@ -59576,36 +59384,12 @@
       "name": "dbt-migration",
       "description": "Convert database DDL from any source platform to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from Snowflake, Teradata, Oracle, S",
       "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration",
-      "description": "Convert database DDL from any source platform to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from Snowflake, Teradata, Oracle, S",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
       "path": ".claude/skills/dbt-migration",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "sfc-gh-dflippo/snowflake-dbt-demo/.claude/skills/dbt-migration",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-bigquery",
-      "description": "Convert Google BigQuery DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from BigQuery to dbt code, generating schema.yml file",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-bigquery",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-bigquery",
       "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
     },
     {
@@ -59624,36 +59408,12 @@
       "name": "dbt-migration-db2",
       "description": "Convert IBM DB2 DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from DB2 to dbt code, generating schema.yml files with tests",
       "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-db2",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-db2",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-db2",
-      "description": "Convert IBM DB2 DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from DB2 to dbt code, generating schema.yml files with tests",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
       "path": ".claude/skills/dbt-migration-db2",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "sfc-gh-dflippo/snowflake-dbt-demo/.claude/skills/dbt-migration-db2",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-hive",
-      "description": "Convert Hive/Spark/Databricks DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or UDFs from Hive, Spark, or Databricks to dbt code, generating sche",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-hive",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-hive",
       "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
     },
     {
@@ -59672,36 +59432,12 @@
       "name": "dbt-migration-ms-sql-server",
       "description": "Convert Microsoft SQL Server/Azure Synapse T-SQL DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from SQL Server to dbt code,",
       "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-ms-sql-server",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-ms-sql-server",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-ms-sql-server",
-      "description": "Convert Microsoft SQL Server/Azure Synapse T-SQL DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from SQL Server to dbt code,",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
       "path": ".claude/skills/dbt-migration-ms-sql-server",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "sfc-gh-dflippo/snowflake-dbt-demo/.claude/skills/dbt-migration-ms-sql-server",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-oracle",
-      "description": "Convert Oracle DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from Oracle to dbt code, generating schema.yml files with test",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-oracle",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-oracle",
       "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
     },
     {
@@ -59720,36 +59456,12 @@
       "name": "dbt-migration-postgres",
       "description": "Convert PostgreSQL/Greenplum/Netezza DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from PostgreSQL, Greenplum, or Netezza t",
       "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-postgres",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-postgres",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-postgres",
-      "description": "Convert PostgreSQL/Greenplum/Netezza DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from PostgreSQL, Greenplum, or Netezza t",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
       "path": ".claude/skills/dbt-migration-postgres",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "sfc-gh-dflippo/snowflake-dbt-demo/.claude/skills/dbt-migration-postgres",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-redshift",
-      "description": "Convert Amazon Redshift DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from Redshift to dbt code, generating schema.yml file",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-redshift",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-redshift",
       "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
     },
     {
@@ -59768,18 +59480,6 @@
       "name": "dbt-migration-snowflake",
       "description": "Convert Snowflake DDL to dbt models. This skill should be used when converting views, tables, or stored procedures from Snowflake to dbt code, generating schema.yml files with tests and documentation,",
       "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-snowflake",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-snowflake",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-snowflake",
-      "description": "Convert Snowflake DDL to dbt models. This skill should be used when converting views, tables, or stored procedures from Snowflake to dbt code, generating schema.yml files with tests and documentation,",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
       "path": ".claude/skills/dbt-migration-snowflake",
       "branch": "main",
       "category": "other",
@@ -59792,36 +59492,12 @@
       "name": "dbt-migration-sybase",
       "description": "Convert Sybase IQ DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from Sybase IQ to dbt code, generating schema.yml files wit",
       "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-sybase",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-sybase",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-sybase",
-      "description": "Convert Sybase IQ DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from Sybase IQ to dbt code, generating schema.yml files wit",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
       "path": ".claude/skills/dbt-migration-sybase",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "sfc-gh-dflippo/snowflake-dbt-demo/.claude/skills/dbt-migration-sybase",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-teradata",
-      "description": "Convert Teradata DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from Teradata to dbt code, generating schema.yml files with",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-teradata",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-teradata",
       "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
     },
     {
@@ -59846,18 +59522,6 @@
       "tags": [],
       "stars": 0,
       "install": "sfc-gh-dflippo/snowflake-dbt-demo/other/dbt-migration-transact",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "dbt-migration-vertica",
-      "description": "Convert Vertica DDL to dbt models compatible with Snowflake. This skill should be used when converting views, tables, or stored procedures from Vertica to dbt code, generating schema.yml files with te",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-migration-vertica",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-migration-vertica",
       "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
     },
     {
@@ -59919,18 +59583,6 @@
       "stars": 0,
       "install": "Obsidian-Owl/floe/.claude/skills/dbt-skill",
       "source": "github.com/Obsidian-Owl/floe"
-    },
-    {
-      "name": "dbt-testing",
-      "description": "dbt testing strategies using dbt_constraints for database-level enforcement, generic tests, and singular tests. Use this skill when implementing data quality checks, adding primary/foreign key constra",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/dbt-testing",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/dbt-testing",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
     },
     {
       "name": "dbt-testing",
@@ -61286,18 +60938,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/deepgram-pack/skills/deepgram-debug-bundle",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "deepgram-install-auth",
-      "description": "Install and configure Deepgram SDK/CLI authentication. Use when setting up a new Deepgram integration, configuring API keys, or initializing Deepgram in your project. Trigger with phrases like \"instal",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/deepgram-install-auth",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/deepgram-install-auth",
       "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
@@ -70400,18 +70040,6 @@
       "name": "dotfiles-expert",
       "description": "Expert guidance for peterstorm's NixOS dotfiles repository using flake-parts architecture. Use this skill when working with: NixOS system configuration, home-manager user configurations, flake-parts m",
       "repo": "peterstorm/.dotfiles",
-      "path": "data/dotfiles-expert",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "peterstorm/.dotfiles/data/dotfiles-expert",
-      "source": "github.com/peterstorm/.dotfiles"
-    },
-    {
-      "name": "dotfiles-expert",
-      "description": "Expert guidance for peterstorm's NixOS dotfiles repository using flake-parts architecture. Use this skill when working with: NixOS system configuration, home-manager user configurations, flake-parts m",
-      "repo": "peterstorm/.dotfiles",
       "path": ".claude/skills/dotfiles-expert",
       "branch": "main",
       "category": "other",
@@ -71876,18 +71504,6 @@
       "name": "duckdb-spatial",
       "description": "DuckDB Spatial Skill",
       "repo": "plurigrid/asi",
-      "path": "data/duckdb-spatial",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/duckdb-spatial",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "duckdb-spatial",
-      "description": "DuckDB Spatial Skill",
-      "repo": "plurigrid/asi",
       "path": "skills/duckdb-spatial",
       "branch": "main",
       "category": "other",
@@ -72327,18 +71943,6 @@
       "stars": 0,
       "install": "profmikegreene/gotei/Gotei_Skills/early-anomaly-detection",
       "source": "github.com/profmikegreene/gotei"
-    },
-    {
-      "name": "early-stopping-callback",
-      "description": "Manage early stopping callback operations. Auto-activating skill for ML Training. Triggers on: early stopping callback, early stopping callback Part of the ML Training skill category. Use when working",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/early-stopping-callback",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/early-stopping-callback",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
       "name": "early-stopping-callback",
@@ -73580,18 +73184,6 @@
       "name": "elt-modeling",
       "description": "Comprehensive guide to ELT (Extract, Load, Transform) modeling patterns, dimensional modeling, fact and dimension tables, and data warehouse design",
       "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
-      "path": "data/elt-modeling",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "AmnadTaowsoam/cerebratechai-claude-skills/data/elt-modeling",
-      "source": "github.com/AmnadTaowsoam/cerebratechai-claude-skills"
-    },
-    {
-      "name": "elt-modeling",
-      "description": "Comprehensive guide to ELT (Extract, Load, Transform) modeling patterns, dimensional modeling, fact and dimension tables, and data warehouse design",
-      "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
       "path": "53-data-engineering/elt-modeling",
       "branch": "main",
       "category": "other",
@@ -73875,18 +73467,6 @@
       "stars": 0,
       "install": "sickn33/antigravity-awesome-skills/skills/email-systems",
       "source": "github.com/sickn33/antigravity-awesome-skills"
-    },
-    {
-      "name": "email-template-generator",
-      "description": "Generate professional email templates for various business scenarios including sales outreach, customer support, internal communications, follow-ups, and apologies. Creates personalized, tone-appropri",
-      "repo": "nicepkg/ai-workflow",
-      "path": "data/email-template-generator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "nicepkg/ai-workflow/data/email-template-generator",
-      "source": "github.com/nicepkg/ai-workflow"
     },
     {
       "name": "email-template-generator",
@@ -74475,18 +74055,6 @@
       "stars": 0,
       "install": "gabriel-tecnologia/gab-claude/.claude/skills/engineering-frontend-patterns",
       "source": "github.com/gabriel-tecnologia/gab-claude"
-    },
-    {
-      "name": "engineering-report-generator",
-      "description": "Generate engineering analysis reports with interactive Plotly visualizations, standard report sections, and HTML export. Use for creating dashboards, analysis summaries, and technical documentation wi",
-      "repo": "vamseeachanta/workspace-hub",
-      "path": "data/engineering-report-generator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "vamseeachanta/workspace-hub/data/engineering-report-generator",
-      "source": "github.com/vamseeachanta/workspace-hub"
     },
     {
       "name": "engineering-report-generator",
@@ -76100,18 +75668,6 @@
       "name": "error-shape-taxonomy",
       "description": "Standard error response taxonomy and envelope for services, including error codes, categories, retryability, correlation IDs, safe messaging, and validation error details",
       "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
-      "path": "data/error-shape-taxonomy",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "AmnadTaowsoam/cerebratechai-claude-skills/data/error-shape-taxonomy",
-      "source": "github.com/AmnadTaowsoam/cerebratechai-claude-skills"
-    },
-    {
-      "name": "error-shape-taxonomy",
-      "description": "Standard error response taxonomy and envelope for services, including error codes, categories, retryability, correlation IDs, safe messaging, and validation error details",
-      "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
       "path": "64-meta-standards/error-shape-taxonomy",
       "branch": "main",
       "category": "other",
@@ -76875,18 +76431,6 @@
       "stars": 0,
       "install": "melodic-software/claude-code-plugins/plugins/enterprise-architecture/skills/event-storming",
       "source": "github.com/melodic-software/claude-code-plugins"
-    },
-    {
-      "name": "event-style-guide",
-      "description": "มาตรฐานการออกแบบ events สำหรับ event-driven architecture: envelope format, naming, versioning, และ schema evolution ที่ทำให้ระบบ decouple ได้อย่างปลอดภัย",
-      "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
-      "path": "data/event-style-guide",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "AmnadTaowsoam/cerebratechai-claude-skills/data/event-style-guide",
-      "source": "github.com/AmnadTaowsoam/cerebratechai-claude-skills"
     },
     {
       "name": "event-style-guide",
@@ -82400,18 +81944,6 @@
       "name": "ffmpeg-media",
       "description": "FFmpeg media processing. Video/audio transcoding, stream manipulation, and filter graphs.",
       "repo": "plurigrid/asi",
-      "path": "data/ffmpeg-media",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/ffmpeg-media",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "ffmpeg-media",
-      "description": "FFmpeg media processing. Video/audio transcoding, stream manipulation, and filter graphs.",
-      "repo": "plurigrid/asi",
       "path": "skills/ffmpeg-media",
       "branch": "main",
       "category": "other",
@@ -84459,18 +83991,6 @@
       "stars": 0,
       "install": "JosiahSiegel/claude-plugin-marketplace/plugins/salesforce-master/skills/flow-orchestrator-2025",
       "source": "github.com/JosiahSiegel/claude-plugin-marketplace"
-    },
-    {
-      "name": "flow-tdd",
-      "description": "Enforces TDD Iron Law in flow-dev. NO PRODUCTION CODE WITHOUT A FAILING TEST FIRST.",
-      "repo": "aiskillstore/marketplace",
-      "path": "data/flow-tdd",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "aiskillstore/marketplace/data/flow-tdd",
-      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "flow-tdd",
@@ -88364,18 +87884,6 @@
       "name": "gamma-local-dev-loop",
       "description": "Set up efficient local development workflow for Gamma. Use when configuring hot reload, mock responses, or optimizing your Gamma development experience. Trigger with phrases like \"gamma local dev\", \"g",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/gamma-local-dev-loop",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/gamma-local-dev-loop",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "gamma-local-dev-loop",
-      "description": "Set up efficient local development workflow for Gamma. Use when configuring hot reload, mock responses, or optimizing your Gamma development experience. Trigger with phrases like \"gamma local dev\", \"g",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/gamma-pack/skills/gamma-local-dev-loop",
       "branch": "main",
       "category": "other",
@@ -88394,18 +87902,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/gamma-pack/skills/gamma-migration-deep-dive",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "gamma-observability",
-      "description": "Implement comprehensive observability for Gamma integrations. Use when setting up monitoring, logging, tracing, or building dashboards for Gamma API usage. Trigger with phrases like \"gamma monitoring\"",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/gamma-observability",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/gamma-observability",
       "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
@@ -93500,18 +92996,6 @@
       "name": "github-release-manager",
       "description": "Automated release coordination and deployment with swarm orchestration for seamless version management, testing, and deployment across multiple packages. Use for release pipelines, version coordinatio",
       "repo": "vamseeachanta/workspace-hub",
-      "path": "data/github-release-manager",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "vamseeachanta/workspace-hub/data/github-release-manager",
-      "source": "github.com/vamseeachanta/workspace-hub"
-    },
-    {
-      "name": "github-release-manager",
-      "description": "Automated release coordination and deployment with swarm orchestration for seamless version management, testing, and deployment across multiple packages. Use for release pipelines, version coordinatio",
-      "repo": "vamseeachanta/workspace-hub",
       "path": ".claude/skills/development/github/github-release-manager",
       "branch": "main",
       "category": "other",
@@ -96080,36 +95564,12 @@
       "name": "granola-data-handling",
       "description": "Data export, retention, and GDPR compliance for Granola. Use when managing data exports, configuring retention policies, or ensuring regulatory compliance. Trigger with phrases like \"granola export\",",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/granola-data-handling",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/granola-data-handling",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "granola-data-handling",
-      "description": "Data export, retention, and GDPR compliance for Granola. Use when managing data exports, configuring retention policies, or ensuring regulatory compliance. Trigger with phrases like \"granola export\",",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/granola-pack/skills/granola-data-handling",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/granola-pack/skills/granola-data-handling",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "granola-debug-bundle",
-      "description": "Create diagnostic bundles for Granola troubleshooting. Use when preparing support requests, collecting system information, or diagnosing complex issues with Granola. Trigger with phrases like \"granola",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/granola-debug-bundle",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/granola-debug-bundle",
       "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
@@ -98933,18 +98393,6 @@
       "source": "github.com/EvanBacon/apple-health"
     },
     {
-      "name": "heap-dump-analyzer",
-      "description": "Analyze heap dump analyzer operations. Auto-activating skill for Performance Testing. Triggers on: heap dump analyzer, heap dump analyzer Part of the Performance Testing skill category. Use when analy",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/heap-dump-analyzer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/heap-dump-analyzer",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
       "name": "heartwood-auth",
       "description": "Integrate Heartwood (GroveAuth) authentication into Grove applications. Use when adding sign-in, protecting routes, or validating sessions in any Grove property.",
       "repo": "AutumnsGrove/GroveEngine",
@@ -101115,18 +100563,6 @@
       "stars": 0,
       "install": "ovachiever/droid-tings/skills/hypothesis-generation",
       "source": "github.com/ovachiever/droid-tings"
-    },
-    {
-      "name": "hypothesis-writing",
-      "description": "Comprehensive guide to writing testable product hypotheses that drive learning and prevent building the wrong things",
-      "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
-      "path": "data/hypothesis-writing",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "AmnadTaowsoam/cerebratechai-claude-skills/data/hypothesis-writing",
-      "source": "github.com/AmnadTaowsoam/cerebratechai-claude-skills"
     },
     {
       "name": "hypothesis-writing",
@@ -104055,18 +103491,6 @@
       "stars": 0,
       "install": "shaul1991/shaul-agents-plugin/skills/infra-network",
       "source": "github.com/shaul1991/shaul-agents-plugin"
-    },
-    {
-      "name": "infra-sizing",
-      "description": "Methods for determining the optimal resource allocation for compute, database, and network systems to balance cost and performance.",
-      "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
-      "path": "data/infra-sizing",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "AmnadTaowsoam/cerebratechai-claude-skills/data/infra-sizing",
-      "source": "github.com/AmnadTaowsoam/cerebratechai-claude-skills"
     },
     {
       "name": "infra-sizing",
@@ -109196,18 +108620,6 @@
       "name": "json-schema",
       "description": "Use when working with JSON Schema for validation, OpenAPI schemas, type definitions, and data structure specification",
       "repo": "mcclowes/omg",
-      "path": "data/json-schema",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mcclowes/omg/data/json-schema",
-      "source": "github.com/mcclowes/omg"
-    },
-    {
-      "name": "json-schema",
-      "description": "Use when working with JSON Schema for validation, OpenAPI schemas, type definitions, and data structure specification",
-      "repo": "mcclowes/omg",
       "path": ".claude/skills/json-schema",
       "branch": "main",
       "category": "other",
@@ -110456,18 +109868,6 @@
       "name": "keycloak-skill",
       "description": "Expert guidance on Keycloak identity and access management, including ABAC (Attribute-Based Access Control), OIDC/OAuth2 flows, realm/client configuration, identity provider integration (Azure AD), cu",
       "repo": "peterstorm/.dotfiles",
-      "path": "data/keycloak-skill",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "peterstorm/.dotfiles/data/keycloak-skill",
-      "source": "github.com/peterstorm/.dotfiles"
-    },
-    {
-      "name": "keycloak-skill",
-      "description": "Expert guidance on Keycloak identity and access management, including ABAC (Attribute-Based Access Control), OIDC/OAuth2 flows, realm/client configuration, identity provider integration (Azure AD), cu",
-      "repo": "peterstorm/.dotfiles",
       "path": ".claude/skills/keycloak-skill",
       "branch": "main",
       "category": "other",
@@ -111644,18 +111044,6 @@
       "name": "knowledge-sharing",
       "description": "| Benefit | Impact |",
       "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
-      "path": "data/knowledge-sharing",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "AmnadTaowsoam/cerebratechai-claude-skills/data/knowledge-sharing",
-      "source": "github.com/AmnadTaowsoam/cerebratechai-claude-skills"
-    },
-    {
-      "name": "knowledge-sharing",
-      "description": "| Benefit | Impact |",
-      "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
       "path": "27-team-collaboration/knowledge-sharing",
       "branch": "main",
       "category": "other",
@@ -112028,18 +111416,6 @@
       "name": "ksim-rl",
       "description": "RL training library for humanoid locomotion and manipulation built on MuJoCo and JAX. Provides PPO, AMP, and custom task abstractions for sim-to-real robotics policy training.",
       "repo": "plurigrid/asi",
-      "path": "data/ksim-rl",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/ksim-rl",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "ksim-rl",
-      "description": "RL training library for humanoid locomotion and manipulation built on MuJoCo and JAX. Provides PPO, AMP, and custom task abstractions for sim-to-real robotics policy training.",
-      "repo": "plurigrid/asi",
       "path": "skills/ksim-rl",
       "branch": "main",
       "category": "other",
@@ -112167,18 +111543,6 @@
       "stars": 0,
       "install": "personamanagmentlayer/pcl/stdlib/devops/kubernetes-expert",
       "source": "github.com/personamanagmentlayer/pcl"
-    },
-    {
-      "name": "kubernetes-flux",
-      "description": "Kubernetes cluster management and troubleshooting. Query pods, deployments, services, logs, and events. Supports context switching, scaling, and rollout management. Use for Kubernetes debugging, monit",
-      "repo": "oimiragieo/agent-studio",
-      "path": "data/kubernetes-flux",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "oimiragieo/agent-studio/data/kubernetes-flux",
-      "source": "github.com/oimiragieo/agent-studio"
     },
     {
       "name": "kubernetes-flux",
@@ -113343,18 +112707,6 @@
       "stars": 0,
       "install": "homecity/langchain-forum/other/langsmith-testing-skill",
       "source": "Unknown"
-    },
-    {
-      "name": "language",
-      "description": "Research and use customer language across Product and Marketing. Sales Safari methodology for finding watering holes, extracting pain language, and creating \"OH YEAH!\" resonance.",
-      "repo": "majesticlabs-dev/majestic-marketplace",
-      "path": "data/language",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "majesticlabs-dev/majestic-marketplace/data/language",
-      "source": "github.com/majesticlabs-dev/majestic-marketplace"
     },
     {
       "name": "language",
@@ -116888,18 +116240,6 @@
       "name": "linear-cost-tuning",
       "description": "Optimize Linear API usage and manage costs effectively. Use when reducing API calls, managing rate limits efficiently, or optimizing integration costs. Trigger with phrases like \"linear cost\", \"reduce",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/linear-cost-tuning",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/linear-cost-tuning",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "linear-cost-tuning",
-      "description": "Optimize Linear API usage and manage costs effectively. Use when reducing API calls, managing rate limits efficiently, or optimizing integration costs. Trigger with phrases like \"linear cost\", \"reduce",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/linear-pack/skills/linear-cost-tuning",
       "branch": "main",
       "category": "other",
@@ -120092,18 +119432,6 @@
       "name": "lyapunov-stability",
       "description": "Stability via Lyapunov's direct method",
       "repo": "plurigrid/asi",
-      "path": "data/lyapunov-stability",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/lyapunov-stability",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "lyapunov-stability",
-      "description": "Stability via Lyapunov's direct method",
-      "repo": "plurigrid/asi",
       "path": "skills/lyapunov-stability",
       "branch": "main",
       "category": "other",
@@ -122828,18 +122156,6 @@
       "name": "marketing-onboarding-cro",
       "description": "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions \"onboarding flow,\" \"activation rate,\" \"user activation,",
       "repo": "boisenoise/skills-collections",
-      "path": "data/marketing-onboarding-cro",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "boisenoise/skills-collections/data/marketing-onboarding-cro",
-      "source": "github.com/boisenoise/skills-collections"
-    },
-    {
-      "name": "marketing-onboarding-cro",
-      "description": "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions \"onboarding flow,\" \"activation rate,\" \"user activation,",
-      "repo": "boisenoise/skills-collections",
       "path": "skills/marketing-onboarding-cro",
       "branch": "main",
       "category": "other",
@@ -124863,18 +124179,6 @@
       "stars": 0,
       "install": "adaptationio/Skrillz/skill-builder-package/examples/medirecords-integration",
       "source": "github.com/adaptationio/Skrillz"
-    },
-    {
-      "name": "medusa",
-      "description": "Medusa headless commerce - modules, workflows, API routes, admin UI",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/medusa",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/medusa",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "medusa",
@@ -126905,18 +126209,6 @@
       "source": "github.com/vibery-studio/templates"
     },
     {
-      "name": "migration-guide-creator",
-      "description": "Create migration guide creator operations. Auto-activating skill for Technical Documentation. Triggers on: migration guide creator, migration guide creator Part of the Technical Documentation skill ca",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/migration-guide-creator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/migration-guide-creator",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
       "name": "migration-guides",
       "description": "Migration guides - from other AI tools, version upgrades, config migration. Use when switching from Cursor, Copilot, or Cody, upgrading Claude Code versions, or migrating configurations and customizat",
       "repo": "hgeldenhuys/claude-code-sdk",
@@ -128162,18 +127454,6 @@
       "tags": [],
       "stars": 0,
       "install": "plurigrid/asi/skills/mlx-apple-silicon",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "mlx-jax-splitmix",
-      "description": "MLX on Apple Silicon with JAX-style SplitMix64 PRNG. Deterministic color generation with GPU acceleration.",
-      "repo": "plurigrid/asi",
-      "path": "data/mlx-jax-splitmix",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/mlx-jax-splitmix",
       "source": "github.com/plurigrid/asi"
     },
     {
@@ -132452,18 +131732,6 @@
       "name": "motion-design",
       "description": "name: motion-design-expert",
       "repo": "martinholovsky/claude-skills-generator",
-      "path": "data/motion-design",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "martinholovsky/claude-skills-generator/data/motion-design",
-      "source": "github.com/martinholovsky/claude-skills-generator"
-    },
-    {
-      "name": "motion-design",
-      "description": "name: motion-design-expert",
-      "repo": "martinholovsky/claude-skills-generator",
       "path": "skills/motion-design",
       "branch": "main",
       "category": "other",
@@ -134000,18 +133268,6 @@
       "name": "my-skills-manager",
       "description": "Manages personal skills by adding new skills to the my-skills directory or updating existing skills based on user context. Use when user requests to add skills to \"マイスキル\" (my skills) or update existin",
       "repo": "kuboon/dotfiles",
-      "path": "data/my-skills-manager",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "kuboon/dotfiles/data/my-skills-manager",
-      "source": "github.com/kuboon/dotfiles"
-    },
-    {
-      "name": "my-skills-manager",
-      "description": "Manages personal skills by adding new skills to the my-skills directory or updating existing skills based on user context. Use when user requests to add skills to \"マイスキル\" (my skills) or update existin",
-      "repo": "kuboon/dotfiles",
       "path": "skills/my-skills-manager",
       "branch": "main",
       "category": "other",
@@ -135543,18 +134799,6 @@
       "stars": 0,
       "install": "raintree-technology/claude-starter/.claude/skills/aptos/shelby/network-rpc",
       "source": "github.com/raintree-technology/claude-starter"
-    },
-    {
-      "name": "networked-system",
-      "description": "Dynamical systems on graphs",
-      "repo": "plurigrid/asi",
-      "path": "data/networked-system",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/networked-system",
-      "source": "github.com/plurigrid/asi"
     },
     {
       "name": "networked-system",
@@ -137561,18 +136805,6 @@
       "source": "github.com/clawdbot/skills"
     },
     {
-      "name": "notification-dispatcher",
-      "description": "Manage notification dispatcher operations. Auto-activating skill for Business Automation. Triggers on: notification dispatcher, notification dispatcher Part of the Business Automation skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/notification-dispatcher",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/notification-dispatcher",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
       "name": "notification-persistence",
       "description": "Stores notifications in localStorage with schema (id, taskId, message, timestamp, read, priority). Provides retrieval methods (getUnread, getAll, markAsRead) and maintains last 50 notifications with a",
       "repo": "Syedaashnaghazanfar/full-stack-todo-app",
@@ -137595,18 +136827,6 @@
       "stars": 0,
       "install": "OneKeyHQ/app-monorepo/.claude/skills/notification-system",
       "source": "github.com/OneKeyHQ/app-monorepo"
-    },
-    {
-      "name": "notifications",
-      "description": "Push notifications and in-app alerts",
-      "repo": "chiraitori/paperand",
-      "path": "data/notifications",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "chiraitori/paperand/data/notifications",
-      "source": "github.com/chiraitori/paperand"
     },
     {
       "name": "notifications",
@@ -144761,18 +143981,6 @@
       "source": "github.com/SimHacker/moollm"
     },
     {
-      "name": "password-hash-generator",
-      "description": "Generate password hash generator operations. Auto-activating skill for Security Fundamentals. Triggers on: password hash generator, password hash generator Part of the Security Fundamentals skill cate",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/password-hash-generator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/password-hash-generator",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
       "name": "password-recovery",
       "description": "This skill provides guidance for recovering passwords or sensitive data from disk images, corrupted files, or forensic scenarios. Use this skill when tasked with extracting passwords from disk images,",
       "repo": "letta-ai/skills",
@@ -146175,18 +145383,6 @@
       "stars": 0,
       "install": "Spectaculous-Code/raamattu-nyt/.claude/skills/performance-auditor",
       "source": "github.com/Spectaculous-Code/raamattu-nyt"
-    },
-    {
-      "name": "performance-baseline-creator",
-      "description": "Create performance baseline creator operations. Auto-activating skill for Performance Testing. Triggers on: performance baseline creator, performance baseline creator Part of the Performance Testing s",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/performance-baseline-creator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/performance-baseline-creator",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
       "name": "performance-benchmark",
@@ -157160,18 +156356,6 @@
       "name": "project-orchestration",
       "description": "Coordinate multiple agents by routing tasks to appropriate specialists. EXCLUSIVE to project-manager agent.",
       "repo": "htooayelwinict/claude-config",
-      "path": "data/project-orchestration",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "htooayelwinict/claude-config/data/project-orchestration",
-      "source": "github.com/htooayelwinict/claude-config"
-    },
-    {
-      "name": "project-orchestration",
-      "description": "Coordinate multiple agents by routing tasks to appropriate specialists. EXCLUSIVE to project-manager agent.",
-      "repo": "htooayelwinict/claude-config",
       "path": "skills/project-orchestration",
       "branch": "main",
       "category": "other",
@@ -162584,18 +161768,6 @@
       "name": "qwen-roadmap-auditor-prototype",
       "description": "Qwen Roadmap Auditor (Prototype)",
       "repo": "Foundup/Foundups-Agent",
-      "path": "data/qwen-roadmap-auditor-prototype",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Foundup/Foundups-Agent/data/qwen-roadmap-auditor-prototype",
-      "source": "github.com/Foundup/Foundups-Agent"
-    },
-    {
-      "name": "qwen-roadmap-auditor-prototype",
-      "description": "Qwen Roadmap Auditor (Prototype)",
-      "repo": "Foundup/Foundups-Agent",
       "path": ".claude/skills/qwen_roadmap_auditor_prototype",
       "branch": "main",
       "category": "other",
@@ -162698,18 +161870,6 @@
       "tags": [],
       "stars": 0,
       "install": "Bbeierle12/Skill-MCP-Claude/skills/r3f-drei",
-      "source": "github.com/Bbeierle12/Skill-MCP-Claude"
-    },
-    {
-      "name": "r3f-geometry",
-      "description": "BufferGeometry creation, built-in geometries, custom geometry with buffer attributes, instanced meshes for rendering thousands of objects, and geometry manipulation. Use when creating custom shapes, o",
-      "repo": "Bbeierle12/Skill-MCP-Claude",
-      "path": "data/r3f-geometry",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Bbeierle12/Skill-MCP-Claude/data/r3f-geometry",
       "source": "github.com/Bbeierle12/Skill-MCP-Claude"
     },
     {
@@ -166479,18 +165639,6 @@
       "stars": 0,
       "install": "adrianwedd/lemonsqueezy-claude-skills/skills/refund-order",
       "source": "github.com/adrianwedd/lemonsqueezy-claude-skills"
-    },
-    {
-      "name": "refuse-mediocrity",
-      "description": "Reject complacency. Demand excellence. Ship or die.",
-      "repo": "plurigrid/asi",
-      "path": "data/refuse-mediocrity",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/refuse-mediocrity",
-      "source": "github.com/plurigrid/asi"
     },
     {
       "name": "refuse-mediocrity",
@@ -171584,18 +170732,6 @@
       "name": "rg-flow-acset",
       "description": "RG Flow ACSet Skill",
       "repo": "plurigrid/asi",
-      "path": "data/rg-flow-acset",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/rg-flow-acset",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "rg-flow-acset",
-      "description": "RG Flow ACSet Skill",
-      "repo": "plurigrid/asi",
       "path": "skills/rg-flow-acset",
       "branch": "main",
       "category": "other",
@@ -171843,18 +170979,6 @@
       "stars": 0,
       "install": "jmagly/ai-writing-guide/plugins/sdlc/skills/risk-cycle",
       "source": "github.com/jmagly/ai-writing-guide"
-    },
-    {
-      "name": "risk-management",
-      "description": "Enterprise risk management expertise for ERM frameworks, risk assessment, business continuity, insurance strategy, third-party risk, and reputational risk. Use when assessing risks, building continuit",
-      "repo": "travisjneuman/.claude",
-      "path": "data/risk-management",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "travisjneuman/.claude/data/risk-management",
-      "source": "github.com/travisjneuman/.claude"
     },
     {
       "name": "risk-management",
@@ -173415,18 +172539,6 @@
       "stars": 0,
       "install": "TheBushidoCollective/han/jutsu/jutsu-runbooks/skills/runbook-structure",
       "source": "github.com/TheBushidoCollective/han"
-    },
-    {
-      "name": "runbook-templates",
-      "description": "See the main On-Call Playbooks skill for comprehensive runbook templates and examples.",
-      "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
-      "path": "data/runbook-templates",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "AmnadTaowsoam/cerebratechai-claude-skills/data/runbook-templates",
-      "source": "github.com/AmnadTaowsoam/cerebratechai-claude-skills"
     },
     {
       "name": "runbook-templates",
@@ -182480,18 +181592,6 @@
       "name": "signal-messaging",
       "description": "Send and receive Signal messages via MCP. Use this skill when you need to interact with Signal messenger - sending messages, reading conversations, or automating Signal-based workflows.",
       "repo": "plurigrid/asi",
-      "path": "data/signal-messaging",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/signal-messaging",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "signal-messaging",
-      "description": "Send and receive Signal messages via MCP. Use this skill when you need to interact with Signal messenger - sending messages, reading conversations, or automating Signal-based workflows.",
-      "repo": "plurigrid/asi",
       "path": "skills/signal-messaging",
       "branch": "main",
       "category": "other",
@@ -183783,18 +182883,6 @@
       "stars": 0,
       "install": "mattg101/SolidLink/docs/dev/.agent/skills/skill-deploy-update",
       "source": "github.com/mattg101/SolidLink"
-    },
-    {
-      "name": "skill-dispatch",
-      "description": "GF(3) Triadic Task Routing for Subagent Orchestration",
-      "repo": "plurigrid/asi",
-      "path": "data/skill-dispatch",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/skill-dispatch",
-      "source": "github.com/plurigrid/asi"
     },
     {
       "name": "skill-dispatch",
@@ -185684,18 +184772,6 @@
       "name": "slime-lisp",
       "description": "SLIME integration for Common Lisp development",
       "repo": "plurigrid/asi",
-      "path": "data/slime-lisp",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/slime-lisp",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "slime-lisp",
-      "description": "SLIME integration for Common Lisp development",
-      "repo": "plurigrid/asi",
       "path": "ies/music-topos/.ruler/skills/slime-lisp",
       "branch": "main",
       "category": "other",
@@ -186308,36 +185384,12 @@
       "name": "snowflake-cli",
       "description": "Executing SQL, managing Snowflake objects, deploying applications, and orchestrating data pipelines using the Snowflake CLI (snow) command. Use this skill when you need to run SQL scripts, deploy Stre",
       "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/snowflake-cli",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/snowflake-cli",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "snowflake-cli",
-      "description": "Executing SQL, managing Snowflake objects, deploying applications, and orchestrating data pipelines using the Snowflake CLI (snow) command. Use this skill when you need to run SQL scripts, deploy Stre",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
       "path": ".claude/skills/snowflake-cli",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "sfc-gh-dflippo/snowflake-dbt-demo/.claude/skills/snowflake-cli",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "snowflake-connections",
-      "description": "Configuring Snowflake connections using connections.toml (for Snowflake CLI, Streamlit, Snowpark) or profiles.yml (for dbt) with multiple authentication methods (SSO, key pair, username/password, OAut",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/snowflake-connections",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/snowflake-connections",
       "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
     },
     {
@@ -191079,18 +190131,6 @@
       "stars": 0,
       "install": "jwynia/agent-skills/skills/fiction/character/statistical-distance",
       "source": "github.com/jwynia/agent-skills"
-    },
-    {
-      "name": "statistical-significance-calculator",
-      "description": "Configure and manage - Calculate statistical significance calculator operations. Auto-activating skill for Data Analytics. Triggers on: statistical significance calculator, statistical significance ca",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/statistical-significance-calculator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/statistical-significance-calculator",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
       "name": "statistical-significance-calculator",
@@ -197264,18 +196304,6 @@
       "name": "task-master-viewer",
       "description": "Launch a Streamlit GUI for Task Master tasks.json editing. Use when users want a visual interface instead of CLI/MCP commands.",
       "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
-      "path": "data/task-master-viewer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sfc-gh-dflippo/snowflake-dbt-demo/data/task-master-viewer",
-      "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
-    },
-    {
-      "name": "task-master-viewer",
-      "description": "Launch a Streamlit GUI for Task Master tasks.json editing. Use when users want a visual interface instead of CLI/MCP commands.",
-      "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
       "path": ".claude/skills/task-master-viewer",
       "branch": "main",
       "category": "other",
@@ -199652,18 +198680,6 @@
       "name": "terraform-infra",
       "description": "Terraform infrastructure operations with safety controls",
       "repo": "oimiragieo/agent-studio",
-      "path": "data/terraform-infra",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "oimiragieo/agent-studio/data/terraform-infra",
-      "source": "github.com/oimiragieo/agent-studio"
-    },
-    {
-      "name": "terraform-infra",
-      "description": "Terraform infrastructure operations with safety controls",
-      "repo": "oimiragieo/agent-studio",
       "path": ".claude/skills/terraform-infra",
       "branch": "main",
       "category": "other",
@@ -201845,18 +200861,6 @@
       "source": "github.com/eddiebe147/claude-settings"
     },
     {
-      "name": "testing-quality-standards",
-      "description": "Shared quality standards and metrics for testing across all plugins in the Claude Night Market ecosystem.",
-      "repo": "athola/claude-night-market",
-      "path": "data/testing-quality-standards",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "athola/claude-night-market/data/testing-quality-standards",
-      "source": "github.com/athola/claude-night-market"
-    },
-    {
       "name": "testing-r-packages",
       "description": "Best practices for writing R package tests using testthat version 3+. Use when writing, organizing, or improving tests for R packages. Covers test structure, expectations, fixtures, snapshots, mocking",
       "repo": "posit-dev/skills",
@@ -203835,18 +202839,6 @@
       "stars": 0,
       "install": "orient-bot/orient/.claude/skills/tool-discovery",
       "source": "github.com/orient-bot/orient"
-    },
-    {
-      "name": "tool-permission-model",
-      "description": "Comprehensive guide to implementing permission systems for AI agent tools including RBAC, approval workflows, and security policies",
-      "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
-      "path": "data/tool-permission-model",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "AmnadTaowsoam/cerebratechai-claude-skills/data/tool-permission-model",
-      "source": "github.com/AmnadTaowsoam/cerebratechai-claude-skills"
     },
     {
       "name": "tool-permission-model",
@@ -210512,18 +209504,6 @@
       "name": "unwiring-arena",
       "description": "Play/Coplay arena theory for autopoietic closure with GF(3) conservation",
       "repo": "plurigrid/asi",
-      "path": "data/unwiring-arena",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/unwiring-arena",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "unwiring-arena",
-      "description": "Play/Coplay arena theory for autopoietic closure with GF(3) conservation",
-      "repo": "plurigrid/asi",
       "path": "skills/unwiring-arena",
       "branch": "main",
       "category": "other",
@@ -212768,18 +211748,6 @@
       "name": "uv-oneliners",
       "description": "UV/UVX awesome one-liners for ephemeral Python environments with multi-package",
       "repo": "plurigrid/asi",
-      "path": "data/uv-oneliners",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/uv-oneliners",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "uv-oneliners",
-      "description": "UV/UVX awesome one-liners for ephemeral Python environments with multi-package",
-      "repo": "plurigrid/asi",
       "path": "skills/uv-oneliners",
       "branch": "main",
       "category": "other",
@@ -213339,18 +212307,6 @@
       "stars": 0,
       "install": "hxk622/TokenDance/backend/app/skills/builtin/scientific/data-science/vaex",
       "source": "github.com/hxk622/TokenDance"
-    },
-    {
-      "name": "vague",
-      "description": "Use when writing Vague (.vague) files - a declarative language for generating realistic test data with superposition, constraints, and cross-references",
-      "repo": "mcclowes/omg",
-      "path": "data/vague",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mcclowes/omg/data/vague",
-      "source": "github.com/mcclowes/omg"
     },
     {
       "name": "vague",
@@ -213974,18 +212930,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/vastai-pack/skills/vastai-cost-tuning",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "vastai-data-handling",
-      "description": "Implement Vast.ai PII handling, data retention, and GDPR/CCPA compliance patterns. Use when handling sensitive data, implementing data redaction, configuring retention policies, or ensuring compliance",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/vastai-data-handling",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/vastai-data-handling",
       "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
@@ -215228,18 +214172,6 @@
       "name": "vercel-enterprise-rbac",
       "description": "Configure Vercel enterprise SSO, role-based access control, and organization management. Use when implementing SSO integration, configuring role-based permissions, or setting up organization-level con",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/vercel-enterprise-rbac",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/vercel-enterprise-rbac",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "vercel-enterprise-rbac",
-      "description": "Configure Vercel enterprise SSO, role-based access control, and organization management. Use when implementing SSO integration, configuring role-based permissions, or setting up organization-level con",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/vercel-pack/skills/vercel-enterprise-rbac",
       "branch": "main",
       "category": "other",
@@ -215523,18 +214455,6 @@
       "stars": 0,
       "install": "Takazudo/takazudomodular-manuals/other/verify-translation",
       "source": "github.com/Takazudo/takazudomodular-manuals"
-    },
-    {
-      "name": "version",
-      "description": "Imported skill _version from langchain",
-      "repo": "bitwikiorg/skills.md",
-      "path": "data/version",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "bitwikiorg/skills.md/data/version",
-      "source": "github.com/bitwikiorg/skills.md"
     },
     {
       "name": "version",
@@ -220208,18 +219128,6 @@
       "name": "when-building-backend-api-orchestrate-api-development",
       "description": "Use when building a production-ready REST API from requirements through deployment. Orchestrates 8-12 specialist agents across 5 phases using Test-Driven Development methodology. Covers planning, arch",
       "repo": "DNYoussef/ai-chrome-extension",
-      "path": "data/when-building-backend-api-orchestrate-api-development",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "DNYoussef/ai-chrome-extension/data/when-building-backend-api-orchestrate-api-development",
-      "source": "github.com/DNYoussef/ai-chrome-extension"
-    },
-    {
-      "name": "when-building-backend-api-orchestrate-api-development",
-      "description": "Use when building a production-ready REST API from requirements through deployment. Orchestrates 8-12 specialist agents across 5 phases using Test-Driven Development methodology. Covers planning, arch",
-      "repo": "DNYoussef/ai-chrome-extension",
       "path": ".claude/skills/when-building-backend-api-orchestrate-api-development",
       "branch": "main",
       "category": "other",
@@ -224396,18 +223304,6 @@
       "name": "xenodium-elisp",
       "description": "Xenodium's Emacs packages: chatgpt-shell, agent-shell, dwim-shell-command, and ACP integration for modern Emacs development.",
       "repo": "plurigrid/asi",
-      "path": "data/xenodium-elisp",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "plurigrid/asi/data/xenodium-elisp",
-      "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "xenodium-elisp",
-      "description": "Xenodium's Emacs packages: chatgpt-shell, agent-shell, dwim-shell-command, and ACP integration for modern Emacs development.",
-      "repo": "plurigrid/asi",
       "path": "ies/music-topos/.ruler/skills/xenodium-elisp",
       "branch": "main",
       "category": "other",
@@ -224415,18 +223311,6 @@
       "stars": 0,
       "install": "plurigrid/asi/ies/music-topos/.ruler/skills/xenodium-elisp",
       "source": "github.com/plurigrid/asi"
-    },
-    {
-      "name": "xero",
-      "description": "Xero Accounting API integration skill. Helps with OAuth2 authentication setup, invoice management, contact management, and accounting operations. Provides guidance on rate limits, token refresh, and A",
-      "repo": "terraphim/codex-skills",
-      "path": "data/xero",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "terraphim/codex-skills/data/xero",
-      "source": "github.com/terraphim/codex-skills"
     },
     {
       "name": "xero",
