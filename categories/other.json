@@ -1,7 +1,7 @@
 {
   "category": "other",
-  "count": 18719,
-  "updated_at": "2026-01-31T04:52:27.092557Z",
+  "count": 18597,
+  "updated_at": "2026-02-01T05:09:24.102246Z",
   "skills": [
     {
       "name": "agent-memory-yamadashy-repomix",
@@ -4015,18 +4015,6 @@
       "name": "accessibility-excellence",
       "description": "Master web accessibility (A11y) to ensure your product is usable by everyone, including people with disabilities. Covers WCAG standards, semantic HTML, keyboard navigation, screen readers, color contr",
       "repo": "sanky369/vibe-building-skills",
-      "path": "data/accessibility-excellence",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "accessibility-excellence",
-      "description": "Master web accessibility (A11y) to ensure your product is usable by everyone, including people with disabilities. Covers WCAG standards, semantic HTML, keyboard navigation, screen readers, color contr",
-      "repo": "sanky369/vibe-building-skills",
       "path": "skills/frontend-design/accessibility-excellence",
       "branch": "main",
       "category": "other",
@@ -6496,18 +6484,6 @@
       "stars": 0,
       "install": "eddiebe147/claude-settings/skills/affiliate-marketing-manager",
       "source": "github.com/eddiebe147/claude-settings"
-    },
-    {
-      "name": "after",
-      "description": "Guides creation of high-quality Agent Skills with domain expertise, anti-pattern detection, and progressive disclosure best practices. Use when creating skills, reviewing existing skills, or when user",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/after",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
     },
     {
       "name": "after",
@@ -11385,18 +11361,6 @@
       "name": "ai-video-production-master",
       "description": "Expert in script-to-video production pipelines for Apple Silicon Macs. Specializes in hybrid local/cloud workflows, LoRA training for character consistency, motion graphics generation, and artist comm",
       "repo": "erichowens/some_claude_skills",
-      "path": "data/ai-video-production-master",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "ai-video-production-master",
-      "description": "Expert in script-to-video production pipelines for Apple Silicon Macs. Specializes in hybrid local/cloud workflows, LoRA training for character consistency, motion graphics generation, and artist comm",
-      "repo": "erichowens/some_claude_skills",
       "path": ".claude/skills/ai-video-production-master",
       "branch": "main",
       "category": "other",
@@ -15069,18 +15033,6 @@
       "name": "api-architect",
       "description": "Expert API designer for REST, GraphQL, gRPC architectures. Activate on: API design, REST API, GraphQL schema, gRPC service, OpenAPI, Swagger, API versioning, endpoint design, rate limiting, OAuth flow",
       "repo": "erichowens/some_claude_skills",
-      "path": "data/api-architect",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "api-architect",
-      "description": "Expert API designer for REST, GraphQL, gRPC architectures. Activate on: API design, REST API, GraphQL schema, gRPC service, OpenAPI, Swagger, API versioning, endpoint design, rate limiting, OAuth flow",
-      "repo": "erichowens/some_claude_skills",
       "path": ".claude/skills/api-architect",
       "branch": "main",
       "category": "other",
@@ -15873,36 +15825,12 @@
       "name": "api-platform-dto-resources",
       "description": "Use when symfony api platform dto resources",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/api-platform-dto-resources",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "api-platform-dto-resources",
-      "description": "Use when symfony api platform dto resources",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/api-platform-dto-resources",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MakFly/superpowers-symfony/skills/api-platform-dto-resources",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "api-platform-filters",
-      "description": "Use when symfony api platform filters",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/api-platform-filters",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
       "source": "github.com/MakFly/superpowers-symfony"
     },
     {
@@ -15921,36 +15849,12 @@
       "name": "api-platform-resources",
       "description": "Use when symfony api platform resources",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/api-platform-resources",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "api-platform-resources",
-      "description": "Use when symfony api platform resources",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/api-platform-resources",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MakFly/superpowers-symfony/skills/api-platform-resources",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "api-platform-security",
-      "description": "Use when symfony api platform security",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/api-platform-security",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
       "source": "github.com/MakFly/superpowers-symfony"
     },
     {
@@ -15969,36 +15873,12 @@
       "name": "api-platform-serialization",
       "description": "Use when symfony api platform serialization",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/api-platform-serialization",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "api-platform-serialization",
-      "description": "Use when symfony api platform serialization",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/api-platform-serialization",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MakFly/superpowers-symfony/skills/api-platform-serialization",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "api-platform-state-providers",
-      "description": "Use when symfony api platform state providers",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/api-platform-state-providers",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
       "source": "github.com/MakFly/superpowers-symfony"
     },
     {
@@ -16017,36 +15897,12 @@
       "name": "api-platform-tests",
       "description": "Use when symfony api platform tests",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/api-platform-tests",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "api-platform-tests",
-      "description": "Use when symfony api platform tests",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/api-platform-tests",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MakFly/superpowers-symfony/skills/api-platform-tests",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "api-platform-versioning",
-      "description": "Use when symfony api platform versioning",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/api-platform-versioning",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
       "source": "github.com/MakFly/superpowers-symfony"
     },
     {
@@ -18496,18 +18352,6 @@
       "stars": 0,
       "install": "jmagly/ai-writing-guide/plugins/utils/skills/artifact-metadata",
       "source": "github.com/jmagly/ai-writing-guide"
-    },
-    {
-      "name": "artifact-publisher",
-      "description": "Publish and share Claude Artifacts with Projects, Cursor, and downstream agents. Use when a user wants to \"save\", \"share\", or \"finalize\" a generated artifact.",
-      "repo": "oimiragieo/agent-studio",
-      "path": "data/artifact-publisher",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "oimiragieo/agent-studio",
-      "source": "github.com/oimiragieo/agent-studio"
     },
     {
       "name": "artifact-publisher",
@@ -27275,18 +27119,6 @@
       "name": "bbc-news",
       "description": "Fetch and display BBC News stories from various sections and regions via RSS feeds. Use when the user asks for BBC news, UK news headlines, world news from BBC, or news from specific BBC sections (tec",
       "repo": "clawdbot/skills",
-      "path": "data/bbc-news",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "clawdbot/skills",
-      "source": "github.com/clawdbot/skills"
-    },
-    {
-      "name": "bbc-news",
-      "description": "Fetch and display BBC News stories from various sections and regions via RSS feeds. Use when the user asks for BBC news, UK news headlines, world news from BBC, or news from specific BBC sections (tec",
-      "repo": "clawdbot/skills",
       "path": "skills/ddrayne/bbc-news",
       "branch": "main",
       "category": "other",
@@ -27294,18 +27126,6 @@
       "stars": 0,
       "install": "clawdbot/skills/skills/ddrayne/bbc-news",
       "source": "github.com/clawdbot/skills"
-    },
-    {
-      "name": "bbs",
-      "description": "Manage issues with The Fold's CAS-native BBS (Bulletin Board System). Use for creating, updating, searching, and tracking issues. Invoke when the user wants to create tickets, find work, check issue s",
-      "repo": "osoleve/the-fold",
-      "path": "data/bbs",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "osoleve/the-fold",
-      "source": "github.com/osoleve/the-fold"
     },
     {
       "name": "bbs",
@@ -30167,18 +29987,6 @@
       "name": "bootstrap-check",
       "description": "Use when symfony bootstrap check",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/bootstrap-check",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "bootstrap-check",
-      "description": "Use when symfony bootstrap check",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/bootstrap-check",
       "branch": "main",
       "category": "other",
@@ -30431,18 +30239,6 @@
       "name": "braiins-proxy",
       "description": "Braiins Farm Proxy - high-performance Stratum V2 mining proxy for large-scale Bitcoin mining operations with aggregation and fallback features",
       "repo": "enuno/claude-command-and-control",
-      "path": "data/braiins-proxy",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "enuno/claude-command-and-control",
-      "source": "github.com/enuno/claude-command-and-control"
-    },
-    {
-      "name": "braiins-proxy",
-      "description": "Braiins Farm Proxy - high-performance Stratum V2 mining proxy for large-scale Bitcoin mining operations with aggregation and fallback features",
-      "repo": "enuno/claude-command-and-control",
       "path": "INTEGRATION/processed/braiins-proxy",
       "branch": "main",
       "category": "other",
@@ -30654,18 +30450,6 @@
       "stars": 0,
       "install": "itsbariscan/claude-code-marketing/skills/brand",
       "source": "github.com/itsbariscan/claude-code-marketing"
-    },
-    {
-      "name": "brand-asset",
-      "description": "Generate branded design elements and visual assets. Use when creating logos, icons, brand patterns, or other branded visual elements.",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/brand-asset",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "brand-asset",
@@ -33474,18 +33258,6 @@
       "stars": 0,
       "install": "adaptationio/Skrillz/.claude/skills/skill-builder-generic/examples/calculator-skill",
       "source": "github.com/adaptationio/Skrillz"
-    },
-    {
-      "name": "calendar",
-      "description": "Manage Google Calendar with full event operations including viewing schedule, creating/editing/deleting events, finding free time, managing attendees via Google Contacts, adding Google Meet links, and",
-      "repo": "arlenagreer/claude_configuration_docs",
-      "path": "data/calendar",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "arlenagreer/claude_configuration_docs",
-      "source": "github.com/arlenagreer/claude_configuration_docs"
     },
     {
       "name": "calendar",
@@ -39239,18 +39011,6 @@
       "name": "clerk-core-workflow-b",
       "description": "Implement session management and middleware with Clerk.\nUse when managing user sessions, configuring route protection,\nor implementing token refresh logic.\nTrigger with phrases like \"clerk session\", \"",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/clerk-core-workflow-b",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "clerk-core-workflow-b",
-      "description": "Implement session management and middleware with Clerk.\nUse when managing user sessions, configuring route protection,\nor implementing token refresh logic.\nTrigger with phrases like \"clerk session\", \"",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/clerk-pack/skills/clerk-core-workflow-b",
       "branch": "main",
       "category": "other",
@@ -42299,18 +42059,6 @@
       "name": "code-standards-detective",
       "description": "Coding standards discovery agent. Performs deep analysis of codebase to detect naming conventions, import patterns, function characteristics, type usage, error handling, and anti-patterns. Generates e",
       "repo": "anton-abyzov/specweave",
-      "path": "data/code-standards-detective",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave",
-      "source": "github.com/anton-abyzov/specweave"
-    },
-    {
-      "name": "code-standards-detective",
-      "description": "Coding standards discovery agent. Performs deep analysis of codebase to detect naming conventions, import patterns, function characteristics, type usage, error handling, and anti-patterns. Generates e",
-      "repo": "anton-abyzov/specweave",
       "path": "plugins/specweave/skills/code-standards-detective",
       "branch": "main",
       "category": "other",
@@ -43691,18 +43439,6 @@
       "name": "collage-layout-expert",
       "description": "Expert in ALL computational collage composition: photo mosaics, grid layouts, scrapbook/journal styles, magazine editorial, vision boards, mood boards, social media collages, memory walls, abstract/ge",
       "repo": "erichowens/some_claude_skills",
-      "path": "data/collage-layout-expert",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "collage-layout-expert",
-      "description": "Expert in ALL computational collage composition: photo mosaics, grid layouts, scrapbook/journal styles, magazine editorial, vision boards, mood boards, social media collages, memory walls, abstract/ge",
-      "repo": "erichowens/some_claude_skills",
       "path": ".claude/skills/collage-layout-expert",
       "branch": "main",
       "category": "other",
@@ -43794,18 +43530,6 @@
       "stars": 0,
       "install": "eddiebe147/claude-settings/skills/color-palette-generator",
       "source": "github.com/eddiebe147/claude-settings"
-    },
-    {
-      "name": "color-system",
-      "description": "Master color design with color theory, accessibility, theming, and dark mode. Create harmonious color systems that work across contexts, support accessibility standards, and enable flexible theming. I",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/color-system",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "color-system",
@@ -46631,18 +46355,6 @@
       "name": "config-env-parameters",
       "description": "Use when symfony config env parameters",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/config-env-parameters",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "config-env-parameters",
-      "description": "Use when symfony config env parameters",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/config-env-parameters",
       "branch": "main",
       "category": "other",
@@ -47742,18 +47454,6 @@
       "stars": 0,
       "install": "CleanExpo/Unite-Hub/.claude/skills/content-agent",
       "source": "github.com/CleanExpo/Unite-Hub"
-    },
-    {
-      "name": "content-atomizer",
-      "description": "Repurpose one piece of content into 15+ pieces for different platforms. Use when maximizing content reach, building social media presence, or getting more value from your content creation.",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/content-atomizer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "content-atomizer",
@@ -49194,18 +48894,6 @@
       "stars": 0,
       "install": "radioactive-labs/plutonium-core",
       "source": "github.com/radioactive-labs/plutonium-core"
-    },
-    {
-      "name": "controller-cleanup",
-      "description": "Use when symfony controller cleanup",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/controller-cleanup",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
     },
     {
       "name": "controller-cleanup",
@@ -51407,18 +51095,6 @@
       "name": "cqrs-and-handlers",
       "description": "Use when symfony cqrs and handlers",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/cqrs-and-handlers",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "cqrs-and-handlers",
-      "description": "Use when symfony cqrs and handlers",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/cqrs-and-handlers",
       "branch": "main",
       "category": "other",
@@ -52583,18 +52259,6 @@
       "name": "create-tasks",
       "description": "Creates well-formed tasks following a template that engineers can implement. Use when creating tasks, defining work items, creating tasks from PRD, breaking down features, or converting requirements i",
       "repo": "audunstrand/status-app",
-      "path": "data/create-tasks",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "audunstrand/status-app",
-      "source": "github.com/audunstrand/status-app"
-    },
-    {
-      "name": "create-tasks",
-      "description": "Creates well-formed tasks following a template that engineers can implement. Use when creating tasks, defining work items, creating tasks from PRD, breaking down features, or converting requirements i",
-      "repo": "audunstrand/status-app",
       "path": ".github/skills/create-tasks",
       "branch": "main",
       "category": "other",
@@ -53243,18 +52907,6 @@
       "name": "creative-strategist",
       "description": "Research visual direction and develop your creative style. Use when establishing brand aesthetics, finding your visual identity, or planning creative direction for your assets. Integrates with Image G",
       "repo": "sanky369/vibe-building-skills",
-      "path": "data/creative-strategist",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "creative-strategist",
-      "description": "Research visual direction and develop your creative style. Use when establishing brand aesthetics, finding your visual identity, or planning creative direction for your assets. Integrates with Image G",
-      "repo": "sanky369/vibe-building-skills",
       "path": "skills/creative/creative-strategist",
       "branch": "main",
       "category": "other",
@@ -53417,18 +53069,6 @@
       "tags": [],
       "stars": 0,
       "install": "erichowens/some_claude_skills/.claude/skills/crisis-detection-intervention-ai",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "crisis-response-protocol",
-      "description": "Handle mental health crisis situations in AI coaching safely. Use when implementing crisis detection, safety protocols, emergency escalation, or suicide prevention features. Activates for crisis keywo",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/crisis-response-protocol",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
       "source": "github.com/erichowens/some_claude_skills"
     },
     {
@@ -55211,18 +54851,6 @@
       "name": "cv-pipeline-builder",
       "description": "Computer vision ML pipelines for image classification, object detection, semantic segmentation, and image generation. Activates for \"computer vision\", \"image classification\", \"object detection\", \"CNN\"",
       "repo": "anton-abyzov/specweave",
-      "path": "data/cv-pipeline-builder",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave",
-      "source": "github.com/anton-abyzov/specweave"
-    },
-    {
-      "name": "cv-pipeline-builder",
-      "description": "Computer vision ML pipelines for image classification, object detection, semantic segmentation, and image generation. Activates for \"computer vision\", \"image classification\", \"object detection\", \"CNN\"",
-      "repo": "anton-abyzov/specweave",
       "path": "plugins/specweave-ml/skills/cv-pipeline-builder",
       "branch": "main",
       "category": "other",
@@ -55511,18 +55139,6 @@
       "name": "dag-context-bridger",
       "description": "Manages context passing between DAG nodes and spawned agents. Handles context summarization, selective forwarding, and token budget optimization. Activate on 'bridge context', 'pass context', 'summari",
       "repo": "erichowens/some_claude_skills",
-      "path": "data/dag-context-bridger",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "dag-context-bridger",
-      "description": "Manages context passing between DAG nodes and spawned agents. Handles context summarization, selective forwarding, and token budget optimization. Activate on 'bridge context', 'pass context', 'summari",
-      "repo": "erichowens/some_claude_skills",
       "path": ".claude/skills/dag-context-bridger",
       "branch": "main",
       "category": "other",
@@ -55589,18 +55205,6 @@
       "tags": [],
       "stars": 0,
       "install": "erichowens/some_claude_skills/.claude/skills/dag-feedback-synthesizer",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "dag-hallucination-detector",
-      "description": "Detects fabricated content, false citations, and unverifiable claims in agent outputs. Uses source verification and consistency checking. Activate on 'detect hallucination', 'fact check', 'verify clai",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/dag-hallucination-detector",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
       "source": "github.com/erichowens/some_claude_skills"
     },
     {
@@ -55709,18 +55313,6 @@
       "tags": [],
       "stars": 0,
       "install": "erichowens/some_claude_skills/.claude/skills/dag-performance-profiler",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "dag-permission-validator",
-      "description": "Validates permission inheritance between parent and child agents. Ensures child permissions are equal to or more restrictive than parent. Activate on 'validate permissions', 'permission check', 'inher",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/dag-permission-validator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
       "source": "github.com/erichowens/some_claude_skills"
     },
     {
@@ -55986,18 +55578,6 @@
       "stars": 0,
       "install": "msbaek/dotfiles/.claude/skills/daily-work-logger",
       "source": "github.com/msbaek/dotfiles"
-    },
-    {
-      "name": "daily-workflow",
-      "description": "Use when symfony daily workflow",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/daily-workflow",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
     },
     {
       "name": "daily-workflow",
@@ -62939,18 +62519,6 @@
       "name": "design-engineer-mindset",
       "description": "Understand the Design Engineer role - bridging design and implementation. Learn to think about design as code, understand rendering pipelines, optimize animation performance, and ensure design fidelit",
       "repo": "sanky369/vibe-building-skills",
-      "path": "data/design-engineer-mindset",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "design-engineer-mindset",
-      "description": "Understand the Design Engineer role - bridging design and implementation. Learn to think about design as code, understand rendering pipelines, optimize animation performance, and ensure design fidelit",
-      "repo": "sanky369/vibe-building-skills",
       "path": "skills/frontend-design/design-engineer-mindset",
       "branch": "main",
       "category": "other",
@@ -62994,18 +62562,6 @@
       "stars": 0,
       "install": "spencerbeggs/claude-design-coordinator/.claude/skills/design-export",
       "source": "github.com/spencerbeggs/claude-design-coordinator"
-    },
-    {
-      "name": "design-foundation",
-      "description": "Establish or formalize your design system foundation. Create design tokens (color, typography, spacing, shadows, borders), define component architecture, document design principles, and build the stru",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/design-foundation",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "design-foundation",
@@ -65545,18 +65101,6 @@
       "name": "di",
       "description": "Dependency Injection (DI) skill for the ikigai project",
       "repo": "mgreenly/ikigai",
-      "path": "data/di",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mgreenly/ikigai",
-      "source": "github.com/mgreenly/ikigai"
-    },
-    {
-      "name": "di",
-      "description": "Dependency Injection (DI) skill for the ikigai project",
-      "repo": "mgreenly/ikigai",
       "path": ".claude/library/di",
       "branch": "main",
       "category": "other",
@@ -66212,18 +65756,6 @@
       "stars": 0,
       "install": "vjrivmon/handwriting-ocr/.claude/skills/ux-ui/design-principles/direct-manipulation",
       "source": "github.com/vjrivmon/handwriting-ocr"
-    },
-    {
-      "name": "direct-response-copy",
-      "description": "Write persuasive sales copy that converts using proven direct response principles. Use when writing landing pages, sales emails, ads, or any copy designed to drive action.",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/direct-response-copy",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "direct-response-copy",
@@ -68485,36 +68017,12 @@
       "name": "doctrine-batch-processing",
       "description": "Use when symfony doctrine batch processing",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/doctrine-batch-processing",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "doctrine-batch-processing",
-      "description": "Use when symfony doctrine batch processing",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/doctrine-batch-processing",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MakFly/superpowers-symfony/skills/doctrine-batch-processing",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "doctrine-fetch-modes",
-      "description": "Use when symfony doctrine fetch modes",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/doctrine-fetch-modes",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
       "source": "github.com/MakFly/superpowers-symfony"
     },
     {
@@ -68533,36 +68041,12 @@
       "name": "doctrine-fixtures-foundry",
       "description": "Use when symfony doctrine fixtures foundry",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/doctrine-fixtures-foundry",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "doctrine-fixtures-foundry",
-      "description": "Use when symfony doctrine fixtures foundry",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/doctrine-fixtures-foundry",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MakFly/superpowers-symfony/skills/doctrine-fixtures-foundry",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "doctrine-migrations",
-      "description": "Use when symfony doctrine migrations",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/doctrine-migrations",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
       "source": "github.com/MakFly/superpowers-symfony"
     },
     {
@@ -68581,36 +68065,12 @@
       "name": "doctrine-relations",
       "description": "Use when symfony doctrine relations",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/doctrine-relations",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "doctrine-relations",
-      "description": "Use when symfony doctrine relations",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/doctrine-relations",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MakFly/superpowers-symfony/skills/doctrine-relations",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "doctrine-transactions",
-      "description": "Use when symfony doctrine transactions",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/doctrine-transactions",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
       "source": "github.com/MakFly/superpowers-symfony"
     },
     {
@@ -71749,18 +71209,6 @@
       "name": "e2e-panther-playwright",
       "description": "Use when symfony e2e panther playwright",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/e2e-panther-playwright",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "e2e-panther-playwright",
-      "description": "Use when symfony e2e panther playwright",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/e2e-panther-playwright",
       "branch": "main",
       "category": "other",
@@ -72764,18 +72212,6 @@
       "stars": 0,
       "install": "mepuka/crate/.claude/skills/effect-testing-mocking",
       "source": "github.com/mepuka/crate"
-    },
-    {
-      "name": "effective-context",
-      "description": "Use when symfony effective context",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/effective-context",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
     },
     {
       "name": "effective-context",
@@ -75457,18 +74893,6 @@
       "name": "error-handling-recovery",
       "description": "Design error states and recovery workflows that guide users to resolution. Learn context-aware error messages, graceful degradation, and recovery patterns. Use when handling validation errors, network",
       "repo": "sanky369/vibe-building-skills",
-      "path": "data/error-handling-recovery",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "error-handling-recovery",
-      "description": "Design error states and recovery workflows that guide users to resolution. Learn context-aware error messages, graceful degradation, and recovery patterns. Use when handling validation errors, network",
-      "repo": "sanky369/vibe-building-skills",
       "path": "skills/frontend-design/error-handling-recovery",
       "branch": "main",
       "category": "other",
@@ -76969,18 +76393,6 @@
       "name": "exa-upgrade-migration",
       "description": "Analyze, plan, and execute Exa SDK upgrades with breaking change detection.\nUse when upgrading Exa SDK versions, detecting deprecations,\nor migrating to new API versions.\nTrigger with phrases like \"up",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/exa-upgrade-migration",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "exa-upgrade-migration",
-      "description": "Analyze, plan, and execute Exa SDK upgrades with breaking change detection.\nUse when upgrading Exa SDK versions, detecting deprecations,\nor migrating to new API versions.\nTrigger with phrases like \"up",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/exa-pack/skills/exa-upgrade-migration",
       "branch": "main",
       "category": "other",
@@ -77948,18 +77360,6 @@
       "stars": 0,
       "install": "Mineru98/skills-store/.claude/skills/explaining-code",
       "source": "github.com/Mineru98/skills-store"
-    },
-    {
-      "name": "explaining-rules",
-      "description": "Explains which coding rules apply to files and why they matter. Uses the rule index to discover all available rules dynamically. Use when the user asks about rules, coding standards, or best practices",
-      "repo": "oimiragieo/agent-studio",
-      "path": "data/explaining-rules",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "oimiragieo/agent-studio",
-      "source": "github.com/oimiragieo/agent-studio"
     },
     {
       "name": "explaining-rules",
@@ -79309,18 +78709,6 @@
       "name": "faion-business-analyst",
       "description": "BA Domain Skill: IIBA BABOK v3 orchestrator. 6 Knowledge Areas (Planning, Elicitation, Analysis, Traceability, Evaluation, Management), requirements engineering, stakeholder analysis, process modeling",
       "repo": "faionfaion/faion-network",
-      "path": "data/faion-business-analyst",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-business-analyst",
-      "description": "BA Domain Skill: IIBA BABOK v3 orchestrator. 6 Knowledge Areas (Planning, Elicitation, Analysis, Traceability, Evaluation, Management), requirements engineering, stakeholder analysis, process modeling",
-      "repo": "faionfaion/faion-network",
       "path": "skills/faion-business-analyst",
       "branch": "main",
       "category": "other",
@@ -79405,18 +78793,6 @@
       "name": "faion-devops-engineer",
       "description": "DevOps Engineer role: Docker, Kubernetes, Terraform, AWS/GCP/Azure, CI/CD (GitHub Actions, GitLab CI), infrastructure as code, monitoring (Prometheus, Grafana), logging, secrets management, nginx, loa",
       "repo": "faionfaion/faion-network",
-      "path": "data/faion-devops-engineer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-devops-engineer",
-      "description": "DevOps Engineer role: Docker, Kubernetes, Terraform, AWS/GCP/Azure, CI/CD (GitHub Actions, GitLab CI), infrastructure as code, monitoring (Prometheus, Grafana), logging, secrets management, nginx, loa",
-      "repo": "faionfaion/faion-network",
       "path": "skills/faion-devops-engineer",
       "branch": "main",
       "category": "other",
@@ -79466,18 +78842,6 @@
       "description": "Execute specific SDD task via faion-task-executor-agent agent. Loads context, runs agent, moves task through lifecycle.",
       "repo": "faionfaion/faion-network",
       "path": "other/faion-execute-task",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-feature-executor",
-      "description": "SDD feature executor: sequential task execution with quality gates. Runs tests/coverage validation after each task, performs code review, iterates until all issues resolved. Integrates with faion-task",
-      "repo": "faionfaion/faion-network",
-      "path": "data/faion-feature-executor",
       "branch": "main",
       "category": "other",
       "tags": [],
@@ -79705,18 +79069,6 @@
       "name": "faion-marketing-manager",
       "description": "Marketing Manager role: GTM strategy, landing pages, copywriting, SEO/SEM, content marketing, social media, email campaigns, ads (Google, Meta), analytics, A/B testing, conversion optimization. 72 met",
       "repo": "faionfaion/faion-network",
-      "path": "data/faion-marketing-manager",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-marketing-manager",
-      "description": "Marketing Manager role: GTM strategy, landing pages, copywriting, SEO/SEM, content marketing, social media, email campaigns, ads (Google, Meta), analytics, A/B testing, conversion optimization. 72 met",
-      "repo": "faionfaion/faion-network",
       "path": "skills/faion-marketing-manager",
       "branch": "main",
       "category": "other",
@@ -79741,18 +79093,6 @@
       "name": "faion-ml-engineer",
       "description": "ML Engineer role: LLM APIs (OpenAI, Claude, Gemini), embeddings, RAG pipelines, fine-tuning, LangChain, LlamaIndex, vector databases (Pinecone, Chroma, Weaviate), prompt engineering, model evaluation,",
       "repo": "faionfaion/faion-network",
-      "path": "data/faion-ml-engineer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-ml-engineer",
-      "description": "ML Engineer role: LLM APIs (OpenAI, Claude, Gemini), embeddings, RAG pipelines, fine-tuning, LangChain, LlamaIndex, vector databases (Pinecone, Chroma, Weaviate), prompt engineering, model evaluation,",
-      "repo": "faionfaion/faion-network",
       "path": "skills/faion-ml-engineer",
       "branch": "main",
       "category": "other",
@@ -79766,18 +79106,6 @@
       "description": "Transform MVP to MLP (Most Lovable Product). Gap analysis, WOW moments. Triggers: mlp, lovable product.",
       "repo": "faionfaion/faion-network",
       "path": "other/faion-mlp-planning",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-net",
-      "description": "Universal orchestrator for software projects: SDD workflow, research, product planning, development, marketing, project/business analysis, UX. 60+ agents, 40+ skills, 250+ methodologies.",
-      "repo": "faionfaion/faion-network",
-      "path": "data/faion-net",
       "branch": "main",
       "category": "other",
       "tags": [],
@@ -79825,18 +79153,6 @@
       "name": "faion-product-manager",
       "description": "Product Manager role: MVP/MLP planning, feature prioritization (RICE, MoSCoW), roadmaps, backlog management, user story mapping, OKRs, lean canvas, jobs-to-be-done, value proposition. 18 methodologies",
       "repo": "faionfaion/faion-network",
-      "path": "data/faion-product-manager",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-product-manager",
-      "description": "Product Manager role: MVP/MLP planning, feature prioritization (RICE, MoSCoW), roadmaps, backlog management, user story mapping, OKRs, lean canvas, jobs-to-be-done, value proposition. 18 methodologies",
-      "repo": "faionfaion/faion-network",
       "path": "skills/faion-product-manager",
       "branch": "main",
       "category": "other",
@@ -79862,18 +79178,6 @@
       "description": "Full project bootstrap: idea → constitution → TASK_000. Triggers: bootstrap, new project.",
       "repo": "faionfaion/faion-network",
       "path": "other/faion-project-bootstrap",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-project-manager",
-      "description": "Project Manager role: PMBOK 7/8 (8 Performance Domains, 12 Principles), PM tools (Jira, ClickUp, Linear, GitHub Projects, Azure DevOps), risk/schedule/cost management, EVM, agile ceremonies, dashboard",
-      "repo": "faionfaion/faion-network",
-      "path": "data/faion-project-manager",
       "branch": "main",
       "category": "other",
       "tags": [],
@@ -79933,18 +79237,6 @@
       "name": "faion-researcher",
       "description": "Researcher role: idea generation (SCAMPER, mind maps), market research, competitor analysis, persona building, pricing research, problem validation, niche evaluation, project naming, trend analysis. 9",
       "repo": "faionfaion/faion-network",
-      "path": "data/faion-researcher",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-researcher",
-      "description": "Researcher role: idea generation (SCAMPER, mind maps), market research, competitor analysis, persona building, pricing research, problem validation, niche evaluation, project naming, trend analysis. 9",
-      "repo": "faionfaion/faion-network",
       "path": "skills/faion-researcher",
       "branch": "main",
       "category": "other",
@@ -79981,18 +79273,6 @@
       "name": "faion-sdd",
       "description": "SDD orchestrator: Specification-Driven Development workflow. Specifications, design docs, implementation plans, constitutions, task lifecycle (backlog→done), quality gates, reflexion learning, pattern",
       "repo": "faionfaion/faion-network",
-      "path": "data/faion-sdd",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-sdd",
-      "description": "SDD orchestrator: Specification-Driven Development workflow. Specifications, design docs, implementation plans, constitutions, task lifecycle (backlog→done), quality gates, reflexion learning, pattern",
-      "repo": "faionfaion/faion-network",
       "path": "skills/faion-sdd",
       "branch": "main",
       "category": "other",
@@ -80006,18 +79286,6 @@
       "description": "Comprehensive SEO and AEO (Answer Engine Optimization) skill. Technical SEO, multilingual hreflang, schema markup, llms.txt, Core Web Vitals, accessibility, social meta tags. Use for SEO audits, optim",
       "repo": "faionfaion/faion-network",
       "path": "other/faion-seo-skill",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-software-developer",
-      "description": "Developer role: Python, JavaScript/TypeScript, backend, APIs, testing, automation, UI design. Full-stack development with 68 methodologies.",
-      "repo": "faionfaion/faion-network",
-      "path": "data/faion-software-developer",
       "branch": "main",
       "category": "other",
       "tags": [],
@@ -80066,18 +79334,6 @@
       "description": "Communication: User's language. Docs/code: English.",
       "repo": "faionfaion/faion-network",
       "path": "other/faion-testing-skill",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "faionfaion/faion-network",
-      "source": "github.com/faionfaion/faion-network"
-    },
-    {
-      "name": "faion-ux-ui-designer",
-      "description": "UX/UI Designer role: Nielsen Norman 10 Heuristics, UX research methods, usability testing, persona development, journey mapping, wireframing, prototyping, design systems, accessibility. 32 methodologi",
-      "repo": "faionfaion/faion-network",
-      "path": "data/faion-ux-ui-designer",
       "branch": "main",
       "category": "other",
       "tags": [],
@@ -81344,18 +80600,6 @@
       "stars": 0,
       "install": "cncorp/arsenal",
       "source": "github.com/cncorp/arsenal"
-    },
-    {
-      "name": "feature-structure",
-      "description": "Architecture patterns for organizing feature modules in the codebase. Use when creating new files, brand new features or pages.",
-      "repo": "antoncoding/monarch",
-      "path": "data/feature-structure",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "antoncoding/monarch",
-      "source": "github.com/antoncoding/monarch"
     },
     {
       "name": "feature-structure",
@@ -83881,18 +83125,6 @@
       "name": "flights",
       "description": "Track flight status, delays, and search routes. Uses FlightAware data.",
       "repo": "clawdbot/skills",
-      "path": "data/flights",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "clawdbot/skills",
-      "source": "github.com/clawdbot/skills"
-    },
-    {
-      "name": "flights",
-      "description": "Track flight status, delays, and search routes. Uses FlightAware data.",
-      "repo": "clawdbot/skills",
       "path": "skills/dbhurley/flights",
       "branch": "main",
       "category": "other",
@@ -84997,18 +84229,6 @@
       "name": "form-types-validation",
       "description": "Use when symfony form types validation",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/form-types-validation",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "form-types-validation",
-      "description": "Use when symfony form types validation",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/form-types-validation",
       "branch": "main",
       "category": "other",
@@ -85028,18 +84248,6 @@
       "stars": 0,
       "install": "aj-geddes/useful-ai-prompts/skills/form-validation",
       "source": "github.com/aj-geddes/useful-ai-prompts"
-    },
-    {
-      "name": "form-validation-architect",
-      "description": "End-to-end form handling with react-hook-form, Zod schemas, validation patterns, error messaging, field arrays, and multi-step wizards. Use for complex forms, validation architecture, autosave, field ",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/form-validation-architect",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
     },
     {
       "name": "form-validation-architect",
@@ -87344,18 +86552,6 @@
       "stars": 0,
       "install": "ks6088ts-labs/skills/skills/functional-design-creator",
       "source": "github.com/ks6088ts-labs/skills"
-    },
-    {
-      "name": "functional-tests",
-      "description": "Use when symfony functional tests",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/functional-tests",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
     },
     {
       "name": "functional-tests",
@@ -96061,18 +95257,6 @@
       "name": "grief-companion",
       "description": "Compassionate bereavement support, memorial creation, grief education, and healing journey guidance. Specializes in understanding grief stages, creating meaningful tributes, and supporting the non-lin",
       "repo": "erichowens/some_claude_skills",
-      "path": "data/grief-companion",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "grief-companion",
-      "description": "Compassionate bereavement support, memorial creation, grief education, and healing journey guidance. Specializes in understanding grief stages, creating meaningful tributes, and supporting the non-lin",
-      "repo": "erichowens/some_claude_skills",
       "path": ".claude/skills/grief-companion",
       "branch": "main",
       "category": "other",
@@ -102973,18 +102157,6 @@
       "name": "increment-quality-judge-v2",
       "description": "Enhanced AI-powered quality assessment with RISK SCORING (BMAD pattern) and quality gate decisions. Evaluates specifications, plans, and tests for clarity, testability, completeness, feasibility, main",
       "repo": "anton-abyzov/specweave",
-      "path": "data/increment-quality-judge-v2",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave",
-      "source": "github.com/anton-abyzov/specweave"
-    },
-    {
-      "name": "increment-quality-judge-v2",
-      "description": "Enhanced AI-powered quality assessment with RISK SCORING (BMAD pattern) and quality gate decisions. Evaluates specifications, plans, and tests for clarity, testability, completeness, feasibility, main",
-      "repo": "anton-abyzov/specweave",
       "path": "plugins/specweave/skills/increment-quality-judge-v2",
       "branch": "main",
       "category": "other",
@@ -104821,18 +103993,6 @@
       "name": "interaction-physics",
       "description": "Master microinteractions, animations, transitions, and feedback systems. Create intentional, delightful interactions that guide users and provide clear feedback. Includes animation principles, timing,",
       "repo": "sanky369/vibe-building-skills",
-      "path": "data/interaction-physics",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "interaction-physics",
-      "description": "Master microinteractions, animations, transitions, and feedback systems. Create intentional, delightful interactions that guide users and provide clear feedback. Includes animation principles, timing,",
-      "repo": "sanky369/vibe-building-skills",
       "path": "skills/frontend-design/interaction-physics",
       "branch": "main",
       "category": "other",
@@ -105020,18 +104180,6 @@
       "stars": 0,
       "install": "cuioss/plan-marshall",
       "source": "github.com/cuioss/plan-marshall"
-    },
-    {
-      "name": "interfaces-and-autowiring",
-      "description": "Use when symfony interfaces and autowiring",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/interfaces-and-autowiring",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
     },
     {
       "name": "interfaces-and-autowiring",
@@ -113247,18 +112395,6 @@
       "name": "lattice-search",
       "description": "Search and navigate The Fold's skill lattice using meta-tooling. Use for finding functions, exploring dependencies, type-aware queries, and cross-reference analysis. Invoke when searching for capabili",
       "repo": "osoleve/the-fold",
-      "path": "data/lattice-search",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "osoleve/the-fold",
-      "source": "github.com/osoleve/the-fold"
-    },
-    {
-      "name": "lattice-search",
-      "description": "Search and navigate The Fold's skill lattice using meta-tooling. Use for finding functions, exploring dependencies, type-aware queries, and cross-reference analysis. Invoke when searching for capabili",
-      "repo": "osoleve/the-fold",
       "path": ".claude/skills/lattice-search",
       "branch": "main",
       "category": "other",
@@ -113518,18 +112654,6 @@
       "stars": 0,
       "install": "CANTAGESTUDIO/CosmicAtlasPacker/.claude/skills/layout-spacing-checker",
       "source": "github.com/CANTAGESTUDIO/CosmicAtlasPacker"
-    },
-    {
-      "name": "layout-system",
-      "description": "Master responsive layout design using modern CSS (Flexbox, Grid), mobile-first approach, and breakpoint strategies. Create layouts that adapt beautifully across all devices while maintaining accessibi",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/layout-system",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "layout-system",
@@ -116379,18 +115503,6 @@
       "name": "linear-pm",
       "description": "Linear project management - issues, projects, cycles, and roadmaps. Use for Linear-related tasks like managing issues, tracking sprints, and organizing projects.",
       "repo": "oimiragieo/agent-studio",
-      "path": "data/linear-pm",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "oimiragieo/agent-studio",
-      "source": "github.com/oimiragieo/agent-studio"
-    },
-    {
-      "name": "linear-pm",
-      "description": "Linear project management - issues, projects, cycles, and roadmaps. Use for Linear-related tasks like managing issues, tracking sprints, and organizing projects.",
-      "repo": "oimiragieo/agent-studio",
       "path": ".claude/skills/linear-pm",
       "branch": "main",
       "category": "other",
@@ -117147,18 +116259,6 @@
       "name": "living-docs-navigator",
       "description": "Navigate and load project living documentation for context. Provides a table of contents for specs, ADRs, architecture docs, and operations runbooks. Use when implementing features, making design deci",
       "repo": "anton-abyzov/specweave",
-      "path": "data/living-docs-navigator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave",
-      "source": "github.com/anton-abyzov/specweave"
-    },
-    {
-      "name": "living-docs-navigator",
-      "description": "Navigate and load project living documentation for context. Provides a table of contents for specs, ADRs, architecture docs, and operations runbooks. Use when implementing features, making design deci",
-      "repo": "anton-abyzov/specweave",
       "path": "plugins/specweave/skills/living-docs-navigator",
       "branch": "main",
       "category": "other",
@@ -117555,18 +116655,6 @@
       "name": "llm-streaming-response-handler",
       "description": "Build production LLM streaming UIs with Server-Sent Events, real-time token display, cancellation, error recovery. Handles OpenAI/Anthropic/Claude streaming APIs. Use for chatbots, AI assistants, real",
       "repo": "erichowens/some_claude_skills",
-      "path": "data/llm-streaming-response-handler",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "llm-streaming-response-handler",
-      "description": "Build production LLM streaming UIs with Server-Sent Events, real-time token display, cancellation, error recovery. Handles OpenAI/Anthropic/Claude streaming APIs. Use for chatbots, AI assistants, real",
-      "repo": "erichowens/some_claude_skills",
       "path": ".claude/skills/llm-streaming-response-handler",
       "branch": "main",
       "category": "other",
@@ -117958,18 +117046,6 @@
       "stars": 0,
       "install": "pymc-labs/CausalPy/.claude/skills/loading-datasets",
       "source": "github.com/pymc-labs/CausalPy"
-    },
-    {
-      "name": "loading-states",
-      "description": "Design effective loading states, skeleton screens, and empty states that maintain user confidence. Use when content takes time to load, when showing progress, or handling empty data scenarios. Trigger",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/loading-states",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "loading-states",
@@ -120351,18 +119427,6 @@
       "name": "makefile",
       "description": "Makefile skill for the ikigai project",
       "repo": "mgreenly/ikigai",
-      "path": "data/makefile",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mgreenly/ikigai",
-      "source": "github.com/mgreenly/ikigai"
-    },
-    {
-      "name": "makefile",
-      "description": "Makefile skill for the ikigai project",
-      "repo": "mgreenly/ikigai",
       "path": ".claude/library/makefile",
       "branch": "main",
       "category": "other",
@@ -121407,18 +120471,6 @@
       "name": "marimo",
       "description": "This skill should be used when the user asks to \"use marimo\", \"create a marimo notebook\", \"debug a marimo notebook\", \"inspect cells\", \"understand reactive execution\", \"fix marimo errors\", \"convert fro",
       "repo": "edwinhu/workflows",
-      "path": "data/marimo",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "edwinhu/workflows",
-      "source": "github.com/edwinhu/workflows"
-    },
-    {
-      "name": "marimo",
-      "description": "This skill should be used when the user asks to \"use marimo\", \"create a marimo notebook\", \"debug a marimo notebook\", \"inspect cells\", \"understand reactive execution\", \"fix marimo errors\", \"convert fro",
-      "repo": "edwinhu/workflows",
       "path": "skills/marimo",
       "branch": "main",
       "category": "other",
@@ -122254,18 +121306,6 @@
       "stars": 0,
       "install": "vasilyu1983/AI-Agents-public",
       "source": "github.com/vasilyu1983/AI-Agents-public"
-    },
-    {
-      "name": "marketing-skills",
-      "description": "Guide for marketing and growth skills including SEO, copywriting, CRO, email campaigns, paid ads, and product launch strategies.",
-      "repo": "gmh5225/awesome-skills",
-      "path": "data/marketing-skills",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "gmh5225/awesome-skills",
-      "source": "github.com/gmh5225/awesome-skills"
     },
     {
       "name": "marketing-skills",
@@ -125350,18 +124390,6 @@
       "stars": 0,
       "install": "plannededge/codebook",
       "source": "Unknown"
-    },
-    {
-      "name": "messenger-retry-failures",
-      "description": "Use when symfony messenger retry failures",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/messenger-retry-failures",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
     },
     {
       "name": "messenger-retry-failures",
@@ -136853,18 +135881,6 @@
       "name": "notify",
       "description": "Send push notifications to the user via ntfy.sh",
       "repo": "mgreenly/ikigai",
-      "path": "data/notify",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mgreenly/ikigai",
-      "source": "github.com/mgreenly/ikigai"
-    },
-    {
-      "name": "notify",
-      "description": "Send push notifications to the user via ntfy.sh",
-      "repo": "mgreenly/ikigai",
       "path": ".claude/library/notify",
       "branch": "main",
       "category": "other",
@@ -139968,18 +138984,6 @@
       "stars": 0,
       "install": "muyen/vibe-to-prod/.claude/skills/openapi-workflow",
       "source": "github.com/muyen/vibe-to-prod"
-    },
-    {
-      "name": "opencode-zen",
-      "description": "Invoke the 'opencode' CLI in headless mode for AI-powered code analysis, reviews, and second opinions. Use when you need a different AI perspective, the user mentions opencode, or requests batch code ",
-      "repo": "osoleve/the-fold",
-      "path": "data/opencode-zen",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "osoleve/the-fold",
-      "source": "github.com/osoleve/the-fold"
     },
     {
       "name": "opencode-zen",
@@ -143736,18 +142740,6 @@
       "stars": 0,
       "install": "robertpelloni/borg/agents/rse-agents/plugins/holoviz-visualization/skills/parameterization",
       "source": "github.com/robertpelloni/borg"
-    },
-    {
-      "name": "paren-debug",
-      "description": "Debug parenthesis balance issues in Scheme files. Invoke when encountering \"unexpected end-of-file reading list\" or \"unexpected close parenthesis\" errors, or when manually counting parens.",
-      "repo": "osoleve/the-fold",
-      "path": "data/paren-debug",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "osoleve/the-fold",
-      "source": "github.com/osoleve/the-fold"
     },
     {
       "name": "paren-debug",
@@ -151109,18 +150101,6 @@
       "name": "ports-and-adapters",
       "description": "Use when symfony ports and adapters",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/ports-and-adapters",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "ports-and-adapters",
-      "description": "Use when symfony ports and adapters",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/ports-and-adapters",
       "branch": "main",
       "category": "other",
@@ -154975,18 +153955,6 @@
       "name": "product-photography",
       "description": "Generate professional product photography and hero shots using AI. Use when creating product images for e-commerce, landing pages, or marketing materials.",
       "repo": "sanky369/vibe-building-skills",
-      "path": "data/product-photography",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "product-photography",
-      "description": "Generate professional product photography and hero shots using AI. Use when creating product images for e-commerce, landing pages, or marketing materials.",
-      "repo": "sanky369/vibe-building-skills",
       "path": "skills/creative/product-photography",
       "branch": "main",
       "category": "other",
@@ -155162,18 +154130,6 @@
       "stars": 0,
       "install": "JoseApRJunior/easy-budget-laravel/.kilocode/skills/product-ui-components",
       "source": "github.com/JoseApRJunior/easy-budget-laravel"
-    },
-    {
-      "name": "product-video",
-      "description": "Create animated product videos with reveals and animations. Use when creating product demos, promotional videos, or dynamic visual content.",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/product-video",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "product-video",
@@ -156182,18 +155138,6 @@
       "stars": 0,
       "install": "u9401066/med-paper-assistant/.claude/skills/project-management",
       "source": "github.com/u9401066/med-paper-assistant"
-    },
-    {
-      "name": "project-management-guru-adhd",
-      "description": "Expert project manager for ADHD engineers managing multiple concurrent projects. Specializes in hyperfocus management, context-switching minimization, and parakeet-style gentle reminders. Activate on ",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/project-management-guru-adhd",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
     },
     {
       "name": "project-management-specialist",
@@ -164659,18 +163603,6 @@
       "name": "recovery-app-legal-terms",
       "description": "Generate legally-sound terms of service, privacy policies, and medical disclaimers for recovery and wellness applications. Expert in HIPAA, GDPR, CCPA compliance. Activate on 'terms of service', 'priv",
       "repo": "erichowens/some_claude_skills",
-      "path": "data/recovery-app-legal-terms",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "recovery-app-legal-terms",
-      "description": "Generate legally-sound terms of service, privacy policies, and medical disclaimers for recovery and wellness applications. Expert in HIPAA, GDPR, CCPA compliance. Activate on 'terms of service', 'priv",
-      "repo": "erichowens/some_claude_skills",
       "path": ".claude/skills/recovery-app-legal-terms",
       "branch": "main",
       "category": "other",
@@ -164713,18 +163645,6 @@
       "tags": [],
       "stars": 0,
       "install": "erichowens/some_claude_skills/.claude/skills/recovery-coach-patterns",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "recovery-community-moderator",
-      "description": "Trauma-informed AI moderator for addiction recovery communities. Applies harm reduction principles, honors 12-step traditions, distinguishes healthy conflict from abuse, detects crisis posts. Activate",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/recovery-community-moderator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
       "source": "github.com/erichowens/some_claude_skills"
     },
     {
@@ -165326,18 +164246,6 @@
       "stars": 0,
       "install": "Charon-Fan/agent-playbook/skills/refactoring-specialist",
       "source": "github.com/Charon-Fan/agent-playbook"
-    },
-    {
-      "name": "refactoring-surgeon",
-      "description": "Expert code refactoring specialist for improving code quality without changing behavior. Activate on: refactor, code smell, technical debt, legacy code, cleanup, simplify, extract method, extract clas",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/refactoring-surgeon",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
     },
     {
       "name": "refactoring-surgeon",
@@ -166346,18 +165254,6 @@
       "stars": 0,
       "install": "majiayu000/claude-skill-registry/skills/design/remotion-video",
       "source": "github.com/majiayu000/claude-skill-registry"
-    },
-    {
-      "name": "remotion-script-writer",
-      "description": "Writes detailed video scripts for Remotion based on input requirements and codebase analysis",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/remotion-script-writer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "remotion-script-writer",
@@ -172598,18 +171494,6 @@
       "stars": 0,
       "install": "bitwikiorg/skills.md/sources/langchain/runloop",
       "source": "github.com/bitwikiorg/skills.md"
-    },
-    {
-      "name": "runner-selection",
-      "description": "Use when symfony runner selection",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/runner-selection",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
     },
     {
       "name": "runner-selection",
@@ -179313,18 +178197,6 @@
       "name": "seo-strategy",
       "description": "Complete DIY SEO strategy based on agency secrets. Covers winnable keyword research, programmatic content at scale, link building, technical SEO, and 90-day action plans. Reference the Complete_SEO_Pl",
       "repo": "sanky369/vibe-building-skills",
-      "path": "data/seo-strategy",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "seo-strategy",
-      "description": "Complete DIY SEO strategy based on agency secrets. Covers winnable keyword research, programmatic content at scale, link building, technical SEO, and 90-day action plans. Reference the Complete_SEO_Pl",
-      "repo": "sanky369/vibe-building-skills",
       "path": "skills/marketing/seo-strategy",
       "branch": "main",
       "category": "other",
@@ -183189,18 +182061,6 @@
       "name": "skill-i18n",
       "description": "Translate SKILL.md and README.md files into multiple languages for sharing skills internationally",
       "repo": "aiskillstore/marketplace",
-      "path": "data/skill-i18n",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "aiskillstore/marketplace",
-      "source": "github.com/aiskillstore/marketplace"
-    },
-    {
-      "name": "skill-i18n",
-      "description": "Translate SKILL.md and README.md files into multiple languages for sharing skills internationally",
-      "repo": "aiskillstore/marketplace",
       "path": "skills/guo-yu/skill-i18n",
       "branch": "main",
       "category": "other",
@@ -185613,18 +184473,6 @@
       "name": "social-graphics",
       "description": "Generate platform-optimized social media graphics and posts. Use when creating content for Instagram, Twitter, LinkedIn, TikTok, or other social platforms.",
       "repo": "sanky369/vibe-building-skills",
-      "path": "data/social-graphics",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "social-graphics",
-      "description": "Generate platform-optimized social media graphics and posts. Use when creating content for Instagram, Twitter, LinkedIn, TikTok, or other social platforms.",
-      "repo": "sanky369/vibe-building-skills",
       "path": "skills/creative/social-graphics",
       "branch": "main",
       "category": "other",
@@ -187329,18 +186177,6 @@
       "name": "spec-generator",
       "description": "Purpose: Automatically generate comprehensive specification documentation (spec.md, plan.md, tasks.md with embedded tests) for SpecWeave increments using proven templates and flexible, context-aware s",
       "repo": "anton-abyzov/specweave",
-      "path": "data/spec-generator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave",
-      "source": "github.com/anton-abyzov/specweave"
-    },
-    {
-      "name": "spec-generator",
-      "description": "Purpose: Automatically generate comprehensive specification documentation (spec.md, plan.md, tasks.md with embedded tests) for SpecWeave increments using proven templates and flexible, context-aware s",
-      "repo": "anton-abyzov/specweave",
       "path": "plugins/specweave/skills/spec-generator",
       "branch": "main",
       "category": "other",
@@ -188068,18 +186904,6 @@
       "stars": 0,
       "install": "jwynia/agent-skills/skills/communication/speech-adaptation",
       "source": "github.com/jwynia/agent-skills"
-    },
-    {
-      "name": "speech-pathology-ai",
-      "description": "Expert speech-language pathologist specializing in AI-powered speech therapy, phoneme analysis, articulation visualization, voice disorders, fluency intervention, and assistive communication technolog",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/speech-pathology-ai",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
     },
     {
       "name": "speech-pathology-ai",
@@ -191133,18 +189957,6 @@
       "name": "strategy-pattern",
       "description": "Use when symfony strategy pattern",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/strategy-pattern",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "strategy-pattern",
-      "description": "Use when symfony strategy pattern",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/strategy-pattern",
       "branch": "main",
       "category": "other",
@@ -192556,18 +191368,6 @@
       "stars": 0,
       "install": "5dlabs/cto/templates/skills/llm-docs/supabase",
       "source": "github.com/5dlabs/cto"
-    },
-    {
-      "name": "supabase-admin",
-      "description": "Supabase administration, RLS policies, migrations, and schema design. Use for database architecture, Row Level Security, performance tuning, auth integration. Activate on \"Supabase\", \"RLS\", \"migration",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/supabase-admin",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
     },
     {
       "name": "supabase-admin",
@@ -194289,36 +193089,12 @@
       "name": "symfony-cache",
       "description": "Use when symfony symfony cache",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/symfony-cache",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "symfony-cache",
-      "description": "Use when symfony symfony cache",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/symfony-cache",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MakFly/superpowers-symfony/skills/symfony-cache",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "symfony-messenger",
-      "description": "Use when symfony symfony messenger",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/symfony-messenger",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
       "source": "github.com/MakFly/superpowers-symfony"
     },
     {
@@ -194337,36 +193113,12 @@
       "name": "symfony-scheduler",
       "description": "Use when symfony symfony scheduler",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/symfony-scheduler",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "symfony-scheduler",
-      "description": "Use when symfony symfony scheduler",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/symfony-scheduler",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MakFly/superpowers-symfony/skills/symfony-scheduler",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "symfony-voters",
-      "description": "Use when symfony symfony voters",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/symfony-voters",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
       "source": "github.com/MakFly/superpowers-symfony"
     },
     {
@@ -195604,18 +194356,6 @@
       "stars": 0,
       "install": "mattg101/SolidLink/docs/dev/.agent/skills/takopi",
       "source": "github.com/mattg101/SolidLink"
-    },
-    {
-      "name": "talking-head",
-      "description": "Create presenter and UGC-style video content. Use when creating educational videos, testimonials, product demos, or personal brand content.",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/talking-head",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "talking-head",
@@ -197097,36 +195837,12 @@
       "name": "tdd-with-pest",
       "description": "Use when symfony tdd with pest",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/tdd-with-pest",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "tdd-with-pest",
-      "description": "Use when symfony tdd with pest",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/tdd-with-pest",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MakFly/superpowers-symfony/skills/tdd-with-pest",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "tdd-with-phpunit",
-      "description": "Use when symfony tdd with phpunit",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/tdd-with-phpunit",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
       "source": "github.com/MakFly/superpowers-symfony"
     },
     {
@@ -199300,18 +198016,6 @@
       "stars": 0,
       "install": "FortiumPartners/ai-mesh/skills/test-detector",
       "source": "github.com/FortiumPartners/ai-mesh"
-    },
-    {
-      "name": "test-doubles-mocking",
-      "description": "Use when symfony test doubles mocking",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/test-doubles-mocking",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
     },
     {
       "name": "test-doubles-mocking",
@@ -201683,18 +200387,6 @@
       "name": "think",
       "description": "Apply Reflective Thought Composition (RTC) for deep analysis of complex problems. Use when facing complex tasks requiring structured reasoning.",
       "repo": "duong/dotfiles",
-      "path": "data/think",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "duong/dotfiles",
-      "source": "github.com/duong/dotfiles"
-    },
-    {
-      "name": "think",
-      "description": "Apply Reflective Thought Composition (RTC) for deep analysis of complex problems. Use when facing complex tasks requiring structured reasoning.",
-      "repo": "duong/dotfiles",
       "path": "config/agents/skills/think",
       "branch": "main",
       "category": "other",
@@ -202398,18 +201090,6 @@
       "stars": 0,
       "install": "melodic-software/claude-code-plugins/plugins/formal-specification/skills/tla-specification",
       "source": "github.com/melodic-software/claude-code-plugins"
-    },
-    {
-      "name": "tldr",
-      "description": "Simplified and community-driven man pages. Use this to quickly understand CLI tools.",
-      "repo": "clawdbot/skills",
-      "path": "data/tldr",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "clawdbot/skills",
-      "source": "github.com/clawdbot/skills"
     },
     {
       "name": "tldr",
@@ -204803,18 +203483,6 @@
       "name": "tweet-writer",
       "description": "Write viral, persuasive, engaging tweets and threads. Uses web research to find viral examples in your niche, then models writing based on proven formulas and X algorithm optimization. Use when creati",
       "repo": "sanky369/vibe-building-skills",
-      "path": "data/tweet-writer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "tweet-writer",
-      "description": "Write viral, persuasive, engaging tweets and threads. Uses web research to find viral examples in your niche, then models writing based on proven formulas and X algorithm optimization. Use when creati",
-      "repo": "sanky369/vibe-building-skills",
       "path": "skills/marketing/tweet-writer",
       "branch": "main",
       "category": "other",
@@ -204822,18 +203490,6 @@
       "stars": 0,
       "install": "sanky369/vibe-building-skills/skills/marketing/tweet-writer",
       "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "twig-components",
-      "description": "Use when symfony twig components",
-      "repo": "MakFly/superpowers-symfony",
-      "path": "data/twig-components",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
     },
     {
       "name": "twig-components",
@@ -205722,18 +204378,6 @@
       "stars": 0,
       "install": "davepoon/buildwithclaude/plugins/frontend-design-pro/skills/typography-selector",
       "source": "github.com/davepoon/buildwithclaude"
-    },
-    {
-      "name": "typography-system",
-      "description": "Master typography design with font selection, type scales, hierarchy, readability, and accessibility. Create consistent, beautiful typography that works across all devices and contexts. Includes modul",
-      "repo": "sanky369/vibe-building-skills",
-      "path": "data/typography-system",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
     },
     {
       "name": "typography-system",
@@ -209567,18 +208211,6 @@
       "name": "update-changelog",
       "description": "Orchestrate complete changelog workflow. Invoke `init-changelog` (if needed), `edit-changelog`, and `cleanup-changelog` skills in sequence. Use when the user or agent needs to update the changelog.",
       "repo": "mystilleef/llm-agent-skills",
-      "path": "data/update-changelog",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mystilleef/llm-agent-skills",
-      "source": "github.com/mystilleef/llm-agent-skills"
-    },
-    {
-      "name": "update-changelog",
-      "description": "Orchestrate complete changelog workflow. Invoke `init-changelog` (if needed), `edit-changelog`, and `cleanup-changelog` skills in sequence. Use when the user or agent needs to update the changelog.",
-      "repo": "mystilleef/llm-agent-skills",
       "path": "skills/update-changelog",
       "branch": "main",
       "category": "other",
@@ -211331,18 +209963,6 @@
       "name": "using-symfony-superpowers",
       "description": "Use when symfony using symfony superpowers",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/using-symfony-superpowers",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "using-symfony-superpowers",
-      "description": "Use when symfony using symfony superpowers",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/using-symfony-superpowers",
       "branch": "main",
       "category": "other",
@@ -212819,18 +211439,6 @@
       "name": "value-objects-and-dtos",
       "description": "Use when symfony value objects and dtos",
       "repo": "MakFly/superpowers-symfony",
-      "path": "data/value-objects-and-dtos",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MakFly/superpowers-symfony",
-      "source": "github.com/MakFly/superpowers-symfony"
-    },
-    {
-      "name": "value-objects-and-dtos",
-      "description": "Use when symfony value objects and dtos",
-      "repo": "MakFly/superpowers-symfony",
       "path": "skills/value-objects-and-dtos",
       "branch": "main",
       "category": "other",
@@ -214259,18 +212867,6 @@
       "name": "vercel-prod-checklist",
       "description": "Execute Vercel production deployment checklist and rollback procedures.\nUse when deploying Vercel integrations to production, preparing for launch,\nor implementing go-live procedures.\nTrigger with phr",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/vercel-prod-checklist",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "vercel-prod-checklist",
-      "description": "Execute Vercel production deployment checklist and rollback procedures.\nUse when deploying Vercel integrations to production, preparing for launch,\nor implementing go-live procedures.\nTrigger with phr",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/vercel-pack/skills/vercel-prod-checklist",
       "branch": "main",
       "category": "other",
@@ -215687,18 +214283,6 @@
       "name": "visual-hierarchy-refactoring",
       "description": "Master visual hierarchy through size, weight, contrast, and whitespace. Learn to establish clear information hierarchy without relying solely on color. Covers Gestalt principles, the rule of excessive",
       "repo": "sanky369/vibe-building-skills",
-      "path": "data/visual-hierarchy-refactoring",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sanky369/vibe-building-skills",
-      "source": "github.com/sanky369/vibe-building-skills"
-    },
-    {
-      "name": "visual-hierarchy-refactoring",
-      "description": "Master visual hierarchy through size, weight, contrast, and whitespace. Learn to establish clear information hierarchy without relying solely on color. Covers Gestalt principles, the rule of excessive",
-      "repo": "sanky369/vibe-building-skills",
       "path": "skills/frontend-design/visual-hierarchy-refactoring",
       "branch": "main",
       "category": "other",
@@ -215754,18 +214338,6 @@
       "stars": 0,
       "install": "intent-solutions-io/plugins-nixtla/010-archive/backups-20251108/skill-structure-cleanup-20251108-073936/plugins/testing/visual-regression-tester/skills/visual-regression-tester",
       "source": "github.com/intent-solutions-io/plugins-nixtla"
-    },
-    {
-      "name": "visual-regression-testing",
-      "description": "Use this skill when users mention \"visual regression\", \"detect UI changes\", \"screenshot comparison\", \"visual testing\", \"pixel diff\", \"UI regression\", or want to set up intelligent visual testing that ",
-      "repo": "flight505/storybook-assistant",
-      "path": "data/visual-regression-testing",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "flight505/storybook-assistant",
-      "source": "github.com/flight505/storybook-assistant"
     },
     {
       "name": "visual-regression-testing",
@@ -216030,18 +214602,6 @@
       "stars": 0,
       "install": "vuralserhat86/antigravity-agentic-skills/skills/vitest_runner",
       "source": "github.com/vuralserhat86/antigravity-agentic-skills"
-    },
-    {
-      "name": "vitest-testing-patterns",
-      "description": "Use when vitest testing patterns including unit tests, mocks, spies, and browser mode testing.",
-      "repo": "TheBushidoCollective/han",
-      "path": "data/vitest-testing-patterns",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "TheBushidoCollective/han",
-      "source": "github.com/TheBushidoCollective/han"
     },
     {
       "name": "vitest-testing-patterns",
@@ -218654,18 +217214,6 @@
       "stars": 0,
       "install": "muzhicaomingwang/ai-ideas",
       "source": "github.com/muzhicaomingwang/ai-ideas"
-    },
-    {
-      "name": "wedding-immortalist",
-      "description": "Transform thousands of wedding photos and hours of footage into an immersive 3D Gaussian Splatting experience with theatre mode replay, face-clustered guest roster, and AI-curated best photos per pers",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/wedding-immortalist",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills",
-      "source": "github.com/erichowens/some_claude_skills"
     },
     {
       "name": "wedding-immortalist",
@@ -221642,18 +220190,6 @@
       "stars": 0,
       "install": "takemo101/compose-workflow/.opencode/skill/worktree-workflow",
       "source": "github.com/takemo101/compose-workflow"
-    },
-    {
-      "name": "worktrees",
-      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with beads integration via bd worktree commands",
-      "repo": "rbergman/dark-matter-marketplace",
-      "path": "data/worktrees",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "rbergman/dark-matter-marketplace",
-      "source": "github.com/rbergman/dark-matter-marketplace"
     },
     {
       "name": "worktrees",
