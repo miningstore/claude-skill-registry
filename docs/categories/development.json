@@ -1,8 +1,8 @@
 {
   "category": "development",
   "code": "dev",
-  "count": 18307,
-  "updated_at": "2026-01-31T04:54:05.899134Z",
+  "count": 18268,
+  "updated_at": "2026-02-01T05:11:03.586018Z",
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -8235,21 +8235,6 @@
       ],
       "stars": 100,
       "install": "t1mmen/srtd/.claude/skills/srtd-dev",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "android-release",
-      "description": "Build, sign, and prepare Android APK and AAB for release. Handles version bumping, building, zipalign (APK), and signing with JKS keystore. Outputs DecentPaste_x.x.x.apk for GitHub releases and signed",
-      "repo": "decentpaste/decentpaste",
-      "path": "data/android-release",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "android",
-        "release"
-      ],
-      "stars": 97,
-      "install": "decentpaste/decentpaste/data/android-release",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -23544,20 +23529,6 @@
       ],
       "stars": 15,
       "install": "outscal/video-generator/.claude/skills/asset-creator",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "bevy",
-      "description": "This skill should be used when working on Bevy game engine projects. It provides specialized knowledge for Bevy's Entity Component System (ECS) architecture, component-driven design patterns, system o",
-      "repo": "bfollington/terma",
-      "path": "data/bevy",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "bevy"
-      ],
-      "stars": 15,
-      "install": "bfollington/terma/data/bevy",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -61089,22 +61060,6 @@
       "name": "metal-shader-expert",
       "description": "\"20 years Weta/Pixar experience in real-time graphics, Metal shaders, and visual effects. Expert in MSL shaders, PBR rendering, tile-based deferred rendering (TBDR), and GPU debugging. Activate on 'Me",
       "repo": "erichowens/some_claude_skills",
-      "path": "data/metal-shader-expert",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "metal",
-        "shader",
-        "expert"
-      ],
-      "stars": 1,
-      "install": "erichowens/some_claude_skills/data/metal-shader-expert",
-      "source": "local"
-    },
-    {
-      "name": "metal-shader-expert",
-      "description": "\"20 years Weta/Pixar experience in real-time graphics, Metal shaders, and visual effects. Expert in MSL shaders, PBR rendering, tile-based deferred rendering (TBDR), and GPU debugging. Activate on 'Me",
-      "repo": "erichowens/some_claude_skills",
       "path": ".claude/skills/metal-shader-expert",
       "branch": "main",
       "category": "development",
@@ -61659,20 +61614,6 @@
       ],
       "stars": 1,
       "install": "edheltzel/neoed/.claude/skills/neovim-expert",
-      "source": "local"
-    },
-    {
-      "name": "networking",
-      "description": "Game networking protocols, WebSocket/UDP implementation, latency optimization for real-time multiplayer",
-      "repo": "pluginagentmarketplace/custom-plugin-server-side-game-dev",
-      "path": "data/networking",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "networking"
-      ],
-      "stars": 1,
-      "install": "pluginagentmarketplace/custom-plugin-server-side-game-dev/data/networking",
       "source": "local"
     },
     {
@@ -67572,20 +67513,6 @@
       "name": "ultracite",
       "description": "Enforce strict type safety, accessibility standards, and code quality for TypeScript/JavaScript projects using Biome's formatter and linter. Use when writing, reviewing, or fixing TS/JS/TSX/JSX code,",
       "repo": "Tylerbryy/codewarden",
-      "path": "data/ultracite",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "ultracite"
-      ],
-      "stars": 1,
-      "install": "Tylerbryy/codewarden/data/ultracite",
-      "source": "local"
-    },
-    {
-      "name": "ultracite",
-      "description": "Enforce strict type safety, accessibility standards, and code quality for TypeScript/JavaScript projects using Biome's formatter and linter. Use when writing, reviewing, or fixing TS/JS/TSX/JSX code,",
-      "repo": "Tylerbryy/codewarden",
       "path": "skills/ultracite",
       "branch": "main",
       "category": "development",
@@ -71916,18 +71843,6 @@
       "name": "ai-agent-upskilling",
       "description": "Comprehensive L&D framework for upskilling DevOps/IaC/Automation teams to become AI Agent Engineers. Covers LLM literacy, RAG, agent frameworks, multi-agent systems, and LLMOps. Designed to help tradi",
       "repo": "jgtolentino/insightpulse-odoo",
-      "path": "data/ai-agent-upskilling",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jgtolentino/insightpulse-odoo/data/ai-agent-upskilling",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "ai-agent-upskilling",
-      "description": "Comprehensive L&D framework for upskilling DevOps/IaC/Automation teams to become AI Agent Engineers. Covers LLM literacy, RAG, agent frameworks, multi-agent systems, and LLMOps. Designed to help tradi",
-      "repo": "jgtolentino/insightpulse-odoo",
       "path": "docs/claude-code-skills/community/ai-agent-upskilling",
       "branch": "main",
       "category": "development",
@@ -75608,18 +75523,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/planned-skills/generated/15-api-development/api-testing-helper",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "api-throttling-setup",
-      "description": "Api Throttling Setup - Auto-activating skill for API Development.Triggers on: api throttling setup, api throttling setupPart of the API Development skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/api-throttling-setup",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/api-throttling-setup",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -91641,22 +91544,6 @@
       "name": "claude-thread-publisher",
       "description": "Publish Claude Code conversation threads as static HTML pages hosted on GitHub Gists, with shareable gistpreview links. Use when the user asks to share, publish, or delete a Claude Code thread.",
       "repo": "nibzard/skills-marketplace",
-      "path": "data/claude-thread-publisher",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "claude",
-        "thread",
-        "publisher"
-      ],
-      "stars": 0,
-      "install": "nibzard/skills-marketplace/data/claude-thread-publisher",
-      "source": "local"
-    },
-    {
-      "name": "claude-thread-publisher",
-      "description": "Publish Claude Code conversation threads as static HTML pages hosted on GitHub Gists, with shareable gistpreview links. Use when the user asks to share, publish, or delete a Claude Code thread.",
-      "repo": "nibzard/skills-marketplace",
       "path": "skills/claude-thread-publisher",
       "branch": "main",
       "category": "development",
@@ -94052,18 +93939,6 @@
       "stars": 0,
       "install": "mcfearsome/cc-mcp-executor-skill/code-executor",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "code-explore",
-      "description": "Systematic codebase exploration using tree-sitter AST analysis and repomix semantic search. Use when: (1) User asks to explore/analyze/find/search codebase, (2) Looking for functions/classes/symbols/p",
-      "repo": "vm-wylbur/pb-dotfiles",
-      "path": "data/code-explore",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "vm-wylbur/pb-dotfiles/data/code-explore",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "code-explore",
@@ -96598,18 +96473,6 @@
       "stars": 0,
       "install": "/development/codeql",
       "source": "github.com/trailofbits/skills"
-    },
-    {
-      "name": "coderabbit",
-      "description": "AI-powered code review using CodeRabbit CLI and GitHub integration. Use when running local code reviews before commits (\"run coderabbit\", \"review my changes\"), configuring .coderabbit.yaml files, inte",
-      "repo": "basher83/lunar-claude",
-      "path": "data/coderabbit",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "basher83/lunar-claude/data/coderabbit",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "coderabbit",
@@ -101305,18 +101168,6 @@
       "tags": [],
       "stars": 0,
       "install": "djankies/claude-configs/prisma-6/skills/configuring-serverless-clients",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "confluent-schema-registry",
-      "description": "Schema Registry expert for Avro, Protobuf, and JSON Schema management. Covers schema evolution strategies, compatibility modes, validation, and best practices for managing schemas in Confluent Cloud a",
-      "repo": "anton-abyzov/specweave",
-      "path": "data/confluent-schema-registry",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave/data/confluent-schema-registry",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -113303,21 +113154,6 @@
       "name": "dev-tools",
       "description": "Run CLI dev tools for game development (world inspection, benchmarks, assets, simulation). Use when user wants to 'check performance', 'inspect world', 'validate assets', 'stress test', or asks about",
       "repo": "sunholo-data/stapledons_voyage",
-      "path": "data/dev-tools",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "dev",
-        "tools"
-      ],
-      "stars": 0,
-      "install": "sunholo-data/stapledons_voyage/data/dev-tools",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "dev-tools",
-      "description": "Run CLI dev tools for game development (world inspection, benchmarks, assets, simulation). Use when user wants to 'check performance', 'inspect world', 'validate assets', 'stress test', or asks about",
-      "repo": "sunholo-data/stapledons_voyage",
       "path": ".claude/skills/dev-tools",
       "branch": "main",
       "category": "development",
@@ -116018,18 +115854,6 @@
       "name": "docker-compose-creator",
       "description": "Docker Compose Creator - Auto-activating skill for DevOps Basics.Triggers on: docker compose creator, docker compose creatorPart of the DevOps Basics skill category.",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/docker-compose-creator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/docker-compose-creator",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "docker-compose-creator",
-      "description": "Docker Compose Creator - Auto-activating skill for DevOps Basics.Triggers on: docker compose creator, docker compose creatorPart of the DevOps Basics skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "planned-skills/generated/01-devops-basics/docker-compose-creator",
       "branch": "main",
       "category": "development",
@@ -117575,18 +117399,6 @@
       "stars": 0,
       "install": "violabg/pictionary-game/skills/drawing-canvas-implementation",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "drawio-diagrams-enhanced",
-      "description": "Create professional draw.io (diagrams.net) diagrams in XML format (.drawio files) with integrated PMP/PMBOK methodologies, extensive visual asset libraries, and industry-standard professional template",
-      "repo": "jgtolentino/insightpulse-odoo",
-      "path": "data/drawio-diagrams-enhanced",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jgtolentino/insightpulse-odoo/data/drawio-diagrams-enhanced",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "drawio-diagrams-enhanced",
@@ -119856,18 +119668,6 @@
       "name": "email-sequences",
       "description": "Creates automated email sequences for every stage of the customer journey including welcome, nurture, conversion, and launch flows. This skill should be used when building automated email flows, launc",
       "repo": "Salesably/salesably-marketplace",
-      "path": "data/email-sequences",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "Salesably/salesably-marketplace/data/email-sequences",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "email-sequences",
-      "description": "Creates automated email sequences for every stage of the customer journey including welcome, nurture, conversion, and launch flows. This skill should be used when building automated email flows, launc",
-      "repo": "Salesably/salesably-marketplace",
       "path": "marketing-skills/skills/email-sequences",
       "branch": "main",
       "category": "development",
@@ -120911,21 +120711,6 @@
       ],
       "stars": 0,
       "install": "jonit-dev/pixelperfect/.claude/skills/env-management",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "env-sync",
-      "description": "Ensures .env.example is updated whenever .env files are modified. Use when adding environment variables, API keys, configuration values, or any secrets to .env files. Prevents configuration drift betw",
-      "repo": "siti34/SPDS-URA",
-      "path": "data/env-sync",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "env",
-        "sync"
-      ],
-      "stars": 0,
-      "install": "siti34/SPDS-URA/data/env-sync",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -123439,18 +123224,6 @@
       "name": "expo-workflow",
       "description": "Expert in Expo SDK 54+ development workflows, EAS Build, EAS Update, native tabs, Expo Router v6, expo-video, expo-audio, dev clients, expo-cli commands, app configuration, and deployment strategies.",
       "repo": "anton-abyzov/specweave",
-      "path": "data/expo-workflow",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave/data/expo-workflow",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "expo-workflow",
-      "description": "Expert in Expo SDK 54+ development workflows, EAS Build, EAS Update, native tabs, Expo Router v6, expo-video, expo-audio, dev clients, expo-cli commands, app configuration, and deployment strategies.",
-      "repo": "anton-abyzov/specweave",
       "path": "plugins/specweave-mobile/skills/expo-workflow",
       "branch": "main",
       "category": "development",
@@ -124704,18 +124477,6 @@
       "stars": 0,
       "install": "apettey/BattleScope/development/feature-documenter-apettey-battlescope",
       "source": "github.com/apettey/BattleScope"
-    },
-    {
-      "name": "feature-engineer",
-      "description": "Comprehensive feature engineering for ML pipelines: data quality assessment, feature creation, selection, transformation, and encoding. Activates for \"feature engineering\", \"create features\", \"feature",
-      "repo": "anton-abyzov/specweave",
-      "path": "data/feature-engineer",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "anton-abyzov/specweave/data/feature-engineer",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "feature-engineer",
@@ -155418,18 +155179,6 @@
       "name": "librarian-indexer",
       "description": "Meta-skill that indexes, optimizes, and auto-generates Claude skills with GitOps automation, OCA GitHub bot integration, and Odoo developer tools. Use for skill creation, CI/CD workflows, OCA module m",
       "repo": "jgtolentino/insightpulse-odoo",
-      "path": "data/librarian-indexer",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jgtolentino/insightpulse-odoo/data/librarian-indexer",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "librarian-indexer",
-      "description": "Meta-skill that indexes, optimizes, and auto-generates Claude skills with GitOps automation, OCA GitHub bot integration, and Odoo developer tools. Use for skill creation, CI/CD workflows, OCA module m",
-      "repo": "jgtolentino/insightpulse-odoo",
       "path": "docs/claude-code-skills/community/librarian-indexer",
       "branch": "main",
       "category": "development",
@@ -160999,21 +160748,6 @@
       "name": "mcp-bridge",
       "description": ">",
       "repo": "cdrury526/Mangetagent-Agents",
-      "path": "data/mcp-bridge",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "mcp",
-        "bridge"
-      ],
-      "stars": 0,
-      "install": "cdrury526/Mangetagent-Agents/data/mcp-bridge",
-      "source": "local"
-    },
-    {
-      "name": "mcp-bridge",
-      "description": ">",
-      "repo": "cdrury526/Mangetagent-Agents",
       "path": ".claude/skills/mcp-bridge",
       "branch": "main",
       "category": "development",
@@ -161114,18 +160848,6 @@
       "tags": [],
       "stars": 0,
       "install": "MichelKerkmeester/opencode-dev-environment/.opencode/skill/mcp-code-mode",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "mcp-complete-guide",
-      "description": "Complete 11-phase guide for building production-ready MCP (Model Context Protocol) servers with semantic layer integration. Covers foundation to deployment, including agent-centric design, tool develo",
-      "repo": "jgtolentino/insightpulse-odoo",
-      "path": "data/mcp-complete-guide",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jgtolentino/insightpulse-odoo/data/mcp-complete-guide",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -162375,18 +162097,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/planned-skills/generated/06-backend-dev/memcached-config-helper",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "memex-search",
-      "description": "Search, filter, and retrieve Claude/Codex history indexed by the memex CLI. Use when the user wants to index history, run lexical/semantic/hybrid search, fetch full transcripts, or produce LLM-friendl",
-      "repo": "nicosuave/memex",
-      "path": "data/memex-search",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "nicosuave/memex/data/memex-search",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -172456,18 +172166,6 @@
       "name": "odoo-knowledge-agent",
       "description": "Scrape Odoo forum solved threads to build error prevention guardrails and auto-fix scripts. Extract patterns from 1000+ solved issues to prevent common mistakes before deployment and auto-heal product",
       "repo": "jgtolentino/insightpulse-odoo",
-      "path": "data/odoo-knowledge-agent",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jgtolentino/insightpulse-odoo/data/odoo-knowledge-agent",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "odoo-knowledge-agent",
-      "description": "Scrape Odoo forum solved threads to build error prevention guardrails and auto-fix scripts. Extract patterns from 1000+ solved issues to prevent common mistakes before deployment and auto-heal product",
-      "repo": "jgtolentino/insightpulse-odoo",
       "path": "docs/claude-code-skills/community/odoo-knowledge-agent",
       "branch": "main",
       "category": "development",
@@ -173902,18 +173600,6 @@
       "stars": 0,
       "install": "ckorhonen/claude-skills/skills/opensea-api",
       "source": "local"
-    },
-    {
-      "name": "openspec",
-      "description": "OpenSpec 中文版规范助手 - 规范驱动的 AI 编程开发，帮助初始化、创建提案、编写规格、校验格式并归档变更。触发条件： 当用户提及 openspec、规范文档、需求管理、变更提案、spec-driven development 等关键词时主动调用。",
-      "repo": "ruan-cat/monorepo",
-      "path": "data/openspec",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "ruan-cat/monorepo/data/openspec",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "openspec",
@@ -175830,18 +175516,6 @@
       "stars": 0,
       "install": "johnlindquist/claude/skills/packx",
       "source": "local"
-    },
-    {
-      "name": "paddle-ocr-validation",
-      "description": "PaddleOCR-based receipt and BIR form extraction with validation",
-      "repo": "jgtolentino/insightpulse-odoo",
-      "path": "data/paddle-ocr-validation",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jgtolentino/insightpulse-odoo/data/paddle-ocr-validation",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "paddle-ocr-validation",
@@ -179483,21 +179157,6 @@
       "stars": 0,
       "install": "oriolrius/pki-manager-web/development/pki-and-x509",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "placeholder-images",
-      "description": "Generate SVG placeholder images for prototypes. Use when adding placeholder images for layouts, mockups, or development. Supports simple, labeled, and brand-aware types.",
-      "repo": "ProfPowell/project-template",
-      "path": "data/placeholder-images",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "placeholder",
-        "images"
-      ],
-      "stars": 0,
-      "install": "ProfPowell/project-template/data/placeholder-images",
-      "source": "local"
     },
     {
       "name": "placeholder-images",
@@ -185832,21 +185491,6 @@
       "stars": 0,
       "install": "bostonaholic/dotfiles/claude/skills/project-context-discovery",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "project-creator",
-      "description": "Creates new projects from BUILDER stack template. Auto-triggers on Dashboard \"New Project\" button or API call /api/projects/create. Handles clone, port assignment, PM2 setup, deployment.",
-      "repo": "nera0875/blv_htmx",
-      "path": "data/project-creator",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "project",
-        "creator"
-      ],
-      "stars": 0,
-      "install": "nera0875/blv_htmx/data/project-creator",
-      "source": "local"
     },
     {
       "name": "project-creator",
@@ -196851,18 +196495,6 @@
       "name": "research-project",
       "description": "This skill should be used when initializing a new bioinformatics research project, checking project status, updating project phase, or getting research best practices guidance. Triggered by requests l",
       "repo": "dakesan/bioinformatics-research-plugins",
-      "path": "data/research-project",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "dakesan/bioinformatics-research-plugins/data/research-project",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "research-project",
-      "description": "This skill should be used when initializing a new bioinformatics research project, checking project status, updating project phase, or getting research best practices guidance. Triggered by requests l",
-      "repo": "dakesan/bioinformatics-research-plugins",
       "path": "plugins/research-project/skills/research-project",
       "branch": "main",
       "category": "development",
@@ -198175,18 +197807,6 @@
       "tags": [],
       "stars": 0,
       "install": "shiroinock/ts-template/.claude/skills/review-perspective-selector",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "review-plan",
-      "description": "Critically review implementation plans before execution. Use when validating plans, checking standards compliance, or before running implement-plan.",
-      "repo": "dopsonbr/agent-kit",
-      "path": "data/review-plan",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "dopsonbr/agent-kit/data/review-plan",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -203192,21 +202812,6 @@
       "stars": 0,
       "install": "mgd34msu/goodvibes-plugin/plugins/goodvibes/skills/webdev/skills/sanity",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "sanity-cms",
-      "description": "Integrate Sanity headless CMS for content management. Use when building content-driven sites with structured content, requiring an editor UI, or needing real-time previews.",
-      "repo": "ProfPowell/project-template",
-      "path": "data/sanity-cms",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "sanity",
-        "cms"
-      ],
-      "stars": 0,
-      "install": "ProfPowell/project-template/data/sanity-cms",
-      "source": "local"
     },
     {
       "name": "sanity-cms",
@@ -213212,18 +212817,6 @@
       "name": "snapshot",
       "description": "Automate App Store screenshot capture across devices and languages",
       "repo": "greenstevester/fastlane-skill",
-      "path": "data/snapshot",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "greenstevester/fastlane-skill/data/snapshot",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "snapshot",
-      "description": "Automate App Store screenshot capture across devices and languages",
-      "repo": "greenstevester/fastlane-skill",
       "path": "skills/snapshot",
       "branch": "main",
       "category": "development",
@@ -219420,18 +219013,6 @@
       "name": "superset-chart-builder",
       "description": "Expert guidance for selecting, configuring, and optimizing Apache Superset charts. This skill helps you choose the right visualization, configure it properly, and avoid common mistakes - with specific",
       "repo": "jgtolentino/insightpulse-odoo",
-      "path": "data/superset-chart-builder",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jgtolentino/insightpulse-odoo/data/superset-chart-builder",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "superset-chart-builder",
-      "description": "Expert guidance for selecting, configuring, and optimizing Apache Superset charts. This skill helps you choose the right visualization, configure it properly, and avoid common mistakes - with specific",
-      "repo": "jgtolentino/insightpulse-odoo",
       "path": "docs/claude-code-skills/community/superset-chart-builder",
       "branch": "main",
       "category": "development",
@@ -223672,20 +223253,6 @@
       "name": "telegram",
       "description": "This skill should be used when fetching, searching, downloading, or sending messages on Telegram. Use for queries like \"show my Telegram messages\", \"search Telegram for...\", \"get unread messages\", \"se",
       "repo": "PytaichukBohdan/DanaCockFightBot",
-      "path": "data/telegram",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "telegram"
-      ],
-      "stars": 0,
-      "install": "PytaichukBohdan/DanaCockFightBot/data/telegram",
-      "source": "local"
-    },
-    {
-      "name": "telegram",
-      "description": "This skill should be used when fetching, searching, downloading, or sending messages on Telegram. Use for queries like \"show my Telegram messages\", \"search Telegram for...\", \"get unread messages\", \"se",
-      "repo": "PytaichukBohdan/DanaCockFightBot",
       "path": ".claude/skills/telegram",
       "branch": "main",
       "category": "development",
@@ -225088,18 +224655,6 @@
       "stars": 0,
       "install": "Arthur742Ramos/azure-codex/development/test-writer",
       "source": "github.com/Arthur742Ramos/azure-codex"
-    },
-    {
-      "name": "testability",
-      "description": "Refactoring patterns for hard-to-test code",
-      "repo": "mgreenly/ikigai",
-      "path": "data/testability",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "mgreenly/ikigai/data/testability",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "testability",
@@ -227884,18 +227439,6 @@
       "stars": 0,
       "install": "findinfinitelabs/chuuk/.claude/skills/translation-quality-assessment",
       "source": "local"
-    },
-    {
-      "name": "travel-expense-management",
-      "description": "SAP Concur alternative - self-hosted travel & expense management. Handles travel requests, expense reports, receipt OCR, policy validation, multi-level approvals, and GL posting. Saves $15,000/year in",
-      "repo": "jgtolentino/insightpulse-odoo",
-      "path": "data/travel-expense-management",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jgtolentino/insightpulse-odoo/data/travel-expense-management",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "travel-expense-management",
@@ -233662,18 +233205,6 @@
       "name": "vercel-debug-bundle",
       "description": "Collect Vercel debug evidence for support tickets and troubleshooting.Use when encountering persistent issues, preparing support tickets,or collecting diagnostic information for Vercel problems.Trigge",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/vercel-debug-bundle",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/vercel-debug-bundle",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "vercel-debug-bundle",
-      "description": "Collect Vercel debug evidence for support tickets and troubleshooting.Use when encountering persistent issues, preparing support tickets,or collecting diagnostic information for Vercel problems.Trigge",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/vercel-pack/skills/vercel-debug-bundle",
       "branch": "main",
       "category": "development",
@@ -236368,18 +235899,6 @@
       "tags": [],
       "stars": 0,
       "install": "xenitV1/claude-code-maestro/skills/game-development/web-games",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "web-perf",
-      "description": "Analyzes web performance using Chrome DevTools MCP. Measures Core Web Vitals (FCP, LCP, TBT, CLS, Speed Index), identifies render-blocking resources, network dependency chains, layout shifts, caching",
-      "repo": "elithrar/dotfiles",
-      "path": "data/web-perf",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "elithrar/dotfiles/data/web-perf",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -239906,22 +239425,6 @@
       "name": "write-release-notes",
       "description": "Generate professional Bytebase release notes by analyzing git commits, checking Terraform impact, searching Linear for customer feedback, and following established conventions. Creates Linear tracking",
       "repo": "bytebase/team-skills",
-      "path": "data/write-release-notes",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "write",
-        "release",
-        "notes"
-      ],
-      "stars": 0,
-      "install": "bytebase/team-skills/data/write-release-notes",
-      "source": "local"
-    },
-    {
-      "name": "write-release-notes",
-      "description": "Generate professional Bytebase release notes by analyzing git commits, checking Terraform impact, searching Linear for customer feedback, and following established conventions. Creates Linear tracking",
-      "repo": "bytebase/team-skills",
       "path": "skills/write-release-notes",
       "branch": "main",
       "category": "development",
@@ -240669,20 +240172,6 @@
       "stars": 0,
       "install": "RoacherM/StockMastar/.claude/skills/wyckoff-analyst",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "x-api",
-      "description": "Unified Twitter/X API client for retrieving user info and tweets via twitterapi.io. Supports user lookup and advanced tweet search with a clean Typer-based CLI and agent-friendly Python interface.",
-      "repo": "shalomma/social-media-research",
-      "path": "data/x-api",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "api"
-      ],
-      "stars": 0,
-      "install": "shalomma/social-media-research/data/x-api",
-      "source": "local"
     },
     {
       "name": "x-api",
