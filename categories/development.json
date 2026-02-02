@@ -1,7 +1,7 @@
 {
   "category": "development",
-  "count": 18268,
-  "updated_at": "2026-02-01T05:09:23.330685Z",
+  "count": 18239,
+  "updated_at": "2026-02-02T05:16:12.518065Z",
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -3586,20 +3586,6 @@
       "name": "ghidra",
       "description": "Reverse engineer binaries using Ghidra's headless analyzer. Decompile executables, extract functions, strings, symbols, and analyze call graphs without GUI.",
       "repo": "mitsuhiko/agent-stuff",
-      "path": "data/ghidra",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "ghidra"
-      ],
-      "stars": 512,
-      "install": "mitsuhiko/agent-stuff",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "ghidra",
-      "description": "Reverse engineer binaries using Ghidra's headless analyzer. Decompile executables, extract functions, strings, symbols, and analyze call graphs without GUI.",
-      "repo": "mitsuhiko/agent-stuff",
       "path": "skills/ghidra",
       "branch": "main",
       "category": "development",
@@ -3623,21 +3609,6 @@
       ],
       "stars": 512,
       "install": "mitsuhiko/agent-stuff/skills/improve-skill",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "web-browser",
-      "description": "Allows to interact with web pages by performing actions such as clicking buttons, filling out forms, and navigating links. It works by remote controlling Google Chrome or Chromium browsers using the C",
-      "repo": "mitsuhiko/agent-stuff",
-      "path": "data/web-browser",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "web",
-        "browser"
-      ],
-      "stars": 512,
-      "install": "mitsuhiko/agent-stuff",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -26852,20 +26823,6 @@
       "name": "surrealdb",
       "description": "Write production-ready SurrealDB queries and operations using SurrealQL. Use when users need to create schemas, write CRUD queries, model graph relationships, build authentication systems, optimize pe",
       "repo": "tyrchen/claude-skills",
-      "path": "data/surrealdb",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "surrealdb"
-      ],
-      "stars": 11,
-      "install": "tyrchen/claude-skills",
-      "source": "local"
-    },
-    {
-      "name": "surrealdb",
-      "description": "Write production-ready SurrealDB queries and operations using SurrealQL. Use when users need to create schemas, write CRUD queries, model graph relationships, build authentication systems, optimize pe",
-      "repo": "tyrchen/claude-skills",
       "path": "surrealdb",
       "branch": "main",
       "category": "development",
@@ -31820,20 +31777,6 @@
       ],
       "stars": 8,
       "install": "lyndonkl/claude/skills/reviews-retros-reflection",
-      "source": "local"
-    },
-    {
-      "name": "ripgrep",
-      "description": "Use when searching text in files, codebases, books, or documents. Use when finding files by pattern, searching large files that are too big to read fully, extracting specific content from many files, ",
-      "repo": "ratacat/claude-skills",
-      "path": "data/ripgrep",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "ripgrep"
-      ],
-      "stars": 8,
-      "install": "ratacat/claude-skills",
       "source": "local"
     },
     {
@@ -60418,21 +60361,6 @@
       "name": "lessons-learned",
       "description": "インシデントから抽出された教訓・ベストプラクティスを体系的に管理し、チーム全体の知識として共有・活用するナレッジベース。継続的学習と品質向上の核となるSkill。",
       "repo": "Gaku52/claude-code-skills",
-      "path": "data/lessons-learned",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "lessons",
-        "learned"
-      ],
-      "stars": 1,
-      "install": "Gaku52/claude-code-skills",
-      "source": "local"
-    },
-    {
-      "name": "lessons-learned",
-      "description": "インシデントから抽出された教訓・ベストプラクティスを体系的に管理し、チーム全体の知識として共有・活用するナレッジベース。継続的学習と品質向上の核となるSkill。",
-      "repo": "Gaku52/claude-code-skills",
       "path": "lessons-learned",
       "branch": "main",
       "category": "development",
@@ -67807,21 +67735,6 @@
       ],
       "stars": 1,
       "install": "pluginagentmarketplace/custom-plugin-vue/skills/vue-pinia",
-      "source": "local"
-    },
-    {
-      "name": "vue-router",
-      "description": "Master Vue Router - Navigation, Guards, Lazy Loading, Meta Fields, History Modes",
-      "repo": "pluginagentmarketplace/custom-plugin-vue",
-      "path": "data/vue-router",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "vue",
-        "router"
-      ],
-      "stars": 1,
-      "install": "pluginagentmarketplace/custom-plugin-vue",
       "source": "local"
     },
     {
@@ -80886,18 +80799,6 @@
       "name": "background-worker-creator",
       "description": "Background Worker Creator - Auto-activating skill for Backend Development.Triggers on: background worker creator, background worker creatorPart of the Backend Development skill category.",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/background-worker-creator",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "background-worker-creator",
-      "description": "Background Worker Creator - Auto-activating skill for Backend Development.Triggers on: background worker creator, background worker creatorPart of the Backend Development skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "planned-skills/generated/06-backend-dev/background-worker-creator",
       "branch": "main",
       "category": "development",
@@ -84513,21 +84414,6 @@
       ],
       "stars": 0,
       "install": "hydershah/advance-appliance/.claude/skills/bug-debugging",
-      "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "bug-detective",
-      "description": "Systematic bug hunting combining Sherpa's debugging workflow, Julie's execution tracing, and Goldfish's investigation tracking. Activates for bug fixes with methodical reproduction, test capture, fix,",
-      "repo": "anortham/mcp-toolbox-workflows",
-      "path": "data/bug-detective",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "bug",
-        "detective"
-      ],
-      "stars": 0,
-      "install": "anortham/mcp-toolbox-workflows",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -93412,18 +93298,6 @@
       "stars": 0,
       "install": "unknown/cocoindex",
       "source": "github.com/davila7/claude-code-templates"
-    },
-    {
-      "name": "code",
-      "description": "ALWAYS follow this style when writing Python / JavaScript code",
-      "repo": "sanand0/scripts",
-      "path": "data/code",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "sanand0/scripts",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "code",
@@ -103771,18 +103645,6 @@
       "name": "coupling-analysis",
       "description": "|",
       "repo": "turbobeest/dev-system",
-      "path": "data/coupling-analysis",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "turbobeest/dev-system",
-      "source": "GitHub Search API"
-    },
-    {
-      "name": "coupling-analysis",
-      "description": "|",
-      "repo": "turbobeest/dev-system",
       "path": "skills/coupling-analysis",
       "branch": "main",
       "category": "development",
@@ -103925,22 +103787,6 @@
       "stars": 0,
       "install": "ewurch/bragger/templates/skills/cover-letter",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "cover-letter-voice",
-      "description": "Develop authentic cover letter narrative using philosophy, patterns, and job's cultural requirements",
-      "repo": "AJBcoding/claude-skill-eval",
-      "path": "data/cover-letter-voice",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "cover",
-        "letter",
-        "voice"
-      ],
-      "stars": 0,
-      "install": "AJBcoding/claude-skill-eval",
-      "source": "SkillsMP Synced Skills"
     },
     {
       "name": "cover-letter-voice",
@@ -106704,18 +106550,6 @@
       "tags": [],
       "stars": 0,
       "install": "Tokeii0/CTFskill",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "ctf-pwn",
-      "description": "Solve CTF binary exploitation challenges by discovering and exploiting memory corruption vulnerabilities to read flags. Use for buffer overflows, format strings, heap exploits, ROP challenges, or any ",
-      "repo": "cyberkaida/reverse-engineering-assistant",
-      "path": "data/ctf-pwn",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "cyberkaida/reverse-engineering-assistant",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -115416,18 +115250,6 @@
       "tags": [],
       "stars": 0,
       "install": "jprokay-counterpart/jprokay-counterpart/claude/skills/django-model",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "django-patterns",
-      "description": "Implement common Django design patterns including managers, querysets, mixins, services, and architectural patterns. Use when refactoring code or implementing standard Django patterns.",
-      "repo": "gizix/cc_projects",
-      "path": "data/django-patterns",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "gizix/cc_projects",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -131351,18 +131173,6 @@
       "name": "gemini-deep-research",
       "description": "Build Gemini Deep Research agents using the Interactions API. Use when creating autonomous research agents, implementing multi-step information gathering, building research report generators, or integ",
       "repo": "hiapplyco/claude-skills",
-      "path": "data/gemini-deep-research",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "hiapplyco/claude-skills",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "gemini-deep-research",
-      "description": "Build Gemini Deep Research agents using the Interactions API. Use when creating autonomous research agents, implementing multi-step information gathering, building research report generators, or integ",
-      "repo": "hiapplyco/claude-skills",
       "path": "skills/gemini-deep-research",
       "branch": "main",
       "category": "development",
@@ -137439,18 +137249,6 @@
       "name": "gitlab-ci-basics",
       "description": "Gitlab Ci Basics - Auto-activating skill for DevOps Basics.Triggers on: gitlab ci basics, gitlab ci basicsPart of the DevOps Basics skill category.",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/gitlab-ci-basics",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "gitlab-ci-basics",
-      "description": "Gitlab Ci Basics - Auto-activating skill for DevOps Basics.Triggers on: gitlab ci basics, gitlab ci basicsPart of the DevOps Basics skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "planned-skills/generated/01-devops-basics/gitlab-ci-basics",
       "branch": "main",
       "category": "development",
@@ -141935,18 +141733,6 @@
       "name": "hk",
       "description": "Use jdx/hk git hook manager to setup, configure, and manage git hooks and linters. Invoke when user asks to setup hk, configure hooks, add linters, or work with pre-commit/pre-push hooks.",
       "repo": "KyleKing/vcr-tui",
-      "path": "data/hk",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "KyleKing/vcr-tui",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "hk",
-      "description": "Use jdx/hk git hook manager to setup, configure, and manage git hooks and linters. Invoke when user asks to setup hk, configure hooks, add linters, or work with pre-commit/pre-push hooks.",
-      "repo": "KyleKing/vcr-tui",
       "path": ".claude/skills/hk",
       "branch": "main",
       "category": "development",
@@ -145122,21 +144908,6 @@
       "name": "improve-prompt",
       "description": "Analyzes prompts and produces improved versions using Anthropic's prompt engineering best practices. Use when asked to improve, optimize, or review a prompt. Works with standalone prompts or prompts e",
       "repo": "christabone/claude-prompt-improvement",
-      "path": "data/improve-prompt",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "improve",
-        "prompt"
-      ],
-      "stars": 0,
-      "install": "christabone/claude-prompt-improvement",
-      "source": "local"
-    },
-    {
-      "name": "improve-prompt",
-      "description": "Analyzes prompts and produces improved versions using Anthropic's prompt engineering best practices. Use when asked to improve, optimize, or review a prompt. Works with standalone prompts or prompts e",
-      "repo": "christabone/claude-prompt-improvement",
       "path": "skills/improve-prompt",
       "branch": "main",
       "category": "development",
@@ -145582,18 +145353,6 @@
       "tags": [],
       "stars": 0,
       "install": "takumi12311123/dotfiles/.claude/skills/infra-terraform",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "infrastructure-as-code",
-      "description": "Basic Resource:",
-      "repo": "williamzujkowski/standards",
-      "path": "data/infrastructure-as-code",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "williamzujkowski/standards",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -151401,18 +151160,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/klingai-pack/skills/klingai-job-monitoring",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "klingai-rate-limits",
-      "description": "Handle Kling AI rate limits with proper backoff strategies. Use when experiencing 429 errorsor building high-throughput systems. Trigger with phrases like 'klingai rate limit','kling ai 429', 'klingai",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/klingai-rate-limits",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -159121,18 +158868,6 @@
       "name": "managing-feature-plans",
       "description": "Comprehensive feature plan document, creation, editing, and archiving. When LLM needs to work with feature plan documents for (1) Starting a new feature, (2) Reviewing progress of a feature, (3) Revie",
       "repo": "austinjan/aaagent-rs",
-      "path": "data/managing-feature-plans",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "austinjan/aaagent-rs",
-      "source": "github.com/austinjan/aaagent-rs"
-    },
-    {
-      "name": "managing-feature-plans",
-      "description": "Comprehensive feature plan document, creation, editing, and archiving. When LLM needs to work with feature plan documents for (1) Starting a new feature, (2) Reviewing progress of a feature, (3) Revie",
-      "repo": "austinjan/aaagent-rs",
       "path": "development/managing-feature-plans",
       "branch": "main",
       "category": "development",
@@ -161542,18 +161277,6 @@
       "tags": [],
       "stars": 0,
       "install": "ironkid90/ai-agents-swiss-knife/skills/mcp-toolbox",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "mcp-tools-as-code",
-      "description": "Convert MCP servers to typed TypeScript APIs for efficient code execution. Reduces token usage by 98%+ by transforming tool calls into programmatic access. Use when building agents that need to intera",
-      "repo": "cameronsjo/claude-marketplace",
-      "path": "data/mcp-tools-as-code",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "cameronsjo/claude-marketplace",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -164294,18 +164017,6 @@
       "name": "moai-alfred-agent-factory",
       "description": "Agent Factory master skill for intelligent Claude Code agent generation.Includes requirement analysis, domain detection, model selection, template system,validation framework, and advanced features. C",
       "repo": "AJBcoding/claude-skill-eval",
-      "path": "data/moai-alfred-agent-factory",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "AJBcoding/claude-skill-eval",
-      "source": "SkillsMP (cached JSON)"
-    },
-    {
-      "name": "moai-alfred-agent-factory",
-      "description": "Agent Factory master skill for intelligent Claude Code agent generation.Includes requirement analysis, domain detection, model selection, template system,validation framework, and advanced features. C",
-      "repo": "AJBcoding/claude-skill-eval",
       "path": "skills/moai-alfred-agent-factory",
       "branch": "main",
       "category": "development",
@@ -166245,18 +165956,6 @@
       "stars": 0,
       "install": "unknown/motion-canvas",
       "source": "github.com/davila7/claude-code-templates"
-    },
-    {
-      "name": "motion-planning",
-      "description": "Generate production-quality Python code for robot motion planning algorithms that run inPyodide (browser). Creates educational code for teaching path planning (A*, RRT), trajectoryoptimization, PID co",
-      "repo": "khanaleema/PhysicalAI-Book",
-      "path": "data/motion-planning",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "khanaleema/PhysicalAI-Book",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "motion-planning",
@@ -173534,20 +173233,6 @@
       "name": "openscad",
       "description": "Create parametric 3D models using OpenSCAD, a script-based solid CAD modeler. Use when the user asks to create 3D printable objects, parametric designs, mechanical parts, CAD models, or requests .scad",
       "repo": "festion/mcp-servers",
-      "path": "data/openscad",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "openscad"
-      ],
-      "stars": 0,
-      "install": "festion/mcp-servers",
-      "source": "local"
-    },
-    {
-      "name": "openscad",
-      "description": "Create parametric 3D models using OpenSCAD, a script-based solid CAD modeler. Use when the user asks to create 3D printable objects, parametric designs, mechanical parts, CAD models, or requests .scad",
-      "repo": "festion/mcp-servers",
       "path": ".claude/skills/openscad",
       "branch": "main",
       "category": "development",
@@ -176078,21 +175763,6 @@
       ],
       "stars": 0,
       "install": "trash-panda-v91-beta/the-sidekicks/skills/parallel-exploration",
-      "source": "local"
-    },
-    {
-      "name": "parallel-explore",
-      "description": "Launch four Explore agents in parallel to simultaneously investigate multiple areas of a codebase. Use this skill when multiple independent exploration tasks need to be performed concurrently, such as",
-      "repo": "oikon48/cc-web-playground",
-      "path": "data/parallel-explore",
-      "branch": "main",
-      "category": "development",
-      "tags": [
-        "parallel",
-        "explore"
-      ],
-      "stars": 0,
-      "install": "oikon48/cc-web-playground",
       "source": "local"
     },
     {
@@ -179327,18 +178997,6 @@
       "stars": 0,
       "install": "unknown/plan-directory",
       "source": "local"
-    },
-    {
-      "name": "plan-executor",
-      "description": "Execute and coordinate work on PLAN files with phased breakdown. Tracks progress via JSON state, coordinates worker sub-agents in worker mode, and manages commits. Use when user references a PLAN file",
-      "repo": "bfreis/claude-mart",
-      "path": "data/plan-executor",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "bfreis/claude-mart",
-      "source": "SkillsMP + GitHub Raw"
     },
     {
       "name": "plan-executor",
@@ -183964,18 +183622,6 @@
       "tags": [],
       "stars": 0,
       "install": "smith6jt-cop/Skills_Registry/plugins/trading/prediction-outcome-recording/skills/prediction-outcome-recording",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "prefect-flow-builder",
-      "description": "Prefect Flow Builder - Auto-activating skill for Data Pipelines.Triggers on: prefect flow builder, prefect flow builderPart of the Data Pipelines skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/prefect-flow-builder",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills",
       "source": "SkillsMP + GitHub Raw"
     },
     {
@@ -215269,18 +214915,6 @@
       "name": "ssh-key-manager",
       "description": "Ssh Key Manager - Auto-activating skill for DevOps Basics.Triggers on: ssh key manager, ssh key managerPart of the DevOps Basics skill category.",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/ssh-key-manager",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "ssh-key-manager",
-      "description": "Ssh Key Manager - Auto-activating skill for DevOps Basics.Triggers on: ssh key manager, ssh key managerPart of the DevOps Basics skill category.",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "planned-skills/generated/01-devops-basics/ssh-key-manager",
       "branch": "main",
       "category": "development",
@@ -222505,18 +222139,6 @@
       "tags": [],
       "stars": 0,
       "install": "baz-scm/awesome-reviewers/_skills/team-collaboration",
-      "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "team-coordination",
-      "description": "Master team coordination with leadership, communication, conflict resolution, and collaboration techniques for high-performing teams.",
-      "repo": "spjoshis/claude-code-plugins",
-      "path": "data/team-coordination",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "spjoshis/claude-code-plugins",
       "source": "SkillsMP + GitHub Raw"
     },
     {
