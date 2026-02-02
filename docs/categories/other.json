@@ -1,8 +1,8 @@
 {
   "category": "other",
   "code": "oth",
-  "count": 18597,
-  "updated_at": "2026-02-01T05:11:04.787408Z",
+  "count": 18486,
+  "updated_at": "2026-02-02T05:17:49.769336Z",
   "skills": [
     {
       "name": "agent-memory-yamadashy-repomix",
@@ -6344,18 +6344,6 @@
       "name": "aeo-optimization",
       "description": "AI Engine Optimization - semantic triples, page templates, content clusters for AI citations",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/aeo-optimization",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/aeo-optimization",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "aeo-optimization",
-      "description": "AI Engine Optimization - semantic triples, page templates, content clusters for AI citations",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/aeo-optimization",
       "branch": "main",
       "category": "other",
@@ -6764,18 +6752,6 @@
       "name": "agent-curator",
       "description": "Deep curation of a single agent definition through structured human conversation. Coordinates knowledge research, persona refinement, tooling optimization, and instruction quality improvement. One age",
       "repo": "Smith-Happens/xlightsfpptester",
-      "path": "data/agent-curator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Smith-Happens/xlightsfpptester/data/agent-curator",
-      "source": "github.com/Smith-Happens/xlightsfpptester"
-    },
-    {
-      "name": "agent-curator",
-      "description": "Deep curation of a single agent definition through structured human conversation. Coordinates knowledge research, persona refinement, tooling optimization, and instruction quality improvement. One age",
-      "repo": "Smith-Happens/xlightsfpptester",
       "path": "skills/agent-curator",
       "branch": "main",
       "category": "other",
@@ -6987,18 +6963,6 @@
       "stars": 0,
       "install": "dyxushuai/agent-skills/other/agent-init",
       "source": "github.com/dyxushuai/agent-skills"
-    },
-    {
-      "name": "agent-inventor",
-      "description": "Creates PhD-grade expert agents when no suitable agent exists. Produces highly specialized agents with deep domain expertise.",
-      "repo": "Smith-Happens/xlightsfpptester",
-      "path": "data/agent-inventor",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Smith-Happens/xlightsfpptester/data/agent-inventor",
-      "source": "github.com/Smith-Happens/xlightsfpptester"
     },
     {
       "name": "agent-inventor",
@@ -7712,18 +7676,6 @@
       "name": "agent-pr-reviewer",
       "description": "Evaluates PRs containing agent changes using specialized agents to analyze quality, compliance, and improvement value. Provides turbobeest with a structured recommendation to streamline human review.",
       "repo": "Smith-Happens/xlightsfpptester",
-      "path": "data/agent-pr-reviewer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Smith-Happens/xlightsfpptester/data/agent-pr-reviewer",
-      "source": "github.com/Smith-Happens/xlightsfpptester"
-    },
-    {
-      "name": "agent-pr-reviewer",
-      "description": "Evaluates PRs containing agent changes using specialized agents to analyze quality, compliance, and improvement value. Provides turbobeest with a structured recommendation to streamline human review.",
-      "repo": "Smith-Happens/xlightsfpptester",
       "path": "skills/agent-pr-reviewer",
       "branch": "main",
       "category": "other",
@@ -7743,18 +7695,6 @@
       "stars": 0,
       "install": "jsegov/shipspec-claude-code-plugin/skills/agent-prompts",
       "source": "github.com/jsegov/shipspec-claude-code-plugin"
-    },
-    {
-      "name": "agent-provisioner",
-      "description": "MANDATORY workflow for creating new agents. Enforces -01-agent-formatting standards from inception, ensuring every new agent is properly designed, researched, and curated before deployment.",
-      "repo": "Smith-Happens/xlightsfpptester",
-      "path": "data/agent-provisioner",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Smith-Happens/xlightsfpptester/data/agent-provisioner",
-      "source": "github.com/Smith-Happens/xlightsfpptester"
     },
     {
       "name": "agent-provisioner",
@@ -7863,18 +7803,6 @@
       "stars": 0,
       "install": "metasaver/metasaver-marketplace/other/agent-selection",
       "source": "github.com/metasaver/metasaver-marketplace"
-    },
-    {
-      "name": "agent-selector",
-      "description": "Selects and configures agents from the agents repo based on PRD tech stack. Runs after task decomposition, before specification generation.",
-      "repo": "Smith-Happens/xlightsfpptester",
-      "path": "data/agent-selector",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Smith-Happens/xlightsfpptester/data/agent-selector",
-      "source": "github.com/Smith-Happens/xlightsfpptester"
     },
     {
       "name": "agent-selector",
@@ -8192,18 +8120,6 @@
       "name": "agentic-chat",
       "description": "AI assistant for creating clear, actionable task descriptions for GitHub Copilot agents",
       "repo": "githubnext/gh-aw",
-      "path": "data/agentic-chat",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/agentic-chat",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "agentic-chat",
-      "description": "AI assistant for creating clear, actionable task descriptions for GitHub Copilot agents",
-      "repo": "githubnext/gh-aw",
       "path": "skills/agentic-chat",
       "branch": "main",
       "category": "other",
@@ -8211,18 +8127,6 @@
       "stars": 0,
       "install": "githubnext/gh-aw/skills/agentic-chat",
       "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "agentic-development",
-      "description": "Build AI agents with Pydantic AI (Python) and Claude SDK (Node.js)",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/agentic-development",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/agentic-development",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "agentic-development",
@@ -10856,18 +10760,6 @@
       "name": "ai-models",
       "description": "Latest AI models reference - Claude, OpenAI, Gemini, Eleven Labs, Replicate",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/ai-models",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/ai-models",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "ai-models",
-      "description": "Latest AI models reference - Claude, OpenAI, Gemini, Eleven Labs, Replicate",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/ai-models",
       "branch": "main",
       "category": "other",
@@ -13419,18 +13311,6 @@
       "stars": 0,
       "install": "hitoshura25/claude-devtools/skills/android-espresso-dependencies",
       "source": "github.com/hitoshura25/claude-devtools"
-    },
-    {
-      "name": "android-java",
-      "description": "Android Java development with MVVM, ViewBinding, and Espresso testing",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/android-java",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/android-java",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "android-java",
@@ -16340,18 +16220,6 @@
       "name": "apollo-sdk-patterns",
       "description": "Apply production-ready Apollo.io SDK patterns. Use when implementing Apollo integrations, refactoring API usage, or establishing team coding standards. Trigger with phrases like \"apollo sdk patterns\",",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/apollo-sdk-patterns",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/apollo-sdk-patterns",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "apollo-sdk-patterns",
-      "description": "Apply production-ready Apollo.io SDK patterns. Use when implementing Apollo integrations, refactoring API usage, or establishing team coding standards. Trigger with phrases like \"apollo sdk patterns\",",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/apollo-pack/skills/apollo-sdk-patterns",
       "branch": "main",
       "category": "other",
@@ -19047,18 +18915,6 @@
       "stars": 0,
       "install": "tursodatabase/turso/.claude/skills/async-io-model",
       "source": "github.com/tursodatabase/turso"
-    },
-    {
-      "name": "async-patterns",
-      "description": "Async/await patterns for the .NET 8 WPF widget host app. Use when implementing async commands, background operations, cancellation, progress reporting, or UI thread marshaling.",
-      "repo": "YosrBennagra/3SC",
-      "path": "data/async-patterns",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "YosrBennagra/3SC/data/async-patterns",
-      "source": "github.com/YosrBennagra/3SC"
     },
     {
       "name": "async-patterns",
@@ -21788,18 +21644,6 @@
       "name": "aws-aurora",
       "description": "AWS Aurora Serverless v2, RDS Proxy, Data API, connection pooling",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/aws-aurora",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/aws-aurora",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "aws-aurora",
-      "description": "AWS Aurora Serverless v2, RDS Proxy, Data API, connection pooling",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/aws-aurora",
       "branch": "main",
       "category": "other",
@@ -21879,18 +21723,6 @@
       "stars": 0,
       "install": "Danik911/thesis_project/.claude/skills/aws-deployment",
       "source": "github.com/Danik911/thesis_project"
-    },
-    {
-      "name": "aws-dynamodb",
-      "description": "AWS DynamoDB single-table design, GSI patterns, SDK v3 TypeScript/Python",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/aws-dynamodb",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/aws-dynamodb",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "aws-dynamodb",
@@ -24884,18 +24716,6 @@
       "name": "azure-cosmosdb",
       "description": "Azure Cosmos DB partition keys, consistency levels, change feed, SDK patterns",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/azure-cosmosdb",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/azure-cosmosdb",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "azure-cosmosdb",
-      "description": "Azure Cosmos DB partition keys, consistency levels, change feed, SDK patterns",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/azure-cosmosdb",
       "branch": "main",
       "category": "other",
@@ -26859,18 +26679,6 @@
       "stars": 0,
       "install": "doccker/cc-use-exp/.claude/skills/bash-style",
       "source": "github.com/doccker/cc-use-exp"
-    },
-    {
-      "name": "bash-use",
-      "description": "Ultra-concise bash command patterns. Use when constructing shell commands or one-liners.",
-      "repo": "srnnkls/tropos",
-      "path": "data/bash-use",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/bash-use",
-      "source": "github.com/srnnkls/tropos"
     },
     {
       "name": "bash-use",
@@ -32660,18 +32468,6 @@
       "name": "business-document-generator",
       "description": "This skill should be used when the user requests to create professional business documents (proposals, business plans, or budgets) from templates. It provides PDF templates and a Python script for gen",
       "repo": "mamba-mental/agent-skill-manager",
-      "path": "data/business-document-generator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mamba-mental/agent-skill-manager/data/business-document-generator",
-      "source": "github.com/mamba-mental/agent-skill-manager"
-    },
-    {
-      "name": "business-document-generator",
-      "description": "This skill should be used when the user requests to create professional business documents (proposals, business plans, or budgets) from templates. It provides PDF templates and a Python script for gen",
-      "repo": "mamba-mental/agent-skill-manager",
       "path": ".claude/skills/business-document-generator",
       "branch": "main",
       "category": "other",
@@ -35549,18 +35345,6 @@
       "source": "github.com/dengineproblem/agents-monorepo"
     },
     {
-      "name": "change-request-generator",
-      "description": "Generate change request generator operations. Auto-activating skill for Enterprise Workflows. Triggers on: change request generator, change request generator Part of the Enterprise Workflows skill cat",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/change-request-generator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/change-request-generator",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
       "name": "changelog",
       "description": "Maintains IdeaVim changelog (CHANGES.md) and build.gradle.kts changeNotes. Use when updating changelog, documenting releases, or reviewing commits/PRs for changelog entries.",
       "repo": "JetBrains/ideavim",
@@ -35859,18 +35643,6 @@
       "stars": 0,
       "install": "SimHacker/moollm/skills/character",
       "source": "github.com/SimHacker/moollm"
-    },
-    {
-      "name": "character-arc",
-      "description": "Design and troubleshoot character transformation arcs. Use when characters feel static, when transformation feels unearned or abrupt, when you can't articulate what false belief needs to die, or when",
-      "repo": "jwynia/agent-skills",
-      "path": "data/character-arc",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jwynia/agent-skills/data/character-arc",
-      "source": "github.com/jwynia/agent-skills"
     },
     {
       "name": "character-arc",
@@ -36675,18 +36447,6 @@
       "stars": 0,
       "install": "jasonmichaelbell78-creator/sonash-v0/.claude/skills/checkpoint",
       "source": "github.com/jasonmichaelbell78-creator/sonash-v0"
-    },
-    {
-      "name": "checkpointing",
-      "description": "How checkpointing works for tracking file changes and rewinding to previous states. Use when user asks about checkpoints, rewinding, rollback, undo, or restoring previous states.",
-      "repo": "reggiechan74/claude-plugins",
-      "path": "data/checkpointing",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "reggiechan74/claude-plugins/data/checkpointing",
-      "source": "github.com/reggiechan74/claude-plugins"
     },
     {
       "name": "checkpointing",
@@ -41192,18 +40952,6 @@
       "name": "code-debug",
       "description": "Systematic debugging with root cause tracing. Use when encountering bugs, test failures, or unexpected behavior - find root cause before attempting fixes, trace backward through call chain.",
       "repo": "srnnkls/tropos",
-      "path": "data/code-debug",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/code-debug",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "code-debug",
-      "description": "Systematic debugging with root cause tracing. Use when encountering bugs, test failures, or unexpected behavior - find root cause before attempting fixes, trace backward through call chain.",
-      "repo": "srnnkls/tropos",
       "path": "skills/code-debug",
       "branch": "main",
       "category": "other",
@@ -41211,18 +40959,6 @@
       "stars": 0,
       "install": "srnnkls/tropos/skills/code-debug",
       "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "code-deduplication",
-      "description": "Prevent semantic code duplication with capability index and check-before-write",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/code-deduplication",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/code-deduplication",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "code-deduplication",
@@ -41463,18 +41199,6 @@
       "stars": 0,
       "install": "fwdslsh/crosstrain/src/tests/fixtures/skills/code-helper",
       "source": "github.com/fwdslsh/crosstrain"
-    },
-    {
-      "name": "code-implement",
-      "description": "Language-specific coding guidelines. Use when implementing code in Python or other supported languages.",
-      "repo": "srnnkls/tropos",
-      "path": "data/code-implement",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/code-implement",
-      "source": "github.com/srnnkls/tropos"
     },
     {
       "name": "code-implement",
@@ -41816,18 +41540,6 @@
       "name": "code-review-receive",
       "description": "Technical evaluation of code review feedback. Use when receiving review feedback - requires verification before implementing, no performative agreement, push back when technically wrong.",
       "repo": "srnnkls/tropos",
-      "path": "data/code-review-receive",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/code-review-receive",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "code-review-receive",
-      "description": "Technical evaluation of code review feedback. Use when receiving review feedback - requires verification before implementing, no performative agreement, push back when technically wrong.",
-      "repo": "srnnkls/tropos",
       "path": "skills/code-review-receive",
       "branch": "main",
       "category": "other",
@@ -42147,18 +41859,6 @@
       "stars": 0,
       "install": "oimiragieo/agent-studio/.claude/skills/code-style-validator",
       "source": "github.com/oimiragieo/agent-studio"
-    },
-    {
-      "name": "code-test",
-      "description": "Enforce test-driven development (RED-GREEN-REFACTOR). Use when implementing features, fixing bugs, or changing behavior - write failing test first, then minimal code to pass.",
-      "repo": "srnnkls/tropos",
-      "path": "data/code-test",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/code-test",
-      "source": "github.com/srnnkls/tropos"
     },
     {
       "name": "code-test",
@@ -43472,18 +43172,6 @@
       "name": "color-contrast-auditor",
       "description": "Detects and fixes color contrast violations using WCAG 2.1 guidelines and perceptual analysis. Expert in contrast ratio calculation, color blindness simulation, and providing accessible alternatives.",
       "repo": "erichowens/some_claude_skills",
-      "path": "data/color-contrast-auditor",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills/data/color-contrast-auditor",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "color-contrast-auditor",
-      "description": "Detects and fixes color contrast violations using WCAG 2.1 guidelines and perceptual analysis. Expert in contrast ratio calculation, color blindness simulation, and providing accessible alternatives.",
-      "repo": "erichowens/some_claude_skills",
       "path": ".claude/skills/color-contrast-auditor",
       "branch": "main",
       "category": "other",
@@ -44175,18 +43863,6 @@
       "stars": 0,
       "install": "daishiman/AIWorkflowOrchestrator/docs/99-claude/skills/commit-hooks",
       "source": "github.com/daishiman/AIWorkflowOrchestrator"
-    },
-    {
-      "name": "commit-hygiene",
-      "description": "Atomic commits, PR size limits, commit thresholds, stacked PRs",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/commit-hygiene",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/commit-hygiene",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "commit-hygiene",
@@ -46565,18 +46241,6 @@
       "source": "github.com/FlexNetOS/ripple-env"
     },
     {
-      "name": "configuration-reference-generator",
-      "description": "Generate configuration reference generator operations. Auto-activating skill for Technical Documentation. Triggers on: configuration reference generator, configuration reference generator Part of the",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/configuration-reference-generator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/configuration-reference-generator",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
       "name": "configure",
       "description": "Interactive SkillForge configuration wizard. Use when configuring settings, setting up MCP servers, customizing plugin.",
       "repo": "yonatangross/skillforge-claude-plugin",
@@ -47060,18 +46724,6 @@
       "name": "console-rendering",
       "description": "Instructions for using the struct tag-based console rendering system in Go",
       "repo": "githubnext/gh-aw",
-      "path": "data/console-rendering",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/console-rendering",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "console-rendering",
-      "description": "Instructions for using the struct tag-based console rendering system in Go",
-      "repo": "githubnext/gh-aw",
       "path": "skills/console-rendering",
       "branch": "main",
       "category": "other",
@@ -47319,18 +46971,6 @@
       "stars": 0,
       "install": "JosiahSiegel/claude-plugin-marketplace/plugins/azure-master/skills/container-apps-gpu-2025",
       "source": "github.com/JosiahSiegel/claude-plugin-marketplace"
-    },
-    {
-      "name": "container-manager",
-      "description": "Docker コンテナを管理する。「コンテナ一覧」「docker ps」「コンテナ確認」「コンテナ止めて」「コンテナ起動」「コンテナ再起動」「コンテナに入って」「コンテナの状態」「実行中のコンテナ」「コンテナのリソース」「docker stats」「docker inspect」などで起動。",
-      "repo": "shiiman/claude-code-plugins",
-      "path": "data/container-manager",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "shiiman/claude-code-plugins/data/container-manager",
-      "source": "github.com/shiiman/claude-code-plugins"
     },
     {
       "name": "container-manager",
@@ -49004,18 +48644,6 @@
       "name": "conversation-logging",
       "description": "Global hooks for logging Claude Code conversation events to markdown files. Tracks prompts, tool usage, and responses across all sessions. Useful for debugging, auditing, and providing conversation co",
       "repo": "ianphil/my-skills",
-      "path": "data/conversation-logging",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "ianphil/my-skills/data/conversation-logging",
-      "source": "github.com/ianphil/my-skills"
-    },
-    {
-      "name": "conversation-logging",
-      "description": "Global hooks for logging Claude Code conversation events to markdown files. Tracks prompts, tool usage, and responses across all sessions. Useful for debugging, auditing, and providing conversation co",
-      "repo": "ianphil/my-skills",
       "path": "skills/conversation-logging",
       "branch": "main",
       "category": "other",
@@ -50067,18 +49695,6 @@
       "stars": 0,
       "install": "dceoy/gh-actions-for-devops/.claude/skills/copilot-ask",
       "source": "github.com/dceoy/gh-actions-for-devops"
-    },
-    {
-      "name": "copilot-cli",
-      "description": "GitHub Copilot CLI Integration",
-      "repo": "githubnext/gh-aw",
-      "path": "data/copilot-cli",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/copilot-cli",
-      "source": "github.com/githubnext/gh-aw"
     },
     {
       "name": "copilot-cli",
@@ -52976,18 +52592,6 @@
       "name": "credentials",
       "description": "Centralized API key management from Access.txt",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/credentials",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/credentials",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "credentials",
-      "description": "Centralized API key management from Access.txt",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/credentials",
       "branch": "main",
       "category": "other",
@@ -53852,18 +53456,6 @@
       "name": "csv-data-visualizer",
       "description": "This skill should be used when working with CSV files to create interactive data visualizations, generate statistical plots, analyze data distributions, create dashboards, or perform automatic data pr",
       "repo": "mamba-mental/agent-skill-manager",
-      "path": "data/csv-data-visualizer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mamba-mental/agent-skill-manager/data/csv-data-visualizer",
-      "source": "github.com/mamba-mental/agent-skill-manager"
-    },
-    {
-      "name": "csv-data-visualizer",
-      "description": "This skill should be used when working with CSV files to create interactive data visualizations, generate statistical plots, analyze data distributions, create dashboards, or perform automatic data pr",
-      "repo": "mamba-mental/agent-skill-manager",
       "path": ".claude/skills/csv-data-visualizer",
       "branch": "main",
       "category": "other",
@@ -54543,18 +54135,6 @@
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/cursor-pack/skills/cursor-prod-checklist",
       "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "custom-agents",
-      "description": "This document describes the GitHub custom agent file format used by GitHub Copilot to provide repository-specific or task-specific instructions to AI coding agents.",
-      "repo": "githubnext/gh-aw",
-      "path": "data/custom-agents",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/custom-agents",
-      "source": "github.com/githubnext/gh-aw"
     },
     {
       "name": "custom-agents",
@@ -59480,18 +59060,6 @@
       "name": "debate-start",
       "description": "Start structured red vs. blue team debates via subagents. Use when exploring a topic from multiple adversarial perspectives.",
       "repo": "srnnkls/tropos",
-      "path": "data/debate-start",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/debate-start",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "debate-start",
-      "description": "Start structured red vs. blue team debates via subagents. Use when exploring a topic from multiple adversarial perspectives.",
-      "repo": "srnnkls/tropos",
       "path": "skills/debate-start",
       "branch": "main",
       "category": "other",
@@ -60015,18 +59583,6 @@
       "stars": 0,
       "install": "Jeffallan/claude-skills/skills/debugging-wizard",
       "source": "github.com/Jeffallan/claude-skills"
-    },
-    {
-      "name": "debugging-workflows",
-      "description": "Guide for debugging GitHub Agentic Workflows - analyzing logs, auditing runs, and troubleshooting issues",
-      "repo": "githubnext/gh-aw",
-      "path": "data/debugging-workflows",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/debugging-workflows",
-      "source": "github.com/githubnext/gh-aw"
     },
     {
       "name": "debugging-workflows",
@@ -65540,18 +65096,6 @@
       "name": "dictation",
       "description": "Fix speech-to-text errors in dictated content related to GitHub Agentic Workflows",
       "repo": "githubnext/gh-aw",
-      "path": "data/dictation",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/dictation",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "dictation",
-      "description": "Fix speech-to-text errors in dictated content related to GitHub Agentic Workflows",
-      "repo": "githubnext/gh-aw",
       "path": "skills/dictation",
       "branch": "main",
       "category": "other",
@@ -67724,18 +67268,6 @@
       "name": "docs-implement",
       "description": "General reference documents by domain. Use when creating architecture docs, strategy documents, specs, or guides.",
       "repo": "srnnkls/tropos",
-      "path": "data/docs-implement",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/docs-implement",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "docs-implement",
-      "description": "General reference documents by domain. Use when creating architecture docs, strategy documents, specs, or guides.",
-      "repo": "srnnkls/tropos",
       "path": "skills/docs-implement",
       "branch": "main",
       "category": "other",
@@ -69507,18 +69039,6 @@
       "stars": 0,
       "install": "peterstorm/.dotfiles/.claude/skills/dotfiles-expert",
       "source": "github.com/peterstorm/.dotfiles"
-    },
-    {
-      "name": "dotfiles-manage",
-      "description": "Manage dotfiles using dotter (symlink manager and templater). Use when deploying, adding, removing, or organizing configuration files in ~/dotfiles.",
-      "repo": "srnnkls/tropos",
-      "path": "data/dotfiles-manage",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/dotfiles-manage",
-      "source": "github.com/srnnkls/tropos"
     },
     {
       "name": "dotfiles-manage",
@@ -75008,18 +74528,6 @@
       "name": "error-pattern-safety",
       "description": "Error Pattern Safety Guidelines for Agentic Engines",
       "repo": "githubnext/gh-aw",
-      "path": "data/error-pattern-safety",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/error-pattern-safety",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "error-pattern-safety",
-      "description": "Error Pattern Safety Guidelines for Agentic Engines",
-      "repo": "githubnext/gh-aw",
       "path": "skills/error-pattern-safety",
       "branch": "main",
       "category": "other",
@@ -77007,18 +76515,6 @@
       "stars": 0,
       "install": "panaversity/agentfactory/docs/_skills_archive/rare/exercise-designer",
       "source": "github.com/panaversity/agentfactory"
-    },
-    {
-      "name": "existing-repo",
-      "description": "Analyze existing repositories, maintain structure, setup guardrails and best practices",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/existing-repo",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/existing-repo",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "existing-repo",
@@ -80895,18 +80391,6 @@
       "stars": 0,
       "install": "mlflow/mlflow/.claude/skills/fetch-unresolved-comments",
       "source": "github.com/mlflow/mlflow"
-    },
-    {
-      "name": "fetch-url",
-      "description": "渲染网页 URL，去噪提取正文并输出为 Markdown（默认）或其他格式/原始 HTML，以减少 Token。",
-      "repo": "aiskillstore/marketplace",
-      "path": "data/fetch-url",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "aiskillstore/marketplace/data/fetch-url",
-      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "fetch-url",
@@ -85556,18 +85040,6 @@
       "name": "frontend-enhancer",
       "description": "This skill should be used when enhancing the visual design and aesthetics of web applications. It provides modern UI components, design patterns, color palettes, animations, and layout templates. REQU",
       "repo": "travisjneuman/.claude",
-      "path": "data/frontend-enhancer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "travisjneuman/.claude/data/frontend-enhancer",
-      "source": "github.com/travisjneuman/.claude"
-    },
-    {
-      "name": "frontend-enhancer",
-      "description": "This skill should be used when enhancing the visual design and aesthetics of web applications. It provides modern UI components, design patterns, color palettes, animations, and layout templates. REQU",
-      "repo": "travisjneuman/.claude",
       "path": "skills/frontend-enhancer",
       "branch": "main",
       "category": "other",
@@ -88136,18 +87608,6 @@
       "name": "gemini-review",
       "description": "Google Gemini CLI code review with Gemini 2.5 Pro, 1M token context, CI/CD integration",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/gemini-review",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/gemini-review",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "gemini-review",
-      "description": "Google Gemini CLI code review with Gemini 2.5 Pro, 1M token context, CI/CD integration",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/gemini-review",
       "branch": "main",
       "category": "other",
@@ -89888,36 +89348,12 @@
       "name": "gh-agent-session",
       "description": "GitHub CLI Agent Session Extension",
       "repo": "githubnext/gh-aw",
-      "path": "data/gh-agent-session",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/gh-agent-session",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "gh-agent-session",
-      "description": "GitHub CLI Agent Session Extension",
-      "repo": "githubnext/gh-aw",
       "path": "skills/gh-agent-session",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "githubnext/gh-aw/skills/gh-agent-session",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "gh-agent-task",
-      "description": "GitHub CLI Agent Task Extension",
-      "repo": "githubnext/gh-aw",
-      "path": "data/gh-agent-task",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/gh-agent-task",
       "source": "github.com/githubnext/gh-aw"
     },
     {
@@ -91280,18 +90716,6 @@
       "name": "git-worktree-use",
       "description": "Create isolated git worktrees with safety verification. Use when starting feature work needing isolation or before executing plans - systematic directory selection and baseline verification.",
       "repo": "srnnkls/tropos",
-      "path": "data/git-worktree-use",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/git-worktree-use",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "git-worktree-use",
-      "description": "Create isolated git worktrees with safety verification. Use when starting feature work needing isolation or before executing plans - systematic directory selection and baseline verification.",
-      "repo": "srnnkls/tropos",
       "path": "skills/git-worktree-use",
       "branch": "main",
       "category": "other",
@@ -91676,36 +91100,12 @@
       "name": "github-copilot-agent-tips-and-tricks",
       "description": "Tips and Tricks for Working with GitHub Copilot Agent PRs",
       "repo": "githubnext/gh-aw",
-      "path": "data/github-copilot-agent-tips-and-tricks",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/github-copilot-agent-tips-and-tricks",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "github-copilot-agent-tips-and-tricks",
-      "description": "Tips and Tricks for Working with GitHub Copilot Agent PRs",
-      "repo": "githubnext/gh-aw",
       "path": "skills/github-copilot-agent-tips-and-tricks",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "githubnext/gh-aw/skills/github-copilot-agent-tips-and-tricks",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "github-discussion-query",
-      "description": "Query GitHub discussions efficiently with jq argument support for filtering",
-      "repo": "githubnext/gh-aw",
-      "path": "data/github-discussion-query",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/github-discussion-query",
       "source": "github.com/githubnext/gh-aw"
     },
     {
@@ -91832,18 +91232,6 @@
       "name": "github-issue-query",
       "description": "Query GitHub issues efficiently with jq argument support for filtering",
       "repo": "githubnext/gh-aw",
-      "path": "data/github-issue-query",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/github-issue-query",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "github-issue-query",
-      "description": "Query GitHub issues efficiently with jq argument support for filtering",
-      "repo": "githubnext/gh-aw",
       "path": "skills/github-issue-query",
       "branch": "main",
       "category": "other",
@@ -91935,18 +91323,6 @@
       "stars": 0,
       "install": "5dlabs/cto/templates/skills/tools/github-mcp",
       "source": "github.com/5dlabs/cto"
-    },
-    {
-      "name": "github-mcp-server",
-      "description": "GitHub MCP Server Documentation",
-      "repo": "githubnext/gh-aw",
-      "path": "data/github-mcp-server",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/github-mcp-server",
-      "source": "github.com/githubnext/gh-aw"
     },
     {
       "name": "github-mcp-server",
@@ -92067,18 +91443,6 @@
       "stars": 0,
       "install": "buenhyden/hy-home.service-1/other/github-pr-merge",
       "source": "github.com/buenhyden/hy-home.service-1"
-    },
-    {
-      "name": "github-pr-query",
-      "description": "Query GitHub pull requests efficiently with jq argument support for filtering",
-      "repo": "githubnext/gh-aw",
-      "path": "data/github-pr-query",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/github-pr-query",
-      "source": "github.com/githubnext/gh-aw"
     },
     {
       "name": "github-pr-query",
@@ -92247,18 +91611,6 @@
       "stars": 0,
       "install": "hummbl-dev/HUMMBL-Unified-Tier-Framework/github-repository-architect",
       "source": "github.com/hummbl-dev/HUMMBL-Unified-Tier-Framework"
-    },
-    {
-      "name": "github-script",
-      "description": "Best practices for writing JavaScript code for GitHub Actions using github-script",
-      "repo": "githubnext/gh-aw",
-      "path": "data/github-script",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/github-script",
-      "source": "github.com/githubnext/gh-aw"
     },
     {
       "name": "github-script",
@@ -92739,18 +92091,6 @@
       "stars": 0,
       "install": "clawdbot/skills/skills/vacinc/gkeep",
       "source": "github.com/clawdbot/skills"
-    },
-    {
-      "name": "glab",
-      "description": "GitLab CLI (glab) for merge requests, issues, and CI/CD pipelines. Use when working with GitLab repositories for MR creation/review, issue management, pipeline debugging, or any GitLab API operations.",
-      "repo": "ianphil/my-skills",
-      "path": "data/glab",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "ianphil/my-skills/data/glab",
-      "source": "github.com/ianphil/my-skills"
     },
     {
       "name": "glab",
@@ -94730,18 +94070,6 @@
       "tags": [],
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/saas-packs/granola-pack/skills/granola-core-workflow-b",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "granola-cost-tuning",
-      "description": "Optimize Granola costs and select the right pricing plan. Use when evaluating plans, reducing costs, or maximizing value from Granola subscription. Trigger with phrases like \"granola cost\", \"granola p",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/granola-cost-tuning",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/granola-cost-tuning",
       "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
@@ -98804,18 +98132,6 @@
       "name": "hooks-test",
       "description": "Test Claude Code hooks in isolation and via integration. Use when developing, debugging, or validating hook behavior.",
       "repo": "srnnkls/tropos",
-      "path": "data/hooks-test",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/hooks-test",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "hooks-test",
-      "description": "Test Claude Code hooks in isolation and via integration. Use when developing, debugging, or validating hook behavior.",
-      "repo": "srnnkls/tropos",
       "path": "skills/hooks-test",
       "branch": "main",
       "category": "other",
@@ -99207,18 +98523,6 @@
       "stars": 0,
       "install": "zerobias-org/module/.claude/skills/http-client-patterns",
       "source": "github.com/zerobias-org/module"
-    },
-    {
-      "name": "http-mcp-headers",
-      "description": "HTTP MCP Header Secret Support - Implementation Summary",
-      "repo": "githubnext/gh-aw",
-      "path": "data/http-mcp-headers",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/http-mcp-headers",
-      "source": "github.com/githubnext/gh-aw"
     },
     {
       "name": "http-mcp-headers",
@@ -106580,18 +105884,6 @@
       "name": "javascript-refactoring",
       "description": "Instructions for refactoring JavaScript code into separate files",
       "repo": "githubnext/gh-aw",
-      "path": "data/javascript-refactoring",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/javascript-refactoring",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "javascript-refactoring",
-      "description": "Instructions for refactoring JavaScript code into separate files",
-      "repo": "githubnext/gh-aw",
       "path": "skills/javascript-refactoring",
       "branch": "main",
       "category": "other",
@@ -107336,18 +106628,6 @@
       "name": "job-application-optimizer",
       "description": "Strategic job application planning and Resume SEO optimization. Approaches applications like marketing campaigns with market research, opportunity qualification, and content optimization. Activate on",
       "repo": "erichowens/some_claude_skills",
-      "path": "data/job-application-optimizer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills/data/job-application-optimizer",
-      "source": "github.com/erichowens/some_claude_skills"
-    },
-    {
-      "name": "job-application-optimizer",
-      "description": "Strategic job application planning and Resume SEO optimization. Approaches applications like marketing campaigns with market research, opportunity qualification, and content optimization. Activate on",
-      "repo": "erichowens/some_claude_skills",
       "path": ".claude/skills/job-application-optimizer",
       "branch": "main",
       "category": "other",
@@ -107799,18 +107079,6 @@
       "stars": 0,
       "install": "CuriousLearner/devkit/skills/json-transformer",
       "source": "github.com/CuriousLearner/devkit"
-    },
-    {
-      "name": "jsr",
-      "description": "jsr release workflow for Deno projects. Use when publishing or releasing packages to JSR (JavaScript Registry) using Deno.",
-      "repo": "kuboon/dotfiles",
-      "path": "data/jsr",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "kuboon/dotfiles/data/jsr",
-      "source": "github.com/kuboon/dotfiles"
     },
     {
       "name": "jsr",
@@ -115208,18 +114476,6 @@
       "name": "lindy-local-dev-loop",
       "description": "Set up local development workflow for Lindy AI agents. Use when configuring local testing, hot reload, or development environment. Trigger with phrases like \"lindy local dev\", \"lindy development\", \"li",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/lindy-local-dev-loop",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/lindy-local-dev-loop",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
-    },
-    {
-      "name": "lindy-local-dev-loop",
-      "description": "Set up local development workflow for Lindy AI agents. Use when configuring local testing, hot reload, or development environment. Trigger with phrases like \"lindy local dev\", \"lindy development\", \"li",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "plugins/saas-packs/lindy-pack/skills/lindy-local-dev-loop",
       "branch": "main",
       "category": "other",
@@ -116559,18 +115815,6 @@
       "stars": 0,
       "install": "aRustyDev/ai/components/skills/llm-mcp-builder-dev",
       "source": "github.com/aRustyDev/ai"
-    },
-    {
-      "name": "llm-patterns",
-      "description": "AI-first application patterns, LLM testing, prompt management",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/llm-patterns",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/llm-patterns",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "llm-patterns",
@@ -124028,18 +123272,6 @@
       "name": "mermaid",
       "description": "Guide for creating beautiful Mermaid diagrams with proper styling for GitHub markdown (dark/light mode compatible, no icons).",
       "repo": "aiskillstore/marketplace",
-      "path": "data/mermaid",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "aiskillstore/marketplace/data/mermaid",
-      "source": "github.com/aiskillstore/marketplace"
-    },
-    {
-      "name": "mermaid",
-      "description": "Guide for creating beautiful Mermaid diagrams with proper styling for GitHub markdown (dark/light mode compatible, no icons).",
-      "repo": "aiskillstore/marketplace",
       "path": "skills/46ki75/mermaid-flowchart",
       "branch": "main",
       "category": "other",
@@ -131048,18 +130280,6 @@
       "name": "ms-teams-apps",
       "description": "Microsoft Teams bots and AI agents - Claude/OpenAI, Adaptive Cards, Graph API",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/ms-teams-apps",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/ms-teams-apps",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "ms-teams-apps",
-      "description": "Microsoft Teams bots and AI agents - Claude/OpenAI, Adaptive Cards, Graph API",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/ms-teams-apps",
       "branch": "main",
       "category": "other",
@@ -135452,18 +134672,6 @@
       "name": "nodejs-backend",
       "description": "Node.js backend patterns with Express/Fastify, repositories",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/nodejs-backend",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/nodejs-backend",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "nodejs-backend",
-      "description": "Node.js backend patterns with Express/Fastify, repositories",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/nodejs-backend",
       "branch": "main",
       "category": "other",
@@ -137727,18 +136935,6 @@
       "stars": 0,
       "install": "jamshu/jamshi-marketplace/plugins/odoo-dev/skills/odoo-test-creator",
       "source": "github.com/jamshu/jamshi-marketplace"
-    },
-    {
-      "name": "oebb-scotty",
-      "description": "Austrian rail travel planner (ÖBB Scotty). Use when planning train journeys in Austria, checking departures/arrivals at stations, or looking for service disruptions. Covers ÖBB trains, S-Bahn, regiona",
-      "repo": "mitsuhiko/agent-stuff",
-      "path": "data/oebb-scotty",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mitsuhiko/agent-stuff/data/oebb-scotty",
-      "source": "github.com/mitsuhiko/agent-stuff"
     },
     {
       "name": "oebb-scotty",
@@ -141068,18 +140264,6 @@
       "name": "orpc-contract-first",
       "description": "Guide for implementing oRPC contract-first API patterns in Dify frontend. Triggers when creating new API contracts, adding service endpoints, integrating TanStack Query with typed contracts, or migrat",
       "repo": "langgenius/dify",
-      "path": "data/orpc-contract-first",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "langgenius/dify/data/orpc-contract-first",
-      "source": "github.com/langgenius/dify"
-    },
-    {
-      "name": "orpc-contract-first",
-      "description": "Guide for implementing oRPC contract-first API patterns in Dify frontend. Triggers when creating new API contracts, adding service endpoints, integrating TanStack Query with typed contracts, or migrat",
-      "repo": "langgenius/dify",
       "path": ".agents/skills/orpc-contract-first",
       "branch": "main",
       "category": "other",
@@ -142191,18 +141375,6 @@
       "stars": 0,
       "install": "GPTomics/bioSkills/sequence-io/paired-end-fastq",
       "source": "github.com/GPTomics/bioSkills"
-    },
-    {
-      "name": "pal-mcp-expert-skill",
-      "description": "Expert guidance for using the Pal MCP Server (zen-pal-nas). This skill should be used when working with multi-model AI orchestration, tool workflows (chat, thinkdeep, planner, consensus, debug, codere",
-      "repo": "mamba-mental/agent-skill-manager",
-      "path": "data/pal-mcp-expert-skill",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mamba-mental/agent-skill-manager/data/pal-mcp-expert-skill",
-      "source": "github.com/mamba-mental/agent-skill-manager"
     },
     {
       "name": "pal-mcp-expert-skill",
@@ -144956,18 +144128,6 @@
       "name": "personal-assistant",
       "description": "This skill should be used whenever users request personal assistance tasks such as schedule management, task tracking, reminder setting, habit monitoring, productivity advice, time management, or any",
       "repo": "mamba-mental/agent-skill-manager",
-      "path": "data/personal-assistant",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mamba-mental/agent-skill-manager/data/personal-assistant",
-      "source": "github.com/mamba-mental/agent-skill-manager"
-    },
-    {
-      "name": "personal-assistant",
-      "description": "This skill should be used whenever users request personal assistance tasks such as schedule management, task tracking, reminder setting, habit monitoring, productivity advice, time management, or any",
-      "repo": "mamba-mental/agent-skill-manager",
       "path": ".claude/skills/personal-assistant",
       "branch": "main",
       "category": "other",
@@ -145335,18 +144495,6 @@
       "stars": 0,
       "install": "arbgjr/satra/.claude/skills/phase-commit",
       "source": "github.com/arbgjr/satra"
-    },
-    {
-      "name": "phase-gate",
-      "description": "Manages pre-phase and post-phase agent selection gates. Core skill for agent-first pipeline execution.",
-      "repo": "Smith-Happens/xlightsfpptester",
-      "path": "data/phase-gate",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Smith-Happens/xlightsfpptester/data/phase-gate",
-      "source": "github.com/Smith-Happens/xlightsfpptester"
     },
     {
       "name": "phase-gate",
@@ -145779,18 +144927,6 @@
       "stars": 0,
       "install": "DNYoussef/context-cascade/skills/tooling/physics-simulation-creator",
       "source": "github.com/DNYoussef/context-cascade"
-    },
-    {
-      "name": "pi-share",
-      "description": "Load and parse session transcripts from shittycodingagent.ai/buildwithpi.ai/buildwithpi.com (pi-share) URLs. Fetches gists, decodes embedded session data, and extracts conversation history.",
-      "repo": "majiayu000/claude-skill-registry",
-      "path": "data/pi-share",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "majiayu000/claude-skill-registry/data/pi-share",
-      "source": "github.com/majiayu000/claude-skill-registry"
     },
     {
       "name": "pi-share",
@@ -151784,18 +150920,6 @@
       "name": "prd-to-tasks",
       "description": "Generates production-grade TaskMaster tasks.json from Product Requirements Documents (PRD). Activates via codeword [ACTIVATE:PRD_TO_TASKS_V1] injected by hooks when PRD is detected. Always generates i",
       "repo": "turbobeest/squawk",
-      "path": "data/prd-to-tasks",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "turbobeest/squawk/data/prd-to-tasks",
-      "source": "github.com/turbobeest/squawk"
-    },
-    {
-      "name": "prd-to-tasks",
-      "description": "Generates production-grade TaskMaster tasks.json from Product Requirements Documents (PRD). Activates via codeword [ACTIVATE:PRD_TO_TASKS_V1] injected by hooks when PRD is detected. Always generates i",
-      "repo": "turbobeest/squawk",
       "path": ".claude/skills/PRD-to-Tasks",
       "branch": "main",
       "category": "other",
@@ -155636,18 +154760,6 @@
       "name": "project-tooling",
       "description": "gh, vercel, supabase, render CLI and deployment platform setup",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/project-tooling",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/project-tooling",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "project-tooling",
-      "description": "gh, vercel, supabase, render CLI and deployment platform setup",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/project-tooling",
       "branch": "main",
       "category": "other",
@@ -157316,18 +156428,6 @@
       "name": "pwa-development",
       "description": "Progressive Web App development for installable, offline-capable web applications. Use when building PWAs, implementing service workers, or creating offline-first experiences.",
       "repo": "travisjneuman/.claude",
-      "path": "data/pwa-development",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "travisjneuman/.claude/data/pwa-development",
-      "source": "github.com/travisjneuman/.claude"
-    },
-    {
-      "name": "pwa-development",
-      "description": "Progressive Web App development for installable, offline-capable web applications. Use when building PWAs, implementing service workers, or creating offline-first experiences.",
-      "repo": "travisjneuman/.claude",
       "path": "skills/pwa-development",
       "branch": "main",
       "category": "other",
@@ -157335,18 +156435,6 @@
       "stars": 0,
       "install": "travisjneuman/.claude/skills/pwa-development",
       "source": "github.com/travisjneuman/.claude"
-    },
-    {
-      "name": "pwa-expert",
-      "description": "Progressive Web App development with Service Workers, offline support, and app-like behavior. Use for caching strategies, install prompts, push notifications, background sync. Activate on \"PWA\", \"Serv",
-      "repo": "erichowens/some_claude_skills",
-      "path": "data/pwa-expert",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "erichowens/some_claude_skills/data/pwa-expert",
-      "source": "github.com/erichowens/some_claude_skills"
     },
     {
       "name": "pwa-expert",
@@ -159146,18 +158234,6 @@
       "tags": [],
       "stars": 0,
       "install": "proffesor-for-testing/agentic-qe/.claude/skills/qe-contract-testing",
-      "source": "github.com/proffesor-for-testing/agentic-qe"
-    },
-    {
-      "name": "qe-coverage-analysis",
-      "description": "O(log n) sublinear coverage gap detection with risk-weighted analysis and intelligent test prioritization.",
-      "repo": "proffesor-for-testing/agentic-qe",
-      "path": "data/qe-coverage-analysis",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "proffesor-for-testing/agentic-qe/data/qe-coverage-analysis",
       "source": "github.com/proffesor-for-testing/agentic-qe"
     },
     {
@@ -162728,18 +161804,6 @@
       "name": "react-web",
       "description": "React web development with hooks, React Query, Zustand",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/react-web",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/react-web",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "react-web",
-      "description": "React web development with hooks, React Query, Zustand",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/react-web",
       "branch": "main",
       "category": "other",
@@ -163071,18 +162135,6 @@
       "stars": 0,
       "install": "CongDon1207/AGENTS.md/.claude/skills/readme-improvement",
       "source": "github.com/CongDon1207/AGENTS.md"
-    },
-    {
-      "name": "readme-maintainer",
-      "description": "Maintain README.md files with GitHub advanced formatting (tables, badges, diagrams, collapsible sections)",
-      "repo": "blueraai/bluera-base",
-      "path": "data/readme-maintainer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "blueraai/bluera-base/data/readme-maintainer",
-      "source": "github.com/blueraai/bluera-base"
     },
     {
       "name": "readme-maintainer",
@@ -163760,36 +162812,12 @@
       "name": "reddit-ads",
       "description": "Reddit Ads API - campaigns, targeting, conversions, agentic optimization",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/reddit-ads",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/reddit-ads",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "reddit-ads",
-      "description": "Reddit Ads API - campaigns, targeting, conversions, agentic optimization",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/reddit-ads",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "alinaqi/claude-bootstrap/skills/reddit-ads",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "reddit-api",
-      "description": "Reddit API with PRAW (Python) and Snoowrap (Node.js)",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/reddit-api",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/reddit-api",
       "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
@@ -166460,18 +165488,6 @@
       "name": "reporting",
       "description": "Guidelines for formatting reports using HTML details/summary tags",
       "repo": "githubnext/gh-aw",
-      "path": "data/reporting",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/reporting",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "reporting",
-      "description": "Guidelines for formatting reports using HTML details/summary tags",
-      "repo": "githubnext/gh-aw",
       "path": "skills/reporting",
       "branch": "main",
       "category": "other",
@@ -167295,18 +166311,6 @@
       "stars": 0,
       "install": "SimHacker/moollm/skills/research-notebook",
       "source": "github.com/SimHacker/moollm"
-    },
-    {
-      "name": "research-paper-writer",
-      "description": "Creates formal academic research papers following IEEE/ACM formatting standards with proper structure, citations, and scholarly writing style. Use when the user asks to write a research paper, academi",
-      "repo": "mamba-mental/agent-skill-manager",
-      "path": "data/research-paper-writer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mamba-mental/agent-skill-manager/data/research-paper-writer",
-      "source": "github.com/mamba-mental/agent-skill-manager"
     },
     {
       "name": "research-paper-writer",
@@ -178328,18 +177332,6 @@
       "name": "serena-mcp-agent-skill",
       "description": "Expert integration for the Serena MCP Server - a powerful coding agent toolkit providing IDE-like semantic code understanding to LLMs. This skill should be used when working with codebases through Ser",
       "repo": "mamba-mental/agent-skill-manager",
-      "path": "data/serena-mcp-agent-skill",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mamba-mental/agent-skill-manager/data/serena-mcp-agent-skill",
-      "source": "github.com/mamba-mental/agent-skill-manager"
-    },
-    {
-      "name": "serena-mcp-agent-skill",
-      "description": "Expert integration for the Serena MCP Server - a powerful coding agent toolkit providing IDE-like semantic code understanding to LLMs. This skill should be used when working with codebases through Ser",
-      "repo": "mamba-mental/agent-skill-manager",
       "path": "skills/serena-mcp-agent-skill",
       "branch": "main",
       "category": "other",
@@ -181028,18 +180020,6 @@
       "name": "site-architecture",
       "description": "Technical SEO - robots.txt, sitemap, meta tags, Core Web Vitals",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/site-architecture",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/site-architecture",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "site-architecture",
-      "description": "Technical SEO - robots.txt, sitemap, meta tags, Core Web Vitals",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/site-architecture",
       "branch": "main",
       "category": "other",
@@ -181635,18 +180615,6 @@
       "stars": 0,
       "install": "arvindand/agent-skills/skills/skill-crafting",
       "source": "github.com/arvindand/agent-skills"
-    },
-    {
-      "name": "skill-create",
-      "description": "Create new Claude Code skills following project patterns and best practices. Use when building new skills, extracting reusable capabilities, or converting commands to skills.",
-      "repo": "srnnkls/tropos",
-      "path": "data/skill-create",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/skill-create",
-      "source": "github.com/srnnkls/tropos"
     },
     {
       "name": "skill-create",
@@ -182456,18 +181424,6 @@
       "name": "skill-optimizer",
       "description": "Refactors Claude Code skills to reduce token usage 80-95% using Progressive Disclosure Architecture (PDA). Splits monolithic skills into orchestrator + reference files, extracts scripts, creates refer",
       "repo": "jovermier/claude-code-plugins-ip-labs",
-      "path": "data/skill-optimizer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jovermier/claude-code-plugins-ip-labs/data/skill-optimizer",
-      "source": "github.com/jovermier/claude-code-plugins-ip-labs"
-    },
-    {
-      "name": "skill-optimizer",
-      "description": "Refactors Claude Code skills to reduce token usage 80-95% using Progressive Disclosure Architecture (PDA). Splits monolithic skills into orchestrator + reference files, extracts scripts, creates refer",
-      "repo": "jovermier/claude-code-plugins-ip-labs",
       "path": "plugins/dev/skills/skill-optimizer",
       "branch": "main",
       "category": "other",
@@ -183075,18 +182031,6 @@
       "stars": 0,
       "install": "INDA-HR/php_sdk/other/skillsresponsesskill",
       "source": "Unknown"
-    },
-    {
-      "name": "skillz-integration",
-      "description": "Skillz is an MCP server that turns Claude-style skills (SKILL.md files plus optional resources) into callable tools for any MCP client. It discovers each skill, exposes instructions and resources, and",
-      "repo": "githubnext/gh-aw",
-      "path": "data/skillz-integration",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/skillz-integration",
-      "source": "github.com/githubnext/gh-aw"
     },
     {
       "name": "skillz-integration",
@@ -186020,18 +184964,6 @@
       "name": "spec-archive",
       "description": "Archive completed development specs from ./specs/active/ to ./specs/archive/, updating documents with completion status and maintaining archive index. Use when finishing tasks or moving completed work",
       "repo": "srnnkls/tropos",
-      "path": "data/spec-archive",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/spec-archive",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "spec-archive",
-      "description": "Archive completed development specs from ./specs/active/ to ./specs/archive/, updating documents with completion status and maintaining archive index. Use when finishing tasks or moving completed work",
-      "repo": "srnnkls/tropos",
       "path": "skills/spec-archive",
       "branch": "main",
       "category": "other",
@@ -186063,18 +184995,6 @@
       "stars": 0,
       "install": "knowlet/skills/skills/spec-compliance-validator",
       "source": "github.com/knowlet/skills"
-    },
-    {
-      "name": "spec-create",
-      "description": "Create spec documents (spec.md, context.md, tasks.yaml, dependencies.yaml, validation.yaml). Receives validation data from spec-validate.",
-      "repo": "srnnkls/tropos",
-      "path": "data/spec-create",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/spec-create",
-      "source": "github.com/srnnkls/tropos"
     },
     {
       "name": "spec-create",
@@ -186200,18 +185120,6 @@
       "name": "spec-issues-create",
       "description": "Generate GitHub issue drafts from spec directories, creating initiative/feature/task markdown files with gh CLI commands. Use when converting specs to GitHub issues or setting up issue tracking for fe",
       "repo": "srnnkls/tropos",
-      "path": "data/spec-issues-create",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/spec-issues-create",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "spec-issues-create",
-      "description": "Generate GitHub issue drafts from spec directories, creating initiative/feature/task markdown files with gh CLI commands. Use when converting specs to GitHub issues or setting up issue tracking for fe",
-      "repo": "srnnkls/tropos",
       "path": "skills/spec-issues-create",
       "branch": "main",
       "category": "other",
@@ -186296,18 +185204,6 @@
       "name": "spec-promote",
       "description": "Promote spec from draft to active stage. Use after spec review passes or when ready to begin implementation.",
       "repo": "srnnkls/tropos",
-      "path": "data/spec-promote",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/spec-promote",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "spec-promote",
-      "description": "Promote spec from draft to active stage. Use after spec review passes or when ready to begin implementation.",
-      "repo": "srnnkls/tropos",
       "path": "skills/spec-promote",
       "branch": "main",
       "category": "other",
@@ -186327,18 +185223,6 @@
       "stars": 0,
       "install": "Jawad-Chaudhary/Hackathone-2-TODO-Spec-Driven-Development/Phase02/.claude/skills/spec-refiner",
       "source": "github.com/Jawad-Chaudhary/Hackathone-2-TODO-Spec-Driven-Development"
-    },
-    {
-      "name": "spec-review",
-      "description": "Multi-agent spec review with parallel Claude/OpenCode reviewers. Use after spec-create or standalone via /spec.review.",
-      "repo": "srnnkls/tropos",
-      "path": "data/spec-review",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/spec-review",
-      "source": "github.com/srnnkls/tropos"
     },
     {
       "name": "spec-review",
@@ -186380,18 +185264,6 @@
       "name": "spec-tests",
       "description": "Intent-based specification tests evaluated by LLM-as-judge. Use when the user asks to \"create spec tests\", \"write intent tests\", \"TDD with intent\", \"natural language tests\", or wants tests that captur",
       "repo": "ianphil/my-skills",
-      "path": "data/spec-tests",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "ianphil/my-skills/data/spec-tests",
-      "source": "github.com/ianphil/my-skills"
-    },
-    {
-      "name": "spec-tests",
-      "description": "Intent-based specification tests evaluated by LLM-as-judge. Use when the user asks to \"create spec tests\", \"write intent tests\", \"TDD with intent\", \"natural language tests\", or wants tests that captur",
-      "repo": "ianphil/my-skills",
       "path": "skills/spec-tests",
       "branch": "main",
       "category": "other",
@@ -186416,36 +185288,12 @@
       "name": "spec-update",
       "description": "Update spec documents by analyzing git history to sync task status with reality.",
       "repo": "srnnkls/tropos",
-      "path": "data/spec-update",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/spec-update",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "spec-update",
-      "description": "Update spec documents by analyzing git history to sync task status with reality.",
-      "repo": "srnnkls/tropos",
       "path": "skills/spec-update",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "srnnkls/tropos/skills/spec-update",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "spec-validate",
-      "description": "Validation loop for speccing. Clarifies requirements through structured questioning before document creation.",
-      "repo": "srnnkls/tropos",
-      "path": "data/spec-validate",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/spec-validate",
       "source": "github.com/srnnkls/tropos"
     },
     {
@@ -191576,18 +190424,6 @@
       "name": "supabase-nextjs",
       "description": "Next.js with Supabase and Drizzle ORM",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/supabase-nextjs",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/supabase-nextjs",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "supabase-nextjs",
-      "description": "Next.js with Supabase and Drizzle ORM",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/supabase-nextjs",
       "branch": "main",
       "category": "other",
@@ -191607,18 +190443,6 @@
       "stars": 0,
       "install": "AgentiveCity/SkillFactory/.claude/skills/supabase-nextjs-integration",
       "source": "github.com/AgentiveCity/SkillFactory"
-    },
-    {
-      "name": "supabase-node",
-      "description": "Express/Hono with Supabase and Drizzle ORM",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/supabase-node",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/supabase-node",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "supabase-node",
@@ -191691,18 +190515,6 @@
       "stars": 0,
       "install": "willsigmon/sigstack-site/claude/skills/supabase-project-creator",
       "source": "github.com/willsigmon/sigstack-site"
-    },
-    {
-      "name": "supabase-python",
-      "description": "FastAPI with Supabase and SQLAlchemy/SQLModel",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/supabase-python",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/supabase-python",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "supabase-realtime",
@@ -194744,18 +193556,6 @@
       "name": "task-completion-verify",
       "description": "Evidence-based completion claims. Use before claiming work is complete, fixed, or passing - requires running verification commands and confirming output before any success claims.",
       "repo": "srnnkls/tropos",
-      "path": "data/task-completion-verify",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/task-completion-verify",
-      "source": "github.com/srnnkls/tropos"
-    },
-    {
-      "name": "task-completion-verify",
-      "description": "Evidence-based completion claims. Use before claiming work is complete, fixed, or passing - requires running verification commands and confirming output before any success claims.",
-      "repo": "srnnkls/tropos",
       "path": "skills/task-completion-verify",
       "branch": "main",
       "category": "other",
@@ -194847,18 +193647,6 @@
       "stars": 0,
       "install": "xebia/gino-gelato-webinar/.github/skills/task-direction-approval",
       "source": "github.com/xebia/gino-gelato-webinar"
-    },
-    {
-      "name": "task-dispatch",
-      "description": "Subagent-driven task execution with TDD workflow. Dispatches tester subagent (writes failing tests) then implementer subagent (makes tests pass), with batch review.",
-      "repo": "srnnkls/tropos",
-      "path": "data/task-dispatch",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "srnnkls/tropos/data/task-dispatch",
-      "source": "github.com/srnnkls/tropos"
     },
     {
       "name": "task-dispatch",
@@ -197048,18 +195836,6 @@
       "name": "temporary-id-safe-output",
       "description": "Plan for adding temporary ID support to safe output jobs",
       "repo": "githubnext/gh-aw",
-      "path": "data/temporary-id-safe-output",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "githubnext/gh-aw/data/temporary-id-safe-output",
-      "source": "github.com/githubnext/gh-aw"
-    },
-    {
-      "name": "temporary-id-safe-output",
-      "description": "Plan for adding temporary ID support to safe output jobs",
-      "repo": "githubnext/gh-aw",
       "path": "skills/temporary-id-safe-output",
       "branch": "main",
       "category": "other",
@@ -198831,18 +197607,6 @@
       "stars": 0,
       "install": "duc01226/EasyPlatform/.claude/skills/test-spec",
       "source": "github.com/duc01226/EasyPlatform"
-    },
-    {
-      "name": "test-specialist",
-      "description": "This skill should be used when writing test cases, fixing bugs, analyzing code for potential issues, or improving test coverage for JavaScript/TypeScript applications. Use this for unit tests, integra",
-      "repo": "travisjneuman/.claude",
-      "path": "data/test-specialist",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "travisjneuman/.claude/data/test-specialist",
-      "source": "github.com/travisjneuman/.claude"
     },
     {
       "name": "test-specialist",
@@ -201224,18 +199988,6 @@
       "name": "tmux-tdd",
       "description": "Interact with tmux-based TDD environments. Use when running tests in tmux panes, checking test output, parsing test failures, or orchestrating TDD workflows. Works with any language (Rust, Python, Jav",
       "repo": "ianphil/my-skills",
-      "path": "data/tmux-tdd",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "ianphil/my-skills/data/tmux-tdd",
-      "source": "github.com/ianphil/my-skills"
-    },
-    {
-      "name": "tmux-tdd",
-      "description": "Interact with tmux-based TDD environments. Use when running tests in tmux panes, checking test output, parsing test failures, or orchestrating TDD workflows. Works with any language (Rust, Python, Jav",
-      "repo": "ianphil/my-skills",
       "path": "skills/tmux-tdd",
       "branch": "main",
       "category": "other",
@@ -203252,18 +202004,6 @@
       "name": "tts-mcp-server-skill",
       "description": "This skill provides comprehensive guidance for using TTS-MCP-SERVER with ElevenLabs eleven_v3 model for sultry, seductive, ominous, and emotionally expressive voice output. Use this skill when generat",
       "repo": "mamba-mental/agent-skill-manager",
-      "path": "data/tts-mcp-server-skill",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mamba-mental/agent-skill-manager/data/tts-mcp-server-skill",
-      "source": "github.com/mamba-mental/agent-skill-manager"
-    },
-    {
-      "name": "tts-mcp-server-skill",
-      "description": "This skill provides comprehensive guidance for using TTS-MCP-SERVER with ElevenLabs eleven_v3 model for sultry, seductive, ominous, and emotionally expressive voice output. Use this skill when generat",
-      "repo": "mamba-mental/agent-skill-manager",
       "path": ".claude/skills/tts-mcp-server-skill",
       "branch": "main",
       "category": "other",
@@ -204716,18 +203456,6 @@
       "name": "ui-mobile",
       "description": "Mobile UI patterns - React Native, iOS/Android, touch targets",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/ui-mobile",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/ui-mobile",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "ui-mobile",
-      "description": "Mobile UI patterns - React Native, iOS/Android, touch targets",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/ui-mobile",
       "branch": "main",
       "category": "other",
@@ -204963,18 +203691,6 @@
       "stars": 0,
       "install": "ninehills/skills/skills/ui-ux-pro-max",
       "source": "github.com/ninehills/skills"
-    },
-    {
-      "name": "ui-web",
-      "description": "Web UI - glassmorphism, Tailwind, dark mode, accessibility",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/ui-web",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/ui-web",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "ui-web",
@@ -209048,18 +207764,6 @@
       "name": "user-journeys",
       "description": "User experience flows - journey mapping, UX validation, error recovery",
       "repo": "alinaqi/claude-bootstrap",
-      "path": "data/user-journeys",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/user-journeys",
-      "source": "github.com/alinaqi/claude-bootstrap"
-    },
-    {
-      "name": "user-journeys",
-      "description": "User experience flows - journey mapping, UX validation, error recovery",
-      "repo": "alinaqi/claude-bootstrap",
       "path": "skills/user-journeys",
       "branch": "main",
       "category": "other",
@@ -211515,18 +210219,6 @@
       "stars": 0,
       "install": "jkitchin/skillz/skills/programming/vasp",
       "source": "github.com/jkitchin/skillz"
-    },
-    {
-      "name": "vastai-cost-tuning",
-      "description": "Optimize Vast.ai costs through tier selection, sampling, and usage monitoring. Use when analyzing Vast.ai billing, reducing API costs, or implementing usage monitoring and budget alerts. Trigger with",
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": "data/vastai-cost-tuning",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jeremylongshore/claude-code-plugins-plus-skills/data/vastai-cost-tuning",
-      "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
     },
     {
       "name": "vastai-cost-tuning",
@@ -214340,18 +213032,6 @@
       "name": "visual-regression-validator",
       "description": "Validates visual consistency across UI changes using screenshot comparison. Uses MCP browser tools for automated screenshot capture and diff analysis.",
       "repo": "Smith-Happens/xlightsfpptester",
-      "path": "data/visual-regression-validator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Smith-Happens/xlightsfpptester/data/visual-regression-validator",
-      "source": "github.com/Smith-Happens/xlightsfpptester"
-    },
-    {
-      "name": "visual-regression-validator",
-      "description": "Validates visual consistency across UI changes using screenshot comparison. Uses MCP browser tools for automated screenshot capture and diff analysis.",
-      "repo": "Smith-Happens/xlightsfpptester",
       "path": "skills/visual-regression-validator",
       "branch": "main",
       "category": "other",
@@ -216255,18 +214935,6 @@
       "stars": 0,
       "install": "plaited/plaited/.claude/skills/web-patterns",
       "source": "github.com/plaited/plaited"
-    },
-    {
-      "name": "web-payments",
-      "description": "Stripe Checkout, subscriptions, webhooks, customer portal",
-      "repo": "alinaqi/claude-bootstrap",
-      "path": "data/web-payments",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alinaqi/claude-bootstrap/data/web-payments",
-      "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
       "name": "web-payments",
