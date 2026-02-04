@@ -1,83 +1,51 @@
 ---
-name: data-engineering
-description: Master data engineering, ETL/ELT, data warehousing, SQL optimization, and analytics. Use when building data pipelines, designing data systems, or working with large datasets.
-sasmp_version: "1.3.0"
-bonded_agent: 04-data-engineering-analytics
-bond_type: PRIMARY_BOND
+name: idx-md
+description: AgentSkill for https://idx.md. Use the index to locate AI agent library topics and fetch HEAD/BODY markdown.
 ---
 
-# Data Engineering & Analytics Skill
+# idx.md
 
-## Quick Start - SQL Data Pipeline
+## Purpose
+- Markdown registry for AI agent libraries and resources.
+- Agents can browse to learn everything they could use, then fetch the exact markdown.
 
-```sql
--- Create staging table
-CREATE TABLE staging_events AS
-SELECT 
-  event_id,
-  user_id,
-  event_type,
-  event_time,
-  properties
-FROM raw_events
-WHERE event_time >= CURRENT_DATE - INTERVAL '1 day'
-AND event_type IN ('click', 'purchase', 'view');
+## Index locations
+- https://idx.md/index.md
+- https://idx.md/data/index.md
 
--- Aggregate metrics
-SELECT
-  DATE(event_time) as date,
-  user_id,
-  COUNT(*) as event_count,
-  COUNT(DISTINCT event_type) as unique_events
-FROM staging_events
-GROUP BY 1, 2
-ORDER BY date DESC, event_count DESC;
-```
+## Index entry format
+- Each entry is a HEAD frontmatter block followed by a topic line.
+- Topic line format: `|/data/{topic}|`
 
-## Core Technologies
+---
+...frontmatter...
+---
+|/data/openclaw|
 
-### Data Processing
-- Apache Spark
-- Apache Flink
-- Pandas / Polars
-- dbt (data transformation)
+## How to fetch
+- Read `https://idx.md/index.md`.
+- Choose `{topic}` from the `|/data/{topic}|` line.
+- HEAD metadata: `https://idx.md/{topic}` (or `/data/{topic}/HEAD.md`)
+- BODY content: `https://idx.md/{topic}/BODY.md`
+- After download, compute SHA-256 on the raw BODY bytes and compare to `content_sha256` in HEAD frontmatter.
+- Use `retrieved_at` to decide whether a cached BODY needs refresh.
 
-### Data Warehousing
-- Snowflake
-- BigQuery (GCP)
-- Redshift (AWS)
-- Azure Synapse
+## URL map
+- `/`, `/skill.md`, `/SKILL.md` -> this document
+- `/index.md`, `/data/index.md` -> index listing
+- `/{topic}` -> `/data/{topic}/HEAD.md`
+- `/{topic}/HEAD.md` -> HEAD metadata
+- `/{topic}/BODY.md` -> BODY content
 
-### ETL/ELT Tools
-- dbt
-- Airflow
-- Talend
-- Informatica
+## Constraints
+- `.md` only; `.mdx` rejected by filename.
 
-### Streaming
-- Apache Kafka
-- AWS Kinesis
-- Apache Pulsar
+## Integrity / Hash
+- `content_sha256` lives in the HEAD frontmatter.
+- `content_sha256` is the SHA-256 of the exact BODY bytes (no normalization).
+- Format: lowercase hex string.
+- Verify by hashing the downloaded BODY.md bytes and comparing to `content_sha256`.
+- If the hash differs, re-download BODY.md.
 
-### ML & Analytics
-- scikit-learn
-- TensorFlow
-- Tableau / Power BI
-
-## Best Practices
-
-1. **Data Quality** - Validation and testing
-2. **Documentation** - Clear metadata
-3. **Performance** - Query optimization
-4. **Governance** - Data security
-5. **Monitoring** - Pipeline alerts
-6. **Scalability** - Design for growth
-7. **Version Control** - Git for code and configs
-8. **Testing** - Data and pipeline testing
-
-## Resources
-
-- [Apache Spark Documentation](https://spark.apache.org/)
-- [dbt Documentation](https://docs.getdbt.com/)
-- [SQL Mode Tutorial](https://mode.com/sql-tutorial/)
-- [Kaggle](https://www.kaggle.com/)
+## Example flow
+- Read `/index.md` -> pick `openclaw` -> fetch `/openclaw/HEAD.md` -> fetch `/openclaw/BODY.md`.
