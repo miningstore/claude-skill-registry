@@ -1,8 +1,8 @@
 {
   "category": "other",
   "code": "oth",
-  "count": 34697,
-  "updated_at": "2026-02-04T07:47:49.064307Z",
+  "count": 34696,
+  "updated_at": "2026-02-04T09:01:54.218729Z",
   "skills": [
     {
       "name": "agent-memory-yamadashy-repomix",
@@ -64526,13 +64526,13 @@
     {
       "name": "ceo-advisor",
       "description": "Executive leadership guidance for strategic decision-making, organizational development, and stakeholder management. Includes strategy analyzer, financial scenario modeling, board governance framework",
-      "repo": "claude-skills",
+      "repo": "",
       "path": "",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
-      "install": "claude-skills",
+      "install": "local:c-level~ceo-advisor",
       "source": "github.com/claude-skills"
     },
     {
@@ -102157,13 +102157,13 @@
     {
       "name": "cto-advisor",
       "description": "Technical leadership guidance for engineering teams, architecture decisions, and technology strategy. Includes tech debt analyzer, team scaling calculator, engineering metrics frameworks, technology e",
-      "repo": "claude-skills",
+      "repo": "",
       "path": "",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
-      "install": "claude-skills",
+      "install": "local:c-level~cto-advisor",
       "source": "github.com/claude-skills"
     },
     {
@@ -106038,18 +106038,6 @@
       "stars": 0,
       "install": "pluginagentmarketplace/custom-plugin-typescript/skills/data",
       "source": "github.com/pluginagentmarketplace/custom-plugin-typescript"
-    },
-    {
-      "name": "data",
-      "description": "Skill: data",
-      "repo": "",
-      "path": "",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "local:data",
-      "source": "local"
     },
     {
       "name": "data",
