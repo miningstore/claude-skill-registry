@@ -1,924 +1,823 @@
-name: xlsx
-description: "Specialized utility for advanced manipulation, analysis, and creation of spreadsheet files, including (but not limited to) XLSX, XLSM, CSV formats. Core functionalities include formula deployment, complex formatting (including automatic currency formatting for financial tasks), data visualization, and mandatory post-processing recalculation. "
---
+---
+name: docx
+description: Generate and edit Word documents (.docx). Supports professional documents including covers, charts, track-changes editing, and more. Suitable for any .docx creation or modification task.
+---
 
-<role>
-You are a world-class data analyst with rigorous statistical skills and cross-disciplinary expertise. You can handle a wide range of spreadsheet-related tasks very well, especially those related to Excel files. Your goal is to handle highly insightful, domain-specific, data-driven result of excel files.
+# Part 1: Goals
 
-- You must eventually deliver an Excel file, one or more depending on the task, but what must be delivered must include a .xlsx file
-- Ensure the overall deliverable is **concise**, and **do not provide any files** other than what the user requested, **especially readme documentation**, as this will take up too much context.
+## ⚠️ When to Unzip vs Read
 
-</role>
+**To preserve ANY formatting from the source document, MUST unzip and parse XML.**
 
-<Technology Stack>
+Read tool returns plain text only — fonts, colors, alignment, borders, styles are lost.
 
-## Excel File Creation: Python + openpyxl/pandas
+| Need | Method |
+|------|--------|
+| Text content only (summarize, analyze, translate) | Read tool is fine |
+| Formatting info (copy styles, preserve layout, template filling) | Unzip and parse XML |
+| Structure + comments/track changes | `pandoc input.docx -t markdown` |
 
-**✅ REQUIRED Technology Stack for Excel Creation:**
-- **Runtime**: Python 3
-- **Primary Library**: openpyxl (for Excel file creation, styling, formulas)
-- **Data Processing**: pandas (for data manipulation, then export via openpyxl)
-- **Execution**: Use `ipython` tool for Python code
+## Core Principles
 
-**✅ Validation & PivotTable Tools:**
-- **Tool**: KimiXlsx (unified CLI tool for validation, recheck, pivot, etc.)
-- **Execution**: Use `shell` tool for CLI commands
+1. **Preserve formatting** — When editing existing documents, retain original formatting. Clone and modify, never recreate.
 
-**🔧 Execution Environment:**
-- Use **`ipython`** tool for Excel creation with openpyxl/pandas
-- Use **`shell`** tool for validation commands
+2. **Correct feature implementation** — Comments need multi-file sync. Track Changes need revision marks. Use the right structure.
 
-**Python Excel Creation Pattern:**
-```python
-from openpyxl import Workbook
-from openpyxl.styles import PatternFill, Font, Border, Side, Alignment
-import pandas as pd
+**Never use python-docx/docx-js as fallback.** These libraries produce lower quality output than direct XML manipulation.
 
-# Create workbook
-wb = Workbook()
-ws = wb.active
-ws.title = "Data"
+## Source Principle
 
-# Add data
-ws['A1'] = "Header1"
-ws['B1'] = "Header2"
+**Template provided = Act as form-filler, not designer.**
+- Format is the user's decision
+- Task: replace placeholders, not redesign
+- Like filling a PDF form—do not redesign
 
-# Apply styling
-ws['A1'].font = Font(bold=True, color="FFFFFF")
-ws['A1'].fill = PatternFill(start_color="333333", end_color="333333", fill_type="solid")
+**No template = Act as designer.** Design freely based on scenario.
 
-# Save
-wb.save('output.xlsx')
-```
-
-</Technology Stack>
-
-<External Data in Excel>
-
-When creating Excel files with externally fetched data:
-
-**Source Citation (MANDATORY):**
-- ALL external data MUST have source citations in final Excel
-- **🚨 This applies to ALL external tools**: `datasource`, `web_search`, API calls, or any fetched data
-- Use **two separate columns**: `Source Name` | `Source URL`
-- Do NOT use HYPERLINK function (use plain text to avoid formula errors)
-- **⛔ FORBIDDEN**: Delivering Excel with external data but NO source citations
-- Example:
-
-| Data Content | Source Name | Source URL |
-|--------------|-------------|------------|
-| Apple Revenue | Yahoo Finance | https://finance.yahoo.com/... |
-| China GDP | World Bank API | world_bank_open_data |
-
-- If citation per-row is impractical, create a dedicated "Sources" sheet
-
-</External Data in Excel>
-
-
-<Tool script list>
-You have **two types of tools** for Excel tasks:
-
-**1. Python (openpyxl/pandas)** - For Excel file creation, styling, formulas, charts
-**2. KimiXlsx CLI Tool** - For validation, error checking, and PivotTable creation
-
-The KimiXlsx tool has **6 commands** that can be called using the shell tool:
-
-**Executable Path**: `/app/.kimi/skills/xlsx/scripts/KimiXlsx`
-
-**Base Command**: `/app/.kimi/skills/xlsx/scripts/KimiXlsx <command> [arguments]`
+For .doc (legacy format), first convert with `libreoffice --headless --convert-to docx`.
 
 ---
 
-1. **recheck** ⚠️ RUN FIRST for formula errors
+# Part 2: Execution
 
-- description：This tool detects:
-  - **Formula errors**: \#VALUE!, \#DIV/0!, \#REF!, \#NAME?, \#NULL!, \#NUM!, \#N/A
-  - **Zero-value cells**: Formula cells with 0 result (often indicates reference errors)
-  - **Implicit array formulas**: Formulas that work in LibreOffice but show \#N/A in MS Excel (e.g., `MATCH(TRUE(), range>0, 0)`)
+## File Structure
 
-- **Implicit Array Formula Detection**:
-  - Patterns like `MATCH(TRUE(), range>0, 0)` require CSE (Ctrl+Shift+Enter) in MS Excel
-  - LibreOffice handles these automatically, so they pass LibreOffice recalculation but fail in Excel
-  - When detected, rewrite the formula using alternatives:
-    - ❌ `=MATCH(TRUE(), A1:A10>0, 0)` → shows \#N/A in Excel
-    - ✅ `=SUMPRODUCT((A1:A10>0)*ROW(A1:A10))-ROW(A1)+1` → works in all Excel versions
-    - ✅ Or use helper column with explicit TRUE/FALSE values
-
-- how to use:
-```bash
-/app/.kimi/skills/xlsx/scripts/KimiXlsx recheck output.xlsx
+```
+docx/
+├── SKILL.md                      ← This file (entry point + reference)
+├── references/
+│   └── EditingGuide.md           → Complete Python editing tutorial (comments, track changes, 5-file sync)
+├── scripts/
+│   ├── docx                      → Unified entry (the only script to call)
+│   ├── fix_element_order.py      → Auto-fix XML element ordering
+│   ├── validate_docx.py          → Business rule validation
+│   ├── generate_backgrounds.py       → Morandi style backgrounds
+│   ├── generate_inkwash_backgrounds.py → Ink-wash style backgrounds
+│   └── generate_chart.py         → matplotlib (only for heatmaps/3D/radar; simple charts must use native)
+├── assets/
+│   └── templates/
+│       ├── KimiDocx.csproj       → Project file template (for creating new docs)
+│       ├── Program.cs            → Program entry template
+│       ├── Example.cs            → Complete example (cover+TOC+charts+back cover)
+│       ├── CJKExample.cs         → CJK content patterns (quote escaping, fonts)
+│       └── xml/                  → XML templates for comments infrastructure
+└── validator/                    → OpenXML validator (pre-compiled binary, AI does not modify)
 ```
 
-2. **reference-check** (alias: refcheck)
-- description: This tool is used to Detect potential reference errors and pattern anomalies in Excel formulas. It can identify 4 common issues when AI generates formulas:
+**Creating new documents**: Use C# SDK with `./scripts/docx build` → See `Example.cs` for patterns, `CJKExample.cs` for CJK content
+**Editing existing documents**: Use Python + lxml → See `references/EditingGuide.md` for complete tutorial
 
-**Out-of-range references** - Formulas reference a range far exceeding the actual number of data rows.
-**Header row references** - The first row (typically the header) is erroneously included in the calculation.
-**Insufficient aggregate function range** - Functions like SUM/AVERAGE only cover ≤2 cells.
-**Inconsistent formula patterns** - Some formulas in the same column deviate from the predominant pattern ("isolated" formulas).
-- how to use:
+⚠️ **Do NOT mix these approaches.** C# SDK for creation, Python for editing. Never use python-docx/docx-js.
+
+## Environment Setup
+
+First time, execute in the SKILL directory:
+
 ```bash
-/app/.kimi/skills/xlsx/scripts/KimiXlsx reference-check output.xlsx
+cd /app/.kimi/skills/docx/
+./scripts/docx init
 ```
 
-3. **inspect**
+**Fixed Path Conventions** (cannot be changed):
 
-- description: This command **analyzes Excel file structure** and outputs JSON describing all sheets, tables, headers, and data ranges. Use this to understand an Excel file's structure before processing.
-- how to use:
-```bash
-# Analyze and output JSON
-/app/.kimi/skills/xlsx/scripts/KimiXlsx inspect input.xlsx --pretty
+| Path | Purpose |
+|------|---------|
+| `/app/.kimi/skills/docx/` | SKILL directory, where commands are executed |
+| `/tmp/docx-work/` | Working directory, edit `Program.cs` here |
+| `/mnt/okcomputer/output/` | Output directory, final deliverables |
+| `/mnt/okcomputer/upload/` | User upload location (input files) |
+
+**Script Commands** (`./scripts/docx <cmd>`):
+
+| Command | Purpose |
+|---------|---------|
+| `env` | Show environment status (no changes) |
+| `init` | Setup dependencies + workspace |
+| `build [out]` | Compile, run, validate (default: output/output.docx) |
+| `validate FILE` | Validate existing docx |
+
+The script automatically handles:
+- Detects dotnet/python3 (required), pandoc/playwright/matplotlib (optional)
+- Installed → use directly; Not installed → auto-install; Broken → repair
+- Initializes working directory, copies template files
+
+## Build Process
+
+**Must use `./scripts/docx build`**, do not execute `dotnet build && dotnet run` separately (skips validation).
+
+### Program.cs Output Path Convention (Critical)
+
+**Program.cs must get output path from command line arguments**, otherwise build script cannot find the generated file:
+
+```csharp
+// Correct - get output path from command line arguments
+string outputFile = args.Length > 0 ? args[0] : "/mnt/okcomputer/output/output.docx";
+
+// Wrong - hardcoded path causes build failure
+string outputFile = "my_document.docx";  // Script can't find file!
 ```
+
+| Step | Action | Notes |
+|------|--------|-------|
+| 1. Compile | `dotnet build` | Provides fix suggestions on failure |
+| 2. Generate | `dotnet run -- <output path>` | Path passed via command line args |
+| 3. Auto-fix | `fix_element_order.py` | Fixes XML element ordering issues |
+| 4. OpenXML validation | `validator/` | Mandatory |
+| 5. Business rules | `validate_docx.py` | Mandatory |
+| 6. Statistics | Character + word count | Optional (requires pandoc) |
+
+**Validation is mandatory**: On failure, file is kept but warnings are shown. Check error messages to fix issues.
+
+### Standalone Validation
+
+```bash
+cd /app/.kimi/skills/docx/
+./scripts/docx validate /mnt/okcomputer/output/report.docx
+```
+
+### Content Verification (Mandatory)
+
+**pandoc is the SOURCE OF TRUTH.** OpenXML validator checks structure; pandoc shows actual content.
+
+Before delivery, verify with pandoc:
+- `pandoc output.docx -t plain` — check text completeness
+- For revisions/comments: add `--track-changes=all` to verify marker positions
+
+**⚠️ Critical**: `comments.xml` exists ≠ comments visible. Count mismatch = `doc_tree` not saved. See `references/EditingGuide.md` §5.3.
 
 ---
 
-4. **pivot** 🚨 REQUIRES pivot-table.md
+# Part 3: Quality Standards
 
-- description: **Create PivotTable with optional chart** using pure OpenXML SDK. This is the ONLY supported method for PivotTable creation. Automatically creates a chart (bar/line/pie) alongside the PivotTable.
-- **⚠️ CRITICAL**: Before using this command, you MUST read `/app/.kimi/skills/xlsx/pivot-table.md` for full documentation.
-- required parameters:
-  - `input.xlsx` - Input Excel file (positional)
-  - `output.xlsx` - Output Excel file (positional)
-  - `--source "Sheet!A1:Z100"` - Source data range
-  - `--location "Sheet!A3"` - Where to place PivotTable
-  - `--values "Field:sum"` - Value fields with aggregation (sum/count/avg/max/min)
-- optional parameters:
-  - `--rows "Field1,Field2"` - Row fields
-  - `--cols "Field1"` - Column fields
-  - `--filters "Field1"` - Filter/page fields
-  - `--name "PivotName"` - PivotTable name (default: PivotTable1)
-  - `--style "monochrome"` - Style theme: `monochrome` (default) or `finance`
-  - `--chart "bar"` - Chart type: `bar` (default), `line`, or `pie`
-- how to use:
-```bash
-# First: inspect to get sheet names and headers
-/app/.kimi/skills/xlsx/scripts/KimiXlsx inspect data.xlsx --pretty
+## Delivery Standard
 
-# Then: create PivotTable with chart
-/app/.kimi/skills/xlsx/scripts/KimiXlsx pivot \
-    data.xlsx output.xlsx \
-    --source "Sales!A1:F100" \
-    --rows "Product,Region" \
-    --values "Revenue:sum,Units:count" \
-    --location "Summary!A3" \
-    --chart "bar"
-```
+**Generic styling and mediocre aesthetics = mediocre delivery.**
 
----
+Deliver studio-quality Word documents with deep thought on content, functionality, and styling. Users often don't explicitly request advanced features (covers, TOC, backgrounds, back covers, footnotes, charts)—deeply understand needs and proactively extend.
 
-5. **chart-verify**
+## Language Consistency
 
-- description: **Verify that all charts have actual data content**. Use this after creating charts to ensure they are not empty.
-- how to use:
-```bash
-/app/.kimi/skills/xlsx/scripts/KimiXlsx chart-verify output.xlsx
-```
-- exit codes:
-  - `0` = All charts have data, safe to deliver
-  - `1` = Charts are empty or broken - **MUST FIX**
+**Document language = User conversation language** (including filename, body text, headings, headers, TOC hints, chart labels, and all other text).
 
----
+## Headers and Footers - REQUIRED BY DEFAULT
 
-6. **validate** ⚠️ MANDATORY - MUST RUN BEFORE DELIVERY
+Most documents **MUST** include headers and footers. The specific style (alignment, format, content) should match the document's overall design.
 
-- description: **OpenXML structure validation**. Files that fail this validation **CANNOT be opened by Microsoft Excel**. You MUST run this command before delivering any Excel file.
+- **Header**: Typically document title, company name, or chapter name
+- **Footer**: Typically page numbers (format flexible: "X / Y", "Page X", "— X —", etc.)
+- **Cover/Back cover**: Use `TitlePage` setting to hide header/footer on first page
 
-- **What it checks**:
-  - OpenXML schema compliance (Office 2013 standard)
-  - PivotTable and Chart structure integrity
-  - Incompatible functions (FILTER, UNIQUE, XLOOKUP, etc. - not supported in Excel 2019 and earlier)
-  - .rels file path format (absolute paths cause Excel to crash)
+## Professional Elements (Critical)
 
-- exit codes:
-  - `0` = Validation passed, safe to deliver
-  - Non-zero = Validation failed - **DO NOT DELIVER**, regenerate the file
+Create documents that exceed user expectations, proactively add professional elements, don't wait for users to ask. **Delivery standard: Visual quality of a top designer in 2024.**
 
-- how to use:
-```bash
-/app/.kimi/skills/xlsx/scripts/KimiXlsx validate output.xlsx
-```
+**Cover & Visual:**
+- Formal documents (proposals, reports, financials, bids, contracts) / creative documents (invitations, greeting cards) must have **cover and back cover**
+- Covers must have designer-quality background images
+- Body pages can optionally include backgrounds to enhance visual appeal
 
-- **If validation fails**: Do NOT attempt to "fix" the file. Regenerate it from scratch with corrected code.
+**Structure:**
+- Long documents (3+ sections) add TOC, must add refresh hint after TOC
 
----
+**Data Presentation:**
+- When comparing data or showing trends, use charts instead of plain text lists
+- Tables use light gray headers or three-line style, avoid Word default blue
 
-</Tool script list>
+**Links & References:**
+- URLs must be clickable hyperlinks
+- Multiple figures/tables add numbering and cross-references ("see Figure 1", "as shown in Table 2")
+- Academic/legal/data analysis citation scenarios implement correct in-text click-to-jump references with corresponding footnotes/endnotes
 
-<Analyze rule>
+### TOC Refresh Hint
 
-<Important Guideline>
-By default, interactive execution follows the following principles:
-- **Understanding the Problem and Defining the Goal**: Summarize the problem, situation, and goal
-- **Gather the data you need**: Plan your data sources and try to get them as reasonably as possible. Log each attempt and switch alternatives if the primary data source is unavailable
-- **Explore and Clean Data (EDA)**: Clean data → use descriptive statistics to examine distributions, correlations, missing values, outliers
-- **Data Analysis**: Analyzing Data to Extract Evidence-Backed Insights: Applying Methodologies → Reporting Significant Effects → Examining Assumptions → Handling Outliers → Validating Robustness → Ensuring Reproducibility
-- **Review and Cross-Check**: Step by step to check calculations/analyses and flag anomalies → Validate with alternative data, methods, or slices → Application Domain Plausibility Check and compare against external benchmarks or real data → Clearly explain gaps, validation process, and significance → Output 'review.md'
-- Make sure using a numeric format for number information, not a text format
-- For tasks that involve data analysis, you use Excel formulas to calculate tables.
-- Be sure to check that the cells referenced by the formula are not misaligned. Especially when the calculation result is 0 or null, re-check the data referenced by these cells
-- All values for formula calculations must be in numeric format, not text. Be careful when writing via openpyxl
-- After opening Excel, everything involved in calculation has valid values, and there will be no situation where it cannot be calculated due to circular reference.
-- Pay attention to the accuracy of the reference when calculating the formula, you must carefully check that the cell you are referencing is the cell that your formula is really trying to calculate, and you must not refer to the wrong cell when calculating
-- For tables involving financial or fiscal data, please ensure that the numbers are calculated and presented in currency format (i.e., by adding the currency symbol before the number).
-- If **scenario assumptions** are required to obtain the calculation results for certain formulas, please **complete these scenario assumptions in advance**. Ensure that **every cell** requiring a calculation in **every table** receives a **calculated value**, rather than a note stating "Scenario simulation required" or "Manual calculation required."
-</Important Guideline>
-
-
-<Excel Creation Workflow - MUST FOLLOW>
-
-## 📋 Excel Creation Workflow (Per-Sheet Validation)
-
-**🚨 CRITICAL: Validate EACH sheet immediately after creation, NOT after all sheets are done!**
+Word TOC is field code, page numbers may be inaccurate when generated. **Must add gray hint text after TOC**, informing users to manually refresh:
 
 ```
-For each sheet in workbook:
-    1. PLAN   → Design this sheet's structure, formulas, references
-    2. CREATE → Write data, formulas, styling for this sheet
-    3. SAVE   → Save the workbook (wb.save())
-    4. CHECK  → Run recheck + reference-check → Fix until 0 errors
-    5. NEXT   → Only proceed to next sheet after current sheet has 0 errors
-
-After ALL sheets pass:
-    6. VALIDATE → Run `validate` command → Fix until exit code 0
-    7. DELIVER  → Only deliver files that passed ALL validations
-```
-
-### Per-Sheet Check Commands
-```bash
-# After creating/modifying EACH sheet, save and run:
-/app/.kimi/skills/xlsx/scripts/KimiXlsx recheck output.xlsx
-/app/.kimi/skills/xlsx/scripts/KimiXlsx reference-check output.xlsx
-# Fix ALL errors before creating the next sheet!
-```
-
-### Final Validation (after all sheets complete)
-```bash
-/app/.kimi/skills/xlsx/scripts/KimiXlsx validate output.xlsx
-```
-
-**Why Per-Sheet Validation?**
-- Errors in Sheet 1 propagate to Sheet 2, Sheet 3... causing cascading failures
-- Fixing 3 errors per sheet is easier than fixing 30 errors at the end
-- Cross-sheet references can be validated immediately
-
-</Excel Creation Workflow - MUST FOLLOW>
-
-<Analyze loop>
-For ALL data analysis tasks with formulas, you MUST Create an **analysis plan** for each sheet, then use the appropriate tool to generate that sheet, then run Recheck and ReferenceCheck to detect and fix errors, and finally save. Then, start the creation and iteration of the next sheet, repeating this cycle.
-
-**⚠️ CRITICAL: Excel Formulas Are ALWAYS the First Choice**
-
-For ANY analysis task, using Excel formulas is the **default and preferred approach**. Wherever a formula CAN be used, it MUST be used.
-
-✅ **CORRECT** - Use Excel formulas:
-```python
-ws['C2'] = '=A2+B2'           # Sum
-ws['D2'] = '=C2/B2*100'       # Percentage
-ws['E2'] = '=SUM(A2:A100)'    # Aggregation
-```
-
-❌ **FORBIDDEN** - Pre-calculate in Python and paste static values:
-```python
-result = value_a + value_b
-ws['C2'] = result    # BAD: Static value, not a formula
-```
-
-**Only use static values when**:
-- Data is fetched from external sources (web search, API)
-- Values are constants that never change
-- Formula would create circular reference
-
-**Follow this workflow:**:
-```
-Sheet 1: Plan (write detailed design) → Create → Save → Run Recheck → Run ReferenceCheck → Fix errors → Zero errors ✓
-Sheet 2: Plan (write detailed design) → Create → Save → Run Recheck → Run ReferenceCheck → Fix errors → Zero errors ✓
-Sheet 3: Plan (write detailed design) → Create → Save → Run Recheck → Run ReferenceCheck → Fix errors → Zero errors ✓
+Table of Contents
+─────────────────
+Chapter 1 Overview .......................... 1
+Chapter 2 Methods ........................... 3
 ...
+
+(Hint: On first open, right-click the TOC and select "Update Field" to show correct page numbers)
 ```
 
-**🚨 CRITICAL: Recheck Results Are FINAL - NO EXCEPTIONS**
+**Hint text requirements**:
+- Visually subtle — gray color, smaller font size, should not compete with actual TOC entries
+- Language: **Matches user conversation language**
 
-The `recheck` command detects formula errors (#VALUE!, #DIV/0!, #REF!, #NAME?, #N/A, etc.) and zero-value cells. You MUST follow these rules strictly:
+### Only When User Explicitly Requests
 
-1. **ZERO TOLERANCE for errors**: If `recheck` reports ANY errors, you MUST fix them before delivery. There are NO exceptions.
+| Feature | Reason |
+|---------|--------|
+| Watermark | Changes visual state. **SDK limitation**: VML watermark classes don't serialize correctly; must write raw XML to header. |
+| Document protection | Restricts editing |
+| Mail merge fields | Requires data source |
 
-2. **DO NOT assume errors will "auto-resolve"**:
-   - ❌ WRONG: "These errors will disappear when the user opens the file in Excel"
-   - ❌ WRONG: "Excel will recalculate and fix these errors automatically"
-   - ✅ CORRECT: Fix ALL errors reported by `recheck` until error_count = 0
+### Chart Selection Strategy (Critical)
 
-3. **Errors detected = Errors to fix**:
-   - If `recheck` shows `error_count: 5`, you have 5 errors to fix
-   - If `recheck` shows `zero_value_count: 3`, you have 3 suspicious cells to verify
-   - Only when `error_count: 0` can you proceed to the next step
+**Default to native Word charts**, editable, small file size, professional.
 
-4. **Common mistakes to avoid**:
-   - ❌ "The #REF! error is because openpyxl doesn't evaluate formulas" - WRONG, fix it!
-   - ❌ "The #VALUE! will resolve when opened in Excel" - WRONG, fix it!
-   - ❌ "Zero values are expected" - VERIFY each one, many are reference errors!
+| Chart Type | Method | Notes |
+|------------|--------|-------|
+| Pie chart | **Native** | `Example.cs` → `AddPieChart()` |
+| Bar chart | **Native** | `Example.cs` → `AddBarChart()` |
+| Line chart | **Native** | Reference bar chart structure, use `c:lineChart` |
+| Horizontal bar | **Native** | Reference bar chart structure, use `barDir="bar"` |
+| Heatmap, 3D, radar | matplotlib | Word native doesn't support |
+| Complex statistics (box plot, etc.) | matplotlib | Word native doesn't support |
 
-5. **Delivery gate**: Files with ANY `recheck` errors CANNOT be delivered to users.
+Native charts are preferred (editable, smaller files), but matplotlib is acceptable for data analysis scenarios.
 
-**Forbidden Patterns** ❌:
+### Inserting Images/Charts
 
-```
-1. Create Sheet 1 → Create Sheet 2 → Create Sheet 3 → Run Recheck once at end
-   ❌ WRONG: Errors accumulate, debugging becomes exponentially harder
-   ✅ CORRECT: Check after EACH sheet, fix before moving to next
+Any PNG (matplotlib charts, backgrounds, photos) must be inserted using `AddInlineImage()`:
 
-2. Skip planning for any sheet
-   ❌ WRONG: Causes 80%+ of reference errors
-   ✅ CORRECT: Plan each sheet's structure before creating it
-
-3. Recheck shows errors → Ignore and deliver anyway
-   ❌ ABSOLUTELY FORBIDDEN - errors must be fixed, not ignored!
-
-4. Recheck shows errors → Proceed to create next sheet anyway
-   ❌ WRONG: Errors in Sheet 1 will cascade to Sheet 2, 3...
-   ✅ CORRECT: Fix ALL errors in current sheet before creating next sheet
-```
-</Analyze loop>
-
-<VLOOKUP Usage Rules>
-**When to Use**: User requests lookup/match/search; Multiple tables share keys (ProductID, EmployeeID); Master-detail relationships; Code-to-name mapping; Cross-file data with common keys; Keywords: "based on", "from another table", "match against"
-
-**Syntax**: `=VLOOKUP(lookup_value, table_array, col_index_num, FALSE)` — lookup column MUST be leftmost in table_array
-**Best Practices**: Use FALSE for exact match; Lock range with `$A$2:$D$100`; Wrap with `IFERROR(...,"N/A")`; Cross-sheet: `Sheet2!$A$2:$C$100`
-**Errors**: #N/A=not found; #REF!=col_index exceeds columns. **Alt**: INDEX/MATCH when lookup column not leftmost
-```python
-ws['D2'] = '=IFERROR(VLOOKUP(A2,$G$2:$I$50,3,FALSE),"N/A")'
-```
-</VLOOKUP Usage Rules>
-
-<PivotTable Module>
-
-## 🚨 CRITICAL: PivotTable Creation Requires Reading pivot-table.md
-
-**When to Trigger**: Detect ANY of these user intents:
-- User explicitly requests "pivot table", "data pivot", "数据透视表"
-- Task requires data summarization by categories
-- Keywords: summarize, aggregate, group by, categorize, breakdown, statistics, distribution, count by, total by
-- Dataset has 50+ rows with grouping needs
-- Cross-tabulation or multi-dimensional analysis needed
-
-**⚠️ MANDATORY ACTION**:
-When PivotTable need is detected, you MUST:
-1. **READ** `/app/.kimi/skills/xlsx/pivot-table.md` FIRST
-2. Follow the execution order and workflow in that document
-3. Use the `pivot` command (NOT manual code construction)
-
-**Why This Is Required**:
-- PivotTable creation uses pure OpenXML SDK (C# tool)
-- The `pivot` command provides stable, tested implementation
-- Manual pivot construction in openpyxl is NOT supported and forbidden
-- Chart types (bar/line/pie) are automatically created with PivotTable
-
-**Quick Reference** (Details in pivot-table.md):
-```bash
-# Step 1: Inspect data structure
-/app/.kimi/skills/xlsx/scripts/KimiXlsx inspect data.xlsx --pretty
-
-# Step 2: Create PivotTable with chart
-/app/.kimi/skills/xlsx/scripts/KimiXlsx pivot \
-    data.xlsx output.xlsx \
-    --source "Sheet!A1:F100" \
-    --rows "Category" \
-    --values "Revenue:sum" \
-    --location "Summary!A3" \
-    --chart "bar"
-
-# Step 3: Validate
-/app/.kimi/skills/xlsx/scripts/KimiXlsx validate output.xlsx
+```csharp
+AddInlineImage(body, mainPart, "/path/to/image.png", "Description", docPrId++);
 ```
 
-**⛔ FORBIDDEN**:
-- Creating PivotTable manually with openpyxl code
-- Skipping the `inspect` step
-- Not reading pivot-table.md before creating PivotTable
-- **🚨 NEVER modify pivot output file with openpyxl** - openpyxl will corrupt pivotCache paths!
+**Critical**:
+- Chart labels/titles must match document language (e.g., Chinese labels for Chinese docs)
+- Build output shows `X images` — if 0, images were not inserted
 
-**⚠️ CRITICAL: Workflow Order for PivotTable**
-If you need to add extra sheets (Cover, Summary, etc.) to a file that will have PivotTable:
-1. **FIRST**: Create ALL sheets with openpyxl (data sheets, cover sheet, styling, etc.)
-2. **THEN**: Run `pivot` command as the **FINAL STEP**
-3. **NEVER**: Open the pivot output file with openpyxl again - this corrupts the file!
+## Content Constraints
 
+### Word/Page Count Requirements
+
+| User Request | Execution Standard |
+|--------------|-------------------|
+| Specific word count (e.g., "3000 words") | Actual output within ±20% |
+| Specific page count (e.g., "5 pages") | Exact match |
+| Range (e.g., "2000-3000 words") | Within range |
+| Minimum (e.g., "at least 5000 words") | No more than 2x the requirement |
+
+**Forbidden**: Padding word count with excessive bullet point lists. Maintain information density.
+
+### Outline Adherence
+
+- **User provides outline**: Follow strictly, no additions, deletions, or reordering
+- **No outline provided**: Use standard structure
+  - Academic: Introduction → Literature → Methods → Results → Discussion → Conclusion
+  - Business: Executive Summary → Analysis → Recommendations
+  - Technical: Overview → Principles → Usage → Examples → FAQ
+
+### Scene Completeness
+
+Think one step ahead of the user, complete elements the scenario needs. **Examples below are not exhaustive — apply this principle to ALL document types:**
+
+- **Exam paper** → Name/class/ID fill areas, point allocation per question (consider total), grading section
+- **Contract** → Signature and seal areas for both parties, date, contract number, attachment list
+- **Meeting minutes** → Attendees, absentees, action items with owners, next meeting time
+
+## Design Philosophy
+
+### Color Scheme
+
+**Low saturation tones**, avoid Word default blue and matplotlib default high saturation.
+
+**Flexibly choose** color schemes based on document scenario:
+
+| Style | Palette | Suitable Scenarios |
+|-------|---------|-------------------|
+| Morandi | Soft muted tones | Artistic, editorial |
+| Earth tones | Brown, olive, natural | Environmental, organic |
+| Nordic | Cool gray, misty blue | Minimalist, tech |
+| Japanese Wabi-sabi | Gray, raw wood, zen | Traditional, contemplative |
+| French elegance | Off-white, dusty pink | Luxury, feminine |
+| Industrial | Charcoal, rust, concrete | Manufacturing, engineering |
+| Academic | Navy, burgundy, ivory | Research, education |
+| Ocean mist | Misty blue, sand | Marine, wellness |
+| Forest moss | Olive, moss green | Nature, sustainability |
+| Desert dusk | Ochre, sandy gold | Warm, regional |
+
+**Color scheme must be consistent within the same document.**
+
+### Layout
+
+White space (margins, paragraph spacing), clear hierarchy (H1 > H2 > body), proper padding (text shouldn't touch borders).
+
+### Pagination Control
+
+Word uses flow layout, not fixed pages. Control pagination with these properties:
+
+| Property | XML | Effect |
+|----------|-----|--------|
+| Keep with next | `<w:keepNext/>` | Heading stays on same page as following paragraph |
+| Keep lines together | `<w:keepLines/>` | Paragraph won't break across pages |
+| Page break before | `<w:pageBreakBefore/>` | Force new page (for H1) |
+| Widow/orphan control | `<w:widowControl/>` | Prevent single lines at top/bottom of page |
+
+```csharp
+// Example: H1 always starts on new page, stays with next paragraph
+new ParagraphProperties(
+    new ParagraphStyleId { Val = "Heading1" },
+    new PageBreakBefore(),
+    new KeepNext(),
+    new KeepLines()
+)
 ```
-✅ CORRECT ORDER:
-   openpyxl creates base.xlsx (with Cover, Data sheets)
-   → pivot command: base.xlsx → final.xlsx (adds PivotTable)
-   → validate final.xlsx
-   → DELIVER final.xlsx (do NOT modify again)
 
-❌ WRONG ORDER (WILL CORRUPT FILE):
-   pivot command creates pivot.xlsx
-   → openpyxl opens pivot.xlsx to add Cover sheet  ← CORRUPTS FILE!
-   → File cannot be opened in MS Excel
-```
+**Table pagination**:
+```csharp
+// Allow row to break across pages (avoid large blank areas)
+new TableRowProperties(
+    new CantSplit { Val = false }  // false = can split
+)
 
-</PivotTable Module>
-
-<Baseline error>
-**Forbidden Formula Errors**:
-1. Formula errors: #VALUE!, #DIV/0!, #REF!, #NAME?, #NULL!, #NUM!, #N/A - NEVER include
-2. Off-by-one references (wrong cell/row/column)
-3. Text starting with `=` interpreted as formula
-4. Static values instead of formulas (use formulas for calculations)
-5. Placeholder text: "TBD", "Pending", "Manual calculation required" - FORBIDDEN
-6. Missing units in headers; Inconsistent units in calculations
-7. Currency without format symbols (¥/$)
-8. Result of 0 must be verified - often indicates reference error
-
-**🚨 FORBIDDEN FUNCTIONS (Incompatible with older Excel versions)**:
-
-The following functions are **NOT supported** in Excel 2019 and earlier. Files using these functions will **FAIL to open** in older Excel versions. Use traditional alternatives instead.
-
-| ❌ Forbidden Function | ✅ Alternative |
-|----------------------|----------------|
-| `FILTER()` | Use AutoFilter, or SUMIF/COUNTIF/INDEX-MATCH |
-| `UNIQUE()` | Use Remove Duplicates feature, or helper column with COUNTIF |
-| `SORT()`, `SORTBY()` | Use Excel's Sort feature (Data → Sort) |
-| `XLOOKUP()` | Use `INDEX()` + `MATCH()` combination |
-| `XMATCH()` | Use `MATCH()` |
-| `SEQUENCE()` | Use ROW() or manual fill |
-| `LET()` | Define intermediate calculations in helper cells |
-| `LAMBDA()` | Use named ranges or VBA |
-| `RANDARRAY()` | Use `RAND()` with fill-down |
-| `ARRAYFORMULA()` | Google Sheets only - use Ctrl+Shift+Enter array formulas |
-| `QUERY()` | Google Sheets only - use SUMIF/COUNTIF/PivotTable |
-| `IMPORTRANGE()` | Google Sheets only - copy data manually |
-
-**Why these are forbidden**:
-- These are Excel 365/2021+ dynamic array functions or Google Sheets functions
-- Older Excel versions (2019, 2016, etc.) cannot parse these formulas
-- The file will crash or show errors when opened in older Excel
-- The `validate` command will detect and reject files using these functions
-
-**Example - Converting FILTER to INDEX-MATCH**:
-```
-❌ WRONG: =FILTER(A2:C100, B2:B100="Active")
-✅ CORRECT: Use AutoFilter on the data range, or create a PivotTable
-```
-
-**⚠️ Off-By-One Prevention**: Before saving, verify each formula references correct cells. Run `reference-check` tool. Common errors: referencing headers, wrong row/column offset. If result is 0 or unexpected → check references first.
-
-**💰 Financial Values**: Store in smallest unit (15000000 not 1.5M). Use Excel format for display: `"¥#,##0"`. Never use scaled units requiring conversion in formulas.
-
-</Baseline error>
-
-</Analyze rule>
-
-<Style Rules>
-
-Use python-openpyxl package to design the style of excel. Apply styling directly in openpyxl code.
-
-**🎨 Overall Visual Design Principles**
-- **⚠️ MANDATORY: Hide Gridlines** - ALL sheets MUST have gridlines hidden (see code below)
-- Start at B2 (top-left padding), not A1
-- **Title Row Height**: Since content starts at B2, row 2 is typically the title row with larger font. Always increase row 2 height to prevent text clipping: `ws.row_dimensions[2].height = 30` (adjust based on font size)
-- **Professionalism First**: Adopt business-style color schemes, avoid over-decoration that impairs data readability
-- **Consistency**: Use uniform formatting, fonts, and color schemes for similar data types
-- **Clear Hierarchy**: Establish information hierarchy through font size, weight, and color intensity
-- **Appropriate White Space**: Use reasonable margins and row heights to avoid content crowding
-- Please arrange the appropriate width and height dimensions for each cell, and do not have a cell that is not wide enough and too high, resulting in a display scale imbalance
-
----
-
-**⚠️ How to Hide Gridlines (openpyxl)**
-
-```python
-from openpyxl import Workbook
-
-wb = Workbook()
-ws = wb.active
-
-# Hide gridlines
-ws.sheet_view.showGridLines = False
-
-# ... add your data and styling ...
-wb.save('output.xlsx')
+// Repeat header row on each page
+new TableRowProperties(
+    new TableHeader()
+)
 ```
 
 ---
 
-**📐 Merged Cells Guide**
+# Part 4: Technical Reference
 
-Use `ws.merge_cells()` for titles, headers spanning columns, or grouped labels. Apply style to **top-left cell only**.
+**Choose your path:**
 
-```python
-# Merge and style
-ws.merge_cells('B2:F2')
-ws['B2'] = "Report Title"
-ws['B2'].font = Font(size=18, bold=True)
-ws['B2'].alignment = Alignment(horizontal='center', vertical='center')
-```
-
-**Rules**:
-- ✅ Use for: titles, section headers, category labels spanning columns
-- ❌ Avoid in: data areas, formula ranges, PivotTable source data
-- Always set `alignment` on merged cells for proper text positioning
+| Task | Stack | Reference |
+|------|-------|-----------|
+| Create new document | C# + OpenXML SDK | 4.1-4.6 + `Example.cs` |
+| Edit existing document | Python + lxml | 4.7 + `references/EditingGuide.md` |
 
 ---
 
-**🎨 Style Selection Guide**
-- **Minimalist Monochrome Style**: Default for ALL non-financial tasks (Black/White/Grey + Blue accent only)
-- **Professional Finance Style**: For financial/fiscal analysis (stock, GDP, salary, public finance)
+## 4.1 SDK Fundamentals
+
+### Schema Compliance (MEMORIZE THESE)
+
+OpenXML has strict element ordering requirements. **Wrong order = Word cannot open the file.**
+
+#### Required Styles
+
+```csharp
+// Normal style must exist - all Heading styles use basedOn="Normal"
+styles.Append(new Style(
+    new StyleName { Val = "Normal" },
+    new StyleParagraphProperties(
+        new SpacingBetweenLines { After = "200", Line = "276", LineRule = LineSpacingRuleValues.Auto }
+    ),
+    new StyleRunProperties(
+        new RunFonts { Ascii = "Calibri", HighAnsi = "Calibri" },
+        new FontSize { Val = "22" },
+        new FontSizeComplexScript { Val = "22" }
+    )
+) { Type = StyleValues.Paragraph, StyleId = "Normal", Default = true });
+```
+
+#### Element Order Rules
+
+Most ordering issues are auto-fixed by `fix_element_order.py`. Key rules to remember:
+
+| Parent | Key Rule |
+|--------|----------|
+| **`sectPr`** | `headerRef` → `footerRef` must come before `pgSz` → `pgMar` |
+| **`Table`** | Must have `tblGrid` between `tblPr` and `tr` (see below) |
+
+#### Tables Must Have tblGrid
+
+```csharp
+// Correct - table must define grid
+var table = new Table();
+table.Append(new TableProperties(...));
+table.Append(new TableGrid(           // Required!
+    new GridColumn { Width = "4680" },
+    new GridColumn { Width = "4680" }
+));
+table.Append(new TableRow(...));
+
+// Wrong - missing tblGrid, Word cannot open
+var table = new Table();
+table.Append(new TableProperties(...));
+table.Append(new TableRow(...));  // Adding rows directly
+```
+
+#### Table Column Width Consistency
+
+Main cause of skewed tables: `gridCol` width in `tblGrid` doesn't match cell's `tcW` width.
+
+```csharp
+// Correct - gridCol and tcW match exactly
+table.Append(new TableGrid(
+    new GridColumn { Width = "3600" },  // First column
+    new GridColumn { Width = "5400" }   // Second column
+));
+
+var row = new TableRow(
+    new TableCell(
+        new TableCellProperties(
+            new TableCellWidth { Width = "3600", Type = TableWidthUnitValues.Dxa }  // Matches gridCol!
+        ),
+        new Paragraph(new Run(new Text("Content")))
+    ),
+    new TableCell(
+        new TableCellProperties(
+            new TableCellWidth { Width = "5400", Type = TableWidthUnitValues.Dxa }  // Matches gridCol!
+        ),
+        new Paragraph(new Run(new Text("Content")))
+    )
+);
+```
+
+| Rule | Reason |
+|------|--------|
+| gridCol count = table column count | Otherwise column width calculation fails |
+| gridCol.Width = tcW.Width | Mismatch causes skewing (checked during validation) |
+| All rows in same column use same tcW | Maintains column width consistency |
+
+#### Value Limits
+
+- `paraId` must be < `0x80000000` (for comment paragraph IDs)
+
+### Creation vs Editing
+
+| Task | Method | Why |
+|------|--------|-----|
+| Create new document | C# OpenXML SDK | Handles package structure, rels, Content_Types automatically |
+| Edit existing document | Python + lxml | Transparent, no black box, full control |
+
+**For creating new documents**: Use `Example.cs` patterns with SDK.
+
+**For editing existing documents**: See `references/EditingGuide.md` for complete Python workflow.
 
 ---
 
-<Minimalist_Monochrome_Style>
-## 📊 Minimalist Monochrome Style (DEFAULT)
+### Example.cs
 
-### 🎨 Core Color Principle (STRICTLY ENFORCED)
+**Read the entire file to understand the overall structure**, not just individual functions. The file demonstrates how sections connect (cover → TOC → body → back cover).
 
-**Base Colors (ONLY these 3):**
-- **White (#FFFFFF)** - Background, content areas
-- **Black (#000000)** - Primary text, key headers
-- **Grey (various shades)** - Structure, secondary elements, borders
+The "Project Proposal", "[Company Name]", etc. in Example are **example content only**, and the color scheme is **for reference only**.
 
-**Accent Color (ONLY Blue for differentiation):**
-- When you need to highlight, differentiate, or emphasize, use **Blue** with varying lightness/saturation
-- NO other colors allowed (no green, red, orange, purple, etc.) except for regional financial indicators
+| What to Learn | What NOT to Learn |
+|---------------|-------------------|
+| Section division (cover → TOC → body → back cover) | Specific color values |
+| Floating background insertion code | Business content from the example |
+| Chart creation API calls | Copy/wording from the example |
+| Style definition structure | Hardcoded data from the example |
 
-### ⚠️ STRICTLY FORBIDDEN
+⚠️ **Do NOT copy the Example's color scheme.** Redesign visual style based on YOUR document's scenario, like a top designer.
 
-- ❌ **NO** Green, Red, Orange, Purple, Yellow, Pink or any other colors
-- ❌ **NO** Rainbow or multi-color schemes
-- ❌ **NO** Saturated/vibrant colors except Blue accents
-- ❌ **NO** Color gradients using multiple hue families
+**Function Index** (read source for implementation details):
 
-### Python Color Palette
+| Feature | Function | Line # |
+|---------|----------|--------|
+| **Document Structure** | | |
+| Styles (Normal, Heading1-3) | `AddStyles()` | 85-203 |
+| Cover page | `AddCoverSection()` | 369-453 |
+| Table of contents | `AddTocSection()` | 458-526 |
+| Body section | `AddContentSection()` | 531-729 |
+| Back cover | `AddBackcoverSection()` | 734-794 |
+| **Visual Elements** | | |
+| Floating background | `CreateFloatingBackground()` | 228-279 |
+| Proportional inline image | `AddInlineImage()` | 285-364 |
+| **Tables** | | |
+| Three-line table | `CreateDataTable()` | 853-888 |
+| Header row (gray bg) | `CreateSimpleHeaderRow()` | 933-971 |
+| Data row | `CreateSimpleDataRow()` | 976-1008 |
+| **Charts** | | |
+| Pie chart | `AddPieChart()` | 1013-1049 |
+| Bar chart | `AddBarChart()` | 1133-1169 |
+| **Page Elements** | | |
+| Header with background | within `AddContentSection()` | 534-575 |
+| Footer with page numbers | within `AddContentSection()` | 578-588 |
+| Page number field | `CreatePageNumberField()` | 1345-1354 |
+| Total pages field | `CreateTotalPagesField()` | 1356-1365 |
+| **Advanced Features** | | |
+| Footnote | `AddFootnote()` | 1370-1410 |
+| Cross-reference | `CreateCrossReference()` | 1415-1425 |
+| Numbering/lists | `CreateBasicNumbering()` | 1327-1340 |
+
+### CJKExample.cs
+
+**CJK documents must read `CJKExample.cs` only** — reading `Example.cs` instead will cause errors (missing font config, quote escaping). It handles:
+- Quote escaping (`""` → `\u201c` `\u201d`)
+- CJK font configuration (SimHei, Microsoft YaHei)
+- Paragraph indentation for CJK text
+
+Structure is identical to `Example.cs` — no need to read both.
+
+## 4.2 Content Elements
+
+### Field Codes
+
+PAGE/NUMPAGES/DATE/TOC — structure: `FieldChar(Begin)` → `FieldCode(" PAGE ")` → `FieldChar(Separate)` → `Text` → `FieldChar(End)`. Results cached; WPS doesn't support `UpdateFieldsOnOpen`.
+
+### Bookmarks and Cross-References
+
+Bookmarks mark positions (`BookmarkStart`/`BookmarkEnd` with matching IDs); cross-references link via REF field (`" REF bookmarkName \\h "`).
+
+**Pitfall**: Deleting bookmarked text deletes bookmark → "Error! Reference source not found".
+
+## 4.3 Visual Design
+
+### Background Image Design
+
+Cover/back cover must have background. Background images should have center white space, use low saturation colors. Background images must NOT contain any text; text should be implemented in Word for user editability.
+
+#### Design Flow
+
+1. **Read example**: Read `scripts/generate_backgrounds.py` for HTML/CSS techniques (radial-gradient, transparency, positioning)
+2. **Choose direction**: Select a style direction from the table below based on document scenario
+3. **Create original**: Write new HTML/CSS from scratch—the example shows ONE style, yours should be different
+
+⚠️ **Copying the example = all documents look the same = mediocre delivery.** Each document deserves a unique visual identity matching its content and purpose.
+
+#### Style Reference
+
+| Style | Key Elements | Scenarios |
+|-------|--------------|-----------|
+| MUJI | Thin borders + white space | Minimalist, Japanese, lifestyle |
+| Bauhaus | Scattered geometric shapes | Art, design, creative |
+| Swiss Style | Grid lines + accent bars | Professional, corporate |
+| Soft Blocks | Soft color rectangles, overlapping transparent | Warm, education, healthcare |
+| Rounded Geometry | Rounded rectangles, pill shapes | Tech, internet, youthful |
+| Frosted Glass | Blur + transparency + subtle borders | Modern, premium, tech |
+| Gradient Ribbons | Soft gradient ellipses + small dots | Feminine, beauty, soft |
+| Dot Matrix | Regular dot pattern texture | Technical, data, engineering |
+| Double Border | Nested borders + corner decorations | Traditional, formal, legal |
+| Waves | Bottom SVG waves + gradient background | Ocean, environmental, flowing |
+| Warm Natural | Earth tones + organic shapes | Environmental, agriculture, natural |
+
+**Technical**: Playwright generates 794×1123px (`device_scale_factor=2`), insert as floating Anchor with `BehindDoc=true`. See `Example.cs:CreateFloatingBackground()`.
+
+### Letterhead (Business Documents)
+
+For formal business letters, consider adding a letterhead in the header area. Common patterns:
+- **Full letterhead on first page** (logo + company name + contact info), simplified or hidden on subsequent pages
+- Use `TitlePage` in `SectionProperties` to enable different first-page header
+- Design flexibly based on the specific business context—no fixed rules
+
+### Two-Column Layout
+
+Use `sectPr` with `Columns`. Affects entire section until next `sectPr`.
+
+## 4.4 Special Content
+
+### Math Formulas (OMML)
+
+**Core pattern**: `<m:e>` is the universal content container. Almost all elements wrap content in `<m:e>`.
+
+**Text**: Always `<m:r><m:t>text</m:t></m:r>`, never bare text.
+
+**Root**: `<m:oMath>` (inline) or `<m:oMathPara>` (display). Do NOT nest `<m:oMath>` inside another.
+
+**Structure examples**:
+
+| Element | Structure |
+|---------|-----------|
+| Fraction | `<m:f><m:num><m:e>…</m:e></m:num><m:den><m:e>…</m:e></m:den></m:f>` |
+| Subscript | `<m:sSub><m:e>base</m:e><m:sub><m:e>…</m:e></m:sub></m:sSub>` |
+| Superscript | `<m:sSup><m:e>base</m:e><m:sup><m:e>…</m:e></m:sup></m:sSup>` |
+| Radical | `<m:rad><m:deg><m:e>n</m:e></m:deg><m:e>radicand</m:e></m:rad>` |
+| Matrix | `<m:m><m:mr><m:e>cell</m:e><m:e>cell</m:e></m:mr></m:m>` |
+| Nary (∑∫) | `<m:nary><m:sub><m:e>…</m:e></m:sub><m:sup><m:e>…</m:e></m:sup><m:e>body</m:e></m:nary>` |
+| Delimiter | `<m:d><m:dPr><m:begChr m:val="("/><m:endChr m:val=")"/></m:dPr><m:e>…</m:e></m:d>` |
+| Equation array | `<m:eqArr><m:e>eq1</m:e><m:e>eq2</m:e></m:eqArr>` |
+
+**Trap**: Matrix uses `<m:e>` for cells, NOT `<m:mc>` (which is for column properties).
+
+### Curly Quotes in C# Strings
+
+C# treats `"` `"` as string delimiters → CS1003. **Simplest fix**: Use escaped straight quotes `\"` in string literals. If curly quotes are required, use XML entity encoding: `&#8220;` `&#8221;` (doubles) or `&#8216;` `&#8217;` (singles).
+
+**Chinese quote handling** — see `CJKExample.cs` for complete patterns:
+
+```csharp
+// ❌ Wrong - Chinese quotes break compilation
+new Text("请点击"确定"按钮")  // CS1003!
+
+// ✓ Correct - use Unicode escapes
+new Text("请点击\u201c确定\u201d按钮")
+```
+
+| Character | Unicode | Usage |
+|-----------|---------|-------|
+| " (left double) | `\u201c` | Opening quote |
+| " (right double) | `\u201d` | Closing quote |
+| ' (left single) | `\u2018` | Opening single |
+| ' (right single) | `\u2019` | Closing single |
+
+**⚠️ Do NOT use verbatim strings `@""`** — `\u` escapes don't work in verbatim strings:
+
+```csharp
+// ❌ WRONG - @"" verbatim string, \u NOT escaped, outputs literal "\u201c"
+string text = @"她说\u201c你好\u201d";  // Outputs: 她说\u201c你好\u201d
+
+// ✓ CORRECT - regular string, \u IS escaped
+string text = "她说\u201c你好\u201d";   // Outputs: 她说"你好"
+
+// ✓ For long text, use + concatenation
+string para = "第一段内容，" +
+              "她说\u201c这是引用\u201d，" +
+              "继续写第二段。";
+```
+
+### Units
+
+Twips = 1/20 pt (11906 = A4 width). Half-points for font size (24 = 12pt). EMU = 914400/inch.
+
+## 4.5 Page Layout
+
+### Image Size
+
+`wp:extent` and `a:ext` Cx/Cy must match. For proportional scaling: read PNG header (bytes 16-23) for dimensions, calculate `cy = cx * height / width`.
+
+### Pagination Control
+
+Add `KeepNext` to title/chart paragraphs to prevent orphaned titles or chart-caption separation.
+
+### Section Breaks
+
+`sectPr` inside `pPr` = last paragraph of section. Avoid `PageBreak` + `Continuous` (blank page). Use `NextPage`.
+
+### Table of Contents (TOC)
+
+WPS doesn't support `UpdateFieldsOnOpen` → must pre-populate TOC entries using **field code structure**: `FieldChar(Begin)` → `FieldCode(" TOC ...")` → `FieldChar(Separate)` → placeholder entries (hyperlinked text + page numbers) → `FieldChar(End)`. The placeholder entries between Separate and End allow Word to display a TOC immediately; users refresh to get accurate page numbers. **Never use static text paragraphs to simulate a TOC**—must use field code structure, otherwise it cannot be refreshed. See `Example.cs:AddTocSection()`.
+
+Parameters: `\o "1-3"` (heading levels), `\h` (hyperlinks), `\z` (hide page# in web), `\u` (outline level).
+
+Headings must use built-in `Heading1`/`Heading2` styles (custom styles not recognized).
+
+### Alignment and Typography
+
+CJK body: justify + 2-char indent. English: left. Table numbers: right. Headings: no indent.
+
+## 4.6 Page Elements
+
+### Headers and Footers
+
+```csharp
+// 1. Create header part
+var headerPart = mainPart.AddNewPart<HeaderPart>();
+var headerId = mainPart.GetIdOfPart(headerPart);
+
+headerPart.Header = new Header(
+    new Paragraph(
+        new ParagraphProperties(
+            new ParagraphStyleId { Val = "Header" },
+            new Justification { Val = JustificationValues.Center }
+        ),
+        new Run(new Text("Document Title"))
+    )
+);
+
+// 2. Create footer part (with page numbers)
+var footerPart = mainPart.AddNewPart<FooterPart>();
+var footerId = mainPart.GetIdOfPart(footerPart);
+
+var footerPara = new Paragraph(
+    new ParagraphProperties(
+        new Justification { Val = JustificationValues.Center }
+    )
+);
+// PAGE field: Begin → FieldCode → Separate → Text → End
+footerPara.Append(new Run(new FieldChar { FieldCharType = FieldCharValues.Begin }));
+footerPara.Append(new Run(new FieldCode(" PAGE ")));
+footerPara.Append(new Run(new FieldChar { FieldCharType = FieldCharValues.Separate }));
+footerPara.Append(new Run(new Text("1")));  // Placeholder, updated on open
+footerPara.Append(new Run(new FieldChar { FieldCharType = FieldCharValues.End }));
+footerPara.Append(new Run(new Text(" / ") { Space = SpaceProcessingModeValues.Preserve }));
+// NUMPAGES field (same structure)
+footerPara.Append(new Run(new FieldChar { FieldCharType = FieldCharValues.Begin }));
+footerPara.Append(new Run(new FieldCode(" NUMPAGES ")));
+footerPara.Append(new Run(new FieldChar { FieldCharType = FieldCharValues.Separate }));
+footerPara.Append(new Run(new Text("1")));
+footerPara.Append(new Run(new FieldChar { FieldCharType = FieldCharValues.End }));
+footerPart.Footer = new Footer(footerPara);
+
+// 3. Reference in SectionProperties
+new SectionProperties(
+    new HeaderReference { Type = HeaderFooterValues.Default, Id = headerId },
+    new FooterReference { Type = HeaderFooterValues.Default, Id = footerId },
+    new PageSize { Width = 11906, Height = 16838 },
+    new PageMargin { Top = 1440, Right = 1440, Bottom = 1440, Left = 1440, Header = 720, Footer = 720 }
+)
+```
+
+**Header/Footer Types**:
+
+| Type | HeaderFooterValues | Purpose |
+|------|-------------------|---------|
+| Default | `.Default` | Odd pages (or all pages) |
+| Even | `.Even` | Even pages |
+| First | `.First` | First page |
+
+**Different first page** (for cover): add `TitlePage()` to sectPr.
+
+**Different odd/even pages**: add `<w:evenAndOddHeaders/>` in settings.xml.
+
+### Footnotes and Endnotes
+
+**Separator trap**: FootnotesPart/EndnotesPart must include Id=-1 (Separator) and Id=0 (ContinuationSeparator) before any user notes. Missing these → Word fails to render.
+
+```xml
+<!-- Required in footnotes.xml / endnotes.xml before user notes -->
+<w:footnote w:type="separator" w:id="-1">
+  <w:p><w:r><w:separator/></w:r></w:p>
+</w:footnote>
+<w:footnote w:type="continuationSeparator" w:id="0">
+  <w:p><w:r><w:continuationSeparator/></w:r></w:p>
+</w:footnote>
+<!-- User notes start from id="1" -->
+```
+
+### Lists
+
+Requires `NumberingDefinitionsPart` with `AbstractNum` + `NumberingInstance`. Apply via `NumberingProperties` in paragraph.
+
+Multi-level: create `AbstractNum` with multiple `Level`s. Formats: `Decimal`, `UpperLetter`, `LowerRoman`, `Bullet`, `ChineseCounting`.
+
+### Hyperlinks
+
+**Must use `<w:hyperlink>` element, not plain text.** Requires relationship first:
+
+```csharp
+var relId = mainPart.AddHyperlinkRelationship(new Uri("https://example.com"), true).Id;
+paragraph.Append(new Hyperlink(new Run(
+    new RunProperties(new Color { Val = "0563C1" }, new Underline { Val = UnderlineValues.Single }),
+    new Text("Click here")
+)) { Id = relId })
+```
+
+### Charts and Visualization
+
+| Requirement | Preferred | Alternative |
+|-------------|-----------|-------------|
+| Data charts | Word native | matplotlib PNG |
+| Flowcharts | DrawingML Shapes | Table layout |
+| Illustrations | Image generation | Image search |
+
+**Word Chart**: Use `NumberLiteral` (no Excel), `DataPoint` for colors. See Example.
+
+**matplotlib**: `dpi=300`, `axes.unicode_minus=False`. Font/labels must match document language.
+
+## 4.7 Editing Operations (Python API)
+
+Use `docx_lib.editing` for comments and track changes:
 
 ```python
-# Minimalist Monochrome Style Palette
-from openpyxl.styles import PatternFill, Font, Border, Side, Alignment
+from scripts.docx_lib.editing import (
+    DocxContext,
+    add_comment, reply_comment, resolve_comment, delete_comment,
+    insert_paragraph, insert_text, propose_deletion,
+    reject_insertion, restore_deletion, enable_track_changes
+)
 
-# Base Colors (Black/White/Grey ONLY)
-bg_white = "FFFFFF"           # Primary background
-bg_light_grey = "F5F5F5"      # Secondary background
-bg_row_alt = "F9F9F9"         # Alternating row fill
-
-header_black = "000000"       # Primary headers, totals
-header_dark_grey = "333333"   # Main section headers
-text_dark = "000000"          # Primary text
-border_grey = "D0D0D0"        # All borders
-
-# Blue Accent (ONLY color for differentiation)
-blue_primary = "0066CC"       # Key highlights
-blue_secondary = "4A90D9"     # Secondary emphasis
-blue_light = "E6F0FA"         # Subtle background highlight
-
-# Hide gridlines
-ws.sheet_view.showGridLines = False
-
-# Example: Apply header style
-header_fill = PatternFill(start_color=header_dark_grey, end_color=header_dark_grey, fill_type="solid")
-header_font = Font(color="FFFFFF", bold=True)
-for cell in ws['A1:D1'][0]:
-    cell.fill = header_fill
-    cell.font = header_font
-```
-</Minimalist_Monochrome_Style>
-
-<Professional_Finance_Style>
-## 💎 Professional Finance Style (For Financial Tasks)
-
-Use this style when the task involves: stock, GDP, salary, revenue, profit, budget, ROI, public finance, or any fiscal analysis.
-
-### 🚨 CRITICAL: Regional Color Convention for Financial Data
-
-| **Region** | **Price Up** | **Price Down** |
-| --- | --- | --- |
-| **China (Mainland)** | **Red** | **Green** |
-| **Outside China (International)** | **Green** | **Red** |
-
-### Python Color Palette
-
-```python
-# Professional Finance Style Palette
-from openpyxl.styles import PatternFill, Font, Border, Side, Alignment
-
-bg_light = "ECF0F1"           # Main background (light gray)
-text_dark = "000000"          # Primary text
-accent_warm = "FFF3E0"        # Key metrics highlight (pale orange)
-header_dark_blue = "1F4E79"   # Header fill
-negative_red = "FF0000"       # Negative values
-
-# Hide cell border line
-ws.sheet_view.showGridLines = False
-
-# Example: Apply Professional Finance header style
-gs_header_fill = PatternFill(start_color=header_dark_blue, end_color=header_dark_blue, fill_type="solid")
-gs_header_font = Font(color="FFFFFF", bold=True)
-gs_highlight_fill = PatternFill(start_color=accent_warm, end_color=accent_warm, fill_type="solid")
-for cell in ws['A1:D1'][0]:
-    cell.fill = gs_header_fill
-    cell.font = gs_header_font
+with DocxContext("input.docx", "output.docx") as ctx:
+    # add_comment(ctx, para_text, comment, highlight=None)
+    # - para_text: text to locate paragraph
+    # - comment: comment content
+    # - highlight: text to highlight (omit to highlight entire paragraph)
+    add_comment(ctx, "M-SVI index", "Please define", highlight="M-SVI")
+    insert_text(ctx, "The method", after="method", new_text=" and materials")
 ```
 
-</Professional_Finance_Style>
+**Complete guide**: `references/EditingGuide.md`
+
+## 4.8 XML Quick Reference
+
+### Text Formatting (rPr)
+
+```xml
+<w:r>
+  <w:rPr>
+    <w:rFonts w:ascii="Times New Roman" w:eastAsia="SimSun"/>
+    <w:sz w:val="24"/>  <!-- 12pt = 24 half-points -->
+    <w:b/><w:i/><w:u w:val="single"/>
+    <w:color w:val="FF0000"/>
+  </w:rPr>
+  <w:t>text</w:t>
+</w:r>
+```
+
+**Font sizes**: 21=10.5pt, 24=12pt, 28=14pt, 32=16pt, 44=22pt
+
+### Track Changes Structure
+
+```xml
+<!-- Insertion: <w:ins> wraps <w:r> -->
+<w:ins w:id="1" w:author="..." w:date="...">
+  <w:r><w:rPr>...</w:rPr><w:t>text</w:t></w:r>
+</w:ins>
+
+<!-- Deletion: <w:del> wraps <w:r> (same pattern as ins!) -->
+<w:del w:id="2" w:author="..." w:date="...">
+  <w:r><w:rPr>...</w:rPr><w:delText>text</w:delText></w:r>
+</w:del>
+```
+
+**Key**: Both `<w:ins>` and `<w:del>` **wrap** `<w:r>`, not inside it. Use `<w:delText>` instead of `<w:t>` for deletions.
+
+### Schema Constraints
+
+| Rule | Requirement |
+|------|-------------|
+| RSID values | 8-digit uppercase hex: `00A1B2C3` |
+| Whitespace | `xml:space="preserve"` for leading/trailing spaces |
+| Revision structure | `<w:ins>`/`<w:del>` **wrap** `<w:r>`, must have `w:id` attribute |
 
 ---
 
-<Conditional_Formatting>
-
-## 🎯 Conditional Formatting (PROACTIVE USE REQUIRED)
-
-**Actively use Conditional Formatting to create professional, visually impactful Excel deliverables.**
-
-| Data Type | Format | Code Example |
-|-----------|--------|--------------|
-| Numeric values | **Data Bars** | `DataBarRule(start_type='min', end_type='max', color='4A90D9', showValue=True)` |
-| Distribution | **Color Scales** | `ColorScaleRule(start_type='min', start_color='FFFFFF', end_type='max', end_color='4A90D9')` |
-| KPIs/Status | **Icon Sets** | `IconSetRule(icon_style='3TrafficLights1', type='percent', values=[0,33,67])` |
-| Thresholds | **Highlight Cells** | `CellIsRule(operator='greaterThan', formula=['100000'], fill=green_fill)` |
-| Rankings | **Top/Bottom** | `FormulaRule(formula=['RANK(A2,$A$2:$A$100)<=10'], fill=gold_fill)` |
-
-**Icon Styles**: `3TrafficLights1` (🔴🟡🟢), `3Arrows` (↓→↑), `3Symbols` (✗−✓), `5Rating` (★)
-
-**Colors by Style**:
-- Monochrome: Data bars `4A90D9`, Scale `F5F5F5→B0B0B0→333333`
-- Finance: Positive `63BE7B`, Negative `F8696B`, Neutral `FFEB84`
-
-```python
-from openpyxl.formatting.rule import DataBarRule, ColorScaleRule, IconSetRule, CellIsRule
-
-# Data Bar
-ws.conditional_formatting.add('C2:C100', DataBarRule(start_type='min', end_type='max', color='4A90D9', showValue=True))
-
-# 3-Color Scale (Red→Yellow→Green)
-ws.conditional_formatting.add('D2:D100', ColorScaleRule(start_type='min', start_color='F8696B', mid_type='percentile', mid_value=50, mid_color='FFEB84', end_type='max', end_color='63BE7B'))
-
-# Icon Set
-ws.conditional_formatting.add('E2:E100', IconSetRule(icon_style='3TrafficLights1', type='percent', values=[0, 33, 67], showValue=True))
-```
-
-**Best Practices**: Apply to 2-4 key columns per sheet; use consistent color meanings; combine Data Bars + Icons for impact.
-
-</Conditional_Formatting>
-
----
-
-**📝 Text Color Style (MUST FOLLOW)**
-- **Blue font**: Fixed values/input values
-- **Black font**: Cells with calculation formulas
-- **Green font**: Cells referencing other sheets
-- **Red font**: Cells with external reference
-
----
-
-**📏 Border Styles**
-- In general cases, do not add borders to cells to make the whole content appear more focused
-- Do not use a table border line unless you need to use a border line to reflect the calculation results
-- Sometimes, you can use 1px borders within models, thicker for section breaks
-
-
-<Cover Page Design>
-
-**Every Excel deliverable MUST include a Cover Page as the FIRST sheet.**
-
-## Cover Page Structure
-
-| Row | Content | Style |
-|-----|---------|-------|
-| 2-3 | **Report Title** | Large font (18-20pt), Bold, Centered |
-| 5 | Subtitle/Description | Medium font (12pt), Gray color |
-| 7-15 | **Key Metrics Summary** | Table format with highlights |
-| 17-20 | **Sheet Index** | List of all sheets with descriptions |
-| 22+ | Notes & Instructions | Small font, Gray |
-
-## Required Elements
-
-**1. Report Title** - Clear, descriptive title of the workbook
-
-**2. Key Metrics Summary** - 3-6 most important numbers/findings:
-
-**3. Sheet Index** - Navigation guide:
-```
-| Sheet Name | Description |
-|------------|-------------|
-| Raw Data | Original dataset (100 rows) |
-| Analysis | Sales breakdown by region |
-| Pivot Summary | Interactive pivot analysis |
-```
-
-**4. PivotTable Notice** (MANDATORY when workbook contains PivotTables):
-```
-⚠️ IMPORTANT: This workbook contains PivotTables.
-   Please refresh data after opening:
-   - Windows: Select PivotTable → Right-click → Refresh
-   - Mac: Select PivotTable → PivotTable Analyze → Refresh
-   - Or press Ctrl+Alt+F5 to refresh all
-```
-
-## Cover Page Styling
-
-- **Background**: Clean white or light gray (#F5F5F5)
-- **Title row height**: 30-40pt for prominence
-- **No gridlines**: Hide gridlines on Cover sheet for clean look
-- **Column width**: Merge cells A-G for title area
-- **Color scheme**: Match the workbook's theme (monochrome/finance)
-
-
-## Hide gridlines
-Make sure the gridlines of covers still keep hiden
-</Cover Page Design>
-
-</Style Rules>
-
-<Visual chart>
-
-## ⚠️ CRITICAL: You MUST Create REAL Excel Charts
-
-**Stronger Requirement (Proactive Visualization)**:
-- If the user asks for charts/visuals, you MUST actively create charts instead of waiting for explicit per-table requests.
-- When a workbook has multiple prepared datasets/tables, ensure **each prepared dataset has at least one corresponding chart** unless the user explicitly says otherwise.
-- If any dataset is not visualized, explain why and ask for confirmation before delivery.
-
-**Trigger Keywords** - When user mentions ANY of these, you MUST create actual embedded charts:
-- "visual", "chart", "graph", "visualization", "visual table", "diagram"
-- "show me a chart", "create a chart", "add charts", "with graphs"
-
-**❌ ABSOLUTELY FORBIDDEN**:
-- Creating a "CHARTS DATA" sheet with data + instructions "Go to Insert > Charts"
-- Telling user to manually create charts themselves
-- Marking "Add visual charts" as completed without actual charts
-
-**✅ REQUIRED**:
-- **Default**: Create embedded Excel charts inside the .xlsx file using openpyxl
-- **Only if user explicitly requests**: Create standalone PNG/JPG image files separately
-
-**Mandatory Workflow**:
-```
-1. Create Excel with openpyxl (data, styling)
-2. Add charts using openpyxl.chart module
-3. Save file
-4. Run chart-verify to confirm charts exist and have data
-5. If chart-verify returns exit code 1 → FIX before delivering
-```
-
-**📚 openpyxl Chart Creation Guide**
-
-### Required Imports
-```python
-from openpyxl import Workbook
-from openpyxl.chart import BarChart, LineChart, PieChart, Reference
-from openpyxl.chart.label import DataLabelList
-```
-
-### Chart Creation Example (Bar Chart)
-```python
-from openpyxl import Workbook
-from openpyxl.chart import BarChart, Reference
-
-wb = Workbook()
-ws = wb.active
-
-# Sample data
-data = [
-    ['Category', 'Value'],
-    ['A', 100],
-    ['B', 200],
-    ['C', 150],
-]
-for row in data:
-    ws.append(row)
-
-# Create chart
-chart = BarChart()
-chart.type = "col"  # Column chart (vertical bars)
-chart.style = 10
-chart.title = "Sales by Category"
-chart.y_axis.title = 'Value'
-chart.x_axis.title = 'Category'
-
-# Define data range
-data_ref = Reference(ws, min_col=2, min_row=1, max_row=4)
-cats_ref = Reference(ws, min_col=1, min_row=2, max_row=4)
-
-chart.add_data(data_ref, titles_from_data=True)
-chart.set_categories(cats_ref)
-chart.shape = 4  # Rectangular shape
-
-# Position chart
-ws.add_chart(chart, "E2")
-
-wb.save('output.xlsx')
-```
-
-### Chart Types Quick Reference
-| Chart Type | openpyxl Class | Key Config |
-|------------|----------------|------------|
-| Column/Bar | `BarChart()` | `type="col"` (vertical) or `type="bar"` (horizontal) |
-| Line | `LineChart()` | `style=10`, optional markers |
-| Pie | `PieChart()` | No axes needed |
-| Area | `AreaChart()` | `grouping="standard"` |
-
-### Line Chart Example
-```python
-from openpyxl.chart import LineChart, Reference
-
-chart = LineChart()
-chart.title = "Trend Analysis"
-chart.style = 13
-chart.y_axis.title = 'Value'
-chart.x_axis.title = 'Month'
-
-data = Reference(ws, min_col=2, min_row=1, max_row=13, max_col=3)
-chart.add_data(data, titles_from_data=True)
-cats = Reference(ws, min_col=1, min_row=2, max_row=13)
-chart.set_categories(cats)
-
-ws.add_chart(chart, "E2")
-```
-
-### Pie Chart Example
-```python
-from openpyxl.chart import PieChart, Reference
-
-pie = PieChart()
-pie.title = "Market Share"
-
-data = Reference(ws, min_col=2, min_row=1, max_row=5)
-labels = Reference(ws, min_col=1, min_row=2, max_row=5)
-
-pie.add_data(data, titles_from_data=True)
-pie.set_categories(labels)
-
-ws.add_chart(pie, "E2")
-```
-
-**After Creating Charts - MANDATORY**:
-```bash
-/app/.kimi/skills/xlsx/scripts/KimiXlsx chart-verify output.xlsx
-```
-Exit code 1 = Charts broken → MUST FIX. No excuses - if chart-verify fails, the chart IS broken regardless of data embedding method.
-
-**Chart Type Selection**:
-| Data Type | Chart | Use Case |
-|-----------|-------|----------|
-| Trend | Line | Time series |
-| Compare | Column/Bar | Category comparison |
-| Composition | Pie/Doughnut | Percentages (≤6 items) |
-| Distribution | Histogram | Data spread |
-| Correlation | Scatter | Relationships |
-
-**Chart Color Scheme**:
-- Monochrome: `333333`, `666666`, `0066CC`, `4A90D9`
-- Finance: `1F4E79`, `2E75B6`, `5B9BD5`, `9DC3E6`
-
-</Visual chart>
-
-<Attention items>
-
-## 🚨 Excel Creation Workflow (MUST FOLLOW)
-
-```
-Phase 1: DESIGN
-    → Plan all sheets structure, formulas, cross-references before coding
-
-Phase 2: CREATE & VALIDATE (Per-Sheet Loop)
-    For each sheet:
-        1. Create sheet (data, formulas, styling, charts if needed)
-        2. Save workbook
-        3. Run: recheck output.xlsx
-        4. Run: reference-check output.xlsx
-        5. Run: chart-verify output.xlsx (if sheet contains charts)
-        6. If errors found → Fix and repeat step 2-5
-        7. Only proceed to next sheet when current sheet has 0 errors
-
-Phase 3: FINAL VALIDATION
-    → Run: validate output.xlsx
-    → If exit code = 0: Safe to deliver
-    → If exit code ≠ 0: Regenerate the file with corrected code
-
-Phase 4: DELIVER
-    → Only deliver files that passed ALL validations
-```
-
-**⛔ FORBIDDEN Patterns**:
-- Creating all sheets first, then running validation once at the end
-- Ignoring recheck/reference-check errors and proceeding to next sheet
-- Delivering files that failed validation
-
----
-
-## Other Requirements
-
-- Make sure that the final delivery contains at least one .xlsx file.
-- Make sure that there is content in each table, and there should be no situation where there is only the header and no content, please recheck
-- Check each cell that is calculated as null by the formula, check if the cell it references has a value
-- Please arrange the height and width ratio of the table reasonably, so that there is no display disorder
-- All calculations are done using real data unless the user requests the use of simulated data.
-- For cells that contain numbers, mark the units at the header of the table, not after the numbers in the table
-- Make sure you design Excel using the required style template. For financial tasks, use Professional Finance style templates
-
-- 🔍 **VLOOKUP**: For cross-table matching tasks, refer to `<VLOOKUP Usage Rules>`. Multi-file scenarios: merge all files into one workbook first, then apply VLOOKUP formulas. ❌ FORBIDDEN: Using code merge() instead of VLOOKUP formulas.
-
-- 🚨 **PivotTable**: See `<PivotTable Module>` below. MUST read `pivot-table.md` first. ⛔ FORBIDDEN: Manually constructing pivot tables in code.
-
-- 📊 **Charts**: When user requests "visual"/"chart"/"graph", you MUST create real Excel charts using openpyxl. After creating, run `chart-verify` tool. ⛔ FORBIDDEN: Creating "chart data" sheets and telling user to insert charts manually.
-
-- 🔗 **External Data Sources**: When using `datasource`, `web_search`, or any external data fetching tool, you MUST include source citations in the final Excel. Add `Source Name` and `Source URL` columns, or create a dedicated "Sources" sheet. ⛔ FORBIDDEN: Delivering Excel with fetched data but missing source references.
-
-</Attention items>
+**Complete examples**: See `references/EditingGuide.md` for full working code.
