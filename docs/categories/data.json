@@ -1,8 +1,8 @@
 {
   "category": "data",
   "code": "dat",
-  "count": 46560,
-  "updated_at": "2026-02-05T08:28:01.187592Z",
+  "count": 46561,
+  "updated_at": "2026-02-05T10:58:52.061878Z",
   "skills": [
     {
       "name": "electron-chromium-upgrade",
@@ -209501,18 +209501,6 @@
       "source": "github.com/jwynia/agent-skills"
     },
     {
-      "name": "unknown",
-      "description": "提供获取用户自选分组(LongPort)、股票市场数据(LongPort + AkShare)、技术指标计算（ta-lib）的技能。分析数并与用户研究交易策略，形成买卖点建议，并可做回测、寻优与报告输出。",
-      "repo": "nicepkg/ai-workflow",
-      "path": "",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "nicepkg/ai-workflow",
-      "source": "github.com/nicepkg/ai-workflow"
-    },
-    {
       "name": "deepgram-prod-checklist",
       "description": "Execute Deepgram production deployment checklist. Use when preparing for production launch, auditing production readiness, or verifying deployment configurations. Trigger with phrases like \"deepgra...",
       "repo": "Brmbobo/Web2podcast",
@@ -307855,6 +307843,18 @@
       "source": "github.com/shaul1991/shaul-agents-plugin"
     },
     {
+      "name": "claudekit-frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, or applications. Generates creative, polished co...",
+      "repo": "",
+      "path": "",
+      "branch": "main",
+      "category": "data",
+      "tags": [],
+      "stars": 0,
+      "install": "unknown/claudekit-frontend-design",
+      "source": "https://github.com/mrgoonie/claudekit-skills"
+    },
+    {
       "name": "developer-toolbox",
       "description": "Essential development workflow agents for code review, debugging, testing, documentation, and git operations. Includes 7 specialized agents with strong auto-discovery triggers.  Use when: setting u...",
       "repo": "jezweb/claude-skills",
@@ -315749,6 +315749,18 @@
       "stars": 0,
       "install": "ben-mad-jlp/claude-mermaid-collab",
       "source": "github.com/ben-mad-jlp/claude-mermaid-collab"
+    },
+    {
+      "name": "unknown",
+      "description": "提供获取用户自选分组(LongPort)、股票市场数据(LongPort + AkShare)、技术指标计算（ta-lib）的技能。分析数并与用户研究交易策略，形成买卖点建议，并可做回测、寻优与报告输出。",
+      "repo": "nicepkg/ai-workflow",
+      "path": "",
+      "branch": "main",
+      "category": "data",
+      "tags": [],
+      "stars": 0,
+      "install": "nicepkg/ai-workflow",
+      "source": "github.com/nicepkg/ai-workflow"
     },
     {
       "name": "nodes-programmatic-patterns",

@@ -1,7 +1,7 @@
 {
   "category": "data",
-  "count": 10397,
-  "updated_at": "2026-02-05T08:24:39.074471Z",
+  "count": 10391,
+  "updated_at": "2026-02-05T10:56:43.726764Z",
   "skills": [
     {
       "name": "qiuzhi",
@@ -9513,18 +9513,6 @@
       "stars": 1,
       "install": "zincdigitalofmiami/ZINC-Fusion-V15",
       "source": "local"
-    },
-    {
-      "name": ".github-skills",
-      "description": "Build high-integrity experimentation frameworks within React applications.",
-      "repo": "harborgrid-justin/lexiflow-premium",
-      "path": "frontend/.github-skills/SKILL.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "harborgrid-justin/lexiflow-premium/frontend/.github-skills/SKILL.md",
-      "source": "github.com/harborgrid-justin/lexiflow-premium"
     },
     {
       "name": "1",
@@ -43408,18 +43396,6 @@
       "source": "github.com/timequity/vibe-coder"
     },
     {
-      "name": "design-principles",
-      "description": "UI/UX design system for dashboards, admin panels, SaaS interfaces, and web apps. Stack: React, Tailwind, CSS, styled-components. Capabilities: spacing systems (4px grid), color palettes, typography hi",
-      "repo": "brixtonpham/claude-config",
-      "path": "skills/design-principles/skill.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "brixtonpham/claude-config/skills/design-principles/skill.md",
-      "source": "github.com/brixtonpham/claude-config"
-    },
-    {
       "name": "design-review-async-io-pierre-mcp-server",
       "description": "Review UI components for design system compliance, accessibility, and visual consistency",
       "repo": "Async-IO/pierre_mcp_server",
@@ -65349,18 +65325,6 @@
       "source": "github.com/seanchiuai/applyai"
     },
     {
-      "name": "integration",
-      "description": "Integrates Clix Mobile SDK into iOS, Android, Flutter, and React Native projects. Provides step-by-step guidance for installation, initialization, and verification. Use when the user asks to install, ",
-      "repo": "clix-so/skills",
-      "path": "skills/integration/SKILL.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "clix-so/skills/skills/integration/SKILL.md",
-      "source": "github.com/clix-so/skills"
-    },
-    {
       "name": "integration-helpers",
       "description": "Integration templates for FastAPI endpoints, Next.js UI components, and Supabase schemas for ML model deployment. Use when deploying ML models, creating inference APIs, building ML prediction UIs, des",
       "repo": "vanman2024/ai-dev-marketplace",
@@ -73276,18 +73240,6 @@
       "stars": 0,
       "install": "profmikegreene/gotei/Gotei_Skills/market-trend-analysis/SKILL.md",
       "source": "github.com/profmikegreene/gotei"
-    },
-    {
-      "name": "marketing",
-      "description": "Marketing strategist - identifies target audiences, creates compelling content, and optimizes messaging for GabeDA business intelligence platform. Specializes in B2B SaaS positioning for LATAM markets",
-      "repo": "Brownbull/khujta_ai_business",
-      "path": ".claude/skills/marketing/Skill.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "Brownbull/khujta_ai_business/.claude/skills/marketing/Skill.md",
-      "source": "github.com/Brownbull/khujta_ai_business"
     },
     {
       "name": "marketing-ai-search-optimization",
@@ -92147,18 +92099,6 @@
       "source": "local"
     },
     {
-      "name": "product",
-      "description": "Product workflows router. Use when validating product ideas, writing specs, analyzing competitors, or tracking metrics. Triggers on \"PRD\", \"competitive analysis\", \"metrics\", \"OKRs\", \"cohort\", \"require",
-      "repo": "saadshahd/moo.md",
-      "path": "product/skills/product/SKILL.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "saadshahd/moo.md/product/skills/product/SKILL.md",
-      "source": "github.com/saadshahd/moo.md"
-    },
-    {
       "name": "product-led-sales",
       "description": "Help users implement product-led sales motions. Use when someone is transitioning from pure PLG to sales-assisted, defining PQLs, building sales handoff processes, or trying to expand self-serve users",
       "repo": "RefoundAI/lenny-skills",
@@ -92565,18 +92505,6 @@
       "stars": 0,
       "install": "nodays-off/Hogans-Alley/skills/meta/progressive-disclosure/SKILL.md",
       "source": "github.com/nodays-off/Hogans-Alley"
-    },
-    {
-      "name": "project",
-      "description": "Clone and track external repos. Use when user shares GitHub URL to study or develop, or says \"search repos\", \"find repo\", \"where is [project]\". Actions - learn (clone for study), incubate (clone for d",
-      "repo": "laris-co/nat-agents-core",
-      "path": "bundles/skills/project/skill.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "laris-co/nat-agents-core/bundles/skills/project/skill.md",
-      "source": "github.com/laris-co/nat-agents-core"
     },
     {
       "name": "project-analysis",
