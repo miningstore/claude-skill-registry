@@ -1,103 +1,114 @@
 ---
-name: list-skills
-description: List all available skills in Nexus with descriptions. Load when user says "list skills", "show skills", "what skills", "available skills", "skill list", "all skills", or asks what they can do with Nexus.
+description: Imported skill list_skills from openai
+name: list_skills
+signature: e4e1f78ca3d045827f2a05cfd99fae57cc7c1a1bfeba8704029108834debff35
+source: /a0/tmp/skills_research/openai/skills/.system/skill-installer/scripts/list-skills.py
 ---
 
-# List Skills
+#!/usr/bin/env python3
+"""List skills from a GitHub repo path."""
 
-Display all available skills organized by category with descriptions.
+from __future__ import annotations
 
-## Purpose
+import argparse
+import json
+import os
+import sys
+import urllib.error
 
-Help users discover available skills in Nexus. Shows both system skills (built-in) and user skills (custom) organized by category.
+from github_utils import github_api_contents_url, github_request
 
-**Time Estimate**: Instant
+DEFAULT_REPO = "openai/skills"
+DEFAULT_PATH = "skills/.curated"
+DEFAULT_REF = "main"
 
----
 
-## Workflow
+class ListError(Exception):
+    pass
 
-### Step 1: Run Skill Scanner
 
-```bash
-python 00-system/core/nexus-loader.py --list-skills
-```
+class Args(argparse.Namespace):
+    repo: str
+    path: str
+    ref: str
+    format: str
 
-Parse the JSON output to get all skills with their names and descriptions.
 
----
+def _request(url: str) -> bytes:
+    return github_request(url, "codex-skill-list")
 
-### Step 2: Organize by Category
 
-Group skills by their folder location:
+def _codex_home() -> str:
+    return os.environ.get("CODEX_HOME", os.path.expanduser("~/.codex"))
 
-| Category | Location | Description |
-|----------|----------|-------------|
-| **Learning** | `00-system/skills/learning/` | Onboarding and tutorials |
-| **Projects** | `00-system/skills/projects/` | Project management |
-| **Skill Dev** | `00-system/skills/skill-dev/` | Skill creation and sharing |
-| **System** | `00-system/skills/system/` | System utilities |
-| **Tools** | `00-system/skills/tools/` | Productivity tools |
-| **Integrations** | `00-system/skills/notion/`, `airtable/`, `beam/` | External tool connections |
-| **User Skills** | `03-skills/` | Your custom skills |
 
----
+def _installed_skills() -> set[str]:
+    root = os.path.join(_codex_home(), "skills")
+    if not os.path.isdir(root):
+        return set()
+    entries = set()
+    for name in os.listdir(root):
+        path = os.path.join(root, name)
+        if os.path.isdir(path):
+            entries.add(name)
+    return entries
 
-### Step 3: Display Skills
 
-Output format:
+def _list_skills(repo: str, path: str, ref: str) -> list[str]:
+    api_url = github_api_contents_url(repo, path, ref)
+    try:
+        payload = _request(api_url)
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404:
+            raise ListError(
+                "Skills path not found: "
+                f"https://github.com/{repo}/tree/{ref}/{path}"
+            ) from exc
+        raise ListError(f"Failed to fetch skills: HTTP {exc.code}") from exc
+    data = json.loads(payload.decode("utf-8"))
+    if not isinstance(data, list):
+        raise ListError("Unexpected skills listing response.")
+    skills = [item["name"] for item in data if item.get("type") == "dir"]
+    return sorted(skills)
 
-```
-# Available Skills
 
-## Learning (onboarding)
-- setup-goals: Personalize Nexus with your goals and role
-- setup-workspace: Configure your workspace folder structure
-- learn-projects: Tutorial on project system
-- learn-skills: Tutorial on skill system
-- learn-nexus: Advanced system mastery
+def _parse_args(argv: list[str]) -> Args:
+    parser = argparse.ArgumentParser(description="List skills.")
+    parser.add_argument("--repo", default=DEFAULT_REPO)
+    parser.add_argument(
+        "--path",
+        default=DEFAULT_PATH,
+        help="Repo path to list (default: skills/.curated)",
+    )
+    parser.add_argument("--ref", default=DEFAULT_REF)
+    parser.add_argument(
+        "--format",
+        choices=["text", "json"],
+        default="text",
+        help="Output format",
+    )
+    return parser.parse_args(argv, namespace=Args())
 
-## Projects
-- create-project: Create a new project with guided planning
-- execute-project: Work on a project systematically
-- archive-project: Archive completed projects
-- bulk-complete: Mark multiple tasks complete
 
-## System
-- close-session: Save progress and end session
-- list-skills: This skill - show all available skills
-- validate-system: Check system health
-- validate-workspace-map: Sync workspace documentation
+def main(argv: list[str]) -> int:
+    args = _parse_args(argv)
+    try:
+        skills = _list_skills(args.repo, args.path, args.ref)
+        installed = _installed_skills()
+        if args.format == "json":
+            payload = [
+                {"name": name, "installed": name in installed} for name in skills
+            ]
+            print(json.dumps(payload))
+        else:
+            for idx, name in enumerate(skills, start=1):
+                suffix = " (already installed)" if name in installed else ""
+                print(f"{idx}. {name}{suffix}")
+        return 0
+    except ListError as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
 
-## Tools
-- mental-models: 30+ thinking frameworks for decisions
-- generate-philosophy-doc: Create best practices documents
 
-## Integrations
-- notion-connect: Connect to Notion databases
-- airtable-connect: Connect to Airtable bases
-- beam-*: Beam.ai agent management (10 skills)
-
-## User Skills
-[List any skills in 03-skills/ or "None yet - say 'create skill' to add one!"]
-
----
-Tip: Say the skill name or trigger phrase to use it.
-```
-
----
-
-## Notes
-
-- User skills in `03-skills/` take priority over system skills
-- Skill triggers are in the description (e.g., "say 'create project'")
-- Some skills are internal (e.g., master skills) and not directly triggered
-
----
-
-## Success Criteria
-
-- [ ] All system skills listed by category
-- [ ] All user skills listed (or "none yet" message)
-- [ ] Each skill shows name and brief description
-- [ ] Tip provided on how to use skills
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv[1:]))

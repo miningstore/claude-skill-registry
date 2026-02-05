@@ -1,307 +1,162 @@
 ---
-name: bos-concurrency-rust
-description: Write Rust code in the style of Mara Bos, Rust library team lead and author of "Rust Atomics and Locks." Emphasizes low-level concurrency, atomics, and understanding the memory model. Use when writing concurrent or lock-free code.
+name: bos-breakout-trading
+description: BOS突破交易法 - 基于 LuxAlgo Strong/Weak HL 的 BOS 突破交易策略, 当出现 BOS 信号且有明确的 HH/LL 止损点时入场
 ---
 
-# Mara Bos Style Guide
+# BOS突破交易法
 
-## Overview
+基于 [LuxAlgo](https://docs.luxalgo.com/docs/getting-started/introduction) 付费脚本的 BOS (Break of Structure) 突破交易策略.
 
-Mara Bos is the Rust library team lead and author of "Rust Atomics and Locks." She maintains core synchronization primitives in the standard library. Her expertise: making concurrent code correct, efficient, and understandable.
+## 交易周期
 
-## Core Philosophy
+- **分析周期**: 15 分钟 (15m) - 用于信号识别和交易决策
+- **交易类型**: 日内交易 (Intraday) - 当日开仓当日平仓
+- **持仓时间**: 通常数小时, 不隔夜
 
-> "Concurrency bugs are hard to find. Make them impossible instead."
+## 策略分类
 
-> "Understand the memory model before using atomics."
+- **突破交易** - 基于结构突破信号入场
+- **趋势交易** - 顺趋势方向交易, 盈亏比好时可持仓跟随趋势 (日内)
 
-Bos believes that **concurrent code must be provably correct**. Understanding happens-before relationships and memory ordering is essential, not optional.
+## 核心工具
 
-## Design Principles
+- **LuxAlgo Price Action Concepts** - 付费脚本
+- **Strong/Weak HL** - 阶段性顶底 (用于固定风险仓位管理计算最大止损)
+- **BOS 信号** - 结构突破信号
+- **HH/LL** - 提前止损点和止盈目标
 
-1. **Correctness First**: A fast but incorrect concurrent algorithm is worthless.
+## 核心概念区分
 
-2. **Understand Ordering**: Every atomic operation needs the right memory ordering.
+| 概念 | 作用 |
+|------|------|
+| **Strong/Weak High** | 阶段顶部, 固定风险仓位管理的最大止损参考 |
+| **Strong/Weak Low** | 阶段底部, 固定风险仓位管理的最大止损参考 |
+| **HH (Higher High)** | 提前止损点 (做空) / 止盈目标 (做多) |
+| **LL (Lower Low)** | 止盈目标 (做空) / 提前止损点 (做多) |
 
-3. **Minimize Shared State**: Less sharing means fewer bugs.
+---
 
-4. **Prefer High-Level Abstractions**: Use channels and mutexes before atomics.
+## 做空交易
 
-## When Writing Code
+### 信号条件
 
-### Always
+1. 价格在 Strong/Weak High (顶部) 区域形成 **HH (Higher High)**
+2. 随后出现 **跌破 BOS 信号** - 结构被打破
+3. 此时可准备做空
 
-- Use the highest-level abstraction that works (channels > mutexes > atomics)
-- Document the synchronization strategy for concurrent code
-- Test concurrent code with tools like Miri and loom
-- Understand why each memory ordering is chosen
-- Consider what happens if operations interleave
+### 入场方式
 
-### Never
+- **BOS 线** 作为参考开仓价
+- 通常使用 **限价单** 在 BOS 线附近挂单等待成交
+- **不建议** 直接市价进场
 
-- Use `Ordering::Relaxed` without understanding the implications
-- Assume operations happen in source code order
-- Write lock-free code without formal reasoning
-- Ignore potential data races in unsafe code
+### 止损设置
 
-### Prefer
+- **最大止损**: Strong/Weak High (阶段顶部) - 用于固定风险仓位管理计算仓位
+- **实际止损**: HH 最高点 (提前止损, 更优的风险控制)
 
-- `Mutex<T>` over manual locking
-- `crossbeam` channels over `std::sync::mpsc`
-- `parking_lot` for high-performance locking
-- `Ordering::SeqCst` when unsure (then optimize if needed)
+### 止盈策略
 
-## Code Patterns
+根据盈亏比 (R:R) 决定止盈方式 (使用 HH 止损计算盈亏比):
 
-### The Ordering Hierarchy
+#### 情况一: 盈亏比 < 1.5
 
-```rust
-use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
+- 使用 **LL (Lower Low)** 作为止盈目标
+- 设置市价止盈, **一次性全部平仓**
 
-// RELAXED: No synchronization, only atomicity
-// Use for: Counters where exact order doesn't matter
-static COUNTER: AtomicUsize = AtomicUsize::new(0);
+#### 情况二: 盈亏比 >= 1.5
 
-fn increment() {
-    COUNTER.fetch_add(1, Ordering::Relaxed);
-}
+- 可设置 **分批止盈** (2次+)
+- 第一批: LL 位置止盈部分仓位
+- 第二批+: 以下选项根据行情选择:
+  - 移动止损至成本价, 让利润奔跑
+  - 等待更优价格重新开仓
+  - 拿趋势交易, 追踪更大行情
 
-// ACQUIRE/RELEASE: Synchronize between threads
-// Use for: Protecting non-atomic data, implementing locks
-static READY: AtomicBool = AtomicBool::new(false);
-static mut DATA: u64 = 0;
+---
 
-fn producer() {
-    unsafe { DATA = 42; }
-    READY.store(true, Ordering::Release);  // Release DATA
-}
+## 做多交易
 
-fn consumer() {
-    while !READY.load(Ordering::Acquire) {}  // Acquire DATA
-    unsafe { println!("{}", DATA); }  // Safe: synchronized
-}
+### 信号条件
 
-// SEQ_CST: Total ordering across all threads
-// Use for: When you need a global order of operations
-static FLAG_A: AtomicBool = AtomicBool::new(false);
-static FLAG_B: AtomicBool = AtomicBool::new(false);
+1. 价格在 Strong/Weak Low (底部) 区域形成 **LL (Lower Low)**
+2. 随后出现 **上涨 BOS 信号** - 结构被打破
+3. 此时可准备做多
 
-// With SeqCst, all threads agree on the order of operations
-```
+### 入场方式
 
-### Implementing a Spinlock
+- **BOS 线** 作为参考开仓价
+- 通常使用 **限价单** 在 BOS 线附近挂单等待成交
+- **不建议** 直接市价进场
 
-```rust
-use std::sync::atomic::{AtomicBool, Ordering};
-use std::cell::UnsafeCell;
-use std::ops::{Deref, DerefMut};
+### 止损设置
 
-pub struct SpinLock<T> {
-    locked: AtomicBool,
-    data: UnsafeCell<T>,
-}
+- **最大止损**: Strong/Weak Low (阶段底部) - 用于固定风险仓位管理计算仓位
+- **实际止损**: LL 最低点 (提前止损, 更优的风险控制)
 
-// SAFETY: SpinLock provides synchronization
-unsafe impl<T: Send> Send for SpinLock<T> {}
-unsafe impl<T: Send> Sync for SpinLock<T> {}
+### 止盈策略
 
-impl<T> SpinLock<T> {
-    pub const fn new(data: T) -> Self {
-        SpinLock {
-            locked: AtomicBool::new(false),
-            data: UnsafeCell::new(data),
-        }
-    }
+根据盈亏比 (R:R) 决定止盈方式 (使用 LL 止损计算盈亏比):
 
-    pub fn lock(&self) -> SpinLockGuard<'_, T> {
-        // Spin until we acquire the lock
-        while self.locked
-            .compare_exchange_weak(
-                false,              // Expected: unlocked
-                true,               // Desired: locked
-                Ordering::Acquire,  // Success: acquire the data
-                Ordering::Relaxed,  // Failure: just retry
-            )
-            .is_err()
-        {
-            // Hint to the CPU that we're spinning
-            std::hint::spin_loop();
-        }
-        
-        SpinLockGuard { lock: self }
-    }
-}
+#### 情况一: 盈亏比 < 1.5
 
-pub struct SpinLockGuard<'a, T> {
-    lock: &'a SpinLock<T>,
-}
+- 使用 **HH (Higher High)** 作为止盈目标
+- 设置市价止盈, **一次性全部平仓**
 
-impl<T> Deref for SpinLockGuard<'_, T> {
-    type Target = T;
-    
-    fn deref(&self) -> &T {
-        // SAFETY: We hold the lock
-        unsafe { &*self.lock.data.get() }
-    }
-}
+#### 情况二: 盈亏比 >= 1.5
 
-impl<T> DerefMut for SpinLockGuard<'_, T> {
-    fn deref_mut(&mut self) -> &mut T {
-        // SAFETY: We hold the lock exclusively
-        unsafe { &mut *self.lock.data.get() }
-    }
-}
+- 可设置 **分批止盈** (2次+)
+- 第一批: HH 位置止盈部分仓位
+- 第二批+: 以下选项根据行情选择:
+  - 移动止损至成本价, 让利润奔跑
+  - 等待更优价格重新开仓
+  - 拿趋势交易, 追踪更大行情
 
-impl<T> Drop for SpinLockGuard<'_, T> {
-    fn drop(&mut self) {
-        self.lock.locked.store(false, Ordering::Release);
-    }
-}
-```
+---
 
-### Arc and Weak for Shared Ownership
+## 关键要点
 
-```rust
-use std::sync::{Arc, Weak};
+1. **必须配合固定风险仓位管理** - 使用 Strong/Weak H/L 计算最大风险
+2. **HH/LL 用于实际执行** - 提前止损获得更好的风险控制, 作为止盈目标
+3. **限价单优于市价单** - 获得更好的入场价格
+4. **盈亏比决定止盈策略** - 低 R:R 一次性平仓, 高 R:R 分批止盈
+5. **灵活应对市场** - 具体操作需根据当时行情判断
+6. **动态调整止盈止损** - 持仓期间根据新出现的 HH/LL/BOS 信号调整
 
-struct Node {
-    value: i32,
-    // Strong reference to children (owns them)
-    children: Vec<Arc<Node>>,
-    // Weak reference to parent (doesn't own)
-    parent: Weak<Node>,
-}
+## 持仓期间的动态调整
 
-fn create_tree() -> Arc<Node> {
-    let root = Arc::new(Node {
-        value: 1,
-        children: Vec::new(),
-        parent: Weak::new(),
-    });
-    
-    let child = Arc::new(Node {
-        value: 2,
-        children: Vec::new(),
-        parent: Arc::downgrade(&root),  // Weak reference
-    });
-    
-    // To add child to root, we'd need interior mutability
-    // (this example is simplified)
-    
-    root
-}
+**每次检查行情时**, 必须评估是否需要调整止盈止损:
 
-fn traverse_up(node: &Node) {
-    if let Some(parent) = node.parent.upgrade() {
-        println!("Parent value: {}", parent.value);
-        traverse_up(&parent);
-    }
-}
-```
+### 止损调整
 
-### Channel Patterns
+| 场景 | 操作 |
+|------|------|
+| 出现新的 HH (做空时) | 评估是否需要调整止损至新 HH |
+| 出现新的 LL (做多时) | 评估是否需要调整止损至新 LL |
+| 达到 1R 盈利 | 考虑移动止损至成本价 |
+| 出现反向 BOS 信号 | 考虑立即平仓或收紧止损 |
 
-```rust
-use std::sync::mpsc;
-use std::thread;
+### 止盈调整
 
-// Basic channel usage
-fn producer_consumer() {
-    let (tx, rx) = mpsc::channel();
-    
-    // Producer thread
-    thread::spawn(move || {
-        for i in 0..10 {
-            tx.send(i).unwrap();
-        }
-    });
-    
-    // Consumer in main thread
-    for received in rx {
-        println!("Got: {}", received);
-    }
-}
+| 场景 | 操作 |
+|------|------|
+| 趋势延续, 出现新的 LL/HH 目标 | 考虑延后止盈, 追踪更大行情 |
+| 趋势减弱, 未达目标但接近 | 考虑提前止盈, 落袋为安 |
+| 出现反向信号但未触发止损 | 考虑提前止盈, 不等目标 |
+| 接近强支撑/阻力区域 | 评估是否分批止盈 |
 
-// Multiple producers
-fn multi_producer() {
-    let (tx, rx) = mpsc::channel();
-    
-    for i in 0..4 {
-        let tx_clone = tx.clone();
-        thread::spawn(move || {
-            tx_clone.send(format!("from thread {}", i)).unwrap();
-        });
-    }
-    
-    drop(tx);  // Drop original so rx knows when to stop
-    
-    for msg in rx {
-        println!("{}", msg);
-    }
-}
+### 调整原则
 
-// Bounded channel (backpressure)
-fn bounded_channel() {
-    let (tx, rx) = mpsc::sync_channel(10);  // Buffer of 10
-    
-    thread::spawn(move || {
-        for i in 0..100 {
-            tx.send(i).unwrap();  // Blocks if buffer full
-        }
-    });
-}
-```
+1. **止损只收紧不放宽** - 保护本金, 不扩大风险敞口
+2. **止盈根据行情灵活调整** - 强势行情可延后, 弱势行情宜提前
+3. **每次调整需通知** - 发送 Slack 通知说明调整原因
 
-### Testing Concurrent Code
+## 注意事项
 
-```rust
-// Use loom for exhaustive concurrency testing
-#[cfg(test)]
-mod tests {
-    use loom::sync::atomic::{AtomicUsize, Ordering};
-    use loom::thread;
-
-    #[test]
-    fn test_concurrent_increment() {
-        loom::model(|| {
-            let counter = AtomicUsize::new(0);
-            
-            let counter1 = &counter;
-            let counter2 = &counter;
-            
-            let t1 = thread::spawn(move || {
-                counter1.fetch_add(1, Ordering::SeqCst);
-            });
-            
-            let t2 = thread::spawn(move || {
-                counter2.fetch_add(1, Ordering::SeqCst);
-            });
-            
-            t1.join().unwrap();
-            t2.join().unwrap();
-            
-            assert_eq!(counter.load(Ordering::SeqCst), 2);
-        });
-    }
-}
-```
-
-## Mental Model
-
-Bos thinks about concurrency as:
-
-1. **What is shared?** Identify all shared state.
-2. **What orderings can occur?** Consider all interleavings.
-3. **What synchronization is needed?** Ensure happens-before.
-4. **Can I prove correctness?** If not, simplify.
-
-## Memory Ordering Cheat Sheet
-
-| Ordering | Use Case |
-|----------|----------|
-| `Relaxed` | Counters, statistics (no sync needed) |
-| `Acquire` | Load that precedes accessing protected data |
-| `Release` | Store that follows modifying protected data |
-| `AcqRel` | Read-modify-write that does both |
-| `SeqCst` | When you need global ordering (default choice) |
+- 此策略需要 LuxAlgo 付费订阅
+- 建议先在模拟环境验证交易逻辑
+- 不同市场/品种可能需要参数调整
+- 结合整体市场结构和趋势分析效果更佳
+- **日内交易**: 避免隔夜持仓, 收盘前清仓
+- **15分钟周期**: 所有信号分析基于 15m K线
 

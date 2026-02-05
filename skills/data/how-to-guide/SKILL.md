@@ -1,224 +1,125 @@
 ---
-name: how-to-guide
-description: Create comprehensive how-to guides and tutorials. Use when the user needs step-by-step instructional content, tutorials, documentation, or educational guides.
+description: Imported skill how_to_guide from openai
+name: how_to_guide
+signature: 5c13ac240bf07a0575b1295a6c5d7f95d0112702652d92870a9858e3c74033e7
+source: /a0/tmp/skills_research/openai/skills/.curated/notion-knowledge-capture/examples/how-to-guide.md
 ---
 
-# How-To Guide Creator
+# Example: How-To Guide from Discussion
 
-Create clear, actionable how-to guides that help readers achieve specific outcomes through step-by-step instructions.
+**User Request**: "Save our discussion about deploying to production as a how-to guide"
 
-## Before Writing
+## Workflow
 
-1. **Read context profiles**:
-   - `/context/voice-dna.json` - Maintain authentic voice
-   - `/context/icp.json` - Match reader's skill level
-   - `/context/business-profile.json` - Align with expertise areas
+### 1. Extract Content from Chat
+From conversation, identified:
+- Deployment prerequisites
+- Step-by-step procedure
+- Common issues and solutions
+- Best practices and tips
 
-2. **Determine guide scope** and reader prerequisites
+### 2. Structure as How-To
+Organized into:
+- Overview & prerequisites
+- Numbered deployment steps
+- Verification steps
+- Troubleshooting section
+- Related resources
 
-## Guide Types
-
-### Type 1: Quick Tutorial (500-1,000 words)
-For simple, focused tasks
-
+### 3. Find Location
 ```
-- Title: How to [Do Specific Thing]
-- Intro: 2-3 sentences
-- Prerequisites: Bulleted list
-- Steps: 3-7 steps
-- Conclusion: 1-2 sentences
+Notion:notion-search
+query: "deployment documentation"
 ```
+Found: Engineering Wiki → Deployment section
 
-### Type 2: Comprehensive Guide (1,500-3,000 words)
-For complex processes
-
+### 4. Create Guide
 ```
-- Title
-- Introduction (why this matters)
-- Prerequisites
-- Overview of what we'll cover
-- Main content (sectioned steps)
-- Troubleshooting common issues
-- Next steps
-- Resources
+Notion:notion-create-pages
+parent: { page_id: "deployment-section-id" }
 ```
 
-### Type 3: Ultimate Guide (3,000+ words)
-For deep-dive educational content
-
-```
-- Title
-- Table of contents
-- Introduction
-- Background/Context
-- Prerequisites
-- Detailed sections with substeps
-- Examples and case studies
-- Common mistakes
-- FAQ
-- Resources and tools
-- Conclusion and next steps
-```
-
-## Guide Structure Template
+## Output
 
 ```markdown
-# How to [Achieve Specific Outcome]
-
-[One-paragraph introduction: what they'll learn and why it matters]
-
-## Prerequisites
-
-Before you start, make sure you have:
-- [Requirement 1]
-- [Requirement 2]
-- [Requirement 3]
+# How to Deploy to Production
 
 ## Overview
+Production deployment using GitHub Actions with zero-downtime rolling updates.
+**Time Required**: 15-20 minutes | **Complexity**: Intermediate
 
-In this guide, you'll learn:
-1. [What they'll accomplish in section 1]
-2. [What they'll accomplish in section 2]
-3. [What they'll accomplish in section 3]
+## Prerequisites
+- [ ] PR approved and merged to main
+- [ ] All CI tests passing
+- [ ] Database migrations reviewed
+- [ ] Feature flags configured
 
-**Time required**: [Estimate]
-**Difficulty**: [Beginner/Intermediate/Advanced]
+## Deployment Steps
 
----
+1. **Verify main branch is ready**
+   ```bash
+   git checkout main && git pull
+   ```
 
-## Step 1: [Action-Oriented Title]
+2. **Tag release**
+   ```bash
+   git tag -a v1.2.3 -m "Release v1.2.3"
+   git push origin v1.2.3
+   ```
 
-[Brief context for why this step matters]
+3. **Trigger deployment**
+   - GitHub Actions auto-starts from tag push
+   - Monitor: https://github.com/org/repo/actions
 
-### What to do:
+4. **Database migrations** (if needed)
+   - Auto-run in GitHub Actions
+   - Check logs for completion
 
-1. [Specific action]
-2. [Specific action]
-3. [Specific action]
+5. **Verify deployment**
+   - Wait for health checks (2-3 min)
+   - Test key endpoints
+   - Check error rates in Datadog
 
-### Example:
-
-[Concrete example of this step]
-
-### Common mistakes:
-
-- [Mistake to avoid]
-- [Mistake to avoid]
-
----
-
-## Step 2: [Action-Oriented Title]
-
-[Continue pattern...]
-
----
+## Verification Checklist
+- [ ] All pods healthy in k8s dashboard
+- [ ] Error rate < 0.1% in last 10 min
+- [ ] Response time p95 < 500ms
+- [ ] Test login flow
+- [ ] Check Slack #alerts channel
 
 ## Troubleshooting
 
-### Issue: [Common Problem]
-**Solution**: [How to fix]
+**Health checks failing**
+→ Check pod logs: `kubectl logs -f deployment/api -n production`
 
-### Issue: [Common Problem]
-**Solution**: [How to fix]
+**Migration errors**
+→ Rollback: Revert tag, migrations auto-rollback
 
----
+**High error rate**
+→ Emergency rollback: Previous tag auto-deploys via GitHub Actions
 
-## Next Steps
+## Best Practices
+- Deploy during low-traffic hours (2-4am PST)
+- Have 2 engineers available
+- Monitor for 30 min post-deploy
+- Update #engineering Slack with deploy notice
 
-Now that you've [accomplished goal], you can:
-- [Next logical step 1]
-- [Next logical step 2]
-- [Advanced option]
-
----
-
-## Resources
-
-- [Useful tool or link]
-- [Useful tool or link]
-- [Related guide]
+## Related Docs
+- <mention-page url="...">Rollback Procedure</mention-page>
+- <mention-page url="...">Database Migration Guide</mention-page>
 ```
 
-## Writing Guidelines
-
-### Titles
-- Start with "How to"
-- Include the specific outcome
-- Be specific, not vague
-- Examples:
-  - ✓ "How to Set Up a Claude Code Writing System in 30 Minutes"
-  - ✗ "How to Use AI for Writing"
-
-### Prerequisites
-- Be explicit about what's needed
-- Include skill level
-- List tools/accounts required
-- Link to prerequisite guides if needed
-
-### Steps
-- One action per step
-- Start with action verb
-- Include the "why" briefly
-- Show don't just tell
-- Include examples/screenshots where helpful
-
-### Examples
-- Use real, specific examples
-- Show before/after when possible
-- Include edge cases
-- Make them relatable to ICP
-
-### Formatting
-- Plenty of white space
-- Headers for scanability
-- Numbered steps for sequences
-- Bullets for unordered items
-- Bold key terms
-- Code blocks for technical content
-
-## Output Format
-
+### 5. Make Discoverable
 ```
-TITLE: How to [Specific Outcome]
-TYPE: [Quick/Comprehensive/Ultimate]
-TARGET LENGTH: [Word count]
-SKILL LEVEL: [Beginner/Intermediate/Advanced]
-TIME TO COMPLETE: [Estimate]
-
----
-
-[FULL GUIDE CONTENT]
-
----
-
-SUMMARY:
-- Steps covered: [Number]
-- Key outcome: [What they can now do]
-- Next recommended guide: [If applicable]
+Notion:notion-update-page
+page_id: "engineering-wiki-homepage"
+command: "insert_content_after"
 ```
+Added link in Engineering Wiki → How-To Guides section
 
-## Quality Checklist
-
-Before delivering:
-
-- [ ] Clear, specific title
-- [ ] Prerequisites listed
-- [ ] Logical step progression
-- [ ] Each step is actionable
-- [ ] Examples included
-- [ ] Common mistakes addressed
-- [ ] Troubleshooting section
-- [ ] Next steps provided
-- [ ] Matches voice DNA
-- [ ] Appropriate for ICP skill level
-
-## Common Mistakes to Avoid
-
-- Assuming knowledge not in prerequisites
-- Steps that are too big (break them down)
-- Missing the "why" behind steps
-- No examples or visuals
-- Jargon without explanation
-- Skipping edge cases
-- No troubleshooting help
-- Weak conclusion
+## Key Success Factors
+- Captured tribal knowledge from discussion
+- Structured as actionable steps
+- Included troubleshooting from experience
+- Made discoverable by linking from wiki index
+- Added metadata (time, complexity)
