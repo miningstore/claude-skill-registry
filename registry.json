@@ -142290,9 +142290,7 @@
     },
     {
       "name": "advanced-skill",
-      "description": [
-        "Brief description - this triggers auto-loading when relevant"
-      ],
+      "description": "Brief description - this triggers auto-loading when relevant",
       "repo": "medride/claude-code-research",
       "path": "templates/skills/advanced-skill/SKILL.md.template",
       "branch": "main",
@@ -216445,9 +216443,7 @@
     },
     {
       "name": "basic-skill",
-      "description": [
-        "Brief description - this triggers auto-loading when relevant"
-      ],
+      "description": "Brief description - this triggers auto-loading when relevant",
       "repo": "medride/claude-code-research",
       "path": "templates/skills/basic-skill/SKILL.md.template",
       "branch": "main",
@@ -347650,9 +347646,7 @@
     },
     {
       "name": "database-design",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/database-design",
       "branch": "main",
@@ -374725,9 +374719,7 @@
     },
     {
       "name": "device-management-module",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/device-management-module/SKILL.md",
       "branch": "main",
@@ -374739,9 +374731,7 @@
     },
     {
       "name": "device-management-module",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/device-management-module",
       "branch": "main",
@@ -545504,9 +545494,7 @@
     },
     {
       "name": "jeecgboot-starter",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/jeecgboot-starter/SKILL.md",
       "branch": "main",
@@ -545518,9 +545506,7 @@
     },
     {
       "name": "jeecgboot-starter",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/jeecgboot-starter",
       "branch": "main",
@@ -645285,9 +645271,7 @@
     },
     {
       "name": "mybatis-debugging",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/mybatis-debugging/SKILL.md",
       "branch": "main",
@@ -645299,9 +645283,7 @@
     },
     {
       "name": "mybatis-debugging",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/mybatis-debugging",
       "branch": "main",
@@ -721272,9 +721254,7 @@
     },
     {
       "name": "postgresql-optimization",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/postgresql-optimization",
       "branch": "main",
@@ -813722,9 +813702,7 @@
     },
     {
       "name": "safety-training-workflow",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/safety-training-workflow/SKILL.md",
       "branch": "main",
@@ -813736,9 +813714,7 @@
     },
     {
       "name": "safety-training-workflow",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/safety-training-workflow",
       "branch": "main",
@@ -935631,9 +935607,7 @@
     },
     {
       "name": "thesis-ai-integration",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/thesis-ai-integration/SKILL.md",
       "branch": "main",
@@ -935645,9 +935619,7 @@
     },
     {
       "name": "thesis-ai-integration",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/thesis-ai-integration",
       "branch": "main",
@@ -994045,9 +994017,7 @@
     },
     {
       "name": "vue3-components",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/vue3-components/SKILL.md",
       "branch": "main",
@@ -994059,9 +994029,7 @@
     },
     {
       "name": "vue3-components",
-      "description": [
-        "需要填写描述"
-      ],
+      "description": "需要填写描述",
       "repo": "Boboc135612/skills",
       "path": "skills/vue3-components",
       "branch": "main",
@@ -995804,13 +995772,7 @@
     },
     {
       "name": "watermelondb-model",
-      "description": [
-        {
-          "TODO": "Complete and informative explanation of what the skill does and when to use it. Include WHEN to use this skill - specific scenarios"
-        },
-        "file types",
-        "or tasks that trigger it."
-      ],
+      "description": "{\"TODO\": \"Complete and informative explanation of what the skill does and when to use it. Include WHEN to use this skill - specific scenarios\"} file types or tasks that trigger it.",
       "repo": "jchaselubitz/drill-app",
       "path": ".claude/skills/watermelondb-model",
       "branch": "main",
