@@ -1,7 +1,7 @@
 {
   "category": "development",
-  "count": 10885,
-  "updated_at": "2026-02-06T07:01:02.105049Z",
+  "count": 10875,
+  "updated_at": "2026-02-10T08:39:12.676086Z",
   "skills": [
     {
       "name": "update-docs-vercel-next-js",
@@ -268,18 +268,6 @@
       "stars": 27580,
       "install": "nrwl/nx/.claude/skills/run-nx-generator",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "rag-implementation-wshobson-agents",
-      "description": "Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded AI, building document Q&A systems, or integr",
-      "repo": "wshobson/agents",
-      "path": "plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 26628,
-      "install": "wshobson/agents/plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
-      "source": "github.com/wshobson/agents"
     },
     {
       "name": "category",
@@ -640,18 +628,6 @@
       "source": "github.com/antvis/G2"
     },
     {
-      "name": "planning-with-files-othmanadi-planning-with-files",
-      "description": "Implements Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md. Use when starting complex multi-step tasks, research projects, or any task requiring >",
-      "repo": "OthmanAdi/planning-with-files",
-      "path": ".codex/skills/planning-with-files/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 11116,
-      "install": "OthmanAdi/planning-with-files/.codex/skills/planning-with-files/SKILL.md",
-      "source": "github.com/OthmanAdi/planning-with-files"
-    },
-    {
       "name": "pr-workflow-esphome-esphome",
       "description": "Create pull requests for esphome. Use when creating PRs, submitting changes, or preparing contributions.",
       "repo": "esphome/esphome",
@@ -997,30 +973,6 @@
       "source": "github.com/clawdbot/clawdbot"
     },
     {
-      "name": "cirq-k-dense-ai-claude-scientific-s",
-      "description": "Google quantum computing framework. Use when targeting Google Quantum AI hardware, designing noise-aware circuits, or running quantum characterization experiments. Best for Google hardware, noise mode",
-      "repo": "K-Dense-AI/claude-scientific-skills",
-      "path": "scientific-skills/cirq/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 6989,
-      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/cirq/SKILL.md",
-      "source": "github.com/K-Dense-AI/claude-scientific-skills"
-    },
-    {
-      "name": "flowio-k-dense-ai-claude-scientific-s",
-      "description": "Parse FCS (Flow Cytometry Standard) files v2.0-3.1. Extract events as NumPy arrays, read metadata/channels, convert to CSV/DataFrame, for flow cytometry data preprocessing.",
-      "repo": "K-Dense-AI/claude-scientific-skills",
-      "path": "scientific-skills/flowio/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 6989,
-      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/flowio/SKILL.md",
-      "source": "github.com/K-Dense-AI/claude-scientific-skills"
-    },
-    {
       "name": "frontend-dev-guidelines",
       "description": "Frontend development guidelines for React/TypeScript applications. Modern patterns including Suspense, lazy loading, useSuspenseQuery, file organization with features directory, MUI v7 styling, TanSta",
       "repo": "diet103/claude-code-infrastructure-showcase",
@@ -1299,18 +1251,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "research-parcadei-continuous-claude-v3",
-      "description": "Document codebase as-is with thoughts directory for historical context",
-      "repo": "parcadei/Continuous-Claude-v3",
-      "path": ".claude/skills/research/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 3392,
-      "install": "parcadei/Continuous-Claude-v3/.claude/skills/research/SKILL.md",
-      "source": "github.com/parcadei/Continuous-Claude-v3"
-    },
-    {
       "name": "review-parcadei-continuous-claude-v3",
       "description": "Comprehensive code review workflow - parallel specialized reviews → synthesis",
       "repo": "parcadei/Continuous-Claude-v3",
@@ -1320,18 +1260,6 @@
       "tags": [],
       "stars": 3392,
       "install": "parcadei/Continuous-Claude-v3/.claude/skills/review/SKILL.md",
-      "source": "github.com/parcadei/Continuous-Claude-v3"
-    },
-    {
-      "name": "slash-commands-parcadei-continuous-claude-v3",
-      "description": "Create and use Claude Code slash commands - quick prompts, bash execution, file references",
-      "repo": "parcadei/Continuous-Claude-v3",
-      "path": ".claude/skills/slash-commands/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 3392,
-      "install": "parcadei/Continuous-Claude-v3/.claude/skills/slash-commands/SKILL.md",
       "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
@@ -5492,18 +5420,6 @@
       "tags": [],
       "stars": 114,
       "install": "aiskillstore/marketplace/skills/dnyoussef/sop-code-review/SKILL.md",
-      "source": "github.com/aiskillstore/marketplace"
-    },
-    {
-      "name": "testing-aiskillstore-marketplace",
-      "description": "Guide for testing practices and frameworks",
-      "repo": "aiskillstore/marketplace",
-      "path": "skills/5t111111/testing/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 114,
-      "install": "aiskillstore/marketplace/skills/5t111111/testing/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
     },
     {
@@ -18003,18 +17919,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "api-development-thamjiahe-claude-prompt-engine",
-      "description": "Build REST APIs with proper error handling, status codes, request validation, response formatting, and rate limiting. Apply when creating API routes, handling errors, validating input, or designing AP",
-      "repo": "ThamJiaHe/claude-prompt-engineering-guide",
-      "path": "skills/examples/api-development-skill.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 18,
-      "install": "ThamJiaHe/claude-prompt-engineering-guide/skills/examples/api-development-skill.md",
-      "source": "github.com/ThamJiaHe/claude-prompt-engineering-guide"
-    },
-    {
       "name": "architecture-introspector",
       "description": "Introspect and analyze software architectures using first principles thinking, SpaceX's 5-step engineering methodology (Question, Delete, Simplify, Accelerate, Automate), and software modularity princ",
       "repo": "mahidalhan/skilled-intelligence-marketplace",
@@ -18118,18 +18022,6 @@
       "source": "local"
     },
     {
-      "name": "seo-optimization",
-      "description": "Implement Next.js SEO with metadata, structured data, sitemaps, Open Graph tags, and technical SEO. Apply when optimizing pages for search engines, adding social sharing, or improving discoverability.",
-      "repo": "ThamJiaHe/claude-prompt-engineering-guide",
-      "path": "skills/examples/seo-optimization-skill.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 18,
-      "install": "ThamJiaHe/claude-prompt-engineering-guide/skills/examples/seo-optimization-skill.md",
-      "source": "github.com/ThamJiaHe/claude-prompt-engineering-guide"
-    },
-    {
       "name": "sharing-skills",
       "description": "Use when you've developed a broadly useful skill and want to contribute it upstream via pull request - guides process of branching, committing, pushing, and creating PR to contribute skills back to up",
       "repo": "ReinaMacCredy/maestro",
@@ -18143,18 +18035,6 @@
       "stars": 18,
       "install": "ReinaMacCredy/maestro/skills/sharing-skills",
       "source": "local"
-    },
-    {
-      "name": "tailwind-css-design-system",
-      "description": "Build consistent, accessible UI components with Tailwind CSS, shadcn/ui, and custom design tokens. Apply when styling components, creating design systems, implementing responsive layouts, or optimizin",
-      "repo": "ThamJiaHe/claude-prompt-engineering-guide",
-      "path": "skills/examples/tailwind-design-system-skill.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 18,
-      "install": "ThamJiaHe/claude-prompt-engineering-guide/skills/examples/tailwind-design-system-skill.md",
-      "source": "github.com/ThamJiaHe/claude-prompt-engineering-guide"
     },
     {
       "name": "brave-search-default-anton-dotfiles",
