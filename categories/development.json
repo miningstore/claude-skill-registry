@@ -1,7 +1,7 @@
 {
   "category": "development",
-  "count": 10875,
-  "updated_at": "2026-02-11T01:56:22.086171Z",
+  "count": 10874,
+  "updated_at": "2026-02-12T01:47:59.957754Z",
   "skills": [
     {
       "name": "update-docs-vercel-next-js",
@@ -5324,18 +5324,6 @@
       "tags": [],
       "stars": 114,
       "install": "aiskillstore/marketplace/skills/c0ntr0lledcha0s/building-agents/SKILL.md",
-      "source": "github.com/aiskillstore/marketplace"
-    },
-    {
-      "name": "child-agent-ops-aiskillstore-marketplace",
-      "description": "子エージェントの起動・指示・報告・安全運用を標準化するスキル。codex でのタスク分解、確認判断、チェックリスト、テンプレートを提供し、リーダー/実装/レビュー各エージェントが迷わず動けるようにする。",
-      "repo": "aiskillstore/marketplace",
-      "path": "skills/a-genno/child-agent-ops/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 114,
-      "install": "aiskillstore/marketplace/skills/a-genno/child-agent-ops/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
     },
     {
