@@ -1,7 +1,7 @@
 {
   "category": "data",
-  "count": 10039,
-  "updated_at": "2026-02-13T01:52:30.035019Z",
+  "count": 10038,
+  "updated_at": "2026-02-14T01:44:28.345083Z",
   "skills": [
     {
       "name": "electron-chromium-upgrade-electron-electron",
@@ -83910,18 +83910,6 @@
       "stars": 0,
       "install": "lossyrob/phased-agent-workflow/skills/paw-review-workflow/SKILL.md",
       "source": "github.com/lossyrob/phased-agent-workflow"
-    },
-    {
-      "name": "payload",
-      "description": "Use when working with Payload CMS projects (payload.config.ts, collections, fields, hooks, access control, Payload API). Use when debugging validation errors, security issues, relationship queries, tr",
-      "repo": "Microck/ordinary-claude-skills",
-      "path": "skills_all/payload/SKILL.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "Microck/ordinary-claude-skills/skills_all/payload/SKILL.md",
-      "source": "github.com/Microck/ordinary-claude-skills"
     },
     {
       "name": "payload-migration-workflow",

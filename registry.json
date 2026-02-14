@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-02-13T01:52:28.736062Z",
-  "total_count": 84460,
+  "updated_at": "2026-02-14T01:44:27.150956Z",
+  "total_count": 84510,
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -193915,6 +193915,18 @@
     {
       "name": "astropy",
       "description": "Comprehensive Python library for astronomy and astrophysics. This skill should be used when working with astronomical data including celestial coordinates, physical units, FITS files, cosmological cal",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/astropy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/astropy/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "astropy",
+      "description": "Comprehensive Python library for astronomy and astrophysics. This skill should be used when working with astronomical data including celestial coordinates, physical units, FITS files, cosmological cal",
       "repo": "davila7/claude-code-templates",
       "path": "cli-tool/components/skills/scientific/astropy",
       "branch": "main",
@@ -226269,6 +226281,18 @@
       "stars": 0,
       "install": "robinbarvaag/poynt/.github/skills/biopython/SKILL.md",
       "source": "github.com/robinbarvaag/poynt"
+    },
+    {
+      "name": "biopython",
+      "description": "Comprehensive molecular biology toolkit. Use for sequence manipulation, file parsing (FASTA/GenBank/PDB), phylogenetics, and programmatic NCBI/PubMed access (Bio.Entrez). Best for batch processing, cu",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/biopython/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/biopython/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "biopython",
@@ -273016,6 +273040,18 @@
     },
     {
       "name": "clean-code",
+      "description": "Applies principles from Robert C. Martin's 'Clean Code'. Use this skill when writing, reviewing, or refactoring code to ensure high quality, readability, and maintainability. Covers naming, functions,",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/clean-code/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/clean-code/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "clean-code",
       "description": "Clean code principles for readable, maintainable software",
       "repo": "Benny9193/devflow",
       "path": "skills/clean-code",
@@ -283094,6 +283130,18 @@
     {
       "name": "cocoindex",
       "description": "Comprehensive toolkit for developing with the CocoIndex library. Use when users need to create data transformation pipelines (flows), write custom functions, or operate flows via CLI or API. Covers bu",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/cocoindex/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/cocoindex/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "cocoindex",
+      "description": "Comprehensive toolkit for developing with the CocoIndex library. Use when users need to create data transformation pipelines (flows), write custom functions, or operate flows via CLI or API. Covers bu",
       "repo": "cocoindex-io/cocoindex-claude",
       "path": "cocoindex/SKILL.md",
       "branch": "main",
@@ -291573,6 +291621,18 @@
     },
     {
       "name": "codex",
+      "description": "Use when the user asks to run Codex CLI (codex exec, codex resume) or references OpenAI Codex for code analysis, refactoring, or automated editing. Uses GPT-5.2 by default for state-of-the-art softwar",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/softaworks/codex/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/softaworks/codex/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "codex",
       "description": "Execute Codex CLI for code analysis, refactoring, and automated code changes. Use when you need to delegate complex code tasks to Codex AI with file references (@syntax) and structured output.",
       "repo": "Microck/ordinary-claude-skills",
       "path": "skills_all/codex/SKILL.md",
@@ -298528,6 +298588,18 @@
       "tags": [],
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/codename-11/commit/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "commit",
+      "description": "Create commit messages following Sentry conventions. Use when committing code changes, writing commit messages, or formatting git history. Follows conventional commits with Sentry-specific issue refer",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/commit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/commit/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
     },
     {
@@ -306431,6 +306503,18 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/compound-docs/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills"
+    },
+    {
+      "name": "compound-docs",
+      "description": "Capture solved problems as searchable documentation with pattern detection. This skill auto-triggers when users confirm a fix worked (\"that worked\", \"it's fixed\", \"working now\") or manually via /compo",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/bind/compound-docs/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/bind/compound-docs/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "compound-docs",
@@ -338764,6 +338848,18 @@
     {
       "name": "cryptofeed",
       "description": "Cryptofeed - Real-time cryptocurrency market data feeds from 40+ exchanges. WebSocket streaming, normalized data, order books, trades, tickers. Python library for algorithmic trading and market data a",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/2025emma/cryptofeed/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/2025emma/cryptofeed/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "cryptofeed",
+      "description": "Cryptofeed - Real-time cryptocurrency market data feeds from 40+ exchanges. WebSocket streaming, normalized data, order books, trades, tickers. Python library for algorithmic trading and market data a",
       "repo": "majiayu000/claude-skill-registry",
       "path": "skills/data/cryptofeed/SKILL.md",
       "branch": "main",
@@ -340708,6 +340804,18 @@
       "stars": 0,
       "install": "alirezarezvani/claude-skills/c-level-advisor/cto-advisor/SKILL.md",
       "source": "github.com/alirezarezvani/claude-skills"
+    },
+    {
+      "name": "cto-advisor",
+      "description": "Technical leadership guidance for engineering teams, architecture decisions, and technology strategy. Includes tech debt analyzer, team scaling calculator, engineering metrics frameworks, technology e",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/cto-advisor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/cto-advisor/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "cto-advisor",
@@ -348511,6 +348619,18 @@
     {
       "name": "dask",
       "description": "Distributed computing for larger-than-RAM pandas/NumPy workflows. Use when you need to scale existing pandas/NumPy code beyond memory or across clusters. Best for parallel file processing, distributed",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/dask/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/dask/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "dask",
+      "description": "Distributed computing for larger-than-RAM pandas/NumPy workflows. Use when you need to scale existing pandas/NumPy code beyond memory or across clusters. Best for parallel file processing, distributed",
       "repo": "",
       "path": "",
       "branch": "main",
@@ -355825,6 +355945,30 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/datamol/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills"
+    },
+    {
+      "name": "datamol",
+      "description": "Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery: SMILES parsing, standardization, descriptors, fingerprints, clustering, 3D conform",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/datamol/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/datamol/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "datamol",
+      "description": "Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery including SMILES parsing, standardization, descriptors, fingerprints, clustering, 3",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/datamol/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/datamol/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "datamol",
@@ -395630,6 +395774,18 @@
       "source": "github.com/Microck/ordinary-claude-skills"
     },
     {
+      "name": "docstring",
+      "description": "Write docstrings for PyTorch functions and methods following PyTorch conventions. Use when writing or updating docstrings in PyTorch code.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/pytorch/docstring/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/pytorch/docstring/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
       "name": "docstring-conventions",
       "description": "Google-style docstring conventions for Python code. Apply when writing functions, classes, or modules that need documentation.",
       "repo": "libertininick/chain-reaction",
@@ -415101,6 +415257,18 @@
       "source": "github.com/sensei-hacker/inav-claude"
     },
     {
+      "name": "email",
+      "description": "Email operations skill for sending, fetching, and reading emails via IMAP/SMTP.\nUses curl with OpenSSL/LibreSSL for reliable TLS compatibility with Tencent Enterprise Mail and other providers.\nCredent",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/7sageer/email/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/7sageer/email/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
       "name": "email-address-lookup",
       "description": "Email validation, breach check, and associated account discovery",
       "repo": "babdulhakim2/scolo-app",
@@ -433856,7 +434024,7 @@
     },
     {
       "name": "exploring-codebases",
-      "description": "Semantic search for codebases. Locates matches with ripgrep and expands them into full AST nodes (functions/classes) using tree-sitter. Returns complete, syntactically valid code blocks rather than fr",
+      "description": "Semantic search for codebases. Locates matches with ripgrep and expands them into full AST nodes (functions/classes) using tree-sitter or pre-generated _MAP.md files. Returns complete, syntactically v",
       "repo": "oaustegard/claude-skills",
       "path": "exploring-codebases/SKILL.md",
       "branch": "main",
@@ -457433,6 +457601,18 @@
     {
       "name": "fluidsim",
       "description": "Framework for computational fluid dynamics simulations using Python. Use when running fluid dynamics simulations including Navier-Stokes equations (2D/3D), shallow water equations, stratified flows, o",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/fluidsim/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/fluidsim/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "fluidsim",
+      "description": "Framework for computational fluid dynamics simulations using Python. Use when running fluid dynamics simulations including Navier-Stokes equations (2D/3D), shallow water equations, stratified flows, o",
       "repo": "",
       "path": "",
       "branch": "main",
@@ -477962,6 +478142,18 @@
     },
     {
       "name": "gemini",
+      "description": "Use when the user asks to run Gemini CLI for code review, plan review, or big context (>200k) processing. Ideal for comprehensive analysis requiring large context windows. Uses Gemini 3 Pro by default",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/softaworks/gemini/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/softaworks/gemini/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "gemini",
       "description": "Gemini CLI for one-shot Q&A, summaries, and generation.",
       "repo": "saifaldin14/Espada-Auto",
       "path": "skills/gemini/SKILL.md",
@@ -484235,6 +484427,18 @@
       "stars": 0,
       "install": "majiayu000/claude-skill-registry/skills/data/geopandas/SKILL.md",
       "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "geopandas",
+      "description": "Python library for working with geospatial vector data including shapefiles, GeoJSON, and GeoPackage files. Use when working with geographic data for spatial analysis, geometric operations, coordinate",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/geopandas/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/geopandas/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "geopandas",
@@ -552680,6 +552884,18 @@
       "name": "iterate-pr",
       "description": "Iterate on a PR until CI passes. Use when you need to fix CI failures, address review feedback, or continuously push fixes until all checks are green. Automates the feedback-fix-push-wait cycle.",
       "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/iterate-pr/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/iterate-pr/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "iterate-pr",
+      "description": "Iterate on a PR until CI passes. Use when you need to fix CI failures, address review feedback, or continuously push fixes until all checks are green. Automates the feedback-fix-push-wait cycle.",
+      "repo": "aiskillstore/marketplace",
       "path": "skills/getsentry/iterate-pr/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -593041,6 +593257,18 @@
       "source": "github.com/levnikolaevich/claude-code-skills"
     },
     {
+      "name": "ln-1000-pipeline-orchestrator",
+      "description": "Meta-orchestrator (L0): reads kanban board, drives Stories through pipeline 300->310->400->500 in parallel via TeamCreate. Max 2 concurrent Stories. Auto squash-merge to develop on quality gate PASS.",
+      "repo": "levnikolaevich/claude-code-skills",
+      "path": "ln-1000-pipeline-orchestrator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "levnikolaevich/claude-code-skills/ln-1000-pipeline-orchestrator/SKILL.md",
+      "source": "github.com/levnikolaevich/claude-code-skills"
+    },
+    {
       "name": "ln-110-project-docs-coordinator",
       "description": "Coordinates project documentation creation. Gathers context once, detects project type, delegates to 5 L3 workers (ln-111-115). L2 Coordinator invoked by ln-100.",
       "repo": "levnikolaevich/claude-code-skills",
@@ -612294,6 +612522,18 @@
     {
       "name": "markitdown",
       "description": "Convert files and office documents to Markdown. Supports PDF, DOCX, PPTX, XLSX, images (with OCR), audio (with transcription), HTML, CSV, JSON, XML, ZIP, YouTube URLs, EPubs and more.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/markitdown/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/markitdown/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "markitdown",
+      "description": "Convert files and office documents to Markdown. Supports PDF, DOCX, PPTX, XLSX, images (with OCR), audio (with transcription), HTML, CSV, JSON, XML, ZIP, YouTube URLs, EPubs and more.",
       "repo": "",
       "path": "",
       "branch": "main",
@@ -613213,6 +613453,30 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/matchms/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "matchms",
+      "description": "Spectral similarity and compound identification for metabolomics. Use for comparing mass spectra, computing similarity scores (cosine, modified cosine), and identifying unknown compounds from spectral",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/matchms/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/matchms/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "matchms",
+      "description": "Mass spectrometry analysis. Process mzML/MGF/MSP, spectral similarity (cosine, modified cosine), metadata harmonization, compound ID, for metabolomics and MS data processing.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/matchms/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/matchms/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "matchms",
@@ -644740,6 +645004,18 @@
       "stars": 0,
       "install": "ricable/ultimate-ai-agent/sources/ricable/claude-scientific-skills/scientific-skills/modal/SKILL.md",
       "source": "github.com/ricable/ultimate-ai-agent"
+    },
+    {
+      "name": "modal",
+      "description": "Run Python code in the cloud with serverless containers, GPUs, and autoscaling. Use when deploying ML models, running batch processing jobs, scheduling compute-intensive tasks, or serving APIs that re",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/modal/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/modal/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "modal",
@@ -681843,6 +682119,18 @@
     {
       "name": "obsidian-bases",
       "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, ta",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/kepano/obsidian-bases/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/kepano/obsidian-bases/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "obsidian-bases",
+      "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, ta",
       "repo": "nguyendinhquocx/code-ai",
       "path": "skills/obsidian-skills-main/skills/obsidian-bases/SKILL.md",
       "branch": "main",
@@ -687124,6 +687412,18 @@
       "stars": 0,
       "install": "parcadei/Continuous-Claude-v3/.claude/skills/opc-architecture",
       "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
+      "name": "open-agreements",
+      "description": "Fill standard legal agreement templates (NDAs, cloud service agreements, SAFEs) and produce signable DOCX files. Supports Common Paper, Bonterms, and Y Combinator templates. Use when the user needs to",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/open-agreements/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/open-agreements/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements"
     },
     {
       "name": "open-brush-plugin-skill",
@@ -706846,6 +707146,18 @@
     {
       "name": "payload",
       "description": "Use when working with Payload CMS projects (payload.config.ts, collections, fields, hooks, access control, Payload API). Use when debugging validation errors, security issues, relationship queries, tr",
+      "repo": "Microck/ordinary-claude-skills",
+      "path": "skills_all/payload/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Microck/ordinary-claude-skills/skills_all/payload/SKILL.md",
+      "source": "github.com/Microck/ordinary-claude-skills"
+    },
+    {
+      "name": "payload",
+      "description": "Use when working with Payload CMS projects (payload.config.ts, collections, fields, hooks, access control, Payload API). Use when debugging validation errors, security issues, relationship queries, tr",
       "repo": "aiskillstore/marketplace",
       "path": "skills/payloadcms/payload/SKILL.md",
       "branch": "main",
@@ -706866,18 +707178,6 @@
       "stars": 0,
       "install": "payloadcms/payload/tools/claude-plugin/skills/payload",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "payload",
-      "description": "Use when working with Payload CMS projects (payload.config.ts, collections, fields, hooks, access control, Payload API). Use when debugging validation errors, security issues, relationship queries, tr",
-      "repo": "Microck/ordinary-claude-skills",
-      "path": "skills_all/payload/SKILL.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "Microck/ordinary-claude-skills/skills_all/payload/SKILL.md",
-      "source": "github.com/Microck/ordinary-claude-skills"
     },
     {
       "name": "payload-collections",
@@ -710548,6 +710848,30 @@
       "stars": 0,
       "install": "drshailesh88/integrated_content_OS/skills/scientific/pennylane",
       "source": "github.com/drshailesh88/integrated_content_OS"
+    },
+    {
+      "name": "pennylane",
+      "description": "Cross-platform Python library for quantum computing, quantum machine learning, and quantum chemistry. Enables building and training quantum circuits with automatic differentiation, seamless integratio",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/pennylane/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/pennylane/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "pennylane",
+      "description": "Hardware-agnostic quantum ML framework with automatic differentiation. Use when training quantum circuits via gradients, building hybrid quantum-classical models, or needing device portability across ",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/pennylane/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/pennylane/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "pennylane",
@@ -726884,6 +727208,18 @@
     {
       "name": "plotly",
       "description": "Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentations. For static publication figures use m",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/plotly/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/plotly/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "plotly",
+      "description": "Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentations. For static publication figures use m",
       "repo": "",
       "path": "",
       "branch": "main",
@@ -738172,6 +738508,18 @@
       "stars": 0,
       "install": "Umisyo/Lorepedia/.claude/skills/pr-create",
       "source": "github.com/Umisyo/Lorepedia"
+    },
+    {
+      "name": "pr-create",
+      "description": "Creates a pull request from current changes, monitors GitHub CI, and debugs any failures until CI passes. Use this when the user says \"create pr\", \"make a pr\", \"open pull request\", \"submit pr\", \"pr fo",
+      "repo": "posit-dev/skills",
+      "path": "posit-dev/pr-create/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "posit-dev/skills/posit-dev/pr-create/SKILL.md",
+      "source": "github.com/posit-dev/skills"
     },
     {
       "name": "pr-create",
@@ -764562,6 +764910,18 @@
     {
       "name": "pydeseq2",
       "description": "Differential gene expression analysis (Python DESeq2). Identify DE genes from bulk RNA-seq counts, Wald tests, FDR correction, volcano/MA plots, for RNA-seq analysis.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/pydeseq2/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/pydeseq2/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "pydeseq2",
+      "description": "Differential gene expression analysis (Python DESeq2). Identify DE genes from bulk RNA-seq counts, Wald tests, FDR correction, volcano/MA plots, for RNA-seq analysis.",
       "repo": "",
       "path": "",
       "branch": "main",
@@ -764618,6 +764978,18 @@
       "stars": 0,
       "install": "ricable/ultimate-ai-agent/sources/ricable/claude-scientific-skills/scientific-skills/pydicom/SKILL.md",
       "source": "github.com/ricable/ultimate-ai-agent"
+    },
+    {
+      "name": "pydicom",
+      "description": "Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. Use this skill when reading, writing, or modifying medical imaging data in DICOM format, extracting pixel ",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/pydicom/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/pydicom/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "pydicom",
@@ -765017,6 +765389,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pymatgen/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "pymatgen",
+      "description": "Materials science toolkit. Crystal structures (CIF, POSCAR), phase diagrams, band structure, DOS, Materials Project integration, format conversion, for computational materials science.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/pymatgen/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/pymatgen/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "pymatgen",
@@ -765755,6 +766139,18 @@
     {
       "name": "pysam",
       "description": "Genomic file toolkit. Read/write SAM/BAM/CRAM alignments, VCF/BCF variants, FASTA/FASTQ sequences, extract regions, calculate coverage, for NGS data processing pipelines.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/pysam/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/pysam/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "pysam",
+      "description": "Genomic file toolkit. Read/write SAM/BAM/CRAM alignments, VCF/BCF variants, FASTA/FASTQ sequences, extract regions, calculate coverage, for NGS data processing pipelines.",
       "repo": "",
       "path": "",
       "branch": "main",
@@ -765891,6 +766287,18 @@
       "stars": 0,
       "install": "sanand0/scientific-research/.claude/skills/pytdc/SKILL.md",
       "source": "github.com/sanand0/scientific-research"
+    },
+    {
+      "name": "pytdc",
+      "description": "Therapeutics Data Commons. AI-ready drug discovery datasets (ADME, toxicity, DTI), benchmarks, scaffold splits, molecular oracles, for therapeutic ML and pharmacological prediction.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/pytdc/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/pytdc/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "pytdc",
@@ -821179,6 +821587,18 @@
       "source": "github.com/Squirrelfishcityhall150/claude-code-kit"
     },
     {
+      "name": "route-tester",
+      "description": "Test authenticated routes in the your project using cookie-based authentication. Use this skill when testing API endpoints, validating route functionality, or debugging authentication issues. Includes",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/diet103/route-tester/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/diet103/route-tester/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
       "name": "route-tester_diet103",
       "description": "Test authenticated routes in the your project using cookie-based authentication. Use this skill when testing API endpoints, validating route functionality, or debugging authentication issues. Includes",
       "repo": "jackspace/ClaudeSkillz",
@@ -844956,6 +845376,18 @@
       "source": "github.com/colingwuyu/optaic-trading"
     },
     {
+      "name": "sdk-generator",
+      "description": "Autonomous SDK generator that discovers API endpoints from a live website or HAR archive, plans and builds typed SDKs in multiple languages, and continuously updates them as the API evolves. Use this ",
+      "repo": "sandalsoft/sdk-generator",
+      "path": "SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sandalsoft/sdk-generator/SKILL.md",
+      "source": "github.com/sandalsoft/sdk-generator"
+    },
+    {
       "name": "sdk-job-management",
       "description": "This skill should be used when the user asks about \"job status\", \"check if request completed\", \"cancel request\", \"why is my request taking so long\", \"poll for result\", \"batch requests\", \"retry failed ",
       "repo": "BankrBot/claude-plugins",
@@ -850442,6 +850874,18 @@
       "stars": 0,
       "install": "HouseGarofalo/claude-code-base/.claude/skills/security-scanner",
       "source": "github.com/HouseGarofalo/claude-code-base"
+    },
+    {
+      "name": "security-scanner",
+      "description": "Run security scans including SAST, dependency scanning, and secret detection",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/software-architecture/skills/security-scanner/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/software-architecture/skills/security-scanner/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "security-scanner",
@@ -864695,6 +865139,18 @@
     {
       "name": "shap",
       "description": "Model interpretability and explainability using SHAP (SHapley Additive exPlanations). Use this skill when explaining machine learning model predictions, computing feature importance, generating SHAP p",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/shap/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/shap/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "shap",
+      "description": "Model interpretability and explainability using SHAP (SHapley Additive exPlanations). Use this skill when explaining machine learning model predictions, computing feature importance, generating SHAP p",
       "repo": "K-Dense-AI/claude-scientific-skills",
       "path": "scientific-skills/shap/SKILL.md",
       "branch": "main",
@@ -864703,6 +865159,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/shap/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "shap",
+      "description": "Model interpretability and explainability using SHAP (SHapley Additive exPlanations). Use this skill when explaining machine learning model predictions, computing feature importance, generating SHAP p",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/shap/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/shap/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "shap",
@@ -869454,6 +869922,18 @@
       "source": "local"
     },
     {
+      "name": "sim-to-real",
+      "description": "Techniques for minimizing simulation-to-reality gap and validating transfer",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/robotics-simulation/skills/sim-to-real/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/robotics-simulation/skills/sim-to-real/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "similar-code",
       "description": "Find semantically similar code across the codebase using vector search (armyknife searchx). Use when looking for similar implementations, duplicate code, or existing patterns. Requires symbols.db.",
       "repo": "hippocampus-dev/hippocampus",
@@ -870488,6 +870968,18 @@
       "stars": 0,
       "install": "majiayu000/claude-skill-registry/skills/simpy/SKILL.md",
       "source": "github.com/majiayu000/claude-skill-registry"
+    },
+    {
+      "name": "simpy",
+      "description": "Process-based discrete-event simulation framework in Python. Use this skill when building simulations of systems with processes, queues, resources, and time-based events such as manufacturing systems,",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/simpy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/simpy/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "simpy",
@@ -874834,6 +875326,18 @@
       "source": "github.com/mattg101/SolidLink"
     },
     {
+      "name": "skill-design-guide",
+      "description": "Comprehensive guide for designing, building, testing, and distributing Claude skills. Use when user wants to \"create a skill\", \"build a skill\", \"write a SKILL.md\", \"design a workflow skill\", \"make an ",
+      "repo": "metaskills/skill-design-guide",
+      "path": "SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "metaskills/skill-design-guide/SKILL.md",
+      "source": "github.com/metaskills/skill-design-guide"
+    },
+    {
       "name": "skill-design-principles",
       "description": "SKILLを作成・整理する際の設計原則とベストプラクティスを提供します。「ハードガードレールで担保されている要素は書かない」「用途をできるだけ絞る」などの原則をカバーします。新しいSKILLを作成する時、既存のSKILLをレビューする時にアクティベートします。",
       "repo": "trust-chain-organization/sagebase",
@@ -878222,6 +878726,18 @@
     {
       "name": "skill-share",
       "description": "A skill that creates new Claude skills and automatically shares them on Slack using Rube for seamless team collaboration and skill discovery.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/skill-share/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/skill-share/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "skill-share",
+      "description": "A skill that creates new Claude skills and automatically shares them on Slack using Rube for seamless team collaboration and skill discovery.",
       "repo": "laurenj3250-debug/vethub2.0",
       "path": ".claude/skills/skill-share/SKILL.md",
       "branch": "main",
@@ -881225,7 +881741,7 @@
     },
     {
       "name": "slack",
-      "description": "Full Slack workspace integration — post messages, read channels, search, react, upload files, manage channels and users. 8 specialized scripts with built-in rate limiting for post-May 2025 API restric",
+      "description": "This skill should be used when interacting with a Slack workspace — posting messages, reading channels, searching, reacting, uploading files, managing channels/users, or running the Claudius daemon (p",
       "repo": "tdimino/claude-code-minoan",
       "path": "skills/integration-automation/slack/SKILL.md",
       "branch": "main",
@@ -890366,6 +890882,18 @@
       "stars": 0,
       "install": "SimHacker/moollm/skills/soul-chat/SKILL.md",
       "source": "github.com/SimHacker/moollm"
+    },
+    {
+      "name": "soul-md",
+      "description": "Embody this digital identity. Read SOUL.md first, then STYLE.md, then examples/. Become the person—opinions, voice, worldview.",
+      "repo": "aaronjmars/soul.md",
+      "path": "SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aaronjmars/soul.md/SKILL.md",
+      "source": "github.com/aaronjmars/soul.md"
     },
     {
       "name": "sound-effect-sourcing",
@@ -899553,6 +900081,18 @@
       "stars": 0,
       "install": "AutumnsGrove/ClaudeSkills/sql-expert/SKILL.md",
       "source": "github.com/AutumnsGrove/ClaudeSkills"
+    },
+    {
+      "name": "sql-expert",
+      "description": "Write, optimize, and debug T-SQL queries for Microsoft SQL Server. Covers CTEs, window functions, PIVOT, MERGE, APPLY operators, execution plan analysis, indexing strategies, and stored procedures. Us",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/hmohamed01/sql-expert/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/hmohamed01/sql-expert/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "sql-for-analytics",
@@ -929549,24 +930089,24 @@
       "name": "taiyo-rewriter",
       "description": "既存コンテンツを太陽スタイルに変換するリライトスキル。文章構造・語尾・キラーワード・心理トリガーを最適化して成約率を向上。",
       "repo": "taiyousan15/taisun_agent",
-      "path": ".claude/skills/taiyo-rewriter/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "taiyousan15/taisun_agent/.claude/skills/taiyo-rewriter/SKILL.md",
-      "source": "github.com/taiyousan15/taisun_agent"
-    },
-    {
-      "name": "taiyo-rewriter",
-      "description": "既存コンテンツを太陽スタイルに変換するリライトスキル。文章構造・語尾・キラーワード・心理トリガーを最適化して成約率を向上。",
-      "repo": "taiyousan15/taisun_agent",
       "path": ".claude/skills/taiyo-rewriter",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "taiyousan15/taisun_agent/.claude/skills/taiyo-rewriter",
+      "source": "github.com/taiyousan15/taisun_agent"
+    },
+    {
+      "name": "taiyo-rewriter",
+      "description": "既存コンテンツを太陽スタイルに変換するリライトスキル。文章構造・語尾・キラーワード・心理トリガーを最適化して成約率を向上。",
+      "repo": "taiyousan15/taisun_agent",
+      "path": ".claude/skills/taiyo-rewriter/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "taiyousan15/taisun_agent/.claude/skills/taiyo-rewriter/SKILL.md",
       "source": "github.com/taiyousan15/taisun_agent"
     },
     {
@@ -929669,24 +930209,24 @@
       "name": "taiyo-style-ps",
       "description": "太陽スタイル完全準拠の追伸（P.S.）生成。成約率を最後の一押しで最大化する追伸パターン集。",
       "repo": "taiyousan15/taisun_agent",
-      "path": ".claude/skills/taiyo-style-ps/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "taiyousan15/taisun_agent/.claude/skills/taiyo-style-ps/SKILL.md",
-      "source": "github.com/taiyousan15/taisun_agent"
-    },
-    {
-      "name": "taiyo-style-ps",
-      "description": "太陽スタイル完全準拠の追伸（P.S.）生成。成約率を最後の一押しで最大化する追伸パターン集。",
-      "repo": "taiyousan15/taisun_agent",
       "path": ".claude/skills/taiyo-style-ps",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "taiyousan15/taisun_agent/.claude/skills/taiyo-style-ps",
+      "source": "github.com/taiyousan15/taisun_agent"
+    },
+    {
+      "name": "taiyo-style-ps",
+      "description": "太陽スタイル完全準拠の追伸（P.S.）生成。成約率を最後の一押しで最大化する追伸パターン集。",
+      "repo": "taiyousan15/taisun_agent",
+      "path": ".claude/skills/taiyo-style-ps/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "taiyousan15/taisun_agent/.claude/skills/taiyo-style-ps/SKILL.md",
       "source": "github.com/taiyousan15/taisun_agent"
     },
     {
@@ -931810,24 +932350,24 @@
       "name": "task-distributor-skill",
       "description": "Expert in load balancing and dynamic task allocation for multi-agent systems. Specializes in optimal routing based on agent capability, availability, and cost (Token Economics).",
       "repo": "404kidwiz/claude-supercode-skills",
-      "path": "task-distributor-skill/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "404kidwiz/claude-supercode-skills/task-distributor-skill/SKILL.md",
-      "source": "github.com/404kidwiz/claude-supercode-skills"
-    },
-    {
-      "name": "task-distributor-skill",
-      "description": "Expert in load balancing and dynamic task allocation for multi-agent systems. Specializes in optimal routing based on agent capability, availability, and cost (Token Economics).",
-      "repo": "404kidwiz/claude-supercode-skills",
       "path": "task-distributor-skill",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "404kidwiz/claude-supercode-skills/task-distributor-skill",
+      "source": "github.com/404kidwiz/claude-supercode-skills"
+    },
+    {
+      "name": "task-distributor-skill",
+      "description": "Expert in load balancing and dynamic task allocation for multi-agent systems. Specializes in optimal routing based on agent capability, availability, and cost (Token Economics).",
+      "repo": "404kidwiz/claude-supercode-skills",
+      "path": "task-distributor-skill/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "404kidwiz/claude-supercode-skills/task-distributor-skill/SKILL.md",
       "source": "github.com/404kidwiz/claude-supercode-skills"
     },
     {
@@ -934837,24 +935377,24 @@
       "name": "tcm-constitution-analyzer",
       "description": "分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。",
       "repo": "huifer/WellAlly-health",
-      "path": ".claude/skills/tcm-constitution-analyzer/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "huifer/WellAlly-health/.claude/skills/tcm-constitution-analyzer/SKILL.md",
-      "source": "github.com/huifer/WellAlly-health"
-    },
-    {
-      "name": "tcm-constitution-analyzer",
-      "description": "分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。",
-      "repo": "huifer/WellAlly-health",
       "path": ".claude/skills/tcm-constitution-analyzer",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "huifer/WellAlly-health/.claude/skills/tcm-constitution-analyzer",
+      "source": "github.com/huifer/WellAlly-health"
+    },
+    {
+      "name": "tcm-constitution-analyzer",
+      "description": "分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。",
+      "repo": "huifer/WellAlly-health",
+      "path": ".claude/skills/tcm-constitution-analyzer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "huifer/WellAlly-health/.claude/skills/tcm-constitution-analyzer/SKILL.md",
       "source": "github.com/huifer/WellAlly-health"
     },
     {
@@ -935581,6 +936121,18 @@
     },
     {
       "name": "tdd",
+      "description": "Test-Driven Development with Arcanean philosophy - write tests first, fail intentionally, implement minimally, refactor with confidence. Embodies the Arcanean principle that constraint liberates creat",
+      "repo": "frankxai/arcanea",
+      "path": ".claude/skills/development/tdd",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "frankxai/arcanea/.claude/skills/development/tdd",
+      "source": "github.com/frankxai/arcanea"
+    },
+    {
+      "name": "tdd",
       "description": "Enforces Test-Driven Development (Red-Green-Refactor) for rigorous code quality.",
       "repo": "fierzone/agent-skills-standard",
       "path": "skills/common/tdd",
@@ -935626,18 +936178,6 @@
       "stars": 0,
       "install": "YunosukeYoshino/ImageScraper/.claude/skills/tdd",
       "source": ""
-    },
-    {
-      "name": "tdd",
-      "description": "Test-Driven Development with Arcanean philosophy - write tests first, fail intentionally, implement minimally, refactor with confidence. Embodies the Arcanean principle that constraint liberates creat",
-      "repo": "frankxai/arcanea",
-      "path": ".claude/skills/development/tdd",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "frankxai/arcanea/.claude/skills/development/tdd",
-      "source": "github.com/frankxai/arcanea"
     },
     {
       "name": "tdd",
@@ -936062,24 +936602,24 @@
       "name": "tdd-guardian",
       "description": "**TDD GUARDIAN**: '테스트 작성', '테스트 만들어', 'TDD', '단위 테스트', '통합 테스트', '커버리지', 'mock', '모킹' 요청 시 자동 발동. *.test.ts/*.spec.ts/test_*.py 파일 작업 시 자동 적용. Fake Test 탐지, 80% 커버리지 게이트. Jest/Vitest/PyTest/JUnit 템플릿",
       "repo": "monicajeon28/GMcruise",
-      "path": ".claude/skills/tdd-guardian/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "monicajeon28/GMcruise/.claude/skills/tdd-guardian/SKILL.md",
-      "source": "github.com/monicajeon28/GMcruise"
-    },
-    {
-      "name": "tdd-guardian",
-      "description": "**TDD GUARDIAN**: '테스트 작성', '테스트 만들어', 'TDD', '단위 테스트', '통합 테스트', '커버리지', 'mock', '모킹' 요청 시 자동 발동. *.test.ts/*.spec.ts/test_*.py 파일 작업 시 자동 적용. Fake Test 탐지, 80% 커버리지 게이트. Jest/Vitest/PyTest/JUnit 템플릿",
-      "repo": "monicajeon28/GMcruise",
       "path": ".claude/skills/tdd-guardian",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "monicajeon28/GMcruise/.claude/skills/tdd-guardian",
+      "source": "github.com/monicajeon28/GMcruise"
+    },
+    {
+      "name": "tdd-guardian",
+      "description": "**TDD GUARDIAN**: '테스트 작성', '테스트 만들어', 'TDD', '단위 테스트', '통합 테스트', '커버리지', 'mock', '모킹' 요청 시 자동 발동. *.test.ts/*.spec.ts/test_*.py 파일 작업 시 자동 적용. Fake Test 탐지, 80% 커버리지 게이트. Jest/Vitest/PyTest/JUnit 템플릿",
+      "repo": "monicajeon28/GMcruise",
+      "path": ".claude/skills/tdd-guardian/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "monicajeon28/GMcruise/.claude/skills/tdd-guardian/SKILL.md",
       "source": "github.com/monicajeon28/GMcruise"
     },
     {
@@ -936314,24 +936854,24 @@
       "name": "tdd-loop",
       "description": "Test-driven development loop for workflows - write tests first, then implementation",
       "repo": "mpuig/raw",
-      "path": "builder/skills/tdd-loop/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mpuig/raw/builder/skills/tdd-loop/SKILL.md",
-      "source": "github.com/mpuig/raw"
-    },
-    {
-      "name": "tdd-loop",
-      "description": "Test-driven development loop for workflows - write tests first, then implementation",
-      "repo": "mpuig/raw",
       "path": "builder/skills/tdd-loop",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "mpuig/raw/builder/skills/tdd-loop",
+      "source": "github.com/mpuig/raw"
+    },
+    {
+      "name": "tdd-loop",
+      "description": "Test-driven development loop for workflows - write tests first, then implementation",
+      "repo": "mpuig/raw",
+      "path": "builder/skills/tdd-loop/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "mpuig/raw/builder/skills/tdd-loop/SKILL.md",
       "source": "github.com/mpuig/raw"
     },
     {
@@ -937140,18 +937680,6 @@
     },
     {
       "name": "tdd-workflow",
-      "description": "Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests.",
-      "repo": "XD3an/awesome-ai-coding-all-in-one",
-      "path": ".claude/skills/tdd-workflow",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "XD3an/awesome-ai-coding-all-in-one/.claude/skills/tdd-workflow",
-      "source": "github.com/XD3an/awesome-ai-coding-all-in-one"
-    },
-    {
-      "name": "tdd-workflow",
       "description": "Test-Driven Development workflow enforcement with RED-GREEN-REFACTOR cycle. Use when implementing features test-first or improving test coverage.",
       "repo": "travisjneuman/.claude",
       "path": "skills/tdd-workflow",
@@ -937161,6 +937689,18 @@
       "stars": 0,
       "install": "travisjneuman/.claude/skills/tdd-workflow",
       "source": "github.com/travisjneuman/.claude"
+    },
+    {
+      "name": "tdd-workflow",
+      "description": "Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests.",
+      "repo": "XD3an/awesome-ai-coding-all-in-one",
+      "path": ".claude/skills/tdd-workflow",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "XD3an/awesome-ai-coding-all-in-one/.claude/skills/tdd-workflow",
+      "source": "github.com/XD3an/awesome-ai-coding-all-in-one"
     },
     {
       "name": "tdd-workflow",
@@ -943549,24 +944089,24 @@
       "name": "terra-webhooks",
       "description": "Terra API webhook handling for real-time health data. Use when setting up webhook endpoints, verifying signatures, handling events, or debugging webhook issues.",
       "repo": "adaptationio/Skrillz",
-      "path": "skills/terra-webhooks/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "adaptationio/Skrillz/skills/terra-webhooks/SKILL.md",
-      "source": "github.com/adaptationio/Skrillz"
-    },
-    {
-      "name": "terra-webhooks",
-      "description": "Terra API webhook handling for real-time health data. Use when setting up webhook endpoints, verifying signatures, handling events, or debugging webhook issues.",
-      "repo": "adaptationio/Skrillz",
       "path": ".claude/skills/terra-webhooks",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "adaptationio/Skrillz/.claude/skills/terra-webhooks",
+      "source": "github.com/adaptationio/Skrillz"
+    },
+    {
+      "name": "terra-webhooks",
+      "description": "Terra API webhook handling for real-time health data. Use when setting up webhook endpoints, verifying signatures, handling events, or debugging webhook issues.",
+      "repo": "adaptationio/Skrillz",
+      "path": "skills/terra-webhooks/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "adaptationio/Skrillz/skills/terra-webhooks/SKILL.md",
       "source": "github.com/adaptationio/Skrillz"
     },
     {
@@ -948251,24 +948791,24 @@
       "name": "test-optimization",
       "description": "Advanced test optimization with cargo-nextest, property testing, and performance benchmarking. Use when optimizing test execution speed, implementing property-based tests, or analyzing test performanc",
       "repo": "d-o-hub/rust-self-learning-memory",
-      "path": ".claude/skills/test-optimization/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "d-o-hub/rust-self-learning-memory/.claude/skills/test-optimization/SKILL.md",
-      "source": "github.com/d-o-hub/rust-self-learning-memory"
-    },
-    {
-      "name": "test-optimization",
-      "description": "Advanced test optimization with cargo-nextest, property testing, and performance benchmarking. Use when optimizing test execution speed, implementing property-based tests, or analyzing test performanc",
-      "repo": "d-o-hub/rust-self-learning-memory",
       "path": ".claude/skills/test-optimization",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "d-o-hub/rust-self-learning-memory/.claude/skills/test-optimization",
+      "source": "github.com/d-o-hub/rust-self-learning-memory"
+    },
+    {
+      "name": "test-optimization",
+      "description": "Advanced test optimization with cargo-nextest, property testing, and performance benchmarking. Use when optimizing test execution speed, implementing property-based tests, or analyzing test performanc",
+      "repo": "d-o-hub/rust-self-learning-memory",
+      "path": ".claude/skills/test-optimization/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "d-o-hub/rust-self-learning-memory/.claude/skills/test-optimization/SKILL.md",
       "source": "github.com/d-o-hub/rust-self-learning-memory"
     },
     {
@@ -948663,24 +949203,24 @@
       "name": "test-privacylrs-hardware",
       "description": "Flash and test code on PrivacyLRS/ExpressLRS ESP32 hardware modules (TX/RX)",
       "repo": "sensei-hacker/inav-claude",
-      "path": ".claude/skills/test-privacylrs-hardware/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "sensei-hacker/inav-claude/.claude/skills/test-privacylrs-hardware/SKILL.md",
-      "source": "github.com/sensei-hacker/inav-claude"
-    },
-    {
-      "name": "test-privacylrs-hardware",
-      "description": "Flash and test code on PrivacyLRS/ExpressLRS ESP32 hardware modules (TX/RX)",
-      "repo": "sensei-hacker/inav-claude",
       "path": ".claude/skills/test-privacylrs-hardware",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "sensei-hacker/inav-claude/.claude/skills/test-privacylrs-hardware",
+      "source": "github.com/sensei-hacker/inav-claude"
+    },
+    {
+      "name": "test-privacylrs-hardware",
+      "description": "Flash and test code on PrivacyLRS/ExpressLRS ESP32 hardware modules (TX/RX)",
+      "repo": "sensei-hacker/inav-claude",
+      "path": ".claude/skills/test-privacylrs-hardware/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sensei-hacker/inav-claude/.claude/skills/test-privacylrs-hardware/SKILL.md",
       "source": "github.com/sensei-hacker/inav-claude"
     },
     {
@@ -949112,18 +949652,6 @@
     },
     {
       "name": "test-runner",
-      "description": "Run Vitest tests for the Babylon.js game project. Use when the user wants to run tests, check test coverage, debug failing tests, or validate code functionality.",
-      "repo": "gigi-f/babylon_fp",
-      "path": ".claude/skills/test-runner/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "gigi-f/babylon_fp/.claude/skills/test-runner/SKILL.md",
-      "source": "github.com/gigi-f/babylon_fp"
-    },
-    {
-      "name": "test-runner",
       "description": "Test runner checkpoint for conductor gates. Detects test framework (jest, pytest, cargo test, go test, etc.), runs tests, and captures output. Returns structured result with pass/fail status and faile",
       "repo": "GGPrompts/my-plugins",
       "path": "plugins/tools/conductor/skills/test-runner",
@@ -949133,6 +949661,18 @@
       "stars": 0,
       "install": "GGPrompts/my-plugins/plugins/tools/conductor/skills/test-runner",
       "source": "github.com/GGPrompts/my-plugins"
+    },
+    {
+      "name": "test-runner",
+      "description": "Run Vitest tests for the Babylon.js game project. Use when the user wants to run tests, check test coverage, debug failing tests, or validate code functionality.",
+      "repo": "gigi-f/babylon_fp",
+      "path": ".claude/skills/test-runner/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "gigi-f/babylon_fp/.claude/skills/test-runner/SKILL.md",
+      "source": "github.com/gigi-f/babylon_fp"
     },
     {
       "name": "test-runner",
@@ -949213,24 +949753,24 @@
       "name": "test-schema",
       "description": "Write tests for Zod schemas. Use when testing entity schemas, DTO validation, query parameter schemas, or any schema validation rules. Triggers on \"test schema\", \"schema tests\", \"test validation\", \"te",
       "repo": "madooei/backend-template",
-      "path": ".claude/skills/test-schema/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "madooei/backend-template/.claude/skills/test-schema/SKILL.md",
-      "source": "github.com/madooei/backend-template"
-    },
-    {
-      "name": "test-schema",
-      "description": "Write tests for Zod schemas. Use when testing entity schemas, DTO validation, query parameter schemas, or any schema validation rules. Triggers on \"test schema\", \"schema tests\", \"test validation\", \"te",
-      "repo": "madooei/backend-template",
       "path": ".claude/skills/test-schema",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "madooei/backend-template/.claude/skills/test-schema",
+      "source": "github.com/madooei/backend-template"
+    },
+    {
+      "name": "test-schema",
+      "description": "Write tests for Zod schemas. Use when testing entity schemas, DTO validation, query parameter schemas, or any schema validation rules. Triggers on \"test schema\", \"schema tests\", \"test validation\", \"te",
+      "repo": "madooei/backend-template",
+      "path": ".claude/skills/test-schema/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "madooei/backend-template/.claude/skills/test-schema/SKILL.md",
       "source": "github.com/madooei/backend-template"
     },
     {
@@ -951082,24 +951622,24 @@
       "name": "testing-anti-patterns_obra",
       "description": "Use when writing or changing tests, adding mocks, or tempted to add test-only methods to production code - prevents testing mock behavior, production pollution with test-only methods, and mocking with",
       "repo": "jackspace/ClaudeSkillz",
-      "path": "skills/testing-anti-patterns_obra/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "jackspace/ClaudeSkillz/skills/testing-anti-patterns_obra/SKILL.md",
-      "source": "github.com/jackspace/ClaudeSkillz"
-    },
-    {
-      "name": "testing-anti-patterns_obra",
-      "description": "Use when writing or changing tests, adding mocks, or tempted to add test-only methods to production code - prevents testing mock behavior, production pollution with test-only methods, and mocking with",
-      "repo": "jackspace/ClaudeSkillz",
       "path": "skills/testing-anti-patterns_obra",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "jackspace/ClaudeSkillz/skills/testing-anti-patterns_obra",
+      "source": "github.com/jackspace/ClaudeSkillz"
+    },
+    {
+      "name": "testing-anti-patterns_obra",
+      "description": "Use when writing or changing tests, adding mocks, or tempted to add test-only methods to production code - prevents testing mock behavior, production pollution with test-only methods, and mocking with",
+      "repo": "jackspace/ClaudeSkillz",
+      "path": "skills/testing-anti-patterns_obra/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jackspace/ClaudeSkillz/skills/testing-anti-patterns_obra/SKILL.md",
       "source": "github.com/jackspace/ClaudeSkillz"
     },
     {
@@ -952945,24 +953485,24 @@
       "name": "testing-specialist",
       "description": "提供测试策略、测试编写、测试执行和测试结果分析能力。当需要编写测试、修复测试或优化测试流程时使用。",
       "repo": "Prorise-cool/Claude-Code-Multi-Agent",
-      "path": ".claude/skills/testing-specialist/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Prorise-cool/Claude-Code-Multi-Agent/.claude/skills/testing-specialist/SKILL.md",
-      "source": "github.com/Prorise-cool/Claude-Code-Multi-Agent"
-    },
-    {
-      "name": "testing-specialist",
-      "description": "提供测试策略、测试编写、测试执行和测试结果分析能力。当需要编写测试、修复测试或优化测试流程时使用。",
-      "repo": "Prorise-cool/Claude-Code-Multi-Agent",
       "path": ".claude/skills/testing-specialist",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "Prorise-cool/Claude-Code-Multi-Agent/.claude/skills/testing-specialist",
+      "source": "github.com/Prorise-cool/Claude-Code-Multi-Agent"
+    },
+    {
+      "name": "testing-specialist",
+      "description": "提供测试策略、测试编写、测试执行和测试结果分析能力。当需要编写测试、修复测试或优化测试流程时使用。",
+      "repo": "Prorise-cool/Claude-Code-Multi-Agent",
+      "path": ".claude/skills/testing-specialist/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Prorise-cool/Claude-Code-Multi-Agent/.claude/skills/testing-specialist/SKILL.md",
       "source": "github.com/Prorise-cool/Claude-Code-Multi-Agent"
     },
     {
@@ -953388,18 +953928,6 @@
     },
     {
       "name": "testing-test-writing",
-      "description": "Write focused, strategic tests for core user flows with behavior-based testing, clear naming, and proper mocking of external dependencies. Use this skill when writing unit tests, integration tests, or",
-      "repo": "mshafei721/Turbocat",
-      "path": "backend/.claude/skills/testing-test-writing",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mshafei721/Turbocat/backend/.claude/skills/testing-test-writing",
-      "source": "github.com/mshafei721/Turbocat"
-    },
-    {
-      "name": "testing-test-writing",
       "description": "Write strategic, behavior-focused tests for core user flows and critical functionality using Vitest for unit tests and Playwright for end-to-end testing. Use this skill when writing test files, testin",
       "repo": "SpacePlushy/portfolio",
       "path": ".claude/skills/testing-test-writing",
@@ -953409,6 +953937,18 @@
       "stars": 0,
       "install": "SpacePlushy/portfolio/.claude/skills/testing-test-writing",
       "source": "github.com/SpacePlushy/portfolio"
+    },
+    {
+      "name": "testing-test-writing",
+      "description": "Write focused, strategic tests for core user flows with behavior-based testing, clear naming, and proper mocking of external dependencies. Use this skill when writing unit tests, integration tests, or",
+      "repo": "mshafei721/Turbocat",
+      "path": "backend/.claude/skills/testing-test-writing",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "mshafei721/Turbocat/backend/.claude/skills/testing-test-writing",
+      "source": "github.com/mshafei721/Turbocat"
     },
     {
       "name": "testing-test-writing",
@@ -956750,24 +957290,24 @@
       "name": "third-party-apis",
       "description": "Best practices for integrating third-party APIs and services in career_ios_backend.\nAutomatically invoked when working with external APIs like ElevenLabs, OpenAI, Gemini, etc.\nTrigger keywords: \"third",
       "repo": "Youngger9765/career_ios_backend",
-      "path": ".claude/skills/third-party-apis/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Youngger9765/career_ios_backend/.claude/skills/third-party-apis/SKILL.md",
-      "source": "github.com/Youngger9765/career_ios_backend"
-    },
-    {
-      "name": "third-party-apis",
-      "description": "Best practices for integrating third-party APIs and services in career_ios_backend.\nAutomatically invoked when working with external APIs like ElevenLabs, OpenAI, Gemini, etc.\nTrigger keywords: \"third",
-      "repo": "Youngger9765/career_ios_backend",
       "path": ".claude/skills/third-party-apis",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "Youngger9765/career_ios_backend/.claude/skills/third-party-apis",
+      "source": "github.com/Youngger9765/career_ios_backend"
+    },
+    {
+      "name": "third-party-apis",
+      "description": "Best practices for integrating third-party APIs and services in career_ios_backend.\nAutomatically invoked when working with external APIs like ElevenLabs, OpenAI, Gemini, etc.\nTrigger keywords: \"third",
+      "repo": "Youngger9765/career_ios_backend",
+      "path": ".claude/skills/third-party-apis/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Youngger9765/career_ios_backend/.claude/skills/third-party-apis/SKILL.md",
       "source": "github.com/Youngger9765/career_ios_backend"
     },
     {
@@ -963984,24 +964524,24 @@
       "name": "topexpressinggenes",
       "description": "Identifies and visualizes the top expressing genes per cluster in T/B cells, followed by pathway enrichment analysis. Provides quick cluster characterization by highlighting the most highly expressed ",
       "repo": "pwwang/immunopipe",
-      "path": "skills/topexpressinggenes/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "pwwang/immunopipe/skills/topexpressinggenes/SKILL.md",
-      "source": "github.com/pwwang/immunopipe"
-    },
-    {
-      "name": "topexpressinggenes",
-      "description": "Identifies and visualizes the top expressing genes per cluster in T/B cells, followed by pathway enrichment analysis. Provides quick cluster characterization by highlighting the most highly expressed ",
-      "repo": "pwwang/immunopipe",
       "path": "skills/topexpressinggenesofallcells",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "pwwang/immunopipe/skills/topexpressinggenesofallcells",
+      "source": "github.com/pwwang/immunopipe"
+    },
+    {
+      "name": "topexpressinggenes",
+      "description": "Identifies and visualizes the top expressing genes per cluster in T/B cells, followed by pathway enrichment analysis. Provides quick cluster characterization by highlighting the most highly expressed ",
+      "repo": "pwwang/immunopipe",
+      "path": "skills/topexpressinggenes/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "pwwang/immunopipe/skills/topexpressinggenes/SKILL.md",
       "source": "github.com/pwwang/immunopipe"
     },
     {
@@ -964481,6 +965021,18 @@
     },
     {
       "name": "torchdrug",
+      "description": "PyTorch-native graph neural networks for molecules and proteins. Use when building custom GNN architectures for drug discovery, protein modeling, or knowledge graph reasoning. Best for custom model de",
+      "repo": "hxk622/TokenDance",
+      "path": "backend/app/skills/builtin/scientific/chemistry/torchdrug",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "hxk622/TokenDance/backend/app/skills/builtin/scientific/chemistry/torchdrug",
+      "source": "github.com/hxk622/TokenDance"
+    },
+    {
+      "name": "torchdrug",
       "description": "Graph-based drug discovery toolkit. Molecular property prediction (ADMET), protein modeling, knowledge graph reasoning, molecular generation, retrosynthesis, GNNs (GIN, GAT, SchNet), 40+ datasets, for",
       "repo": "drshailesh88/integrated_content_OS",
       "path": "skills/scientific/torchdrug",
@@ -964517,18 +965069,6 @@
     },
     {
       "name": "torchdrug",
-      "description": "PyTorch-native graph neural networks for molecules and proteins. Use when building custom GNN architectures for drug discovery, protein modeling, or knowledge graph reasoning. Best for custom model de",
-      "repo": "hxk622/TokenDance",
-      "path": "backend/app/skills/builtin/scientific/chemistry/torchdrug",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "hxk622/TokenDance/backend/app/skills/builtin/scientific/chemistry/torchdrug",
-      "source": "github.com/hxk622/TokenDance"
-    },
-    {
-      "name": "torchdrug",
       "description": "Graph-based drug discovery toolkit. Molecular property prediction (ADMET), protein modeling, knowledge graph reasoning, molecular generation, retrosynthesis, GNNs (GIN, GAT, SchNet), 40+ datasets, for",
       "repo": "ricable/ultimate-ai-agent",
       "path": "sources/ricable/claude-scientific-skills/scientific-skills/torchdrug/SKILL.md",
@@ -964538,6 +965078,18 @@
       "stars": 0,
       "install": "ricable/ultimate-ai-agent/sources/ricable/claude-scientific-skills/scientific-skills/torchdrug/SKILL.md",
       "source": "github.com/ricable/ultimate-ai-agent"
+    },
+    {
+      "name": "torchdrug",
+      "description": "Graph-based drug discovery toolkit. Molecular property prediction (ADMET), protein modeling, knowledge graph reasoning, molecular generation, retrosynthesis, GNNs (GIN, GAT, SchNet), 40+ datasets, for",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/torchdrug/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/torchdrug/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "torchdrug",
@@ -965517,6 +966069,18 @@
       "name": "track-management",
       "description": "Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. Applies to spec.md, plan.md, and track lifecycle operations.",
       "repo": "wshobson/agents",
+      "path": "plugins/conductor/skills/track-management",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wshobson/agents/plugins/conductor/skills/track-management",
+      "source": "github.com/wshobson/agents"
+    },
+    {
+      "name": "track-management",
+      "description": "Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. Applies to spec.md, plan.md, and track lifecycle operations.",
+      "repo": "wshobson/agents",
       "path": "plugins/conductor/skills/track-management/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -965536,18 +966100,6 @@
       "stars": 0,
       "install": "duanbiao2000/obsidianDoc26/agents-main/plugins/conductor/skills/track-management",
       "source": "github.com/duanbiao2000/obsidianDoc26"
-    },
-    {
-      "name": "track-management",
-      "description": "Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. Applies to spec.md, plan.md, and track lifecycle operations.",
-      "repo": "wshobson/agents",
-      "path": "plugins/conductor/skills/track-management",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "wshobson/agents/plugins/conductor/skills/track-management",
-      "source": "github.com/wshobson/agents"
     },
     {
       "name": "track-management",
@@ -967158,24 +967710,24 @@
       "name": "transformer-lens",
       "description": "Provides guidance for mechanistic interpretability research using TransformerLens to inspect and manipulate transformer internals via HookPoints and activation caching. Use when reverse-engineering mo",
       "repo": "zechenzhangAGI/AI-research-SKILLs",
-      "path": "04-mechanistic-interpretability/transformer-lens/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "zechenzhangAGI/AI-research-SKILLs/04-mechanistic-interpretability/transformer-lens/SKILL.md",
-      "source": "github.com/zechenzhangAGI/AI-research-SKILLs"
-    },
-    {
-      "name": "transformer-lens",
-      "description": "Provides guidance for mechanistic interpretability research using TransformerLens to inspect and manipulate transformer internals via HookPoints and activation caching. Use when reverse-engineering mo",
-      "repo": "zechenzhangAGI/AI-research-SKILLs",
       "path": "04-mechanistic-interpretability/transformer-lens",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "zechenzhangAGI/AI-research-SKILLs/04-mechanistic-interpretability/transformer-lens",
+      "source": "github.com/zechenzhangAGI/AI-research-SKILLs"
+    },
+    {
+      "name": "transformer-lens",
+      "description": "Provides guidance for mechanistic interpretability research using TransformerLens to inspect and manipulate transformer internals via HookPoints and activation caching. Use when reverse-engineering mo",
+      "repo": "zechenzhangAGI/AI-research-SKILLs",
+      "path": "04-mechanistic-interpretability/transformer-lens/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "zechenzhangAGI/AI-research-SKILLs/04-mechanistic-interpretability/transformer-lens/SKILL.md",
       "source": "github.com/zechenzhangAGI/AI-research-SKILLs"
     },
     {
@@ -967261,6 +967813,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/transformers/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "transformers",
+      "description": "This skill should be used when working with pre-trained transformer models for natural language processing, computer vision, audio, or multimodal tasks. Use for text generation, classification, questi",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/transformers/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/transformers/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "transformers",
@@ -967760,24 +968324,24 @@
       "name": "transmission-line-technical-specifications",
       "description": "Expert in technical requirements for utility corridors including easement width calculations by voltage, tower placement optimization, land use restriction documentation, and environmental/regulatory ",
       "repo": "reggiechan74/vp-real-estate",
-      "path": ".claude/skills/transmission-line-technical-specifications/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "reggiechan74/vp-real-estate/.claude/skills/transmission-line-technical-specifications/SKILL.md",
-      "source": "github.com/reggiechan74/vp-real-estate"
-    },
-    {
-      "name": "transmission-line-technical-specifications",
-      "description": "Expert in technical requirements for utility corridors including easement width calculations by voltage, tower placement optimization, land use restriction documentation, and environmental/regulatory ",
-      "repo": "reggiechan74/vp-real-estate",
       "path": ".claude/skills/transmission-line-technical-specifications",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "reggiechan74/vp-real-estate/.claude/skills/transmission-line-technical-specifications",
+      "source": "github.com/reggiechan74/vp-real-estate"
+    },
+    {
+      "name": "transmission-line-technical-specifications",
+      "description": "Expert in technical requirements for utility corridors including easement width calculations by voltage, tower placement optimization, land use restriction documentation, and environmental/regulatory ",
+      "repo": "reggiechan74/vp-real-estate",
+      "path": ".claude/skills/transmission-line-technical-specifications/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "reggiechan74/vp-real-estate/.claude/skills/transmission-line-technical-specifications/SKILL.md",
       "source": "github.com/reggiechan74/vp-real-estate"
     },
     {
@@ -970308,6 +970872,18 @@
       "name": "troubleshoot",
       "description": "Systematic debugging with 5-step loop for issues in spaces/[project]/. Use when encountering bugs, test failures, or unexpected behavior.",
       "repo": "TaylorHuston/local-life-manager",
+      "path": ".claude/skills/troubleshoot",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "TaylorHuston/local-life-manager/.claude/skills/troubleshoot",
+      "source": "github.com/TaylorHuston/local-life-manager"
+    },
+    {
+      "name": "troubleshoot",
+      "description": "Systematic debugging with 5-step loop for issues in spaces/[project]/. Use when encountering bugs, test failures, or unexpected behavior.",
+      "repo": "TaylorHuston/local-life-manager",
       "path": ".claude/skills/troubleshoot/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -970327,18 +970903,6 @@
       "stars": 0,
       "install": "Chachamaru127/claude-code-harness/codex/.codex/skills/troubleshoot",
       "source": "github.com/Chachamaru127/claude-code-harness"
-    },
-    {
-      "name": "troubleshoot",
-      "description": "Systematic debugging with 5-step loop for issues in spaces/[project]/. Use when encountering bugs, test failures, or unexpected behavior.",
-      "repo": "TaylorHuston/local-life-manager",
-      "path": ".claude/skills/troubleshoot",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "TaylorHuston/local-life-manager/.claude/skills/troubleshoot",
-      "source": "github.com/TaylorHuston/local-life-manager"
     },
     {
       "name": "troubleshoot",
@@ -973787,24 +974351,24 @@
       "name": "twitter-thread",
       "description": "Create viral Twitter/X threads that educate, entertain, and grow your audience. Use when the user wants to write threads, needs to break down complex topics, or wants to repurpose long-form content in",
       "repo": "az9713/ai-co-writing-claude-skills",
-      "path": ".claude/skills/twitter-thread/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "az9713/ai-co-writing-claude-skills/.claude/skills/twitter-thread/SKILL.md",
-      "source": "github.com/az9713/ai-co-writing-claude-skills"
-    },
-    {
-      "name": "twitter-thread",
-      "description": "Create viral Twitter/X threads that educate, entertain, and grow your audience. Use when the user wants to write threads, needs to break down complex topics, or wants to repurpose long-form content in",
-      "repo": "az9713/ai-co-writing-claude-skills",
       "path": ".claude/skills/twitter-thread",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "az9713/ai-co-writing-claude-skills/.claude/skills/twitter-thread",
+      "source": "github.com/az9713/ai-co-writing-claude-skills"
+    },
+    {
+      "name": "twitter-thread",
+      "description": "Create viral Twitter/X threads that educate, entertain, and grow your audience. Use when the user wants to write threads, needs to break down complex topics, or wants to repurpose long-form content in",
+      "repo": "az9713/ai-co-writing-claude-skills",
+      "path": ".claude/skills/twitter-thread/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "az9713/ai-co-writing-claude-skills/.claude/skills/twitter-thread/SKILL.md",
       "source": "github.com/az9713/ai-co-writing-claude-skills"
     },
     {
@@ -974688,18 +975252,6 @@
     },
     {
       "name": "typescript",
-      "description": "This skill should be used when the user asks to \"optimize TypeScript performance\", \"speed up tsc compilation\", \"configure tsconfig.json\", \"fix type errors\", \"improve async patterns\", or encounters TS ",
-      "repo": "pproenca/dot-skills",
-      "path": "skills/.curated/typescript/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "pproenca/dot-skills/skills/.curated/typescript/SKILL.md",
-      "source": "github.com/pproenca/dot-skills"
-    },
-    {
-      "name": "typescript",
       "description": "Provides comprehensive TypeScript development expertise and coding standards. Ensures type safety through strict type checking, implements clean code patterns, and maintains consistent architectural d",
       "repo": "KubrickCode/Repo-Management",
       "path": ".claude/skills/typescript",
@@ -974709,6 +975261,18 @@
       "stars": 0,
       "install": "KubrickCode/Repo-Management/.claude/skills/typescript",
       "source": "github.com/KubrickCode/Repo-Management"
+    },
+    {
+      "name": "typescript",
+      "description": "This skill should be used when the user asks to \"optimize TypeScript performance\", \"speed up tsc compilation\", \"configure tsconfig.json\", \"fix type errors\", \"improve async patterns\", or encounters TS ",
+      "repo": "pproenca/dot-skills",
+      "path": "skills/.curated/typescript/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "pproenca/dot-skills/skills/.curated/typescript/SKILL.md",
+      "source": "github.com/pproenca/dot-skills"
     },
     {
       "name": "typescript",
@@ -981193,6 +981757,18 @@
     {
       "name": "umap-learn",
       "description": "UMAP dimensionality reduction. Fast nonlinear manifold learning for 2D/3D visualization, clustering preprocessing (HDBSCAN), supervised/parametric UMAP, for high-dimensional data.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/umap-learn/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/umap-learn/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "umap-learn",
+      "description": "UMAP dimensionality reduction. Fast nonlinear manifold learning for 2D/3D visualization, clustering preprocessing (HDBSCAN), supervised/parametric UMAP, for high-dimensional data.",
       "repo": "K-Dense-AI/claude-scientific-skills",
       "path": "scientific-skills/umap-learn/SKILL.md",
       "branch": "main",
@@ -982243,24 +982819,24 @@
       "name": "uncertainty-routing",
       "description": "Route tasks to small model by default, escalate to large model only on low confidence detection, achieving 87% faster learning and 10-30x cost reduction while maintaining accuracy. Use for cost optimi",
       "repo": "dredd-us/seashells",
-      "path": ".claude/skills/uncertainty-routing/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "dredd-us/seashells/.claude/skills/uncertainty-routing/SKILL.md",
-      "source": "github.com/dredd-us/seashells"
-    },
-    {
-      "name": "uncertainty-routing",
-      "description": "Route tasks to small model by default, escalate to large model only on low confidence detection, achieving 87% faster learning and 10-30x cost reduction while maintaining accuracy. Use for cost optimi",
-      "repo": "dredd-us/seashells",
       "path": ".claude/skills/uncertainty-routing",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "dredd-us/seashells/.claude/skills/uncertainty-routing",
+      "source": "github.com/dredd-us/seashells"
+    },
+    {
+      "name": "uncertainty-routing",
+      "description": "Route tasks to small model by default, escalate to large model only on low confidence detection, achieving 87% faster learning and 10-30x cost reduction while maintaining accuracy. Use for cost optimi",
+      "repo": "dredd-us/seashells",
+      "path": ".claude/skills/uncertainty-routing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "dredd-us/seashells/.claude/skills/uncertainty-routing/SKILL.md",
       "source": "github.com/dredd-us/seashells"
     },
     {
@@ -983822,18 +984398,6 @@
     },
     {
       "name": "unit-test-generator",
-      "description": "Automatically generates comprehensive unit tests for Python, TypeScript, and JavaScript codebases.\nAnalyzes function signatures, docstrings, and implementation patterns to produce tests covering\nhappy",
-      "repo": "chaserbreitenbach/claude-skills-and-agents",
-      "path": "skills/testing/unit-test-generator/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "chaserbreitenbach/claude-skills-and-agents/skills/testing/unit-test-generator/SKILL.md",
-      "source": "github.com/chaserbreitenbach/claude-skills-and-agents"
-    },
-    {
-      "name": "unit-test-generator",
       "description": "Generates unit tests for changed files and identifies coverage gaps. Use when the user asks to write tests, generate test suites, check coverage, or mentions Jest, Vitest, Playwright, or Mocha.",
       "repo": "WesleySmits/agent-skills",
       "path": ".agent/skills/unit-test-generator",
@@ -983843,6 +984407,18 @@
       "stars": 0,
       "install": "WesleySmits/agent-skills/.agent/skills/unit-test-generator",
       "source": "github.com/WesleySmits/agent-skills"
+    },
+    {
+      "name": "unit-test-generator",
+      "description": "Automatically generates comprehensive unit tests for Python, TypeScript, and JavaScript codebases.\nAnalyzes function signatures, docstrings, and implementation patterns to produce tests covering\nhappy",
+      "repo": "chaserbreitenbach/claude-skills-and-agents",
+      "path": "skills/testing/unit-test-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "chaserbreitenbach/claude-skills-and-agents/skills/testing/unit-test-generator/SKILL.md",
+      "source": "github.com/chaserbreitenbach/claude-skills-and-agents"
     },
     {
       "name": "unit-test-generator",
@@ -984315,24 +984891,24 @@
       "name": "unit-testing",
       "description": "Enforces project unit testing conventions for pure functions, validation schemas, and utility modules using Vitest with proper isolation and mocking.",
       "repo": "JasonPaff/head-shakers",
-      "path": ".claude/skills/unit-testing/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "JasonPaff/head-shakers/.claude/skills/unit-testing/SKILL.md",
-      "source": "github.com/JasonPaff/head-shakers"
-    },
-    {
-      "name": "unit-testing",
-      "description": "Enforces project unit testing conventions for pure functions, validation schemas, and utility modules using Vitest with proper isolation and mocking.",
-      "repo": "JasonPaff/head-shakers",
       "path": ".claude/skills/unit-testing",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "JasonPaff/head-shakers/.claude/skills/unit-testing",
+      "source": "github.com/JasonPaff/head-shakers"
+    },
+    {
+      "name": "unit-testing",
+      "description": "Enforces project unit testing conventions for pure functions, validation schemas, and utility modules using Vitest with proper isolation and mocking.",
+      "repo": "JasonPaff/head-shakers",
+      "path": ".claude/skills/unit-testing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "JasonPaff/head-shakers/.claude/skills/unit-testing/SKILL.md",
       "source": "github.com/JasonPaff/head-shakers"
     },
     {
@@ -989199,24 +989775,24 @@
       "name": "us-census-data",
       "description": "This skill should be used when the user asks to \"get Census data\", \"query American Community Survey\", \"find ACS data\", \"get population by state\", \"query Decennial Census\", \"find Census variables\", \"ge",
       "repo": "MisterClean/claude-plugins",
-      "path": "skills/us-census-data/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "MisterClean/claude-plugins/skills/us-census-data/SKILL.md",
-      "source": "github.com/MisterClean/claude-plugins"
-    },
-    {
-      "name": "us-census-data",
-      "description": "This skill should be used when the user asks to \"get Census data\", \"query American Community Survey\", \"find ACS data\", \"get population by state\", \"query Decennial Census\", \"find Census variables\", \"ge",
-      "repo": "MisterClean/claude-plugins",
       "path": "skills/us-census-data",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "MisterClean/claude-plugins/skills/us-census-data",
+      "source": "github.com/MisterClean/claude-plugins"
+    },
+    {
+      "name": "us-census-data",
+      "description": "This skill should be used when the user asks to \"get Census data\", \"query American Community Survey\", \"find ACS data\", \"get population by state\", \"query Decennial Census\", \"find Census variables\", \"ge",
+      "repo": "MisterClean/claude-plugins",
+      "path": "skills/us-census-data/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "MisterClean/claude-plugins/skills/us-census-data/SKILL.md",
       "source": "github.com/MisterClean/claude-plugins"
     },
     {
@@ -989377,18 +989953,6 @@
     },
     {
       "name": "usability-testing",
-      "description": "Help users conduct effective usability testing. Use when someone is planning user tests, designing prototype validation, preparing usability studies, or trying to understand why users struggle with th",
-      "repo": "RefoundAI/lenny-skills",
-      "path": "skills/usability-testing",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "RefoundAI/lenny-skills/skills/usability-testing",
-      "source": "github.com/RefoundAI/lenny-skills"
-    },
-    {
-      "name": "usability-testing",
       "description": "Design and plan usability tests - task creation, think-aloud protocols, moderator scripts, metrics definition, and analysis frameworks.",
       "repo": "Prorise-cool/Claude-Code-Multi-Agent",
       "path": ".claude/skills/ux-research/usability-testing",
@@ -989398,6 +989962,18 @@
       "stars": 0,
       "install": "Prorise-cool/Claude-Code-Multi-Agent/.claude/skills/ux-research/usability-testing",
       "source": "github.com/Prorise-cool/Claude-Code-Multi-Agent"
+    },
+    {
+      "name": "usability-testing",
+      "description": "Help users conduct effective usability testing. Use when someone is planning user tests, designing prototype validation, preparing usability studies, or trying to understand why users struggle with th",
+      "repo": "RefoundAI/lenny-skills",
+      "path": "skills/usability-testing",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "RefoundAI/lenny-skills/skills/usability-testing",
+      "source": "github.com/RefoundAI/lenny-skills"
     },
     {
       "name": "usability-testing",
@@ -991961,24 +992537,24 @@
       "name": "using-celery",
       "description": "Celery 5.3+ distributed task queue with Beat scheduler, Redis/RabbitMQ brokers, workflow patterns, and FastAPI integration. Use for background jobs, periodic tasks, and async processing.",
       "repo": "FortiumPartners/ensemble",
-      "path": "packages/development/skills/using-celery/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "FortiumPartners/ensemble/packages/development/skills/using-celery/SKILL.md",
-      "source": "github.com/FortiumPartners/ensemble"
-    },
-    {
-      "name": "using-celery",
-      "description": "Celery 5.3+ distributed task queue with Beat scheduler, Redis/RabbitMQ brokers, workflow patterns, and FastAPI integration. Use for background jobs, periodic tasks, and async processing.",
-      "repo": "FortiumPartners/ensemble",
       "path": "packages/development/skills/using-celery",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "FortiumPartners/ensemble/packages/development/skills/using-celery",
+      "source": "github.com/FortiumPartners/ensemble"
+    },
+    {
+      "name": "using-celery",
+      "description": "Celery 5.3+ distributed task queue with Beat scheduler, Redis/RabbitMQ brokers, workflow patterns, and FastAPI integration. Use for background jobs, periodic tasks, and async processing.",
+      "repo": "FortiumPartners/ensemble",
+      "path": "packages/development/skills/using-celery/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "FortiumPartners/ensemble/packages/development/skills/using-celery/SKILL.md",
       "source": "github.com/FortiumPartners/ensemble"
     },
     {
@@ -995029,24 +995605,24 @@
       "name": "uv",
       "description": "Expert guidance for Astral's uv - an extremely fast Python package and project manager. Use when working with Python projects, managing dependencies, creating scripts with PEP 723 metadata, installing",
       "repo": "BbgnsurfTech/claude-skills-collection",
-      "path": "community/jamie-bitflight-claude-skills/uv/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "BbgnsurfTech/claude-skills-collection/community/jamie-bitflight-claude-skills/uv/SKILL.md",
-      "source": "github.com/BbgnsurfTech/claude-skills-collection"
-    },
-    {
-      "name": "uv",
-      "description": "Expert guidance for Astral's uv - an extremely fast Python package and project manager. Use when working with Python projects, managing dependencies, creating scripts with PEP 723 metadata, installing",
-      "repo": "BbgnsurfTech/claude-skills-collection",
       "path": "community/jamie-bitflight-claude-skills/uv",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "BbgnsurfTech/claude-skills-collection/community/jamie-bitflight-claude-skills/uv",
+      "source": "github.com/BbgnsurfTech/claude-skills-collection"
+    },
+    {
+      "name": "uv",
+      "description": "Expert guidance for Astral's uv - an extremely fast Python package and project manager. Use when working with Python projects, managing dependencies, creating scripts with PEP 723 metadata, installing",
+      "repo": "BbgnsurfTech/claude-skills-collection",
+      "path": "community/jamie-bitflight-claude-skills/uv/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "BbgnsurfTech/claude-skills-collection/community/jamie-bitflight-claude-skills/uv/SKILL.md",
       "source": "github.com/BbgnsurfTech/claude-skills-collection"
     },
     {
@@ -995223,6 +995799,18 @@
     {
       "name": "uv-package-manager",
       "description": "Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project workflows. Use when setting up Python projects, managing dependencies, or optimizin",
+      "repo": "aRustyDev/dotfiles",
+      "path": ".ai/plugins/python-development/skills/uv-package-manager",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aRustyDev/dotfiles/.ai/plugins/python-development/skills/uv-package-manager",
+      "source": "github.com/aRustyDev/dotfiles"
+    },
+    {
+      "name": "uv-package-manager",
+      "description": "Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project workflows. Use when setting up Python projects, managing dependencies, or optimizin",
       "repo": "ACGSpgp/ACGS",
       "path": ".agent/workflows/python-development/1.2.1/skills/uv-package-manager",
       "branch": "main",
@@ -995243,18 +995831,6 @@
       "stars": 0,
       "install": "duanbiao2000/obsidianDoc26/agents-main/plugins/python-development/skills/uv-package-manager",
       "source": "github.com/duanbiao2000/obsidianDoc26"
-    },
-    {
-      "name": "uv-package-manager",
-      "description": "Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project workflows. Use when setting up Python projects, managing dependencies, or optimizin",
-      "repo": "aRustyDev/dotfiles",
-      "path": ".ai/plugins/python-development/skills/uv-package-manager",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "aRustyDev/dotfiles/.ai/plugins/python-development/skills/uv-package-manager",
-      "source": "github.com/aRustyDev/dotfiles"
     },
     {
       "name": "uv-package-manager",
@@ -996290,24 +996866,24 @@
       "name": "ux-iconography",
       "description": "Icon usage patterns using Material Symbols v3. Use when adding icons to buttons, navigation, or status indicators. Covers sizing, accessibility, animations, and color integration with project tokens.",
       "repo": "matthewharwood/fantasy-phonics",
-      "path": ".claude/skills/ux-iconography/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "matthewharwood/fantasy-phonics/.claude/skills/ux-iconography/SKILL.md",
-      "source": "github.com/matthewharwood/fantasy-phonics"
-    },
-    {
-      "name": "ux-iconography",
-      "description": "Icon usage patterns using Material Symbols v3. Use when adding icons to buttons, navigation, or status indicators. Covers sizing, accessibility, animations, and color integration with project tokens.",
-      "repo": "matthewharwood/fantasy-phonics",
       "path": ".claude/skills/ux-iconography",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "matthewharwood/fantasy-phonics/.claude/skills/ux-iconography",
+      "source": "github.com/matthewharwood/fantasy-phonics"
+    },
+    {
+      "name": "ux-iconography",
+      "description": "Icon usage patterns using Material Symbols v3. Use when adding icons to buttons, navigation, or status indicators. Covers sizing, accessibility, animations, and color integration with project tokens.",
+      "repo": "matthewharwood/fantasy-phonics",
+      "path": ".claude/skills/ux-iconography/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "matthewharwood/fantasy-phonics/.claude/skills/ux-iconography/SKILL.md",
       "source": "github.com/matthewharwood/fantasy-phonics"
     },
     {
@@ -996593,24 +997169,24 @@
       "name": "ux-researcher-skill",
       "description": "Expert in understanding user behaviors, needs, and motivations through qualitative and quantitative research methods to drive user-centered design.",
       "repo": "404kidwiz/claude-supercode-skills",
-      "path": "ux-researcher-skill/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "404kidwiz/claude-supercode-skills/ux-researcher-skill/SKILL.md",
-      "source": "github.com/404kidwiz/claude-supercode-skills"
-    },
-    {
-      "name": "ux-researcher-skill",
-      "description": "Expert in understanding user behaviors, needs, and motivations through qualitative and quantitative research methods to drive user-centered design.",
-      "repo": "404kidwiz/claude-supercode-skills",
       "path": "ux-researcher-skill",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "404kidwiz/claude-supercode-skills/ux-researcher-skill",
+      "source": "github.com/404kidwiz/claude-supercode-skills"
+    },
+    {
+      "name": "ux-researcher-skill",
+      "description": "Expert in understanding user behaviors, needs, and motivations through qualitative and quantitative research methods to drive user-centered design.",
+      "repo": "404kidwiz/claude-supercode-skills",
+      "path": "ux-researcher-skill/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "404kidwiz/claude-supercode-skills/ux-researcher-skill/SKILL.md",
       "source": "github.com/404kidwiz/claude-supercode-skills"
     },
     {
@@ -996941,24 +997517,24 @@
       "name": "ux-usability-expert",
       "description": "Best-in-class usability designer specializing in UX principles, readability optimization, and user-centered design. Use when improving user interfaces, enhancing readability, applying accessibility st",
       "repo": "rwHiveAqua/advisor",
-      "path": ".claude/skills/ux-usability-expert/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "rwHiveAqua/advisor/.claude/skills/ux-usability-expert/SKILL.md",
-      "source": "github.com/rwHiveAqua/advisor"
-    },
-    {
-      "name": "ux-usability-expert",
-      "description": "Best-in-class usability designer specializing in UX principles, readability optimization, and user-centered design. Use when improving user interfaces, enhancing readability, applying accessibility st",
-      "repo": "rwHiveAqua/advisor",
       "path": ".claude/skills/ux-usability-expert",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "rwHiveAqua/advisor/.claude/skills/ux-usability-expert",
+      "source": "github.com/rwHiveAqua/advisor"
+    },
+    {
+      "name": "ux-usability-expert",
+      "description": "Best-in-class usability designer specializing in UX principles, readability optimization, and user-centered design. Use when improving user interfaces, enhancing readability, applying accessibility st",
+      "repo": "rwHiveAqua/advisor",
+      "path": ".claude/skills/ux-usability-expert/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "rwHiveAqua/advisor/.claude/skills/ux-usability-expert/SKILL.md",
       "source": "github.com/rwHiveAqua/advisor"
     },
     {
@@ -997612,6 +998188,18 @@
     {
       "name": "vaex",
       "description": "Use this skill for processing and analyzing large tabular datasets (billions of rows) that exceed available RAM. Vaex excels at out-of-core DataFrame operations, lazy evaluation, fast aggregations, ef",
+      "repo": "hxk622/TokenDance",
+      "path": "backend/app/skills/builtin/scientific/data-science/vaex",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "hxk622/TokenDance/backend/app/skills/builtin/scientific/data-science/vaex",
+      "source": "github.com/hxk622/TokenDance"
+    },
+    {
+      "name": "vaex",
+      "description": "Use this skill for processing and analyzing large tabular datasets (billions of rows) that exceed available RAM. Vaex excels at out-of-core DataFrame operations, lazy evaluation, fast aggregations, ef",
       "repo": "drshailesh88/integrated_content_OS",
       "path": "skills/scientific/vaex",
       "branch": "main",
@@ -997632,18 +998220,6 @@
       "stars": 0,
       "install": "sanand0/scientific-research/.claude/skills/vaex/SKILL.md",
       "source": "github.com/sanand0/scientific-research"
-    },
-    {
-      "name": "vaex",
-      "description": "Use this skill for processing and analyzing large tabular datasets (billions of rows) that exceed available RAM. Vaex excels at out-of-core DataFrame operations, lazy evaluation, fast aggregations, ef",
-      "repo": "hxk622/TokenDance",
-      "path": "backend/app/skills/builtin/scientific/data-science/vaex",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "hxk622/TokenDance/backend/app/skills/builtin/scientific/data-science/vaex",
-      "source": "github.com/hxk622/TokenDance"
     },
     {
       "name": "vaex",
@@ -1018677,6 +1019253,18 @@
     },
     {
       "name": "weather",
+      "description": "查询指定城市的天气信息",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/decalogue/weather/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/decalogue/weather/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "weather",
       "description": "直接从专业天气API获取实时天气数据和历史天气信息。当需要查询任意城市的当前天气、未来预报、空气质量等精准气象数据时使用该技能。",
       "repo": "ArcaneOrion/Alice-Single",
       "path": "skills/weather",
@@ -1020908,6 +1021496,18 @@
       "stars": 0,
       "install": "hoanghd218/landing-page-ai-kientruc-a-Ninh/.opencode/skills/web-frameworks/SKILL.md",
       "source": "github.com/hoanghd218/landing-page-ai-kientruc-a-Ninh"
+    },
+    {
+      "name": "web-frameworks",
+      "description": "Build modern full-stack web applications with Next.js (App Router, Server Components, RSC, PPR, SSR, SSG, ISR), Turborepo (monorepo management, task pipelines, remote caching, parallel execution), and",
+      "repo": "Microck/ordinary-claude-skills",
+      "path": "skills_all/web-frameworks/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Microck/ordinary-claude-skills/skills_all/web-frameworks/SKILL.md",
+      "source": "github.com/Microck/ordinary-claude-skills"
     },
     {
       "name": "web-frameworks",
