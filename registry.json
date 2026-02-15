@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-02-14T01:44:27.150956Z",
-  "total_count": 84510,
+  "updated_at": "2026-02-15T01:50:46.232004Z",
+  "total_count": 84593,
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -143639,6 +143639,18 @@
     {
       "name": "aeon",
       "description": "This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, segmentation, and similarity search. Use when working",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/aeon/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/aeon/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "aeon",
+      "description": "This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, segmentation, and similarity search. Use when working",
       "repo": "K-Dense-AI/claude-scientific-skills",
       "path": "scientific-skills/aeon/SKILL.md",
       "branch": "main",
@@ -200559,6 +200571,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "auto-estimate-generator",
+      "description": "Automatically generate estimates from QTO data. Apply pricing rules to BIM quantities for cost estimates.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/3.2-QTO-Auto-Estimates/auto-estimate-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/3.2-QTO-Auto-Estimates/auto-estimate-generator/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "auto-fix-bug",
       "description": "Role: Fix a reported bug end-to-end and deliver a new branch, commit(s), and an open GitHub Pull Request.",
       "repo": "pekral/cursor-rules",
@@ -204515,6 +204539,18 @@
       "stars": 0,
       "install": "mpuig/claude-cloud-diagrams/skills/aws-discover/SKILL.md",
       "source": "github.com/mpuig/claude-cloud-diagrams"
+    },
+    {
+      "name": "aws-drawio-architecture-diagrams",
+      "description": "Provides professional AWS architecture diagram creation in draw.io XML format (.drawio files) using official AWS Architecture Icons (aws4 library). Use when creating AWS cloud architecture diagrams, i",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-aws/skills/aws-cloudformation/aws-drawio-architecture-diagrams/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-aws/skills/aws-cloudformation/aws-drawio-architecture-diagrams/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
     },
     {
       "name": "aws-dynamodb",
@@ -225197,6 +225233,18 @@
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
+      "name": "bim-consistency-checker",
+      "description": "Check BIM model consistency: naming conventions, parameter completeness, spatial relationships, and data integrity across model elements.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/4.3-BIM-Validation-Pipeline/bim-consistency-checker/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/4.3-BIM-Validation-Pipeline/bim-consistency-checker/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "bim-qto",
       "description": "Extract quantities from BIM/CAD data for cost estimation. Group by type, level, zone. Generate QTO reports.",
       "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
@@ -225206,6 +225254,30 @@
       "tags": [],
       "stars": 0,
       "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/3.2-QTO-Auto-Estimates/bim-qto/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "bim-to-schedule-4d",
+      "description": "Link BIM elements to schedule activities for 4D simulation. Visualize construction sequence over time.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/Schedule-Integration/bim-to-schedule-4d/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/Schedule-Integration/bim-to-schedule-4d/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "bim-validation-pipeline",
+      "description": "Build automated BIM validation pipelines for IFC/Revit data. Continuous validation against IDS, LOD requirements, COBie, and project-specific BEP standards.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/4.3-BIM-Validation-Pipeline/bim-validation-pipeline/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/4.3-BIM-Validation-Pipeline/bim-validation-pipeline/SKILL.md",
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
@@ -238924,6 +238996,18 @@
       "stars": 0,
       "install": "planetaryescape/blah.chat/.claude/skills/budget-tracker-patterns/SKILL.md",
       "source": "github.com/planetaryescape/blah.chat"
+    },
+    {
+      "name": "budget-variance-analyzer",
+      "description": "Analyze construction budget variances. Compare estimated vs actual costs, identify trends, forecast final costs, and generate variance reports for cost control.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "4_DDC_Curated/Financial-Management/budget-variance-analyzer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/4_DDC_Curated/Financial-Management/budget-variance-analyzer/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "budtender",
@@ -269677,6 +269761,18 @@
       "source": "github.com/blueraai/bluera-base"
     },
     {
+      "name": "claude-md-management",
+      "description": "Provides comprehensive CLAUDE.md file management capabilities including auditing, quality assessment, and targeted improvements. Use when user asks to check, audit, update, improve, fix, maintain, or ",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-core/skills/claude-md-management/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-core/skills/claude-md-management/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
       "name": "claude-md-manager",
       "description": "Create, audit, and maintain CLAUDE.md documentation files that configure Claude Code for projects. Use this skill when (1) initializing a new project with Claude Code configuration, (2) reviewing or i",
       "repo": "tdimino/claude-code-minoan",
@@ -272726,6 +272822,54 @@
       "stars": 0,
       "install": "pproenca/dot-skills/skills/.experimental/clean-architecture/SKILL.md",
       "source": "github.com/pproenca/dot-skills"
+    },
+    {
+      "name": "clean-architecture",
+      "description": "Provides implementation patterns for Clean Architecture, Domain-Driven Design (DDD), and Hexagonal Architecture (Ports & Adapters) in NestJS/TypeScript applications. Use when structuring complex backe",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/clean-architecture/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/clean-architecture/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
+      "name": "clean-architecture",
+      "description": "Provides implementation patterns for Clean Architecture, Hexagonal Architecture (Ports & Adapters), and Domain-Driven Design in Python applications with FastAPI or Flask. Use when designing maintainab",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-python/skills/clean-architecture/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-python/skills/clean-architecture/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
+      "name": "clean-architecture",
+      "description": "Provides implementation patterns for Clean Architecture, Hexagonal Architecture (Ports & Adapters), and Domain-Driven Design in PHP 8.3+ with Symfony 7.x. Use when architecting enterprise PHP applicat",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-php/skills/clean-architecture/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-php/skills/clean-architecture/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
+      "name": "clean-architecture",
+      "description": "Provides implementation patterns for Clean Architecture, Hexagonal Architecture (Ports & Adapters), and Domain-Driven Design in Java 21+ Spring Boot 3.5+ applications. Use when structuring layered arc",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-java/skills/clean-architecture/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-java/skills/clean-architecture/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
     },
     {
       "name": "clean-architecture",
@@ -287256,6 +287400,18 @@
     },
     {
       "name": "code-review",
+      "description": "Automated PR code review with multi-agent analysis",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/bind/code-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/bind/code-review/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "code-review",
       "description": "Perform comprehensive code reviews covering security, style, performance, and best practices. Use when reviewing code changes before commit or merge, auditing existing code, or checking for vulnerabil",
       "repo": "aiskillstore/marketplace",
       "path": "skills/ancplua/code-review/SKILL.md",
@@ -297278,6 +297434,18 @@
       "stars": 0,
       "install": "mcclowes/omg/.claude/skills/commander/SKILL.md",
       "source": "github.com/mcclowes/omg"
+    },
+    {
+      "name": "commander-js-scaffolder",
+      "description": "Generate Commander.js CLI project structure with TypeScript, commands, options, and best practices. Creates a complete scaffolded CLI application ready for development.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/cli-mcp-development/skills/commander-js-scaffolder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/cli-mcp-development/skills/commander-js-scaffolder/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "commands",
@@ -312175,7 +312343,7 @@
     },
     {
       "name": "consult",
-      "description": "Use when asking \"code like [expert]\", \"what would [expert] say\", \"idiomatic\", \"best practice\", \"panel\", \"debate\", or needing domain guidance. Triggers on expert names, style requests, tradeoff questio",
+      "description": "Simulate expert reasoning from documented positions to your context. Use when asking \"code like [expert]\", \"what would [expert] say\", \"panel\", \"debate\", \"best practice\", \"idiomatic\", or \"stuck on\".",
       "repo": "saadshahd/moo.md",
       "path": "hope/skills/consult/SKILL.md",
       "branch": "main",
@@ -318555,6 +318723,30 @@
       "stars": 0,
       "install": "Nepopams/vr_ai_platform/.codex/skills/contract-checker/SKILL.md",
       "source": "github.com/Nepopams/vr_ai_platform"
+    },
+    {
+      "name": "contract-clause-analyzer",
+      "description": "Analyze construction contract clauses. Identify risks, obligations, and key terms using NLP.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/Document-Control/contract-clause-analyzer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/Document-Control/contract-clause-analyzer/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "contract-clause-extractor",
+      "description": "Extract and analyze key clauses from construction contracts. Identify payment terms, change order procedures, dispute resolution, warranties, and risk allocation provisions.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "4_DDC_Curated/Contract-Legal/contract-clause-extractor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/4_DDC_Curated/Contract-Legal/contract-clause-extractor/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "contract-drafter",
@@ -337312,6 +337504,18 @@
       "source": "github.com/joabgonzalez/ai-agents-framework"
     },
     {
+      "name": "critical-path-analyzer",
+      "description": "Analyze construction schedule critical path. Identify critical activities, calculate float, simulate schedule impacts, and optimize project duration.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "3_DDC_Insights/Schedule-Optimization/critical-path-analyzer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/3_DDC_Insights/Schedule-Optimization/critical-path-analyzer/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "critical-peer",
       "description": "Professional skepticism with pattern enforcement. Verify before agreeing, challenge violations, propose instead of asking. Concise output, research before asking, answer questions literally.",
       "repo": "jagreehal/jagreehal-claude-skills",
@@ -340444,6 +340648,18 @@
       "stars": 0,
       "install": "Atemndobs/nebula-rfp/.claude/skills/csv-export/SKILL.md",
       "source": "github.com/Atemndobs/nebula-rfp"
+    },
+    {
+      "name": "csv-handler",
+      "description": "Handle CSV files from construction software exports. Auto-detect delimiters, encodings, and clean messy data.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/2.1-Data-Types-Classification/csv-handler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/2.1-Data-Types-Classification/csv-handler/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "csv-parser",
@@ -344980,6 +345196,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "cwicr-assembly-builder",
+      "description": "Build cost assemblies from CWICR work items. Combine multiple items into reusable templates for common construction elements.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/CWICR-Database/cwicr-assembly-builder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/CWICR-Database/cwicr-assembly-builder/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "cwicr-bid-analyzer",
       "description": "Analyze contractor bids against CWICR benchmarks. Identify pricing anomalies, compare bid components, and support bid evaluation decisions.",
       "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
@@ -345088,6 +345316,18 @@
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
+      "name": "cwicr-material-substitution",
+      "description": "Find substitute materials using CWICR data. Identify equivalent alternatives based on function, cost, and availability.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/CWICR-Database/cwicr-material-substitution/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/CWICR-Database/cwicr-material-substitution/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "cwicr-multilingual",
       "description": "Work with CWICR database across 9 languages. Cross-language matching, translation, and regional pricing.",
       "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
@@ -345100,6 +345340,18 @@
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
+      "name": "cwicr-overhead-markup",
+      "description": "Apply overhead, profit, and markup to CWICR estimates. Calculate indirect costs, general conditions, and contractor margins.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/CWICR-Database/cwicr-overhead-markup/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/CWICR-Database/cwicr-overhead-markup/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "cwicr-rate-updater",
       "description": "Update CWICR resource rates with current market prices. Integrate external price data, apply inflation adjustments, and maintain rate history.",
       "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
@@ -345109,6 +345361,30 @@
       "tags": [],
       "stars": 0,
       "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/CWICR-Database/cwicr-rate-updater/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "cwicr-resource-analyzer",
+      "description": "Analyze construction resources (labor, materials, equipment) from DDC CWICR database. Calculate resource requirements, productivity metrics, and optimization recommendations.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/CWICR-Database/cwicr-resource-analyzer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/CWICR-Database/cwicr-resource-analyzer/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "cwicr-schedule-integrator",
+      "description": "Integrate CWICR cost data with project schedules. Link work items to schedule activities, generate cost-loaded schedules, and cash flow projections.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/CWICR-Database/cwicr-schedule-integrator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/CWICR-Database/cwicr-schedule-integrator/SKILL.md",
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
@@ -345145,6 +345421,30 @@
       "tags": [],
       "stars": 0,
       "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/CWICR-Database/cwicr-unit-converter/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "cwicr-value-engineering",
+      "description": "Perform value engineering analysis using CWICR data. Identify cost-saving alternatives while maintaining function and quality.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/CWICR-Database/cwicr-value-engineering/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/CWICR-Database/cwicr-value-engineering/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "cwicr-waste-calculator",
+      "description": "Calculate material waste factors and losses using CWICR norms. Apply waste percentages, cutting losses, and spillage factors to material quantities.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/CWICR-Database/cwicr-waste-calculator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/CWICR-Database/cwicr-waste-calculator/SKILL.md",
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
@@ -349081,6 +349381,18 @@
       "source": "github.com/antoncoding/monarch"
     },
     {
+      "name": "data-anomaly-detector",
+      "description": "Detect anomalies and outliers in construction data: unusual costs, schedule variances, productivity spikes. Statistical and ML-based detection methods.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/2.6-Data-Quality-Validation/data-anomaly-detector/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/2.6-Data-Quality-Validation/data-anomaly-detector/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "data-anonymizer",
       "description": "Detect and mask PII (names, emails, phones, SSN, addresses) in text and CSV files. Multiple masking strategies with reversible tokenization option.",
       "repo": "dkyazzentwatwa/chatgpt-skills",
@@ -350205,6 +350517,18 @@
     },
     {
       "name": "data-lineage-tracker",
+      "description": "Track data origin, transformations, and flow through construction systems. Essential for audit trails, compliance, and debugging data issues.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/2.6-Data-Quality-Validation/data-lineage-tracker/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/2.6-Data-Quality-Validation/data-lineage-tracker/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "data-lineage-tracker",
       "description": "Data Lineage Tracker - Auto-activating skill for Data Pipelines.Triggers on: data lineage tracker, data lineage trackerPart of the Data Pipelines skill category.",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "planned-skills/generated/11-data-pipelines/data-lineage-tracker",
@@ -350454,6 +350778,18 @@
       "stars": 0,
       "install": "binggg/GALAXY-VORTEX/.claude/skills/data-model-creation/SKILL.md",
       "source": "github.com/binggg/GALAXY-VORTEX"
+    },
+    {
+      "name": "data-model-designer",
+      "description": "Design data models for construction projects. Create entity-relationship diagrams, define schemas, and generate database structures.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/2.5-Data-Modeling-Standards/data-model-designer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/2.5-Data-Modeling-Standards/data-model-designer/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "data-model-reporter",
@@ -351068,6 +351404,18 @@
     },
     {
       "name": "data-profiler",
+      "description": "Profile construction data to understand characteristics, distributions, quality metrics, and patterns. Essential for data quality assessment and ETL planning.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/2.1-Data-Types-Classification/data-profiler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/2.1-Data-Types-Classification/data-profiler/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "data-profiler",
       "description": "Profile datasets to understand schema, quality, and characteristics. Use when analyzing data files (CSV, JSON, Parquet), discovering dataset properties, assessing data quality, or when user mentions d",
       "repo": "fusionet24/AISkills",
       "path": "skills/data-profiler",
@@ -351116,6 +351464,18 @@
       "stars": 0,
       "install": "dkyazzentwatwa/chatgpt-skills/data-quality-auditor/SKILL.md",
       "source": "github.com/dkyazzentwatwa/chatgpt-skills"
+    },
+    {
+      "name": "data-quality-check",
+      "description": "Assess construction data quality using completeness, accuracy, consistency, timeliness, and validity metrics. Automated validation with regex patterns, thresholds, and reporting.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/2.6-Data-Quality-Validation/data-quality-check/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/2.6-Data-Quality-Validation/data-quality-check/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "data-quality-checker",
@@ -351658,6 +352018,18 @@
       "source": "github.com/metasaver/metasaver-marketplace"
     },
     {
+      "name": "data-silo-detection",
+      "description": "Detect and map data silos in construction organizations. Identify disconnected data sources and integration opportunities",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/1.2-Data-Silos-Integration/data-silo-detection/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/1.2-Data-Silos-Integration/data-silo-detection/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "data-skill",
       "description": "본 스킬은 대한민국 공공데이터포털(https://www.data.go.kr/)에서 제공하는 각종 공공데이터 API 를 사용하기 위한 설명입니다. 본 스킬은 공공데이터 개발 또는 공공 API 개발을 할 때 사용하면 됩니다.",
       "repo": "thruthesky/data-skill",
@@ -351683,6 +352055,18 @@
       "stars": 0,
       "install": "petekp/claude-code-setup/skills/data-sleuth",
       "source": "github.com/petekp/claude-code-setup"
+    },
+    {
+      "name": "data-source-audit",
+      "description": "Comprehensive audit of all construction data sources and systems. Map data flows, identify silos, assess quality, and create integration roadmap.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/1.2-Data-Silos-Integration/data-source-audit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/1.2-Data-Silos-Integration/data-source-audit/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "data-source-connect",
@@ -352266,6 +352650,18 @@
       "stars": 0,
       "install": "dadbodgeoff/drift/skills/data-transformers/SKILL.md",
       "source": "github.com/dadbodgeoff/drift"
+    },
+    {
+      "name": "data-type-classifier",
+      "description": "Classify construction data by type (structured, unstructured, semi-structured). Analyze data sources and recommend appropriate storage/processing methods",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/2.1-Data-Types-Classification/data-type-classifier/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/2.1-Data-Types-Classification/data-type-classifier/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "data-type-converter",
@@ -366341,6 +366737,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/denario/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "denario",
+      "description": "Multiagent AI system for scientific research assistance that automates research workflows from data analysis to publication. This skill should be used when generating research ideas from datasets, dev",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/denario/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/denario/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "dendrite-reforging-protocol",
@@ -385054,6 +385462,18 @@
       "stars": 0,
       "install": "athola/claude-night-market/plugins/memory-palace/skills/digital-garden-cultivator/SKILL.md",
       "source": "github.com/athola/claude-night-market"
+    },
+    {
+      "name": "digital-maturity-assessment",
+      "description": "Assess organization's digital transformation readiness. Evaluate data culture, technology adoption, and process maturity.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/5.1-Digital-Maturity-Strategy/digital-maturity-assessment/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/5.1-Digital-Maturity-Strategy/digital-maturity-assessment/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "digital-twin",
@@ -403854,6 +404274,18 @@
       "source": "github.com/ddempsey/co2injection"
     },
     {
+      "name": "down-skilling",
+      "description": "Distill Opus-level reasoning into optimized instructions for Haiku 4.5 (and Sonnet). Generates explicit, procedural prompts with n-shot examples that maximize smaller model performance on a given task",
+      "repo": "oaustegard/claude-skills",
+      "path": "down-skilling/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "oaustegard/claude-skills/down-skilling/SKILL.md",
+      "source": "github.com/oaustegard/claude-skills"
+    },
+    {
       "name": "download-ai4space",
       "description": "Instructions for downloading the ai4space repository, useful when the user wants to start working with the lunar base model.",
       "repo": "LunCoSim/ai4space",
@@ -407088,6 +407520,18 @@
       "stars": 0,
       "install": "hirefrank/hirefrank-marketplace/plugins/edge-stack/skills/durable-objects-pattern-checker",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "duration-prediction",
+      "description": "Predict project duration using k-NN and regression. Estimate timeline based on similar historical projects.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/4.5-ML-Cost-Prediction/duration-prediction/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/4.5-ML-Cost-Prediction/duration-prediction/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "during-task",
@@ -459237,6 +459681,18 @@
       "source": "github.com/leonj1/external-claude-skills"
     },
     {
+      "name": "flyway-consolidate",
+      "description": "Analyze and consolidate Flyway SQL migrations into clean, domain-grouped CREATE TABLE migrations for pre-production projects. Use when consolidating database migrations, refactoring Flyway schemas, si",
+      "repo": "joaquimscosta/arkhe-claude-plugins",
+      "path": "plugins/spring-boot/skills/flyway-consolidate/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joaquimscosta/arkhe-claude-plugins/plugins/spring-boot/skills/flyway-consolidate/SKILL.md",
+      "source": "github.com/joaquimscosta/arkhe-claude-plugins"
+    },
+    {
       "name": "flyway-migration",
       "description": "Database migration patterns using Flyway with versioned SQL scripts",
       "repo": "navikt/copilot",
@@ -480471,6 +480927,18 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/gene-database/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills"
+    },
+    {
+      "name": "gene-database",
+      "description": "Query NCBI Gene via E-utilities/Datasets API. Search by symbol/ID, retrieve gene info (RefSeqs, GO, locations, phenotypes), batch lookups, for gene annotation and functional analysis.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/gene-database/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/gene-database/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "gene-database",
@@ -559613,6 +560081,18 @@
     {
       "name": "json-canvas",
       "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions ",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/kepano/json-canvas/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/kepano/json-canvas/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "json-canvas",
+      "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions ",
       "repo": "northseadl/skillwisp",
       "path": "skills/@obsidian/json-canvas/SKILL.md",
       "branch": "main",
@@ -559792,6 +560272,18 @@
       "stars": 0,
       "install": "maxvaega/skillkit/examples/skills/example-plugin/skills/json-parser/SKILL.md",
       "source": "github.com/maxvaega/skillkit"
+    },
+    {
+      "name": "json-parser",
+      "description": "Parse and validate JSON data from construction APIs, IoT sensors, and BIM exports. Transform nested JSON to flat DataFrames.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/2.1-Data-Types-Classification/json-parser/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/2.1-Data-Types-Classification/json-parser/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "json-pretty",
@@ -569289,6 +569781,18 @@
       "source": "github.com/eddiebe147/claude-settings"
     },
     {
+      "name": "kpi-dashboard",
+      "description": "Build KPI dashboards for construction projects. Track CPI, SPI, quality, safety metrics in real-time.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/4.1-Analytics-KPI-Dashboard/kpi-dashboard/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/4.1-Analytics-KPI-Dashboard/kpi-dashboard/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "kpi-dashboard-design",
       "description": "Design effective KPI dashboards with metrics selection, visualization best practices, and real-time monitoring patterns. Use when building business dashboards, selecting metrics, or designing data vis",
       "repo": "wshobson/agents",
@@ -571692,6 +572196,18 @@
       "tags": [],
       "stars": 0,
       "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/5_DDC_Innovative/labor-productivity-analytics/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "labor-productivity-analyzer",
+      "description": "Analyze labor productivity by trade, activity, and location. Track efficiency and identify improvement opportunities.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/Resource-Management/labor-productivity-analyzer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/Resource-Management/labor-productivity-analyzer/SKILL.md",
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
@@ -592234,6 +592750,18 @@
       "source": "github.com/shuntacurosu/llm_council_skill"
     },
     {
+      "name": "llm-data-automation",
+      "description": "Automate construction data processing using LLM (ChatGPT, Claude, LLaMA). Generate Python/Pandas scripts, extract data from documents, and create automated pipelines without deep programming knowledge",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/2.3-Pandas-LLM-Analysis/llm-data-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/2.3-Pandas-LLM-Analysis/llm-data-automation/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "llm-debugger",
       "description": "Diagnoses LLM output failures including hallucinations, constraint violations, format errors, and reasoning issues. Provides root cause classification, prompt fixes, tool improvements, and new test ca",
       "repo": "monkey1sai/openai-cli",
@@ -599298,6 +599826,18 @@
       "source": "github.com/claudeaceae/samara-main"
     },
     {
+      "name": "look-ahead-scheduler",
+      "description": "Generate rolling look-ahead schedules for construction. Create 2-week, 3-week, or 6-week look-aheads with constraint analysis and crew coordination.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "3_DDC_Insights/Schedule-Optimization/look-ahead-scheduler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/3_DDC_Insights/Schedule-Optimization/look-ahead-scheduler/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "look-at",
       "description": "This skill should be used when the user asks to 'look at', 'analyze', 'describe', 'extract from', or 'what's in' media files like PDFs, images, diagrams, screenshots, or charts. Triggers include: 'wha",
       "repo": "edwinhu/workflows",
@@ -599507,7 +600047,7 @@
     },
     {
       "name": "loop",
-      "description": "Start autonomous iteration loop. Triggers on \"loop\", \"keep going\", \"continue until done\", \"implement feature\", \"fix all\", \"loop status\", \"cancel loop\".",
+      "description": "Execute work in verified waves against locked criteria. Triggers on \"loop\", \"keep going\", \"continue until done\", \"implement feature\", \"fix all\", \"loop status\", \"cancel loop\".",
       "repo": "saadshahd/moo.md",
       "path": "hope/skills/loop/SKILL.md",
       "branch": "main",
@@ -613622,6 +614162,18 @@
       "source": "local"
     },
     {
+      "name": "material-procurement-tracker",
+      "description": "Track material procurement from requisition to delivery. Monitor lead times, vendors, and costs.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/Procurement/material-procurement-tracker/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/Procurement/material-procurement-tracker/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "material-symbols-v3",
       "description": "Material Symbols v3 variable icon font system. Use when adding icons to buttons, navigation, status indicators, or any UI element. Provides 2,500+ icons with fill, weight, grade, and optical size axes",
       "repo": "matthewharwood/fantasy-phonics",
@@ -621796,6 +622348,18 @@
       "stars": 0,
       "install": "github/awesome-copilot/skills/meeting-minutes/SKILL.md",
       "source": "github.com/github/awesome-copilot"
+    },
+    {
+      "name": "meeting-minutes-generator",
+      "description": "Generate structured construction meeting minutes. Track action items, decisions, and attendees.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/Document-Control/meeting-minutes-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/Document-Control/meeting-minutes-generator/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "meeting-notes",
@@ -633026,6 +633590,18 @@
       "stars": 0,
       "install": "dkyazzentwatwa/chatgpt-skills/ml-model-explainer/SKILL.md",
       "source": "github.com/dkyazzentwatwa/chatgpt-skills"
+    },
+    {
+      "name": "ml-model-retrainer",
+      "description": "Automated pipeline for retraining ML models with new construction data. Monitor model drift, trigger retraining, and validate model performance.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/4.5-ML-Cost-Prediction/ml-model-retrainer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/4.5-ML-Cost-Prediction/ml-model-retrainer/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "ml-model-training",
@@ -658120,6 +658696,18 @@
       "source": "github.com/aAAaqwq/AGI-Super-Skills"
     },
     {
+      "name": "n8n-daily-report",
+      "description": "Automate daily construction report generation using n8n workflow automation.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "3_DDC_Insights/Automation-Workflows/n8n-daily-report/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/3_DDC_Insights/Automation-Workflows/n8n-daily-report/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "n8n-development-skill",
       "description": "CRITICAL: All N8N workflows that use Helper LLM MUST include required parameters. Status webhook URL MUST read from environment variables (never hardcoded).",
       "repo": "GolferGeek/orchestrator-ai",
@@ -658521,6 +659109,30 @@
       "stars": 0,
       "install": "awjames6875/skills-factory",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "n8n-project-management",
+      "description": "Build a complete project management system with Telegram bot, task distribution, and photo reports using n8n. Based on DDC Project Management repository.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "3_DDC_Insights/Automation-Workflows/n8n-project-management/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/3_DDC_Insights/Automation-Workflows/n8n-project-management/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "n8n-pto-pipeline",
+      "description": "Create n8n workflow for daily task assignment from PTO engineer to foreman via Telegram bot with status reporting.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "3_DDC_Insights/Automation-Workflows/n8n-pto-pipeline/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/3_DDC_Insights/Automation-Workflows/n8n-pto-pipeline/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "n8n-saas-builder",
@@ -673255,6 +673867,18 @@
       "stars": 0,
       "install": "cityfish91159/maihouses/.claude/skills/no_lazy_implementation/SKILL.md",
       "source": "github.com/cityfish91159/maihouses"
+    },
+    {
+      "name": "nobim-image-generator",
+      "description": "Generate images and visualizations from Revit/IFC files without BIM software. Python-based noBIM tool for batch processing.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/BIM-Visualization/nobim-image-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/BIM-Visualization/nobim-image-generator/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "nockapp-api-design",
@@ -707318,6 +707942,18 @@
       "source": "github.com/Eyadkelleh/awesome-claude-skills-security"
     },
     {
+      "name": "payment-application-generator",
+      "description": "Generate AIA-style payment applications. Track schedule of values, calculate retention, and produce payment documentation.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/Cost-Management/payment-application-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/Cost-Management/payment-application-generator/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "payment-gateway-integration",
       "description": "Integrates payment processing with Stripe, PayPal, or Square including subscriptions, webhooks, and PCI compliance. Use when implementing checkout flows, recurring billing, or handling refunds and dis",
       "repo": "secondsky/claude-skills",
@@ -719872,6 +720508,18 @@
       "source": "local"
     },
     {
+      "name": "plagiarism-checker",
+      "description": "Scans lyrics for phrases that may match existing songs using web search and LLM knowledge. Use before release to check for unintentional borrowing.",
+      "repo": "bitwize-music-studio/claude-ai-music-skills",
+      "path": "skills/plagiarism-checker/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "bitwize-music-studio/claude-ai-music-skills/skills/plagiarism-checker/SKILL.md",
+      "source": "github.com/bitwize-music-studio/claude-ai-music-skills"
+    },
+    {
       "name": "plaid",
       "description": "Expert guidance for Plaid banking API integration including Link, Auth, Transactions, Identity, and webhook handling. Invoke when user mentions Plaid, bank connections, financial data, ACH, or banking",
       "repo": "raintree-technology/claude-starter",
@@ -727107,6 +727755,18 @@
       "tags": [],
       "stars": 0,
       "install": "eins78/skills/skills/plot-release/SKILL.md",
+      "source": "github.com/eins78/skills"
+    },
+    {
+      "name": "plot-sprint",
+      "description": "Manage time-boxed sprints with MoSCoW prioritization. Part of the Plot workflow. Use on /plot-sprint.",
+      "repo": "eins78/skills",
+      "path": "skills/plot-sprint/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "eins78/skills/skills/plot-sprint/SKILL.md",
       "source": "github.com/eins78/skills"
     },
     {
@@ -743338,6 +743998,18 @@
       "source": "github.com/fluxlabs/project-autopilot"
     },
     {
+      "name": "predictive-analytics-construction",
+      "description": "Forecast project outcomes using historical data: cost overruns, schedule delays, risk probabilities. Machine learning models for construction prediction.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/4.1-Analytics-KPI-Dashboard/predictive-analytics-construction/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/4.1-Analytics-KPI-Dashboard/predictive-analytics-construction/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "predictive-intelligence",
       "description": "Analyze tasks upfront before execution. Predict task category, identify key files, assess risk level, and detect high-consequence operations. Use proactively when any task description is provided to g",
       "repo": "Whamp/bond",
@@ -751298,6 +751970,18 @@
       "tags": [],
       "stars": 0,
       "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/BIM-Analysis/progress-photo-analyzer/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "progress-photo-analyzer",
+      "description": "Analyze field progress photos. Catalog, tag, and compare against planned progress.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/Field-Operations/progress-photo-analyzer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/Field-Operations/progress-photo-analyzer/SKILL.md",
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
@@ -765236,6 +765920,18 @@
     },
     {
       "name": "pylabrobot",
+      "description": "Laboratory automation toolkit for controlling liquid handlers, plate readers, pumps, heater shakers, incubators, centrifuges, and analytical equipment. Use this skill when automating laboratory workfl",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/pylabrobot/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/pylabrobot/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "pylabrobot",
       "description": "Vendor-agnostic lab automation framework. Use when controlling multiple equipment types (Hamilton, Tecan, Opentrons, plate readers, pumps) or needing unified programming across different vendors. Best",
       "repo": "K-Dense-AI/claude-scientific-skills",
       "path": "scientific-skills/pylabrobot/SKILL.md",
@@ -765389,6 +766085,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pymatgen/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "pymatgen",
+      "description": "Materials science toolkit. Crystal structures (CIF, POSCAR), phase diagrams, band structure, DOS, Materials Project integration, format conversion, for computational materials science.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/pymatgen/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/pymatgen/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "pymatgen",
@@ -766287,6 +766995,18 @@
       "stars": 0,
       "install": "sanand0/scientific-research/.claude/skills/pytdc/SKILL.md",
       "source": "github.com/sanand0/scientific-research"
+    },
+    {
+      "name": "pytdc",
+      "description": "Therapeutics Data Commons. AI-ready drug discovery datasets (ADME, toxicity, DTI), benchmarks, scaffold splits, molecular oracles, for therapeutic ML and pharmacological prediction.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/pytdc/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/pytdc/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "pytdc",
@@ -774713,6 +775433,18 @@
       "stars": 0,
       "install": "mvillmow/ProjectOdyssey/.claude/skills/quality-complexity-check/SKILL.md",
       "source": "github.com/mvillmow/ProjectOdyssey"
+    },
+    {
+      "name": "quality-control-workflow",
+      "description": "Construction quality control workflow automation. Manage QC inspections, track defects, generate NCRs, and ensure specification compliance throughout the project.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "3_DDC_Insights/Safety-Quality/quality-control-workflow/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/3_DDC_Insights/Safety-Quality/quality-control-workflow/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "quality-coverage-report",
@@ -786287,6 +787019,18 @@
       "stars": 0,
       "install": "resend/react-email/skills/react-email/SKILL.md",
       "source": "github.com/resend/react-email"
+    },
+    {
+      "name": "react-email",
+      "description": "Use when creating HTML email templates with React components - welcome emails, password resets, notifications, order confirmations, newsletters, or transactional emails.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/resend/react-email/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/resend/react-email/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "react-email-templates",
@@ -810067,6 +810811,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "resource-allocation-optimizer",
+      "description": "Optimize construction resource allocation across activities. Level resources, resolve over-allocations, and balance workload while minimizing schedule impact.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "3_DDC_Insights/Schedule-Optimization/resource-allocation-optimizer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/3_DDC_Insights/Schedule-Optimization/resource-allocation-optimizer/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "resource-analysis",
       "description": "Analyze system resource usage data from sosreport archives, extracting memory statistics, CPU load averages, disk space utilization, and process information from the sosreport directory structure to d",
       "repo": "openshift-eng/ai-helpers",
@@ -810125,6 +810881,18 @@
       "stars": 0,
       "install": "leonardomso/33-js-concepts/.opencode/skill/resource-curator/SKILL.md",
       "source": "github.com/leonardomso/33-js-concepts"
+    },
+    {
+      "name": "resource-leveler",
+      "description": "Level and optimize construction resource allocation across project schedule. Balance labor, equipment usage, and avoid overallocation while maintaining critical path.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/3.3-4D-BIM-CO2-Simulation/resource-leveler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/3.3-4D-BIM-CO2-Simulation/resource-leveler/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "resource-lister",
@@ -830647,6 +831415,18 @@
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
+      "name": "safety-inspection-checklist",
+      "description": "Digital safety inspection checklists for construction sites. Generate, conduct, and track safety inspections with automated reporting and compliance monitoring.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "3_DDC_Insights/Safety-Quality/safety-inspection-checklist/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/3_DDC_Insights/Safety-Quality/safety-inspection-checklist/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "safety-memory",
       "description": "Your approach to handling safety memory. Use this skill when working on files where safety memory comes into play.",
       "repo": "cotw-fabier/cosboard",
@@ -835859,6 +836639,18 @@
     },
     {
       "name": "scanpy",
+      "description": "Single-cell RNA-seq analysis. Load .h5ad/10X data, QC, normalization, PCA/UMAP/t-SNE, Leiden clustering, marker genes, cell type annotation, trajectory, for scRNA-seq analysis.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/scanpy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/scanpy/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "scanpy",
       "description": "Standard single-cell RNA-seq analysis pipeline. Use for QC, normalization, dimensionality reduction (PCA/UMAP/t-SNE), clustering, differential expression, and visualization. Best for exploratory scRNA",
       "repo": "K-Dense-AI/claude-scientific-skills",
       "path": "scientific-skills/scanpy/SKILL.md",
@@ -836020,6 +836812,18 @@
       "stars": 0,
       "install": "profmikegreene/gotei/Gotei_Skills/scenario-modeling/SKILL.md",
       "source": "github.com/profmikegreene/gotei"
+    },
+    {
+      "name": "scenario-planner",
+      "description": "What-if analysis for construction projects: model different scenarios and their cost/schedule/resource impacts. Compare alternatives and optimize decisions.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/4.1-Analytics-KPI-Dashboard/scenario-planner/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/4.1-Analytics-KPI-Dashboard/scenario-planner/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "scenario-planning",
@@ -836224,6 +837028,30 @@
       "stars": 0,
       "install": "HaRu-LLC/ai-pm_system_notebooklmuse/.agent/skills/pm/planning/schedule/SKILL.md",
       "source": "github.com/HaRu-LLC/ai-pm_system_notebooklmuse"
+    },
+    {
+      "name": "schedule-compression",
+      "description": "Compress construction schedules using crashing and fast-tracking techniques. Analyze cost-time tradeoffs and find optimal acceleration strategies.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "3_DDC_Insights/Schedule-Optimization/schedule-compression/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/3_DDC_Insights/Schedule-Optimization/schedule-compression/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "schedule-forecaster",
+      "description": "Predict project completion dates using ML models. Forecast schedule delays based on current progress, historical patterns, and risk factors.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/4.5-ML-Cost-Prediction/schedule-forecaster/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/4.5-ML-Cost-Prediction/schedule-forecaster/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "schedule-job",
@@ -845979,7 +846807,7 @@
     },
     {
       "name": "search",
-      "description": "Use when searching codebases with sg (ast-grep) or rg (ripgrep). Triggers on \"find pattern\", \"search for\", \"ast-grep\", \"sg\", \"rg\", code search tasks.",
+      "description": "Pattern reference for ast-grep (sg) and ripgrep (rg) code search. Use when searching codebases, \"find pattern\", \"search for\", \"ast-grep\", \"sg\", \"rg\".",
       "repo": "saadshahd/moo.md",
       "path": "hope/skills/search/SKILL.md",
       "branch": "main",
@@ -850694,6 +851522,18 @@
       "stars": 0,
       "install": "arabicapp/everything-claude-code/docs/zh-TW/skills/security-review/SKILL.md",
       "source": "github.com/arabicapp/everything-claude-code"
+    },
+    {
+      "name": "security-review-construction",
+      "description": "Security review checklist for construction software systems. Use when building integrations, APIs, data pipelines, or dashboards for construction projects.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "4_DDC_Curated/Quality-Assurance/security-review-construction/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/4_DDC_Curated/Quality-Assurance/security-review-construction/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "security-review-edwrld-config-files",
@@ -870984,6 +871824,18 @@
     {
       "name": "simpy",
       "description": "Process-based discrete-event simulation framework in Python. Use this skill when building simulations of systems with processes, queues, resources, and time-based events such as manufacturing systems,",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/simpy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/simpy/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "simpy",
+      "description": "Process-based discrete-event simulation framework in Python. Use this skill when building simulations of systems with processes, queues, resources, and time-based events such as manufacturing systems,",
       "repo": "davila7/claude-code-templates",
       "path": "cli-tool/components/skills/scientific/simpy",
       "branch": "main",
@@ -871016,6 +871868,18 @@
       "stars": 0,
       "install": "synaptiai/agent-capability-standard/skills/simulate/SKILL.md",
       "source": "github.com/synaptiai/agent-capability-standard"
+    },
+    {
+      "name": "simulate-elite-experts",
+      "description": "Simulate high-stakes reasoning by modeling how top experts in the relevant domain would think, disagree, and converge on a decision.\nUse when users ask to role-play strongest minds, compare elite view",
+      "repo": "ooooooooooooooooooop/skills",
+      "path": "simulate-elite-experts/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ooooooooooooooooooop/skills/simulate-elite-experts/SKILL.md",
+      "source": "github.com/ooooooooooooooooooop/skills"
     },
     {
       "name": "simulate-uat",
@@ -911183,6 +912047,18 @@
     {
       "name": "stream-chain",
       "description": "Stream-JSON chaining for multi-agent pipelines, data transformation, and sequential workflows",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/ruvnet/stream-chain/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/ruvnet/stream-chain/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "stream-chain",
+      "description": "Stream-JSON chaining for multi-agent pipelines, data transformation, and sequential workflows",
       "repo": "ruvnet/claude-flow",
       "path": ".agents/skills/stream-chain/SKILL.md",
       "branch": "main",
@@ -915437,6 +916313,18 @@
       "stars": 0,
       "install": "maxvaega/skillkit/examples/skills/nested-example/category-a/subcategory-1/SKILL.md",
       "source": "github.com/maxvaega/skillkit"
+    },
+    {
+      "name": "subcontractor-prequalification",
+      "description": "Prequalify subcontractors based on safety, financial, and performance criteria.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/Procurement/subcontractor-prequalification/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/Procurement/subcontractor-prequalification/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "subgraph-explorer",
@@ -942123,6 +943011,18 @@
       "source": "github.com/sendaifun/skills"
     },
     {
+      "name": "template",
+      "description": "One-line description of what this skill does",
+      "repo": "ooooooooooooooooooop/skills",
+      "path": "_template/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ooooooooooooooooooop/skills/_template/SKILL.md",
+      "source": "github.com/ooooooooooooooooooop/skills"
+    },
+    {
       "name": "template-assistant",
       "description": "Generate intelligent content for PARA Obsidian vault templates. Use when asked to create new notes (project, area, resource, task, capture, daily, weekly-review, booking, checklist, itinerary, trip-re",
       "repo": "nathanvale/side-quest-marketplace",
@@ -960711,6 +961611,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "tket-compiler",
+      "description": "Cambridge Quantum (Quantinuum) t|ket> compiler skill for platform-independent circuit optimization",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/science/quantum-computing/skills/tket-compiler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/science/quantum-computing/skills/tket-compiler/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "tla-specification",
       "description": "TLA+ formal specification language for distributed systems and concurrent algorithms",
       "repo": "melodic-software/claude-code-plugins",
@@ -976827,7 +977739,7 @@
     },
     {
       "name": "typescript-strict-patterns",
-      "description": "Use when writing or reviewing any TypeScript code. Covers tsconfig, ESLint strict config, Zod at boundaries, discriminated unions, branded types, and safe access patterns.",
+      "description": "Use when writing or reviewing any TypeScript code. Covers discriminated unions, branded types, Zod at boundaries, const arrays over enums, and safe access patterns.",
       "repo": "eins78/skills",
       "path": "skills/typescript-strict-patterns/SKILL.md",
       "branch": "main",
@@ -983672,6 +984584,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "unified-taskflow",
+      "description": "【强制】复杂任务管理系统。\nAI 必须在遇到以下情况时**先读取此 SKILL.md**，再执行任何操作：\n- 多文件变更、规划设计、新功能开发\n- 用户说\"帮我想想/重构/升级/实现\"\n禁止使用内置 agentic_mode 的 artifact 目录处理复杂任务，必须使用项目根目录下的 .taskflow/ 目录。",
+      "repo": "ooooooooooooooooooop/skills",
+      "path": "unified-taskflow/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ooooooooooooooooooop/skills/unified-taskflow/SKILL.md",
+      "source": "github.com/ooooooooooooooooooop/skills"
+    },
+    {
       "name": "uniform-connectedness",
       "description": "Elementos conectados visualmente se perciben como relacionados. Use cuando diseñe diagramas, flujos, relaciones entre elementos, o conexiones visuales.",
       "repo": "vjrivmon/handwriting-ocr",
@@ -984032,6 +984956,18 @@
       "stars": 0,
       "install": "eddiebe147/claude-settings/skills/unit-economics-calculator/SKILL.md",
       "source": "github.com/eddiebe147/claude-settings"
+    },
+    {
+      "name": "unit-price-database-manager",
+      "description": "Manage construction unit price databases: update prices, track vendors, apply location factors, maintain historical records. Essential for accurate estimating.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/3.1-Cost-Estimation/unit-price-database-manager/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/3.1-Cost-Estimation/unit-price-database-manager/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "unit-test",
@@ -1000400,6 +1001336,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "validation-rules-builder",
+      "description": "Build validation rules for construction data. Create RegEx and logic-based validation for BIM elements, cost codes, and schedule data.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "2_DDC_Book/2.6-Data-Quality-Validation/validation-rules-builder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/2_DDC_Book/2.6-Data-Quality-Validation/validation-rules-builder/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "validation-schemas",
       "description": "Enforces project Zod validation schema conventions when creating or modifying validation schemas. This skill ensures consistent patterns for drizzle-zod integration, custom zod utilities, schema compo",
       "repo": "JasonPaff/head-shakers",
@@ -1002982,6 +1003930,18 @@
     {
       "name": "veo",
       "description": "Generate video using Google Veo (Veo 3.1 / Veo 3.0).",
+      "repo": "clawdbot/skills",
+      "path": "skills/daveonkels/clinkding",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "clawdbot/skills/skills/daveonkels/clinkding",
+      "source": "github.com/clawdbot/skills"
+    },
+    {
+      "name": "veo",
+      "description": "Generate video using Google Veo (Veo 3.1 / Veo 3.0).",
       "repo": "sundial-org/awesome-openclaw-skills",
       "path": "skills/veo",
       "branch": "main",
@@ -1003002,18 +1003962,6 @@
       "stars": 0,
       "install": "moltbot/skills/skills/buddyh/veo/SKILL.md",
       "source": "github.com/moltbot/skills"
-    },
-    {
-      "name": "veo",
-      "description": "Generate video using Google Veo (Veo 3.1 / Veo 3.0).",
-      "repo": "clawdbot/skills",
-      "path": "skills/daveonkels/clinkding",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "clawdbot/skills/skills/daveonkels/clinkding",
-      "source": "github.com/clawdbot/skills"
     },
     {
       "name": "veo",
@@ -1003449,18 +1004397,6 @@
     {
       "name": "vercel-blob",
       "description": "Integrate Vercel Blob for file uploads and CDN-delivered assets in Next.js. Supports client-side uploads with presigned URLs and multipart transfers for large files.\n\nUse when implementing file upload",
-      "repo": "dennislee928/Smart_Zone",
-      "path": ".claude/skills/vercel-blob/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "dennislee928/Smart_Zone/.claude/skills/vercel-blob/SKILL.md",
-      "source": "github.com/dennislee928/Smart_Zone"
-    },
-    {
-      "name": "vercel-blob",
-      "description": "Integrate Vercel Blob for file uploads and CDN-delivered assets in Next.js. Supports client-side uploads with presigned URLs and multipart transfers for large files.\n\nUse when implementing file upload",
       "repo": "jezweb/claude-skills",
       "path": "skills/vercel-blob",
       "branch": "main",
@@ -1003469,6 +1004405,18 @@
       "stars": 0,
       "install": "jezweb/claude-skills/skills/vercel-blob",
       "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "vercel-blob",
+      "description": "Integrate Vercel Blob for file uploads and CDN-delivered assets in Next.js. Supports client-side uploads with presigned URLs and multipart transfers for large files.\n\nUse when implementing file upload",
+      "repo": "dennislee928/Smart_Zone",
+      "path": ".claude/skills/vercel-blob/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "dennislee928/Smart_Zone/.claude/skills/vercel-blob/SKILL.md",
+      "source": "github.com/dennislee928/Smart_Zone"
     },
     {
       "name": "vercel-blob",
@@ -1003742,6 +1004690,18 @@
     },
     {
       "name": "vercel-deploy",
+      "description": "Deploy applications and websites to Vercel. Use this skill when the user requests deployment actions such as \"Deploy my app\", \"Deploy this to production\", \"Create a preview deployment\", \"Deploy and gi",
+      "repo": "ninehills/skills",
+      "path": "skills/vercel-deploy",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ninehills/skills/skills/vercel-deploy",
+      "source": "github.com/ninehills/skills"
+    },
+    {
+      "name": "vercel-deploy",
       "description": "Deploy applications and websites to Vercel using the bundled `scripts/deploy.sh` claimable-preview flow. Use when the user asks to deploy to Vercel, wants a preview URL, or says to push a project live",
       "repo": "northseadl/skillwisp",
       "path": "skills/@openai/vercel-deploy",
@@ -1003763,18 +1004723,6 @@
       "stars": 0,
       "install": "platxa/platxa-skill-generator/skills-regenerated/vercel-deploy",
       "source": "github.com/platxa/platxa-skill-generator"
-    },
-    {
-      "name": "vercel-deploy",
-      "description": "Deploy applications and websites to Vercel. Use this skill when the user requests deployment actions such as \"Deploy my app\", \"Deploy this to production\", \"Create a preview deployment\", \"Deploy and gi",
-      "repo": "ninehills/skills",
-      "path": "skills/vercel-deploy",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "ninehills/skills/skills/vercel-deploy",
-      "source": "github.com/ninehills/skills"
     },
     {
       "name": "vercel-deploy",
@@ -1005147,18 +1006095,6 @@
     {
       "name": "verification-before-merge",
       "description": "Use before merging PR - final gate ensuring all tests pass, review complete, CI green, and acceptance criteria verified",
-      "repo": "troykelly/claude-skills",
-      "path": "skills/verification-before-merge/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "troykelly/claude-skills/skills/verification-before-merge/SKILL.md",
-      "source": "github.com/troykelly/claude-skills"
-    },
-    {
-      "name": "verification-before-merge",
-      "description": "Use before merging PR - final gate ensuring all tests pass, review complete, CI green, and acceptance criteria verified",
       "repo": "troykelly/codex-skills",
       "path": "skills/verification-before-merge",
       "branch": "main",
@@ -1005167,6 +1006103,18 @@
       "stars": 0,
       "install": "troykelly/codex-skills/skills/verification-before-merge",
       "source": "github.com/troykelly/codex-skills"
+    },
+    {
+      "name": "verification-before-merge",
+      "description": "Use before merging PR - final gate ensuring all tests pass, review complete, CI green, and acceptance criteria verified",
+      "repo": "troykelly/claude-skills",
+      "path": "skills/verification-before-merge/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "troykelly/claude-skills/skills/verification-before-merge/SKILL.md",
+      "source": "github.com/troykelly/claude-skills"
     },
     {
       "name": "verification-before-merge",
@@ -1005368,6 +1006316,18 @@
       "stars": 0,
       "install": "Ying-Kai-Liao/TouchStone/.claude/skills/verification-loop",
       "source": "github.com/Ying-Kai-Liao/TouchStone"
+    },
+    {
+      "name": "verification-loop-construction",
+      "description": "Comprehensive verification system for construction automation deliverables. Use after completing estimates, schedules, reports, or data processing tasks to ensure quality.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "4_DDC_Curated/Quality-Assurance/verification-loop-construction/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/4_DDC_Curated/Quality-Assurance/verification-loop-construction/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
       "name": "verification-loops",
@@ -1007179,24 +1008139,24 @@
       "name": "vibe-agents",
       "description": "Generate AGENTS.md and AI configuration files for your project. Use when the user wants to create agent instructions, set up AI configs, or says \"create AGENTS.md\", \"configure my AI assistant\", or \"ge",
       "repo": "KhazP/vibe-coding-prompt-template",
-      "path": ".claude/skills/vibe-agents/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "KhazP/vibe-coding-prompt-template/.claude/skills/vibe-agents/SKILL.md",
-      "source": "github.com/KhazP/vibe-coding-prompt-template"
-    },
-    {
-      "name": "vibe-agents",
-      "description": "Generate AGENTS.md and AI configuration files for your project. Use when the user wants to create agent instructions, set up AI configs, or says \"create AGENTS.md\", \"configure my AI assistant\", or \"ge",
-      "repo": "KhazP/vibe-coding-prompt-template",
       "path": ".claude/skills/vibe-agents",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "KhazP/vibe-coding-prompt-template/.claude/skills/vibe-agents",
+      "source": "github.com/KhazP/vibe-coding-prompt-template"
+    },
+    {
+      "name": "vibe-agents",
+      "description": "Generate AGENTS.md and AI configuration files for your project. Use when the user wants to create agent instructions, set up AI configs, or says \"create AGENTS.md\", \"configure my AI assistant\", or \"ge",
+      "repo": "KhazP/vibe-coding-prompt-template",
+      "path": ".claude/skills/vibe-agents/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "KhazP/vibe-coding-prompt-template/.claude/skills/vibe-agents/SKILL.md",
       "source": "github.com/KhazP/vibe-coding-prompt-template"
     },
     {
@@ -1007459,24 +1008419,24 @@
       "name": "vibe-coding-orchestrator",
       "description": "**VIBE CODING ORCHESTRATOR v5.0** - 16개 AI 스킬 자동 조율 시스템. 비개발자도 프로급 코딩. 바이브 코딩에서 프로덕션까지. 4단계 성숙도 모델. 2025 현대 도구 통합.",
       "repo": "monicajeon28/GMcruise",
-      "path": ".claude/skills/vibe-coding-orchestrator/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "monicajeon28/GMcruise/.claude/skills/vibe-coding-orchestrator/SKILL.md",
-      "source": "github.com/monicajeon28/GMcruise"
-    },
-    {
-      "name": "vibe-coding-orchestrator",
-      "description": "**VIBE CODING ORCHESTRATOR v5.0** - 16개 AI 스킬 자동 조율 시스템. 비개발자도 프로급 코딩. 바이브 코딩에서 프로덕션까지. 4단계 성숙도 모델. 2025 현대 도구 통합.",
-      "repo": "monicajeon28/GMcruise",
       "path": ".claude/skills/vibe-coding-orchestrator",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "monicajeon28/GMcruise/.claude/skills/vibe-coding-orchestrator",
+      "source": "github.com/monicajeon28/GMcruise"
+    },
+    {
+      "name": "vibe-coding-orchestrator",
+      "description": "**VIBE CODING ORCHESTRATOR v5.0** - 16개 AI 스킬 자동 조율 시스템. 비개발자도 프로급 코딩. 바이브 코딩에서 프로덕션까지. 4단계 성숙도 모델. 2025 현대 도구 통합.",
+      "repo": "monicajeon28/GMcruise",
+      "path": ".claude/skills/vibe-coding-orchestrator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "monicajeon28/GMcruise/.claude/skills/vibe-coding-orchestrator/SKILL.md",
       "source": "github.com/monicajeon28/GMcruise"
     },
     {
@@ -1007675,24 +1008635,24 @@
       "name": "vibe-research",
       "description": "Deep research and market validation for app ideas. Use when starting a new project, validating an idea, or when the user says \"research my idea\", \"validate my app\", or \"help me start a new project\".",
       "repo": "KhazP/vibe-coding-prompt-template",
-      "path": ".claude/skills/vibe-research/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "KhazP/vibe-coding-prompt-template/.claude/skills/vibe-research/SKILL.md",
-      "source": "github.com/KhazP/vibe-coding-prompt-template"
-    },
-    {
-      "name": "vibe-research",
-      "description": "Deep research and market validation for app ideas. Use when starting a new project, validating an idea, or when the user says \"research my idea\", \"validate my app\", or \"help me start a new project\".",
-      "repo": "KhazP/vibe-coding-prompt-template",
       "path": ".claude/skills/vibe-research",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "KhazP/vibe-coding-prompt-template/.claude/skills/vibe-research",
+      "source": "github.com/KhazP/vibe-coding-prompt-template"
+    },
+    {
+      "name": "vibe-research",
+      "description": "Deep research and market validation for app ideas. Use when starting a new project, validating an idea, or when the user says \"research my idea\", \"validate my app\", or \"help me start a new project\".",
+      "repo": "KhazP/vibe-coding-prompt-template",
+      "path": ".claude/skills/vibe-research/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "KhazP/vibe-coding-prompt-template/.claude/skills/vibe-research/SKILL.md",
       "source": "github.com/KhazP/vibe-coding-prompt-template"
     },
     {
@@ -1009143,18 +1010103,6 @@
     },
     {
       "name": "video-production",
-      "description": "- セミナー動画作成",
-      "repo": "taiyousan15/taisun_agent",
-      "path": ".claude/skills/_archived/video-legacy/video-production",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "taiyousan15/taisun_agent/.claude/skills/_archived/video-legacy/video-production",
-      "source": "github.com/taiyousan15/taisun_agent"
-    },
-    {
-      "name": "video-production",
       "description": "Professional video production from planning to delivery. Use when creating video content, editing workflows, motion graphics, or optimizing video for different platforms.",
       "repo": "travisjneuman/.claude",
       "path": "skills/video-production",
@@ -1009164,6 +1010112,18 @@
       "stars": 0,
       "install": "travisjneuman/.claude/skills/video-production",
       "source": "github.com/travisjneuman/.claude"
+    },
+    {
+      "name": "video-production",
+      "description": "- セミナー動画作成",
+      "repo": "taiyousan15/taisun_agent",
+      "path": ".claude/skills/_archived/video-legacy/video-production",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "taiyousan15/taisun_agent/.claude/skills/_archived/video-legacy/video-production",
+      "source": "github.com/taiyousan15/taisun_agent"
     },
     {
       "name": "video-production",
@@ -1009433,24 +1010393,24 @@
       "name": "video-title-optimizer",
       "description": "Optimize video titles for maximum click-through rate (CTR) and YouTube/TikTok SEO. Generates multiple title variations balancing curiosity, keywords, and platform best practices. Use when naming video",
       "repo": "nicepkg/ai-workflow",
-      "path": "workflows/video-creator-workflow/.claude/skills/video-title-optimizer/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "nicepkg/ai-workflow/workflows/video-creator-workflow/.claude/skills/video-title-optimizer/SKILL.md",
-      "source": "github.com/nicepkg/ai-workflow"
-    },
-    {
-      "name": "video-title-optimizer",
-      "description": "Optimize video titles for maximum click-through rate (CTR) and YouTube/TikTok SEO. Generates multiple title variations balancing curiosity, keywords, and platform best practices. Use when naming video",
-      "repo": "nicepkg/ai-workflow",
       "path": "workflows/video-creator-workflow/.claude/skills/video-title-optimizer",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "nicepkg/ai-workflow/workflows/video-creator-workflow/.claude/skills/video-title-optimizer",
+      "source": "github.com/nicepkg/ai-workflow"
+    },
+    {
+      "name": "video-title-optimizer",
+      "description": "Optimize video titles for maximum click-through rate (CTR) and YouTube/TikTok SEO. Generates multiple title variations balancing curiosity, keywords, and platform best practices. Use when naming video",
+      "repo": "nicepkg/ai-workflow",
+      "path": "workflows/video-creator-workflow/.claude/skills/video-title-optimizer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "nicepkg/ai-workflow/workflows/video-creator-workflow/.claude/skills/video-title-optimizer/SKILL.md",
       "source": "github.com/nicepkg/ai-workflow"
     },
     {
@@ -1011507,18 +1012467,6 @@
     },
     {
       "name": "visual-qa",
-      "description": "Visual QA inspector that navigates the running app in Chrome to detect visual bugs, layout issues, console errors, and network failures. Sub-agent of ui-designer, auto-invoked after UI changes to veri",
-      "repo": "gwpjp/Web3-Claude",
-      "path": ".claude/skills/visual-qa",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "gwpjp/Web3-Claude/.claude/skills/visual-qa",
-      "source": "github.com/gwpjp/Web3-Claude"
-    },
-    {
-      "name": "visual-qa",
       "description": "Visual QA checkpoint for conductor gates. Uses tabz MCP tools to check browser console errors, take screenshots, and identify obvious UI issues. Returns structured result with pass/fail status and cap",
       "repo": "GGPrompts/my-plugins",
       "path": "plugins/tools/conductor/skills/visual-qa",
@@ -1011528,6 +1012476,18 @@
       "stars": 0,
       "install": "GGPrompts/my-plugins/plugins/tools/conductor/skills/visual-qa",
       "source": "github.com/GGPrompts/my-plugins"
+    },
+    {
+      "name": "visual-qa",
+      "description": "Visual QA inspector that navigates the running app in Chrome to detect visual bugs, layout issues, console errors, and network failures. Sub-agent of ui-designer, auto-invoked after UI changes to veri",
+      "repo": "gwpjp/Web3-Claude",
+      "path": ".claude/skills/visual-qa",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "gwpjp/Web3-Claude/.claude/skills/visual-qa",
+      "source": "github.com/gwpjp/Web3-Claude"
     },
     {
       "name": "visual-qa",
@@ -1012203,6 +1013163,18 @@
     },
     {
       "name": "vite",
+      "description": "Builds web applications with Vite including dev server, production builds, plugins, and configuration. Use when scaffolding projects, configuring build tools, optimizing bundles, or setting up develop",
+      "repo": "mgd34msu/goodvibes-plugin",
+      "path": "plugins/goodvibes/skills/webdev/testing/vitest",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "mgd34msu/goodvibes-plugin/plugins/goodvibes/skills/webdev/testing/vitest",
+      "source": "github.com/mgd34msu/goodvibes-plugin"
+    },
+    {
+      "name": "vite",
       "description": "Vite build tool configuration, plugin API, SSR, and Vite 8 Rolldown migration. Use when working with Vite projects, vite.config.ts, Vite plugins, or building libraries/SSR apps with Vite.",
       "repo": "woody1234567/Nuxt_tech_blog",
       "path": ".agents/skills/vite",
@@ -1012260,18 +1013232,6 @@
       "stars": 0,
       "install": "boomNDS/new_portfolio/.agents/skills/vite",
       "source": "github.com/boomNDS/new_portfolio"
-    },
-    {
-      "name": "vite",
-      "description": "Builds web applications with Vite including dev server, production builds, plugins, and configuration. Use when scaffolding projects, configuring build tools, optimizing bundles, or setting up develop",
-      "repo": "mgd34msu/goodvibes-plugin",
-      "path": "plugins/goodvibes/skills/webdev/testing/vitest",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "mgd34msu/goodvibes-plugin/plugins/goodvibes/skills/webdev/testing/vitest",
-      "source": "github.com/mgd34msu/goodvibes-plugin"
     },
     {
       "name": "vite",
@@ -1014593,6 +1015553,18 @@
       "source": "local"
     },
     {
+      "name": "vqc-trainer",
+      "description": "Variational quantum classifier training skill with gradient optimization",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/science/quantum-computing/skills/vqc-trainer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/science/quantum-computing/skills/vqc-trainer/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "vr-ar",
       "description": "VR/AR development principles. Comfort, interaction, performance requirements.",
       "repo": "AxelMrak/ai",
@@ -1015841,24 +1016813,24 @@
       "name": "vue-expert-skill",
       "description": "Expert Vue.js developer specializing in Vue 3 Composition API, Pinia state management, and Nuxt.js framework. This agent excels at building reactive, performant web applications with modern Vue patter",
       "repo": "404kidwiz/claude-supercode-skills",
-      "path": "vue-expert-skill/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "404kidwiz/claude-supercode-skills/vue-expert-skill/SKILL.md",
-      "source": "github.com/404kidwiz/claude-supercode-skills"
-    },
-    {
-      "name": "vue-expert-skill",
-      "description": "Expert Vue.js developer specializing in Vue 3 Composition API, Pinia state management, and Nuxt.js framework. This agent excels at building reactive, performant web applications with modern Vue patter",
-      "repo": "404kidwiz/claude-supercode-skills",
       "path": "vue-expert-skill",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "404kidwiz/claude-supercode-skills/vue-expert-skill",
+      "source": "github.com/404kidwiz/claude-supercode-skills"
+    },
+    {
+      "name": "vue-expert-skill",
+      "description": "Expert Vue.js developer specializing in Vue 3 Composition API, Pinia state management, and Nuxt.js framework. This agent excels at building reactive, performant web applications with modern Vue patter",
+      "repo": "404kidwiz/claude-supercode-skills",
+      "path": "vue-expert-skill/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "404kidwiz/claude-supercode-skills/vue-expert-skill/SKILL.md",
       "source": "github.com/404kidwiz/claude-supercode-skills"
     },
     {
@@ -1019327,6 +1020299,18 @@
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
     },
     {
+      "name": "weather-impact-scheduler",
+      "description": "Analyze weather impact on construction schedule. Predict delays and adjust activities based on forecast.",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "path": "1_DDC_Toolkit/Schedule-Integration/weather-impact-scheduler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/Schedule-Integration/weather-impact-scheduler/SKILL.md",
+      "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
       "name": "weather-pollen",
       "description": "Weather and pollen reports for any location using free APIs. Get current conditions, forecasts, and pollen data.",
       "repo": "TheSethRose/clawdbot-backup",
@@ -1019692,6 +1020676,18 @@
     {
       "name": "Web Frontend",
       "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state manag",
+      "repo": "lawless-m/Gwen",
+      "path": ".claude/skills/Web Frontend",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "lawless-m/Gwen/.claude/skills/Web Frontend",
+      "source": "github.com/lawless-m/Gwen"
+    },
+    {
+      "name": "Web Frontend",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state manag",
       "repo": "lawless-m/Earwig",
       "path": ".claude/skills/Web Frontend/SKILL.md",
       "branch": "main",
@@ -1019700,18 +1020696,6 @@
       "stars": 0,
       "install": "lawless-m/Earwig/.claude/skills/Web Frontend/SKILL.md",
       "source": "github.com/lawless-m/Earwig"
-    },
-    {
-      "name": "Web Frontend",
-      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state manag",
-      "repo": "lawless-m/Gwen",
-      "path": ".claude/skills/Web Frontend",
-      "branch": "master",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "lawless-m/Gwen/.claude/skills/Web Frontend",
-      "source": "github.com/lawless-m/Gwen"
     },
     {
       "name": "web-accessibility",
@@ -1024981,24 +1025965,24 @@
       "name": "websearch_service",
       "description": "基于 SearXNG 与 VLM 的实时联网搜索服务。专用于获取最新新闻、实时事件及特定事实。内置智能双层缓存（向量+数据库）与网页内容自动提取分析功能。",
       "repo": "Lin-A1/skills-agent",
-      "path": "services/websearch_service/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "Lin-A1/skills-agent/services/websearch_service/SKILL.md",
-      "source": "github.com/Lin-A1/skills-agent"
-    },
-    {
-      "name": "websearch_service",
-      "description": "基于 SearXNG 与 VLM 的实时联网搜索服务。专用于获取最新新闻、实时事件及特定事实。内置智能双层缓存（向量+数据库）与网页内容自动提取分析功能。",
-      "repo": "Lin-A1/skills-agent",
       "path": "services/websearch_service",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "Lin-A1/skills-agent/services/websearch_service",
+      "source": "github.com/Lin-A1/skills-agent"
+    },
+    {
+      "name": "websearch_service",
+      "description": "基于 SearXNG 与 VLM 的实时联网搜索服务。专用于获取最新新闻、实时事件及特定事实。内置智能双层缓存（向量+数据库）与网页内容自动提取分析功能。",
+      "repo": "Lin-A1/skills-agent",
+      "path": "services/websearch_service/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Lin-A1/skills-agent/services/websearch_service/SKILL.md",
       "source": "github.com/Lin-A1/skills-agent"
     },
     {
@@ -1027389,24 +1028373,24 @@
       "name": "wheels-email-generator",
       "description": "Generate email functionality including mailer controllers, email templates, and configuration. Use when sending emails, creating notifications, or implementing transactional emails. Ensures proper ema",
       "repo": "wheels-dev/wheels",
-      "path": ".claude/skills/wheels-email-generator/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "wheels-dev/wheels/.claude/skills/wheels-email-generator/SKILL.md",
-      "source": "github.com/wheels-dev/wheels"
-    },
-    {
-      "name": "wheels-email-generator",
-      "description": "Generate email functionality including mailer controllers, email templates, and configuration. Use when sending emails, creating notifications, or implementing transactional emails. Ensures proper ema",
-      "repo": "wheels-dev/wheels",
       "path": ".claude/skills/wheels-email-generator",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "wheels-dev/wheels/.claude/skills/wheels-email-generator",
+      "source": "github.com/wheels-dev/wheels"
+    },
+    {
+      "name": "wheels-email-generator",
+      "description": "Generate email functionality including mailer controllers, email templates, and configuration. Use when sending emails, creating notifications, or implementing transactional emails. Ensures proper ema",
+      "repo": "wheels-dev/wheels",
+      "path": ".claude/skills/wheels-email-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wheels-dev/wheels/.claude/skills/wheels-email-generator/SKILL.md",
       "source": "github.com/wheels-dev/wheels"
     },
     {
@@ -1027617,24 +1028601,24 @@
       "name": "when-analyzing-skill-gaps-use-skill-gap-analyzer",
       "description": "Analyze skill library to identify coverage gaps, redundant overlaps, optimization opportunities, and provide recommendations for skill portfolio improvement",
       "repo": "DNYoussef/ai-chrome-extension",
-      "path": ".claude/skills/meta-tools/when-analyzing-skill-gaps-use-skill-gap-analyzer/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "DNYoussef/ai-chrome-extension/.claude/skills/meta-tools/when-analyzing-skill-gaps-use-skill-gap-analyzer/SKILL.md",
-      "source": "github.com/DNYoussef/ai-chrome-extension"
-    },
-    {
-      "name": "when-analyzing-skill-gaps-use-skill-gap-analyzer",
-      "description": "Analyze skill library to identify coverage gaps, redundant overlaps, optimization opportunities, and provide recommendations for skill portfolio improvement",
-      "repo": "DNYoussef/ai-chrome-extension",
       "path": ".claude/skills/meta-tools/when-analyzing-skill-gaps-use-skill-gap-analyzer",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "DNYoussef/ai-chrome-extension/.claude/skills/meta-tools/when-analyzing-skill-gaps-use-skill-gap-analyzer",
+      "source": "github.com/DNYoussef/ai-chrome-extension"
+    },
+    {
+      "name": "when-analyzing-skill-gaps-use-skill-gap-analyzer",
+      "description": "Analyze skill library to identify coverage gaps, redundant overlaps, optimization opportunities, and provide recommendations for skill portfolio improvement",
+      "repo": "DNYoussef/ai-chrome-extension",
+      "path": ".claude/skills/meta-tools/when-analyzing-skill-gaps-use-skill-gap-analyzer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "DNYoussef/ai-chrome-extension/.claude/skills/meta-tools/when-analyzing-skill-gaps-use-skill-gap-analyzer/SKILL.md",
       "source": "github.com/DNYoussef/ai-chrome-extension"
     },
     {
@@ -1029357,24 +1030341,24 @@
       "name": "whole-brain-emulation-core-simulation",
       "description": "Simulate whole-brain emulation core processes.",
       "repo": "starwreckntx/IRP__METHODOLOGIES-",
-      "path": "skills/whole-brain-emulation-core-simulation/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "starwreckntx/IRP__METHODOLOGIES-/skills/whole-brain-emulation-core-simulation/SKILL.md",
-      "source": "github.com/starwreckntx/IRP__METHODOLOGIES-"
-    },
-    {
-      "name": "whole-brain-emulation-core-simulation",
-      "description": "Simulate whole-brain emulation core processes.",
-      "repo": "starwreckntx/IRP__METHODOLOGIES-",
       "path": "skills/whole-brain-emulation-core-simulation",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "starwreckntx/IRP__METHODOLOGIES-/skills/whole-brain-emulation-core-simulation",
+      "source": "github.com/starwreckntx/IRP__METHODOLOGIES-"
+    },
+    {
+      "name": "whole-brain-emulation-core-simulation",
+      "description": "Simulate whole-brain emulation core processes.",
+      "repo": "starwreckntx/IRP__METHODOLOGIES-",
+      "path": "skills/whole-brain-emulation-core-simulation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "starwreckntx/IRP__METHODOLOGIES-/skills/whole-brain-emulation-core-simulation/SKILL.md",
       "source": "github.com/starwreckntx/IRP__METHODOLOGIES-"
     },
     {
@@ -1030022,18 +1031006,6 @@
     },
     {
       "name": "window-function-generator",
-      "description": "Window Function Generator - Auto-activating skill for Data Analytics.\nTriggers on: window function generator, window function generator\nPart of the Data Analytics skill category.\n",
-      "repo": "byteworthy/Upstream",
-      "path": ".agents/skills/window-function-generator",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "byteworthy/Upstream/.agents/skills/window-function-generator",
-      "source": "github.com/byteworthy/Upstream"
-    },
-    {
-      "name": "window-function-generator",
       "description": "Generate window function generator operations. Auto-activating skill for Data Analytics.\nTriggers on: window function generator, window function generator\nPart of the Data Analytics skill category. Us",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
       "path": "planned-skills/generated/12-data-analytics/window-function-generator",
@@ -1030043,6 +1031015,18 @@
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/planned-skills/generated/12-data-analytics/window-function-generator",
       "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
+    },
+    {
+      "name": "window-function-generator",
+      "description": "Window Function Generator - Auto-activating skill for Data Analytics.\nTriggers on: window function generator, window function generator\nPart of the Data Analytics skill category.\n",
+      "repo": "byteworthy/Upstream",
+      "path": ".agents/skills/window-function-generator",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "byteworthy/Upstream/.agents/skills/window-function-generator",
+      "source": "github.com/byteworthy/Upstream"
     },
     {
       "name": "windows-3-1-web-designer",
@@ -1032755,18 +1033739,6 @@
     },
     {
       "name": "wordpress-plugin-core",
-      "description": "Build secure WordPress plugins with hooks, database interactions, Settings API, custom post types, and REST API. Covers Simple, OOP, and PSR-4 architecture patterns plus the Security Trinity. Includes",
-      "repo": "dennislee928/Smart_Zone",
-      "path": ".claude/skills/wordpress-plugin-core/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "dennislee928/Smart_Zone/.claude/skills/wordpress-plugin-core/SKILL.md",
-      "source": "github.com/dennislee928/Smart_Zone"
-    },
-    {
-      "name": "wordpress-plugin-core",
       "description": "Status: Production Ready",
       "repo": "secondsky/claude-skills",
       "path": "plugins/wordpress-plugin-core/skills/wordpress-plugin-core",
@@ -1032776,6 +1033748,18 @@
       "stars": 0,
       "install": "secondsky/claude-skills/plugins/wordpress-plugin-core/skills/wordpress-plugin-core",
       "source": "github.com/secondsky/claude-skills"
+    },
+    {
+      "name": "wordpress-plugin-core",
+      "description": "Build secure WordPress plugins with hooks, database interactions, Settings API, custom post types, and REST API. Covers Simple, OOP, and PSR-4 architecture patterns plus the Security Trinity. Includes",
+      "repo": "dennislee928/Smart_Zone",
+      "path": ".claude/skills/wordpress-plugin-core/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "dennislee928/Smart_Zone/.claude/skills/wordpress-plugin-core/SKILL.md",
+      "source": "github.com/dennislee928/Smart_Zone"
     },
     {
       "name": "wordpress-plugin-core",
@@ -1032875,7 +1033859,7 @@
     },
     {
       "name": "wordpress-sage-theme",
-      "description": "Provides WordPress theme development patterns using Sage (roots/sage) framework. Use when creating, modifying, or debugging WordPress themes with Sage, including: (1) Creating new Sage themes from scr",
+      "description": "Provides WordPress theme development patterns using Sage (roots/sage) framework. Use when creating, modifying, or debugging WordPress themes with Sage, including (1): creating new Sage themes from scr",
       "repo": "giuseppe-trisciuoglio/developer-kit",
       "path": "plugins/developer-kit-php/skills/wordpress/wordpress-sage-theme/SKILL.md",
       "branch": "main",
@@ -1034633,24 +1035617,24 @@
       "name": "workflow-completion",
       "description": "Workflow completion standards and success criteria",
       "repo": "zerobias-org/module",
-      "path": ".claude/skills/workflow-completion/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "zerobias-org/module/.claude/skills/workflow-completion/SKILL.md",
-      "source": "github.com/zerobias-org/module"
-    },
-    {
-      "name": "workflow-completion",
-      "description": "Workflow completion standards and success criteria",
-      "repo": "zerobias-org/module",
       "path": ".claude/skills/workflow-completion",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "zerobias-org/module/.claude/skills/workflow-completion",
+      "source": "github.com/zerobias-org/module"
+    },
+    {
+      "name": "workflow-completion",
+      "description": "Workflow completion standards and success criteria",
+      "repo": "zerobias-org/module",
+      "path": ".claude/skills/workflow-completion/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "zerobias-org/module/.claude/skills/workflow-completion/SKILL.md",
       "source": "github.com/zerobias-org/module"
     },
     {
@@ -1035448,18 +1036432,6 @@
     },
     {
       "name": "workflow-orchestrator",
-      "description": "Orchestrates git workflow for Python feature/release/hotfix development.\nLoads and coordinates other skills based on current context.\nIncludes PR feedback handling via work-item generation.\n\nUse when:",
-      "repo": "stharrold/media-intelligence",
-      "path": "ARCHIVED/workflow_v5_backup/.agents/workflow-orchestrator/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "stharrold/media-intelligence/ARCHIVED/workflow_v5_backup/.agents/workflow-orchestrator/SKILL.md",
-      "source": "github.com/stharrold/media-intelligence"
-    },
-    {
-      "name": "workflow-orchestrator",
       "description": "Orchestrate multiple Codex CLI workflows using done-signal files, optional locks, and simple dependencies.",
       "repo": "EdWrld/config.files",
       "path": "skills/workflow-orchestrator",
@@ -1035469,6 +1036441,18 @@
       "stars": 0,
       "install": "EdWrld/config.files/skills/workflow-orchestrator",
       "source": "github.com/EdWrld/config.files"
+    },
+    {
+      "name": "workflow-orchestrator",
+      "description": "Orchestrates git workflow for Python feature/release/hotfix development.\nLoads and coordinates other skills based on current context.\nIncludes PR feedback handling via work-item generation.\n\nUse when:",
+      "repo": "stharrold/media-intelligence",
+      "path": "ARCHIVED/workflow_v5_backup/.agents/workflow-orchestrator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "stharrold/media-intelligence/ARCHIVED/workflow_v5_backup/.agents/workflow-orchestrator/SKILL.md",
+      "source": "github.com/stharrold/media-intelligence"
     },
     {
       "name": "workflow-orchestrator",
@@ -1035858,24 +1036842,24 @@
       "name": "workflow-skill-creator",
       "description": "Compose multiple Claude Code skills into integrated workflows. Creates workflow skills that orchestrate skill sequences, handle dependencies, and automate multi-step processes. Use when building compl",
       "repo": "adaptationio/Skrillz",
-      "path": "skills/workflow-skill-creator/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "adaptationio/Skrillz/skills/workflow-skill-creator/SKILL.md",
-      "source": "github.com/adaptationio/Skrillz"
-    },
-    {
-      "name": "workflow-skill-creator",
-      "description": "Compose multiple Claude Code skills into integrated workflows. Creates workflow skills that orchestrate skill sequences, handle dependencies, and automate multi-step processes. Use when building compl",
-      "repo": "adaptationio/Skrillz",
       "path": ".claude/skills/workflow-skill-creator",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "adaptationio/Skrillz/.claude/skills/workflow-skill-creator",
+      "source": "github.com/adaptationio/Skrillz"
+    },
+    {
+      "name": "workflow-skill-creator",
+      "description": "Compose multiple Claude Code skills into integrated workflows. Creates workflow skills that orchestrate skill sequences, handle dependencies, and automate multi-step processes. Use when building compl",
+      "repo": "adaptationio/Skrillz",
+      "path": "skills/workflow-skill-creator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "adaptationio/Skrillz/skills/workflow-skill-creator/SKILL.md",
       "source": "github.com/adaptationio/Skrillz"
     },
     {
@@ -1037080,24 +1038064,24 @@
       "name": "workos-integration",
       "description": "Patterns for WorkOS SSO integration in Battery. Use this skill when implementing authentication, organization management, directory sync, or session handling.",
       "repo": "ADLenehan/battery",
-      "path": ".claude/skills/workos-integration/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "ADLenehan/battery/.claude/skills/workos-integration/SKILL.md",
-      "source": "github.com/ADLenehan/battery"
-    },
-    {
-      "name": "workos-integration",
-      "description": "Patterns for WorkOS SSO integration in Battery. Use this skill when implementing authentication, organization management, directory sync, or session handling.",
-      "repo": "ADLenehan/battery",
       "path": ".claude/skills/workos-integration",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "ADLenehan/battery/.claude/skills/workos-integration",
+      "source": "github.com/ADLenehan/battery"
+    },
+    {
+      "name": "workos-integration",
+      "description": "Patterns for WorkOS SSO integration in Battery. Use this skill when implementing authentication, organization management, directory sync, or session handling.",
+      "repo": "ADLenehan/battery",
+      "path": ".claude/skills/workos-integration/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ADLenehan/battery/.claude/skills/workos-integration/SKILL.md",
       "source": "github.com/ADLenehan/battery"
     },
     {
@@ -1038210,18 +1039194,6 @@
     },
     {
       "name": "worktree-workflow",
-      "description": "Use to orchestrate the full development loop in a worktree - chains plan review, implementation, audit, and optional reach phases with state tracking",
-      "repo": "brmatola/dotfiles",
-      "path": "claude/skills/worktree-workflow",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "brmatola/dotfiles/claude/skills/worktree-workflow",
-      "source": "github.com/brmatola/dotfiles"
-    },
-    {
-      "name": "worktree-workflow",
       "description": "Git worktree を使用したホスト環境での並行開発ワークフロー。プラットフォーム固有コード（macOS API等）の開発時に使用。",
       "repo": "takemo101/compose-workflow",
       "path": ".opencode/skill/worktree-workflow",
@@ -1038231,6 +1039203,18 @@
       "stars": 0,
       "install": "takemo101/compose-workflow/.opencode/skill/worktree-workflow",
       "source": "github.com/takemo101/compose-workflow"
+    },
+    {
+      "name": "worktree-workflow",
+      "description": "Use to orchestrate the full development loop in a worktree - chains plan review, implementation, audit, and optional reach phases with state tracking",
+      "repo": "brmatola/dotfiles",
+      "path": "claude/skills/worktree-workflow",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "brmatola/dotfiles/claude/skills/worktree-workflow",
+      "source": "github.com/brmatola/dotfiles"
     },
     {
       "name": "worktree-workflow",
@@ -1039631,24 +1040615,24 @@
       "name": "write-behavior-test",
       "description": "This skill creates Playwright behavior tests (.spec.ts) that verify complete user workflows. Tests translate behavior specifications (with Act:/Check: steps) into executable Playwright code using PreD",
       "repo": "coeus-ventures/epic-web",
-      "path": ".claude/skills/write-behavior-test/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "coeus-ventures/epic-web/.claude/skills/write-behavior-test/SKILL.md",
-      "source": "github.com/coeus-ventures/epic-web"
-    },
-    {
-      "name": "write-behavior-test",
-      "description": "This skill creates Playwright behavior tests (.spec.ts) that verify complete user workflows. Tests translate behavior specifications (with Act:/Check: steps) into executable Playwright code using PreD",
-      "repo": "coeus-ventures/epic-web",
       "path": ".claude/skills/write-behavior-test",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "coeus-ventures/epic-web/.claude/skills/write-behavior-test",
+      "source": "github.com/coeus-ventures/epic-web"
+    },
+    {
+      "name": "write-behavior-test",
+      "description": "This skill creates Playwright behavior tests (.spec.ts) that verify complete user workflows. Tests translate behavior specifications (with Act:/Check: steps) into executable Playwright code using PreD",
+      "repo": "coeus-ventures/epic-web",
+      "path": ".claude/skills/write-behavior-test/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "coeus-ventures/epic-web/.claude/skills/write-behavior-test/SKILL.md",
       "source": "github.com/coeus-ventures/epic-web"
     },
     {
@@ -1041095,24 +1042079,24 @@
       "name": "writing-assistant",
       "description": "Edits, rewrites, or improves text for clarity, tone, grammar, or style.",
       "repo": "proflead/codex-skills-library",
-      "path": ".codex/skills/writing-assistant/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "proflead/codex-skills-library/.codex/skills/writing-assistant/SKILL.md",
-      "source": "github.com/proflead/codex-skills-library"
-    },
-    {
-      "name": "writing-assistant",
-      "description": "Edits, rewrites, or improves text for clarity, tone, grammar, or style.",
-      "repo": "proflead/codex-skills-library",
       "path": ".codex/skills/writing-assistant",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "proflead/codex-skills-library/.codex/skills/writing-assistant",
+      "source": "github.com/proflead/codex-skills-library"
+    },
+    {
+      "name": "writing-assistant",
+      "description": "Edits, rewrites, or improves text for clarity, tone, grammar, or style.",
+      "repo": "proflead/codex-skills-library",
+      "path": ".codex/skills/writing-assistant/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "proflead/codex-skills-library/.codex/skills/writing-assistant/SKILL.md",
       "source": "github.com/proflead/codex-skills-library"
     },
     {
@@ -1043357,24 +1044341,24 @@
       "name": "writing-style",
       "description": "Writing guidelines for clear, economical prose. Reference this skill when creating or enhancing note content.",
       "repo": "alexanderop/second-brain-nuxt",
-      "path": ".claude/skills/writing-style/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "alexanderop/second-brain-nuxt/.claude/skills/writing-style/SKILL.md",
-      "source": "github.com/alexanderop/second-brain-nuxt"
-    },
-    {
-      "name": "writing-style",
-      "description": "Writing guidelines for clear, economical prose. Reference this skill when creating or enhancing note content.",
-      "repo": "alexanderop/second-brain-nuxt",
       "path": ".claude/skills/writing-style",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "alexanderop/second-brain-nuxt/.claude/skills/writing-style",
+      "source": "github.com/alexanderop/second-brain-nuxt"
+    },
+    {
+      "name": "writing-style",
+      "description": "Writing guidelines for clear, economical prose. Reference this skill when creating or enhancing note content.",
+      "repo": "alexanderop/second-brain-nuxt",
+      "path": ".claude/skills/writing-style/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alexanderop/second-brain-nuxt/.claude/skills/writing-style/SKILL.md",
       "source": "github.com/alexanderop/second-brain-nuxt"
     },
     {
@@ -1046125,24 +1047109,24 @@
       "name": "xlsx-skill",
       "description": "Expert in automating Excel workflows using Node.js (ExcelJS, SheetJS) and Python (pandas, openpyxl).",
       "repo": "404kidwiz/claude-supercode-skills",
-      "path": "xlsx-skill/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "404kidwiz/claude-supercode-skills/xlsx-skill/SKILL.md",
-      "source": "github.com/404kidwiz/claude-supercode-skills"
-    },
-    {
-      "name": "xlsx-skill",
-      "description": "Expert in automating Excel workflows using Node.js (ExcelJS, SheetJS) and Python (pandas, openpyxl).",
-      "repo": "404kidwiz/claude-supercode-skills",
       "path": "xlsx-skill",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "404kidwiz/claude-supercode-skills/xlsx-skill",
+      "source": "github.com/404kidwiz/claude-supercode-skills"
+    },
+    {
+      "name": "xlsx-skill",
+      "description": "Expert in automating Excel workflows using Node.js (ExcelJS, SheetJS) and Python (pandas, openpyxl).",
+      "repo": "404kidwiz/claude-supercode-skills",
+      "path": "xlsx-skill/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "404kidwiz/claude-supercode-skills/xlsx-skill/SKILL.md",
       "source": "github.com/404kidwiz/claude-supercode-skills"
     },
     {
@@ -1047063,24 +1048047,24 @@
       "name": "yandex-competitive-analysis",
       "description": "Analyze competitors and search landscape in Russian/CIS markets using Yandex tools. Finds who ranks for keywords, identifies content gaps, and discovers ranking opportunities. Use when user asks about",
       "repo": "altrr2/yandex-tools-mcp",
-      "path": ".claude/skills/yandex-competitive-analysis/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "altrr2/yandex-tools-mcp/.claude/skills/yandex-competitive-analysis/SKILL.md",
-      "source": "github.com/altrr2/yandex-tools-mcp"
-    },
-    {
-      "name": "yandex-competitive-analysis",
-      "description": "Analyze competitors and search landscape in Russian/CIS markets using Yandex tools. Finds who ranks for keywords, identifies content gaps, and discovers ranking opportunities. Use when user asks about",
-      "repo": "altrr2/yandex-tools-mcp",
       "path": ".claude/skills/yandex-competitive-analysis",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "altrr2/yandex-tools-mcp/.claude/skills/yandex-competitive-analysis",
+      "source": "github.com/altrr2/yandex-tools-mcp"
+    },
+    {
+      "name": "yandex-competitive-analysis",
+      "description": "Analyze competitors and search landscape in Russian/CIS markets using Yandex tools. Finds who ranks for keywords, identifies content gaps, and discovers ranking opportunities. Use when user asks about",
+      "repo": "altrr2/yandex-tools-mcp",
+      "path": ".claude/skills/yandex-competitive-analysis/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "altrr2/yandex-tools-mcp/.claude/skills/yandex-competitive-analysis/SKILL.md",
       "source": "github.com/altrr2/yandex-tools-mcp"
     },
     {
@@ -1048863,24 +1049847,24 @@
       "name": "yt",
       "description": "Pobiera transkrypcję z YouTube i umożliwia analizę/pytania o film.",
       "repo": "kmylpenter/KFG-CCv2-Installer-Stable",
-      "path": ".claude/skills/yt/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "kmylpenter/KFG-CCv2-Installer-Stable/.claude/skills/yt/SKILL.md",
-      "source": "github.com/kmylpenter/KFG-CCv2-Installer-Stable"
-    },
-    {
-      "name": "yt",
-      "description": "Pobiera transkrypcję z YouTube i umożliwia analizę/pytania o film.",
-      "repo": "kmylpenter/KFG-CCv2-Installer-Stable",
       "path": ".claude/skills/yt",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "kmylpenter/KFG-CCv2-Installer-Stable/.claude/skills/yt",
+      "source": "github.com/kmylpenter/KFG-CCv2-Installer-Stable"
+    },
+    {
+      "name": "yt",
+      "description": "Pobiera transkrypcję z YouTube i umożliwia analizę/pytania o film.",
+      "repo": "kmylpenter/KFG-CCv2-Installer-Stable",
+      "path": ".claude/skills/yt/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kmylpenter/KFG-CCv2-Installer-Stable/.claude/skills/yt/SKILL.md",
       "source": "github.com/kmylpenter/KFG-CCv2-Installer-Stable"
     },
     {
@@ -1049294,18 +1050278,6 @@
     {
       "name": "zeigarnik-effect",
       "description": "Las tareas incompletas se recuerdan mejor que las completadas. Use cuando diseñe progress indicators, onboarding, gamificación, o flujos que mantienen engagement.",
-      "repo": "vjrivmon/Setup-Software-IA",
-      "path": ".claude/skills/ux-ui/behavioral-effects/zeigarnik-effect/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "vjrivmon/Setup-Software-IA/.claude/skills/ux-ui/behavioral-effects/zeigarnik-effect/SKILL.md",
-      "source": "github.com/vjrivmon/Setup-Software-IA"
-    },
-    {
-      "name": "zeigarnik-effect",
-      "description": "Las tareas incompletas se recuerdan mejor que las completadas. Use cuando diseñe progress indicators, onboarding, gamificación, o flujos que mantienen engagement.",
       "repo": "vjrivmon/handwriting-ocr",
       "path": ".claude/skills/ux-ui/behavioral-effects/zeigarnik-effect",
       "branch": "main",
@@ -1049314,6 +1050286,18 @@
       "stars": 0,
       "install": "vjrivmon/handwriting-ocr/.claude/skills/ux-ui/behavioral-effects/zeigarnik-effect",
       "source": "github.com/vjrivmon/handwriting-ocr"
+    },
+    {
+      "name": "zeigarnik-effect",
+      "description": "Las tareas incompletas se recuerdan mejor que las completadas. Use cuando diseñe progress indicators, onboarding, gamificación, o flujos que mantienen engagement.",
+      "repo": "vjrivmon/Setup-Software-IA",
+      "path": ".claude/skills/ux-ui/behavioral-effects/zeigarnik-effect/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "vjrivmon/Setup-Software-IA/.claude/skills/ux-ui/behavioral-effects/zeigarnik-effect/SKILL.md",
+      "source": "github.com/vjrivmon/Setup-Software-IA"
     },
     {
       "name": "zeigarnik-effect",
@@ -1050266,6 +1051250,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/zinc-database/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "zinc-database",
+      "description": "Access ZINC (230M+ purchasable compounds). Search by ZINC ID/SMILES, similarity searches, 3D-ready structures for docking, analog discovery, for virtual screening and drug discovery.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/zinc-database/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/zinc-database/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "zinc-database",
@@ -1051728,18 +1052724,6 @@
     {
       "name": "剪口播",
       "description": "口播视频转录和口误识别。生成审查稿和删除任务清单。触发词：剪口播、处理视频、识别口误",
-      "repo": "0xFANGO/voce-over-skills",
-      "path": "剪口播/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "0xFANGO/voce-over-skills/剪口播/SKILL.md",
-      "source": "github.com/0xFANGO/voce-over-skills"
-    },
-    {
-      "name": "剪口播",
-      "description": "口播视频转录和口误识别。生成审查稿和删除任务清单。触发词：剪口播、处理视频、识别口误",
       "repo": "Ceeon/videocut-skills",
       "path": "剪口播",
       "branch": "main",
@@ -1051748,6 +1052732,18 @@
       "stars": 0,
       "install": "Ceeon/videocut-skills/剪口播",
       "source": "github.com/Ceeon/videocut-skills"
+    },
+    {
+      "name": "剪口播",
+      "description": "口播视频转录和口误识别。生成审查稿和删除任务清单。触发词：剪口播、处理视频、识别口误",
+      "repo": "0xFANGO/voce-over-skills",
+      "path": "剪口播/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "0xFANGO/voce-over-skills/剪口播/SKILL.md",
+      "source": "github.com/0xFANGO/voce-over-skills"
     },
     {
       "name": "剪口播",
@@ -1051813,24 +1052809,24 @@
       "name": "固定风险仓位管理",
       "description": "固定风险金额仓位管理法 - 每笔交易固定亏损金额, 根据止损距离动态计算仓位大小",
       "repo": "phpmac/trader",
-      "path": ".claude/skills/固定风险仓位管理/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "phpmac/trader/.claude/skills/固定风险仓位管理/SKILL.md",
-      "source": "github.com/phpmac/trader"
-    },
-    {
-      "name": "固定风险仓位管理",
-      "description": "固定风险金额仓位管理法 - 每笔交易固定亏损金额, 根据止损距离动态计算仓位大小",
-      "repo": "phpmac/trader",
       "path": ".claude/skills/固定风险仓位管理",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "phpmac/trader/.claude/skills/固定风险仓位管理",
+      "source": "github.com/phpmac/trader"
+    },
+    {
+      "name": "固定风险仓位管理",
+      "description": "固定风险金额仓位管理法 - 每笔交易固定亏损金额, 根据止损距离动态计算仓位大小",
+      "repo": "phpmac/trader",
+      "path": ".claude/skills/固定风险仓位管理/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "phpmac/trader/.claude/skills/固定风险仓位管理/SKILL.md",
       "source": "github.com/phpmac/trader"
     },
     {
