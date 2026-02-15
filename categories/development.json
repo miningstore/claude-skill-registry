@@ -1,7 +1,7 @@
 {
   "category": "development",
-  "count": 12350,
-  "updated_at": "2026-02-15T01:50:47.380889Z",
+  "count": 12322,
+  "updated_at": "2026-02-15T07:55:32.018165Z",
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -1503,18 +1503,6 @@
       "stars": 2490,
       "install": "TencentBlueKing/bk-ci/ai/skills/yaml-pipeline-transfer/SKILL.md",
       "source": "github.com/TencentBlueKing/bk-ci"
-    },
-    {
-      "name": "baoyu-danger-gemini-web",
-      "description": "Generates images and text via reverse-engineered Gemini Web API. Supports text generation, image generation from prompts, reference images for vision input, and multi-turn conversations. Use when othe",
-      "repo": "JimLiu/baoyu-skills",
-      "path": "skills/baoyu-danger-gemini-web/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 2371,
-      "install": "JimLiu/baoyu-skills/skills/baoyu-danger-gemini-web/SKILL.md",
-      "source": "github.com/JimLiu/baoyu-skills"
     },
     {
       "name": "commands-useautumn-autumn",
@@ -8342,18 +8330,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "coding-standards-thebeardedbearsas-claude-craft",
-      "description": "Code-Standards. Use when reviewing code style or formatting.",
-      "repo": "TheBeardedBearSAS/claude-craft",
-      "path": "Dev/i18n/de/Symfony/skills/coding-standards/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 74,
-      "install": "TheBeardedBearSAS/claude-craft/Dev/i18n/de/Symfony/skills/coding-standards/SKILL.md",
-      "source": "github.com/TheBeardedBearSAS/claude-craft"
-    },
-    {
       "name": "gdcli",
       "description": "Google Drive CLI for listing, searching, uploading, downloading, and sharing files and folders.",
       "repo": "badlogic/pi-skills",
@@ -14121,18 +14097,6 @@
       "source": "github.com/marcusgoll/Spec-Flow"
     },
     {
-      "name": "langfuse",
-      "description": "Debug AI traces, find exceptions, analyze sessions, and manage prompts via Langfuse MCP. Also handles MCP setup and configuration.",
-      "repo": "avivsinai/langfuse-mcp",
-      "path": ".codex/skills/langfuse/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 40,
-      "install": "avivsinai/langfuse-mcp/.codex/skills/langfuse/SKILL.md",
-      "source": "github.com/avivsinai/langfuse-mcp"
-    },
-    {
       "name": "meta-marcusgoll-spec-flow",
       "description": "Heal skill documentation by applying corrections discovered during execution with approval workflow",
       "repo": "marcusgoll/Spec-Flow",
@@ -19038,18 +19002,6 @@
       "source": "github.com/coderpwh1024/myblogs"
     },
     {
-      "name": "prd",
-      "description": "Generate Product Requirements Documents (PRDs) in Markdown format. Use when users want to create a PRD, spec out a feature, document requirements, or plan new functionality. Triggers on requests like ",
-      "repo": "adawalli/nexus",
-      "path": ".claude/skills/prd/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 19,
-      "install": "adawalli/nexus/.claude/skills/prd/SKILL.md",
-      "source": "github.com/adawalli/nexus"
-    },
-    {
       "name": "software-developer",
       "description": "software-developer skillTrigger terms: implement, code, development, programming, coding, build feature, create function, write code, SOLID principles, clean code, refactorUse when: User requests invo",
       "repo": "nahisaho/MUSUBI",
@@ -19169,18 +19121,6 @@
       "stars": 18,
       "install": "i-dot-ai/lex/skills/lex-uk-law",
       "source": "local"
-    },
-    {
-      "name": "planning-inocan-group-inferred-types",
-      "description": "Provides expertise on how to plan for work in this repo",
-      "repo": "inocan-group/inferred-types",
-      "path": ".claude/skills/planning/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 18,
-      "install": "inocan-group/inferred-types/.claude/skills/planning/SKILL.md",
-      "source": "github.com/inocan-group/inferred-types"
     },
     {
       "name": "readability-report",
@@ -19617,18 +19557,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "jk",
-      "description": "Jenkins CLI for controllers. Use when users need to manage jobs, pipelines, runs, logs, artifacts, credentials, nodes, or queues in Jenkins. Triggers include \"jenkins\", \"jk\", \"pipeline\", \"build\", \"run",
-      "repo": "avivsinai/jenkins-cli",
-      "path": ".codex/skills/jk/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 16,
-      "install": "avivsinai/jenkins-cli/.codex/skills/jk/SKILL.md",
-      "source": "github.com/avivsinai/jenkins-cli"
-    },
-    {
       "name": "presubmit",
       "description": "Complete the required presubmit. Use before declaring a feature finished, after a large refactor or when asked.",
       "repo": "wowsignal-io/pedro",
@@ -19655,18 +19583,6 @@
       "stars": 16,
       "install": "wowsignal-io/pedro/.claude/skills/presubmit",
       "source": "local"
-    },
-    {
-      "name": "seo-optimizer-chongdashu-cc-skills",
-      "description": ">",
-      "repo": "chongdashu/cc-skills",
-      "path": ".claude/skills/site-metadata-generator/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 16,
-      "install": "chongdashu/cc-skills/.claude/skills/site-metadata-generator/SKILL.md",
-      "source": "github.com/chongdashu/cc-skills"
     },
     {
       "name": "sf-debug",
@@ -19890,18 +19806,6 @@
       "stars": 15,
       "install": "Tideseed/eptr2/.claude/skills/eptr2-imbalance-costs",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "feature",
-      "description": "基于 docs/ARCHITECTURE.md 的规范，安全地实现新功能或优化现有代码。",
-      "repo": "SWUSTcyt/langchain-travel-agent",
-      "path": ".claude/skills/feature/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 15,
-      "install": "SWUSTcyt/langchain-travel-agent/.claude/skills/feature/SKILL.md",
-      "source": "github.com/SWUSTcyt/langchain-travel-agent"
     },
     {
       "name": "godot",
@@ -20567,18 +20471,6 @@
       "stars": 13,
       "install": "sgcarstrends/sgcarstrends/.claude/skills/biome-config",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "bkt",
-      "description": "Bitbucket CLI for Data Center and Cloud. Use when users need to manage repositories, pull requests, branches, issues, webhooks, or pipelines in Bitbucket. Triggers include \"bitbucket\", \"bkt\", \"pull re",
-      "repo": "avivsinai/bitbucket-cli",
-      "path": ".codex/skills/bkt/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 13,
-      "install": "avivsinai/bitbucket-cli/.codex/skills/bkt/SKILL.md",
-      "source": "github.com/avivsinai/bitbucket-cli"
     },
     {
       "name": "building-hooks",
@@ -27709,18 +27601,6 @@
       "source": "local"
     },
     {
-      "name": "git-workflow-jkomoros-community-patterns",
-      "description": ">",
-      "repo": "jkomoros/community-patterns",
-      "path": ".claude/skills/git-workflow/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 6,
-      "install": "jkomoros/community-patterns/.claude/skills/git-workflow/SKILL.md",
-      "source": "github.com/jkomoros/community-patterns"
-    },
-    {
       "name": "global-best-practices",
       "description": "Your approach to handling global best practices. Use this skill when working on files where global best practices comes into play.",
       "repo": "ianyimi/payloadcms-redis-plugin",
@@ -28695,18 +28575,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "angular-api-service-congdon1207-agents-md",
-      "description": "Use when creating API services for backend communication with proper patterns for caching, error handling, and type safety.",
-      "repo": "CongDon1207/AGENTS.md",
-      "path": ".claude/skills/frontend-angular-api-service/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 5,
-      "install": "CongDon1207/AGENTS.md/.claude/skills/frontend-angular-api-service/SKILL.md",
-      "source": "github.com/CongDon1207/AGENTS.md"
-    },
-    {
       "name": "ansible-dev-setup",
       "description": "Generate and manage cross-platform Ansible playbooks for development environment setup across macOS, Linux, and Termux. Use when working with development environment automation, package installation c",
       "repo": "jaeyeom/experimental",
@@ -28856,18 +28724,6 @@
       "stars": 5,
       "install": "duongdev/ccpm/skills/ccpm-debugging",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "changelog-manager-interstellar-code-claud-skills",
-      "description": "Update project changelog with uncommitted changes and create version releases with automatic commit and push",
-      "repo": "Interstellar-code/claud-skills",
-      "path": ".claude/skills/changelog-manager/skill.md.bak",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 5,
-      "install": "Interstellar-code/claud-skills/.claude/skills/changelog-manager/skill.md.bak",
-      "source": "github.com/Interstellar-code/claud-skills"
     },
     {
       "name": "claude-code-mechanism-selector",
@@ -29278,18 +29134,6 @@
       "tags": [],
       "stars": 5,
       "install": "CongDon1207/AGENTS.md/.codex/skills/feature-implementation/SKILL.md",
-      "source": "github.com/CongDon1207/AGENTS.md"
-    },
-    {
-      "name": "feature-investigation-congdon1207-agents-md",
-      "description": "Use when the user asks to investigate, understand, explore, or explain how a feature works, asks about existing logic, or wants to understand code flow. Triggers on keywords like \"how does\", \"explain\"",
-      "repo": "CongDon1207/AGENTS.md",
-      "path": ".codex/skills/feature-investigation/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 5,
-      "install": "CongDon1207/AGENTS.md/.codex/skills/feature-investigation/SKILL.md",
       "source": "github.com/CongDon1207/AGENTS.md"
     },
     {
@@ -30165,18 +30009,6 @@
       "stars": 5,
       "install": "EricOo0/stock-trading-platform/.codex/superpowers/skills/writing-plans/SKILL.md",
       "source": "github.com/EricOo0/stock-trading-platform"
-    },
-    {
-      "name": "xlsx-congdon1207-agents-md",
-      "description": "﻿---",
-      "repo": "CongDon1207/AGENTS.md",
-      "path": ".codex/skills/document-skills/xlsx/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 5,
-      "install": "CongDon1207/AGENTS.md/.codex/skills/document-skills/xlsx/SKILL.md",
-      "source": "github.com/CongDon1207/AGENTS.md"
     },
     {
       "name": "12-factor-apps",
@@ -42091,18 +41923,6 @@
       "source": "local"
     },
     {
-      "name": "circom-dev",
-      "description": "Zero-knowledge proof circuit development using circom. Use when implementing arithmetic circuits for zkSNARKs, including circuit design, constraint verification, witness generation, and testing. Trigg",
-      "repo": "eyepyon/car",
-      "path": ".codex/skills/circom-dev/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 1,
-      "install": "eyepyon/car/.codex/skills/circom-dev/SKILL.md",
-      "source": "github.com/eyepyon/car"
-    },
-    {
       "name": "cl-asdf-system",
       "description": "ASDFシステム定義のベストプラクティス。.asdファイル作成・編集時に使用",
       "repo": "cxxxr/.claude",
@@ -44544,18 +44364,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "erc4337-privacy-wallet",
-      "description": "Privacy-preserving ERC-4337 wallet development for vehicle identity and sensitive data protection. Use when implementing ERC-4337 account abstraction wallets that handle sensitive information (vehicle",
-      "repo": "eyepyon/car",
-      "path": ".codex/skills/erc4337-privacy-wallet-dev/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 1,
-      "install": "eyepyon/car/.codex/skills/erc4337-privacy-wallet-dev/SKILL.md",
-      "source": "github.com/eyepyon/car"
-    },
-    {
       "name": "error-detective",
       "description": "Systematic debugging and error resolution using the TRACE framework (Trace, Read, Analyze, Check, Execute). Use when debugging errors, analyzing stack traces, investigating failures, root cause analys",
       "repo": "AutumnsGrove/ClaudeSkills",
@@ -45195,18 +45003,6 @@
       "stars": 1,
       "install": "dai/.github/.codex/skills/frontend-design/SKILL.md",
       "source": "github.com/dai/.github"
-    },
-    {
-      "name": "frontend-design-eyepyon-car",
-      "description": "独創的で本格的なフロントエンドインターフェースを高いデザイン品質で作成します。ユーザーがWebコンポーネント、ページ、アーティファクト、ポスター、またはアプリケーション（ウェブサイト、ランディングページ、ダッシュボード、Reactコンポーネント、HTML/CSSレイアウト、またはWeb UIのスタイリング/美化など）の構築を求めるときにこのスキルを使用します。一般的なAI美学を避け、創造的で洗練さ",
-      "repo": "eyepyon/car",
-      "path": ".codex/skills/frontend-design/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 1,
-      "install": "eyepyon/car/.codex/skills/frontend-design/SKILL.md",
-      "source": "github.com/eyepyon/car"
     },
     {
       "name": "frontend-design-ivannxbt-config",
@@ -47820,18 +47616,6 @@
       "stars": 1,
       "install": "Reodor-Studios/create-reodor-app/.claude/skills/n8n-integration-patterns",
       "source": "local"
-    },
-    {
-      "name": "native-data-fetching",
-      "description": "Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, axios, React Query, SWR, error handling, caching strategies, offline support.",
-      "repo": "Psycarlo/expo-template",
-      "path": ".claude/skills/native-data-fetching/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 1,
-      "install": "Psycarlo/expo-template/.claude/skills/native-data-fetching/SKILL.md",
-      "source": "github.com/Psycarlo/expo-template"
     },
     {
       "name": "neovim-expert",
@@ -53189,18 +52973,6 @@
       "stars": 1,
       "install": "alavida-ai/agonda-skills/youtube-strategy",
       "source": "local"
-    },
-    {
-      "name": "zod-v4",
-      "description": "TypeScript-first schema validation library with static type inference and runtime validation",
-      "repo": "SlanyCukr/riot-api-project",
-      "path": ".claude/skills/frontend/zod/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 1,
-      "install": "SlanyCukr/riot-api-project/.claude/skills/frontend/zod/SKILL.md",
-      "source": "github.com/SlanyCukr/riot-api-project"
     },
     {
       "name": "zustand-store",
@@ -70816,18 +70588,6 @@
       "source": "github.com/lewisperez999/v0-lewis-perez-portfolio-twin"
     },
     {
-      "name": "code-review-mqfacultyofarts-promptgrimoire",
-      "description": "Perform a maximally picky and professional code review of recent changes. Reviews all code added since the last review, checking for thread safety, async safety, security vulnerabilities, data integri",
-      "repo": "MQFacultyOfArts/PromptGrimoireTool",
-      "path": ".claude/skills/code-review/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "MQFacultyOfArts/PromptGrimoireTool/.claude/skills/code-review/SKILL.md",
-      "source": "github.com/MQFacultyOfArts/PromptGrimoireTool"
-    },
-    {
       "name": "code-review-patterns",
       "description": "DO NOT invoke directly - loaded by workflow agents via cc10x-router.Always loaded by: code-reviewer, silent-failure-hunter.Provides code review patterns: two-stage review (spec compliance first, then ",
       "repo": "romiluz13/cc10x",
@@ -76052,18 +75812,6 @@
       "stars": 0,
       "install": "phrazzld/claude-config/skills/convex-development",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "convex-patterns",
-      "description": "Convex database patterns and best practices for RFP Discovery. Use when writing Convex queries, mutations, actions, or schema definitions. Also helpful for real-time subscriptions and auth integration",
-      "repo": "Atemndobs/nebula-rfp",
-      "path": ".codex/skills/convex-patterns/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "Atemndobs/nebula-rfp/.codex/skills/convex-patterns/SKILL.md",
-      "source": "github.com/Atemndobs/nebula-rfp"
     },
     {
       "name": "convo",
@@ -92566,18 +92314,6 @@
       "source": "github.com/RedBoardDev/cookmate"
     },
     {
-      "name": "frontend-css",
-      "description": "Write consistent, maintainable CSS following the project's methodology (Tailwind utility classes) while minimizing custom CSS and adhering to design system tokens. Use this skill when writing or editi",
-      "repo": "DevanB/lucidlog",
-      "path": ".claude/skills/frontend-css/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "DevanB/lucidlog/.claude/skills/frontend-css/SKILL.md",
-      "source": "github.com/DevanB/lucidlog"
-    },
-    {
       "name": "frontend-css-tlabs-xyz-tbtc-v2-performance",
       "description": "Apply the Agent OS standard for frontend css.",
       "repo": "tlabs-xyz/tbtc-v2-performance",
@@ -93276,18 +93012,6 @@
       "stars": 0,
       "install": "xenitV1/claude-code-maestro/skills/game-development",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "game-development-deefunxion-pixel-flick-frenzy",
-      "description": "Game development with Unity, Unreal Engine, and Godot. Use when building games, implementing game mechanics, physics, AI, or working with game engines.",
-      "repo": "Deefunxion/pixel-flick-frenzy",
-      "path": ".claude/skills/game-development/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "Deefunxion/pixel-flick-frenzy/.claude/skills/game-development/SKILL.md",
-      "source": "github.com/Deefunxion/pixel-flick-frenzy"
     },
     {
       "name": "game-experience-core",
@@ -97996,18 +97720,6 @@
       "source": "local"
     },
     {
-      "name": "global-error-handling-devanb-lucidlog",
-      "description": "Implement user-friendly error handling with specific exception types, centralized error handling, graceful degradation, and proper resource cleanup. Use this skill when implementing error handling in ",
-      "repo": "DevanB/lucidlog",
-      "path": ".claude/skills/global-error-handling/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "DevanB/lucidlog/.claude/skills/global-error-handling/SKILL.md",
-      "source": "github.com/DevanB/lucidlog"
-    },
-    {
       "name": "global-free-threading",
       "description": "Your approach to handling global free threading. Use this skill when working on files where global free threading comes into play.",
       "repo": "pauleveritt/svcs-di",
@@ -101826,18 +101538,6 @@
       "stars": 0,
       "install": "bearcove/pikru/.claude/skills/idiomatic-rust",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "idor-vulnerability-testing",
-      "description": "This skill should be used when the user asks to \"test for insecure direct object references,\" \"find IDOR vulnerabilities,\" \"exploit broken access control,\" \"enumerate user IDs or object references,\" o",
-      "repo": "MAF2414/kyco",
-      "path": ".codex/skills/idor-vulnerability-testing/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "MAF2414/kyco/.codex/skills/idor-vulnerability-testing/SKILL.md",
-      "source": "github.com/MAF2414/kyco"
     },
     {
       "name": "idse-developer-agent",
@@ -112420,18 +112120,6 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
-      "name": "matlab-maf2414-kyco",
-      "description": "MATLAB and GNU Octave numerical computing for matrix operations, data analysis, visualization, and scientific computing. Use when writing MATLAB/Octave scripts for linear algebra, signal processing, i",
-      "repo": "MAF2414/kyco",
-      "path": ".codex/skills/matlab/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "MAF2414/kyco/.codex/skills/matlab/SKILL.md",
-      "source": "github.com/MAF2414/kyco"
-    },
-    {
       "name": "matplotlib",
       "description": "Low-level plotting library for full customization. Use when you need fine-grained control over every plot element, creating novel plot types, or integrating with specific scientific workflows. Export ",
       "repo": "",
@@ -116958,18 +116646,6 @@
       "stars": 0,
       "install": "unknown/nano-image-generator",
       "source": "github.com/livelabs-ventures/nano-skills"
-    },
-    {
-      "name": "nanobanana",
-      "description": "StudioJinsei用Nanobanana画像生成Skill。Google Gemini APIを使用してロゴ、コトネちゃん、サイトビジュアル等を生成します。",
-      "repo": "StudioJinsei-Official/line-pj",
-      "path": ".claude/nanobanana-base/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "StudioJinsei-Official/line-pj/.claude/nanobanana-base/SKILL.md",
-      "source": "github.com/StudioJinsei-Official/line-pj"
     },
     {
       "name": "nanobanana-prompt",
@@ -140746,18 +140422,6 @@
       "stars": 0,
       "install": "EdWrld/config.files/skills/security-review/SKILL.md",
       "source": "github.com/EdWrld/config.files"
-    },
-    {
-      "name": "security-review-expeor-aws-automation",
-      "description": "보안 검토 체크리스트. AWS 자격 증명, 입력 검증, 민감 정보 로깅 등.",
-      "repo": "expeor/aws-automation",
-      "path": ".claude/skills/security-review/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "expeor/aws-automation/.claude/skills/security-review/SKILL.md",
-      "source": "github.com/expeor/aws-automation"
     },
     {
       "name": "security-scan-local",
