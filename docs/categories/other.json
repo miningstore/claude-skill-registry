@@ -1,8 +1,8 @@
 {
   "category": "other",
   "code": "oth",
-  "count": 78620,
-  "updated_at": "2026-02-15T07:56:35.656389Z",
+  "count": 78621,
+  "updated_at": "2026-02-16T01:50:59.165649Z",
   "skills": [
     {
       "name": "agent-memory",
@@ -758859,6 +758859,18 @@
       "stars": 0,
       "install": "product-on-purpose/pm-skills",
       "source": "github.com/product-on-purpose/pm-skills"
+    },
+    {
+      "name": "youtube-thumbnail",
+      "description": "| 項目 | 値 |",
+      "repo": "taiyousan15/taisun_agent",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "taiyousan15/taisun_agent",
+      "source": "github.com/taiyousan15/taisun_agent"
     },
     {
       "name": "gdpr-compliance-check",

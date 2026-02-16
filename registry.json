@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-02-15T07:55:30.808390Z",
-  "total_count": 93279,
+  "updated_at": "2026-02-16T01:49:53.450414Z",
+  "total_count": 93315,
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -199905,6 +199905,18 @@
       "source": "github.com/oaustegard/claude-skills"
     },
     {
+      "name": "askme",
+      "description": "Verbalized Sampling (VS) protocol for deep intent exploration before planning. Use when starting ambiguous or complex tasks, when multiple interpretations exist, or when you need to explore diverse in",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/askme/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/askme/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
+    },
+    {
       "name": "asmedia",
       "description": "ASMedia Technology MPN encoding patterns, series identification, and handler guidance. Use when working with USB/Storage controller ICs or ASMediaHandler.",
       "repo": "Cantara/lib-electronic-components",
@@ -213551,6 +213563,18 @@
       "stars": 0,
       "install": "mpuig/claude-cloud-diagrams/skills/aws-discover/SKILL.md",
       "source": "github.com/mpuig/claude-cloud-diagrams"
+    },
+    {
+      "name": "aws-drawio-architecture-diagrams",
+      "description": "Provides professional AWS architecture diagram creation in draw.io XML format (.drawio files) using official AWS Architecture Icons (aws4 library). Use when creating AWS cloud architecture diagrams, i",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-aws/skills/aws/aws-drawio-architecture-diagrams/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-aws/skills/aws/aws-drawio-architecture-diagrams/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
     },
     {
       "name": "aws-drawio-architecture-diagrams",
@@ -237057,6 +237081,18 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/biopython/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills"
+    },
+    {
+      "name": "biopython",
+      "description": "Primary Python toolkit for molecular biology. Preferred for Python-based PubMed/NCBI queries (Bio.Entrez), sequence manipulation, file parsing (FASTA, GenBank, FASTQ, PDB), advanced BLAST workflows, s",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/biopython/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/biopython/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "biopython",
@@ -263186,6 +263222,18 @@
     },
     {
       "name": "capa-officer",
+      "description": "Senior CAPA Officer specialist for managing Corrective and Preventive Actions within Quality Management Systems. Provides CAPA process management, root cause analysis, effectiveness verification, and ",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/capa-officer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/capa-officer/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "capa-officer",
       "description": "CAPA system management for medical device QMS. Covers root cause analysis, corrective action planning, effectiveness verification, and CAPA metrics. Use for CAPA investigations, 5-Why analysis, fishbo",
       "repo": "alirezarezvani/claude-skills",
       "path": "ra-qm-team/capa-officer/SKILL.md",
@@ -280878,6 +280926,18 @@
     },
     {
       "name": "cirq",
+      "description": "Google quantum computing framework. Use when targeting Google Quantum AI hardware, designing noise-aware circuits, or running quantum characterization experiments. Best for Google hardware, noise mode",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/cirq/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/cirq/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "cirq",
       "description": "Quantum computing framework for building, simulating, optimizing, and executing quantum circuits. Use this skill when working with quantum algorithms, quantum circuit design, quantum simulation (noise",
       "repo": "aiskillstore/marketplace",
       "path": "skills/davila7/cirq/SKILL.md",
@@ -282373,7 +282433,7 @@
     },
     {
       "name": "claude-agent-sdk",
-      "description": "Build AI agents using the Claude Agent SDK. Covers query functions, ClaudeSDKClient, custom tools, MCP servers, hooks, permissions, subagents, and browser control (Chrome extension, agent-browser skil",
+      "description": "Build AI agents using the Claude Agent SDK. Covers query functions, ClaudeSDKClient, custom tools, MCP servers, hooks, permissions, subagents, and browser control (Chrome extension, dev-browser skill)",
       "repo": "tdimino/claude-code-minoan",
       "path": "skills/core-development/claude-agent-sdk/SKILL.md",
       "branch": "main",
@@ -340469,6 +340529,18 @@
       "source": "github.com/cityfish91159/maihouses"
     },
     {
+      "name": "contexts",
+      "description": "Coordinate context sweep before coding - gather relevant files, patterns, and tooling summaries. Use when preparing to implement a feature, fix, or refactor and need comprehensive architecture, patter",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/contexts/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/contexts/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
+    },
+    {
       "name": "contextual-chunking",
       "description": "Contextual Retrieval implementation for RAG - chunks clinical notes with LLM-generated context prepended to each chunk before embedding. Improves citation accuracy by 49% per Anthropic research.",
       "repo": "RooseveltAdvisors/ClinicalNoteAgent",
@@ -378408,6 +378480,18 @@
       "source": "github.com/Starlitnightly/omicverse"
     },
     {
+      "name": "data-viz-plots",
+      "description": "Create publication-quality plots and visualizations using matplotlib and seaborn. Works with ANY LLM provider (GPT, Gemini, Claude, etc.).",
+      "repo": "Microck/ordinary-claude-skills",
+      "path": "skills_all/data-viz-plots/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Microck/ordinary-claude-skills/skills_all/data-viz-plots/SKILL.md",
+      "source": "github.com/Microck/ordinary-claude-skills"
+    },
+    {
       "name": "data-warehouse",
       "description": "Data warehouse design mastery with star schema, dimensional modeling, fact/dimension tables, slowly changing dimensions, and enterprise best practices. Complete schema examples included.",
       "repo": "pluginagentmarketplace/custom-plugin-sql",
@@ -390718,6 +390802,18 @@
     },
     {
       "name": "deepchem",
+      "description": "Molecular machine learning toolkit. Property prediction (ADMET, toxicity), GNNs (GCN, MPNN), MoleculeNet benchmarks, pretrained models, featurization, for drug discovery ML.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/deepchem/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/deepchem/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "deepchem",
       "description": "Molecular ML with diverse featurizers and pre-built datasets. Use for property prediction (ADMET, toxicity) with traditional ML or GNNs when you want extensive featurization options and MoleculeNet be",
       "repo": "",
       "path": "",
@@ -391291,6 +391387,18 @@
       "stars": 0,
       "install": "drshailesh88/integrated_content_OS/skills/scientific/deeptools",
       "source": "github.com/drshailesh88/integrated_content_OS"
+    },
+    {
+      "name": "deeptools",
+      "description": "NGS analysis toolkit. BAM to bigWig conversion, QC (correlation, PCA, fingerprints), heatmaps/profiles (TSS, peaks), for ChIP-seq, RNA-seq, ATAC-seq visualization.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/deeptools/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/deeptools/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "deeptools",
@@ -399250,6 +399358,18 @@
       "stars": 0,
       "install": "jamesrochabrun/skills/skills/design-brief-generator/SKILL.md",
       "source": "github.com/jamesrochabrun/skills"
+    },
+    {
+      "name": "design-by-contract",
+      "description": "Design-by-Contract (DbC) development - design contracts from requirements, then execute CREATE -> VERIFY -> TEST cycle. Use when implementing with formal preconditions, postconditions, and invariants ",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/design-by-contract/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/design-by-contract/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
     },
     {
       "name": "design-catalog",
@@ -449803,6 +449923,18 @@
       "stars": 0,
       "install": "majiayu000/claude-skill-registry-data/ena-database",
       "source": "github.com/majiayu000/claude-skill-registry-data"
+    },
+    {
+      "name": "ena-database",
+      "description": "Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences, raw reads (FASTQ), genome assemblies by accession, for genomics and bioinformatics pipelines. Supports multiple formats.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/ena-database/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/ena-database/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "ena-database",
@@ -567517,6 +567649,18 @@
       "source": "github.com/copyleftdev/sk1llz"
     },
     {
+      "name": "hodd-rust",
+      "description": "HODD-RUST validation-first Rust development - design Rust-specific verifications from requirements, then execute through validation pipeline. Use when developing Rust code with formal verification usi",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/hodd-rust/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/hodd-rust/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
+    },
+    {
       "name": "hoffman-interface-stream",
       "description": "Recognize reality as navigation interface, not objective truth. Use when exploring fitness vs truth, interface multiplication through perspectives, or recognizing consciousness as navigator creating r",
       "repo": "nikhilvallishayee/universal-pattern-space",
@@ -587883,6 +588027,18 @@
       "stars": 0,
       "install": "BugRoger/2bd/.claude/skills/actions/init/SKILL.md",
       "source": "github.com/BugRoger/2bd"
+    },
+    {
+      "name": "init",
+      "description": "Analyze a codebase and create an AGENTS.md file for future agent instances. Use when onboarding to a new repository, when the user asks to create or improve an AGENTS.md, or when documenting build/lin",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/init/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/init/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
     },
     {
       "name": "init",
@@ -621487,6 +621643,18 @@
     {
       "name": "lamindb",
       "description": "This skill should be used when working with LaminDB, an open-source data framework for biology that makes data queryable, traceable, reproducible, and FAIR. Use when managing biological datasets (scRN",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/lamindb/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/lamindb/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "lamindb",
+      "description": "This skill should be used when working with LaminDB, an open-source data framework for biology that makes data queryable, traceable, reproducible, and FAIR. Use when managing biological datasets (scRN",
       "repo": "K-Dense-AI/claude-scientific-skills",
       "path": "scientific-skills/lamindb/SKILL.md",
       "branch": "main",
@@ -644403,6 +644571,18 @@
       "source": "github.com/levnikolaevich/claude-code-skills"
     },
     {
+      "name": "ln-004-agent-sync",
+      "description": "Sync skills (symlinks) and MCP settings from Claude to Gemini CLI and Codex CLI",
+      "repo": "levnikolaevich/claude-code-skills",
+      "path": "ln-004-agent-sync/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "levnikolaevich/claude-code-skills/ln-004-agent-sync/SKILL.md",
+      "source": "github.com/levnikolaevich/claude-code-skills"
+    },
+    {
       "name": "ln-100-documents-pipeline",
       "description": "This skill orchestrates the creation of a complete documentation system by invoking L2 coordinator + 4 L2 workers. The coordinator (ln-110) delegates to 5 L3 workers for project docs; other L2 workers",
       "repo": "levnikolaevich/claude-code-skills",
@@ -644416,7 +644596,7 @@
     },
     {
       "name": "ln-1000-pipeline-orchestrator",
-      "description": "Meta-orchestrator (L0): reads kanban board, drives Stories through pipeline 300->310->400->500 in parallel via TeamCreate. Max 2 concurrent Stories. Auto squash-merge to develop on quality gate PASS.",
+      "description": "Meta-orchestrator (L0): reads kanban board, drives Stories through pipeline 300->310->400->500 in parallel via TeamCreate. Max 3 concurrent Stories. Auto squash-merge to develop on quality gate PASS.",
       "repo": "levnikolaevich/claude-code-skills",
       "path": "ln-1000-pipeline-orchestrator/SKILL.md",
       "branch": "main",
@@ -644971,7 +645151,7 @@
     },
     {
       "name": "ln-510-quality-coordinator",
-      "description": "Coordinates code quality checks: ln-511 code quality, ln-512 agent review, ln-513 regression. Single-pass, returns results to ln-500.",
+      "description": "Coordinates code quality checks: ln-511 code quality, ln-512 tech debt cleanup, ln-513 agent review, ln-514 regression. Sequential pipeline, returns results to ln-500.",
       "repo": "levnikolaevich/claude-code-skills",
       "path": "ln-510-quality-coordinator/SKILL.md",
       "branch": "main",
@@ -645007,7 +645187,7 @@
     },
     {
       "name": "ln-511-code-quality-checker",
-      "description": "Worker that checks DRY/KISS/YAGNI/architecture compliance with quantitative Code Quality Score. Validates architectural decisions via MCP Ref: (1) Optimality - is chosen approach the best? (2) Complia",
+      "description": "Worker that checks DRY/KISS/YAGNI/architecture compliance with quantitative Code Quality Score. Validates architectural decisions via MCP Ref: (1) Optimality (2) Compliance (3) Performance. Reports is",
       "repo": "levnikolaevich/claude-code-skills",
       "path": "ln-511-code-quality-checker/SKILL.md",
       "branch": "main",
@@ -645078,6 +645258,30 @@
       "source": "github.com/levnikolaevich/claude-code-skills"
     },
     {
+      "name": "ln-512-tech-debt-cleaner",
+      "description": "Automated tech debt cleanup worker (L3). Reads codebase audit findings, applies safe auto-fixes for low-risk issues (unused imports, dead code, commented-out code, deprecated aliases). Confidence >=90",
+      "repo": "levnikolaevich/claude-code-skills",
+      "path": "ln-512-tech-debt-cleaner/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "levnikolaevich/claude-code-skills/ln-512-tech-debt-cleaner/SKILL.md",
+      "source": "github.com/levnikolaevich/claude-code-skills"
+    },
+    {
+      "name": "ln-513-agent-reviewer",
+      "description": "Worker that runs parallel external agent reviews (Codex + Gemini) on code changes. Background tasks, process-as-arrive, critical verification with debate. Returns filtered suggestions with confidence ",
+      "repo": "levnikolaevich/claude-code-skills",
+      "path": "ln-513-agent-reviewer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "levnikolaevich/claude-code-skills/ln-513-agent-reviewer/SKILL.md",
+      "source": "github.com/levnikolaevich/claude-code-skills"
+    },
+    {
       "name": "ln-513-auto-test-planner",
       "description": "Plans automated tests (E2E/Integration/Unit) using Risk-Based Testing after manual testing. Calculates priorities, delegates to ln-301-task-creator. Worker for ln-510.",
       "repo": "levnikolaevich/claude-code-skills",
@@ -645111,6 +645315,18 @@
       "tags": [],
       "stars": 0,
       "install": "levnikolaevich/claude-code-skills/ln-513-regression-checker/SKILL.md",
+      "source": "github.com/levnikolaevich/claude-code-skills"
+    },
+    {
+      "name": "ln-514-regression-checker",
+      "description": "Worker that runs existing tests to catch regressions. Auto-detects framework, reports pass/fail. No status changes or task creation.",
+      "repo": "levnikolaevich/claude-code-skills",
+      "path": "ln-514-regression-checker/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "levnikolaevich/claude-code-skills/ln-514-regression-checker/SKILL.md",
       "source": "github.com/levnikolaevich/claude-code-skills"
     },
     {
@@ -673032,6 +673248,18 @@
       "source": "github.com/plurigrid/asi"
     },
     {
+      "name": "mdpreview",
+      "description": "Catppuccin-themed live-reloading Markdown viewer with multi-tab support, margin annotations, sidebar TOC, and Chrome --app mode. This skill should be used when previewing .md files in a polished edito",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/planning-productivity/mdpreview/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/planning-productivity/mdpreview/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
+    },
+    {
       "name": "mdr-745-specialist",
       "description": "EU MDR 2017/745 regulation specialist and consultant for medical device requirement management. Provides comprehensive MDR compliance expertise, gap analysis, technical documentation guidance, clinica",
       "repo": "BbgnsurfTech/claude-skills-collection",
@@ -673842,6 +674070,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/medchem/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "medchem",
+      "description": "Medicinal chemistry filters. Apply drug-likeness rules (Lipinski, Veber), PAINS filters, structural alerts, complexity metrics, for compound prioritization and library filtering.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/medchem/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/medchem/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "medchem",
@@ -762758,6 +762998,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "outline-strong",
+      "description": "Outline-Strong unified 5-layer validation - design all validation layers from requirements, then execute CREATE -> VERIFY -> INTEGRATE cycle. Use when implementing with comprehensive formal verificati",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/outline-strong/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/outline-strong/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
+    },
+    {
       "name": "outlines",
       "description": "Guarantee valid JSON/XML/code structure during generation, use Pydantic models for type-safe outputs, support local models (Transformers, vLLM), and maximize inference speed with Outlines - dottxt.ai'",
       "repo": "alchimie-di-circe/Extractor-desktop-app",
@@ -787255,6 +787507,18 @@
     },
     {
       "name": "plan",
+      "description": "Software architect and planning specialist - conduct thorough read-only planning before any action. Use when exploring a codebase to design implementation plans, defining objectives, gathering relevan",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/plan/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/plan/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
+    },
+    {
+      "name": "plan",
       "description": "Guidelines for iteratively planning tasks and changes before implementation. Use this when the user requests a non-trivial task or when you need to align on a complex implementation strategy.",
       "repo": "aiskillstore/marketplace",
       "path": "skills/0xmsc/plan/SKILL.md",
@@ -798383,6 +798647,18 @@
     },
     {
       "name": "pnpm",
+      "description": "Node.js package manager with strict dependency resolution. Use when running pnpm specific commands, configuring workspaces, or managing dependencies with catalogs, patches, or overrides.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/antfu/pnpm/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/antfu/pnpm/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "pnpm",
       "description": "Use when managing Node.js dependencies with pnpm - provides workspace setup, catalogs, CLI commands, overrides, and CI configuration",
       "repo": "9aia/pachira",
       "path": ".claude/skills/pnpm/SKILL.md",
@@ -808917,6 +809193,18 @@
       "stars": 0,
       "install": "athola/claude-night-market/plugins/sanctum/skills/pr-review/SKILL.md",
       "source": "github.com/athola/claude-night-market"
+    },
+    {
+      "name": "pr-review",
+      "description": "Review code changes on a given GitHub PR using gh CLI. Use when the user asks to review a pull request, analyze PR diffs, or provide feedback on open PRs with structured quality, security, and testing",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/pr-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/pr-review/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
     },
     {
       "name": "pr-review",
@@ -828287,6 +828575,18 @@
     },
     {
       "name": "prompt-engineering",
+      "description": "Interactive prompt optimization workflow for LLMs. Use when optimizing, improving, or engineering prompts for Claude, GPT, Gemini, or other language models; covers analysis, model-specific techniques,",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/prompt-engineering/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/prompt-engineering/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
+    },
+    {
+      "name": "prompt-engineering",
       "description": "Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability in production. Use when optimizing prompts, improving LLM outputs, designing production prom",
       "repo": "wpank/ai",
       "path": "skills/writing/prompt-engineering/SKILL.md",
@@ -830131,6 +830431,18 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/proof-composer",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "proof-driven",
+      "description": "Proof-driven development with Lean 4 - design proofs from requirements, then execute CREATE -> VERIFY -> REMEDIATE cycle. Use when implementing with formal verification using Lean 4 theorems, lemmas, ",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/proof-driven/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/proof-driven/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
     },
     {
       "name": "proof-of-concept",
@@ -837659,6 +837971,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pyopenms/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "pyopenms",
+      "description": "Complete mass spectrometry analysis platform. Use for proteomics workflows feature detection, peptide identification, protein quantification, and complex LC-MS/MS pipelines. Supports extensive file fo",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/pyopenms/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/pyopenms/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "pyopenms",
@@ -846273,6 +846597,18 @@
       "tags": [],
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/davila7/qiskit/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "qiskit",
+      "description": "IBM quantum computing framework. Use when targeting IBM Quantum hardware, working with Qiskit Runtime for production workloads, or needing IBM optimization tools. Best for IBM hardware execution, quan",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/qiskit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/qiskit/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
     },
     {
@@ -886715,6 +887051,18 @@
       "source": "github.com/resolve-io/.prism"
     },
     {
+      "name": "resolve",
+      "description": "Resolve code review comments by verifying their validity and proposing multiple solutions for confirmed issues. Use when addressing review feedback, analyzing whether review comments are valid, and ge",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/resolve/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/resolve/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
+    },
+    {
       "name": "resolve-ambiguity",
       "description": "Systematic ambiguity resolution through tiered information gathering. Use when facing unclear requirements, unknown context, uncertain implementation choices, or any situation where guessing would be ",
       "repo": "rayk/lucid-toolkit",
@@ -890710,6 +891058,18 @@
       "stars": 0,
       "install": "salmanrrana/brain-dump/.claude/skills/review",
       "source": "github.com/salmanrrana/brain-dump"
+    },
+    {
+      "name": "review",
+      "description": "Review the code changes on the current branch. Use when the user asks to review their current work, analyze recent commits, or get a code quality assessment of the active branch against the main branc",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/review/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
     },
     {
       "name": "review",
@@ -923730,7 +924090,7 @@
     },
     {
       "name": "scrum-master",
-      "description": "Scrum Master for agile software development teams. Use for sprint planning, daily standups, retrospectives, backlog refinement, velocity tracking, removing impediments, facilitating ceremonies, coachi",
+      "description": "Advanced Scrum Master with data-driven team health analysis, velocity forecasting, retrospective insights, and team development expertise. Features comprehensive sprint health scoring, Monte Carlo for",
       "repo": "alirezarezvani/claude-skills",
       "path": "project-management/scrum-master/SKILL.md",
       "branch": "main",
@@ -935065,7 +935425,7 @@
     },
     {
       "name": "senior-pm",
-      "description": "Senior Project Manager for Software, SaaS, and digital web/mobile applications. Use for strategic planning, portfolio management, stakeholder alignment, risk management, roadmap development, budget ov",
+      "description": "Senior Project Manager for enterprise software, SaaS, and digital transformation projects. Specializes in portfolio management, quantitative risk analysis, resource optimization, stakeholder alignment",
       "repo": "alirezarezvani/claude-skills",
       "path": "project-management/senior-pm/SKILL.md",
       "branch": "main",
@@ -963314,6 +963674,18 @@
       "stars": 0,
       "install": "ledger101/apt/.agent/skills/skills/skill-seekers/SKILL.md",
       "source": "github.com/ledger101/apt"
+    },
+    {
+      "name": "skill-selector",
+      "description": "Analyze an implementation plan (defaults to .flow/specs/), discover relevant skills from the ecosystem, install them, and rewrite the plan to leverage installed skills. Use when user has a build plan,",
+      "repo": "sandalsoft/skill-selector",
+      "path": "skill-selector/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sandalsoft/skill-selector/skill-selector/SKILL.md",
+      "source": "github.com/sandalsoft/skill-selector"
     },
     {
       "name": "skill-share",
@@ -1038778,6 +1039150,18 @@
     },
     {
       "name": "test-driven",
+      "description": "Test-Driven Development (TDD) - design tests from requirements, then execute RED -> GREEN -> REFACTOR cycle. Use when implementing features or fixes with TDD methodology, writing tests before code, or",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/test-driven/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/test-driven/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
+    },
+    {
+      "name": "test-driven",
       "description": "Implement test-driven development (TDD) practices. Write tests first, then implementation.",
       "repo": "guvnr-dev/guvnr",
       "path": "",
@@ -1059993,6 +1060377,18 @@
     },
     {
       "name": "torchdrug",
+      "description": "PyTorch-native graph neural networks for molecules and proteins. Use when building custom GNN architectures for drug discovery, protein modeling, or knowledge graph reasoning. Best for custom model de",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/torchdrug/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/torchdrug/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "torchdrug",
       "description": "Graph-based drug discovery toolkit. Molecular property prediction (ADMET), protein modeling, knowledge graph reasoning, molecular generation, retrosynthesis, GNNs (GIN, GAT, SchNet), 40+ datasets, for",
       "repo": "pur3v4d3r/pur3-pkb-codebase",
       "path": ".claude/skills/__scientific-skills/torchdrug/SKILL.md",
@@ -1070410,6 +1070806,18 @@
       "stars": 0,
       "install": "Aaronontheweb/dotnet-skills/skills/csharp/type-design-performance/SKILL.md",
       "source": "github.com/Aaronontheweb/dotnet-skills"
+    },
+    {
+      "name": "type-driven",
+      "description": "Type-driven development with Idris 2 - design type specifications from requirements, then execute CREATE -> VERIFY -> IMPLEMENT cycle. Use when developing with dependent types, refined types, or proof",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/type-driven/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/type-driven/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
     },
     {
       "name": "type-generator",
@@ -1098606,6 +1099014,18 @@
       "source": "github.com/HR-AR/Project-Conductor"
     },
     {
+      "name": "validation-first",
+      "description": "Validation-first development with Quint - design specifications from requirements, then execute CREATE -> VERIFY -> IMPLEMENT cycle. Use when developing with formal state machine specifications, invar",
+      "repo": "OutlineDriven/odin-claude-plugin",
+      "path": "skills/validation-first/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OutlineDriven/odin-claude-plugin/skills/validation-first/SKILL.md",
+      "source": "github.com/OutlineDriven/odin-claude-plugin"
+    },
+    {
       "name": "validation-frameworks",
       "description": "Problem and solution validation methodologies, assumption testing, and MVP validation experiments",
       "repo": "slgoodrich/agents",
@@ -1102823,6 +1103243,18 @@
       "stars": 0,
       "install": "wrsmith108/vercel-github-actions-skill",
       "source": "local"
+    },
+    {
+      "name": "vercel-harden",
+      "description": "Harden a Vercel deployment with security headers, CSP, bot protection, and deployment configuration",
+      "repo": "edfenton/claude-skills",
+      "path": "mern/vercel-harden/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "edfenton/claude-skills/mern/vercel-harden/SKILL.md",
+      "source": "github.com/edfenton/claude-skills"
     },
     {
       "name": "vercel-hello-world",
