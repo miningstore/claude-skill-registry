@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-02-16T01:49:53.450414Z",
-  "total_count": 93315,
+  "updated_at": "2026-02-17T01:47:43.813922Z",
+  "total_count": 93406,
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -173047,6 +173047,18 @@
       "source": "github.com/fatfingererr/macro-skills"
     },
     {
+      "name": "analyze-coverage",
+      "description": "Analyze test coverage and identify gaps with actionable recommendations",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/tdd-tools/skills/analyze-coverage/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/tdd-tools/skills/analyze-coverage/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
       "name": "analyze-dependencies",
       "description": "Analyze PR dependencies, trace import/export relationships, identify breaking changes, and map ripple effects across the codebase. Use during code reviews to understand how changes impact consumers, d",
       "repo": "mattjefferson/agents",
@@ -173529,6 +173541,18 @@
       "stars": 0,
       "install": "sequenzia/claude-alchemy/plugins/sdd/skills/analyze-spec/SKILL.md",
       "source": "github.com/sequenzia/claude-alchemy"
+    },
+    {
+      "name": "analyze-spec",
+      "description": "Analyze an existing spec for inconsistencies, missing information, ambiguities, and structure issues. Use when user says \"analyze spec\", \"review spec\", \"spec quality check\", \"validate requirements\", \"",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/sdd-tools/skills/analyze-spec/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/sdd-tools/skills/analyze-spec/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "analyze-spec-flow",
@@ -186026,6 +186050,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "api-key-manager",
+      "description": "API key generation, rotation, and management system",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/api-key-manager/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/api-key-manager/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "api-mitmproxy",
       "description": "Interactive HTTPS proxy for API security testing with traffic interception, modification, and replay capabilities. Supports HTTP/1, HTTP/2, HTTP/3, WebSockets, and TLS-protected protocols. Includes Py",
       "repo": "AgentSecOps/SecOpsAgentKit",
@@ -192129,6 +192165,18 @@
     {
       "name": "arboreto",
       "description": "Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). Use when analyzing transcriptomics data (bulk RNA-seq, single-cell RNA-seq) to identify t",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/arboreto/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/arboreto/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "arboreto",
+      "description": "Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). Use when analyzing transcriptomics data (bulk RNA-seq, single-cell RNA-seq) to identify t",
       "repo": "Microck/ordinary-claude-skills",
       "path": "skills_all/arboreto/SKILL.md",
       "branch": "main",
@@ -195563,6 +195611,18 @@
       "stars": 0,
       "install": "joabgonzalez/ai-agents-framework/skills/architecture-patterns",
       "source": "github.com/joabgonzalez/ai-agents-framework"
+    },
+    {
+      "name": "architecture-patterns",
+      "description": "Provides architectural pattern knowledge for designing feature implementations including MVC, event-driven, microservices, and CQRS patterns. Use when designing system architecture or choosing impleme",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/dev-tools/skills/architecture-patterns/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/dev-tools/skills/architecture-patterns/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "architecture-patterns",
@@ -201843,6 +201903,18 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/astropy/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills"
+    },
+    {
+      "name": "astropy",
+      "description": "Comprehensive Python library for astronomy and astrophysics. This skill should be used when working with astronomical data including celestial coordinates, physical units, FITS files, cosmological cal",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/astropy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/astropy/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
     },
     {
       "name": "astropy",
@@ -209696,6 +209768,18 @@
       "stars": 0,
       "install": "garimto81/claude/.claude/skills/auto-workflow",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "autocomplete-engine",
+      "description": "Search autocomplete and type-ahead suggestion optimization for knowledge bases",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/knowledge-management/skills/autocomplete-engine/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/knowledge-management/skills/autocomplete-engine/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "autocut-shorts",
@@ -241525,6 +241609,18 @@
       "source": "github.com/saifaldin14/Espada-Auto"
     },
     {
+      "name": "blue-ocean-strategy",
+      "description": "Blue Ocean Strategy framework based on W. Chan Kim & Renée Mauborgne's book. Use when you need to: (1) create uncontested market space instead of competing head-to-head, (2) analyze competitive landsc",
+      "repo": "wondelai/skills",
+      "path": "blue-ocean-strategy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/blue-ocean-strategy/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "blue-ocean-strategy-skill",
       "description": "Blue Ocean Strategy analysis using ERRC framework and Strategy Canvas. Use when: blue ocean, market differentiation, competitive strategy, value innovation, ERRC framework, strategy canvas, new market",
       "repo": "ScientiaCapital/skills",
@@ -271313,6 +271409,18 @@
       "source": "github.com/sequenzia/claude-alchemy"
     },
     {
+      "name": "changelog-format",
+      "description": "Keep a Changelog format guidelines and entry writing best practices. Use when writing changelog entries, updating CHANGELOG.md, or following Keep a Changelog specification.",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/dev-tools/skills/changelog-format/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/dev-tools/skills/changelog-format/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
       "name": "changelog-formatting",
       "description": "Format changelog content according to Replit's changelog template structure. Use when converting raw changelog content into properly structured documentation with correct frontmatter, sections, and me",
       "repo": "mattppal/shipping-szn",
@@ -280412,6 +280520,18 @@
       "stars": 0,
       "install": "chaserbreitenbach/claude-skills-and-agents/skills/tooling/cicd-pipeline-generator/SKILL.md",
       "source": "github.com/chaserbreitenbach/claude-skills-and-agents"
+    },
+    {
+      "name": "cicd-pipeline-generator",
+      "description": "Generate CI/CD pipelines for SDK build and release",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/cicd-pipeline-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/cicd-pipeline-generator/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "cicd-pipeline-management",
@@ -300110,6 +300230,18 @@
     {
       "name": "cobrapy",
       "description": "Constraint-based metabolic modeling (COBRA). FBA, FVA, gene knockouts, flux sampling, SBML models, for systems biology and metabolic engineering analysis.",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/cobrapy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/cobrapy/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "cobrapy",
+      "description": "Constraint-based metabolic modeling (COBRA). FBA, FVA, gene knockouts, flux sampling, SBML models, for systems biology and metabolic engineering analysis.",
       "repo": "Microck/ordinary-claude-skills",
       "path": "skills_all/cobrapy/SKILL.md",
       "branch": "main",
@@ -303337,6 +303469,18 @@
     {
       "name": "code-quality",
       "description": "Provides code quality principles including SOLID, DRY, testing strategies, and best practices for implementation review. Use when reviewing code or applying quality standards.",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/dev-tools/skills/code-quality/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/dev-tools/skills/code-quality/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
+      "name": "code-quality",
+      "description": "Provides code quality principles including SOLID, DRY, testing strategies, and best practices for implementation review. Use when reviewing code or applying quality standards.",
       "repo": "sequenzia/claude-alchemy",
       "path": "plugins/tools/skills/code-quality/SKILL.md",
       "branch": "main",
@@ -305453,6 +305597,18 @@
       "stars": 0,
       "install": "erichowens/some_claude_skills/.claude/skills/code-review-checklist/SKILL.md",
       "source": "github.com/erichowens/some_claude_skills"
+    },
+    {
+      "name": "code-review-checklist",
+      "description": "Reads a git diff (staged or between branches) and generates a checklist of things\nto verify before merging. Not a code review itself, but the list of what a reviewer\nshould look at. Each item referenc",
+      "repo": "besslframework-stack/agent-skills",
+      "path": "skills/code-review-checklist/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "besslframework-stack/agent-skills/skills/code-review-checklist/SKILL.md",
+      "source": "github.com/besslframework-stack/agent-skills"
     },
     {
       "name": "code-review-checklist",
@@ -308251,6 +308407,18 @@
       "stars": 0,
       "install": "mehdic/bazinga/.claude/skills/codebase-analysis",
       "source": "github.com/mehdic/bazinga"
+    },
+    {
+      "name": "codebase-analysis",
+      "description": "Execute a structured codebase exploration workflow to gather insights. Use when asked to \"analyze codebase\", \"explore codebase\", \"understand this codebase\", or \"map the codebase\".",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/core-tools/skills/codebase-analysis/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/core-tools/skills/codebase-analysis/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "codebase-analysis",
@@ -313962,6 +314130,18 @@
       "source": "github.com/sendaifun/skills"
     },
     {
+      "name": "coingecko",
+      "description": "CoinGecko API documentation - cryptocurrency market data API, price feeds, market cap, volume, historical data. Use when integrating CoinGecko API, building crypto price trackers, or accessing cryptoc",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/2025emma/coingecko/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/2025emma/coingecko/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
       "name": "colab-unzip-workflow",
       "description": "Colab file paths after unzipping repo. Trigger when: (1) API key file not found, (2) file path errors in Colab, (3) configuring notebook paths, (4) 'yfinance fallback' despite keys existing.",
       "repo": "smith6jt-cop/Skills_Registry",
@@ -319431,6 +319611,18 @@
       "stars": 0,
       "install": "AsiaOstrich/universal-dev-standards/locales/zh-TW/skills/claude-code/commit-standards/SKILL.md",
       "source": "github.com/AsiaOstrich/universal-dev-standards"
+    },
+    {
+      "name": "commit-story",
+      "description": "Reads git log between two points and generates human-readable changelogs or release\nnotes. Groups commits by type, links to relevant files, and summarizes what changed\nand why. Output as a narrative c",
+      "repo": "besslframework-stack/agent-skills",
+      "path": "skills/commit-story/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "besslframework-stack/agent-skills/skills/commit-story/SKILL.md",
+      "source": "github.com/besslframework-stack/agent-skills"
     },
     {
       "name": "commit-strategy",
@@ -334015,7 +334207,7 @@
     },
     {
       "name": "consult",
-      "description": "Simulate expert reasoning from documented positions to your context. Use when asking \"code like [expert]\", \"what would [expert] say\", \"panel\", \"debate\", \"best practice\", \"idiomatic\", or \"stuck on\".",
+      "description": "Simulate expert reasoning from documented positions to your context. Use when asking \"code like [expert]\", \"what would [expert] say\", \"panel\", \"debate\", \"explore options\", \"brainstorm\", \"what if\", \"be",
       "repo": "saadshahd/moo.md",
       "path": "hope/skills/consult/SKILL.md",
       "branch": "main",
@@ -334418,6 +334610,18 @@
       "stars": 0,
       "install": "KemingHe/common-devx/agent-skills/contacts/SKILL.md",
       "source": "github.com/KemingHe/common-devx"
+    },
+    {
+      "name": "contagious",
+      "description": "Word-of-mouth and virality framework based on Jonah Berger's \"Contagious: Why Things Catch On\". Use when you need to: (1) engineer word-of-mouth using the STEPPS framework, (2) design products and fea",
+      "repo": "wondelai/skills",
+      "path": "contagious/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/contagious/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "contagious-stepps",
@@ -337590,6 +337794,18 @@
       "stars": 0,
       "install": "oimiragieo/agent-studio/.claude/skills/context-bridge",
       "source": "github.com/oimiragieo/agent-studio"
+    },
+    {
+      "name": "context-budget",
+      "description": "Tracks approximate context window usage during a session. Reports estimates\nperiodically and warns when approaching limits so you can summarize, compress,\nor hand off before losing important context t",
+      "repo": "besslframework-stack/agent-skills",
+      "path": "skills/context-budget/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "besslframework-stack/agent-skills/skills/context-budget/SKILL.md",
+      "source": "github.com/besslframework-stack/agent-skills"
     },
     {
       "name": "context-budget",
@@ -357551,6 +357767,18 @@
       "source": "github.com/IKcoding-jp/Roast-Plus"
     },
     {
+      "name": "create-spec",
+      "description": "Create a new specification through an adaptive interview process with proactive recommendations and optional research. Use when user says \"create spec\", \"new spec\", \"generate spec\", or wants to start ",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/sdd-tools/skills/create-spec/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/sdd-tools/skills/create-spec/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
       "name": "create-specs",
       "description": "Transform reverse-engineering documentation into GitHub Spec Kit format. Initializes .specify/ directory, creates constitution.md, generates specifications from reverse-engineered docs, and sets up fo",
       "repo": "jschulte/stackshift",
@@ -357991,6 +358219,18 @@
     {
       "name": "create-tasks",
       "description": "Generate Claude Code native Tasks from an existing spec. Use when user says \"create tasks\", \"generate tasks from spec\", \"spec to tasks\", \"task generation\", or wants to decompose a spec into implementa",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/sdd-tools/skills/create-tasks/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/sdd-tools/skills/create-tasks/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
+      "name": "create-tasks",
+      "description": "Generate Claude Code native Tasks from an existing spec. Use when user says \"create tasks\", \"generate tasks from spec\", \"spec to tasks\", \"task generation\", or wants to decompose a spec into implementa",
       "repo": "sequenzia/claude-alchemy",
       "path": "plugins/sdd/skills/create-tasks/SKILL.md",
       "branch": "main",
@@ -357999,6 +358239,18 @@
       "stars": 0,
       "install": "sequenzia/claude-alchemy/plugins/sdd/skills/create-tasks/SKILL.md",
       "source": "github.com/sequenzia/claude-alchemy"
+    },
+    {
+      "name": "create-tdd-tasks",
+      "description": "Transform SDD tasks into test-first TDD task pairs. Reads existing tasks from /create-tasks and generates paired test tasks with RED-GREEN dependencies. Use when user says \"create tdd tasks\", \"add tdd",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/sdd-tools/skills/create-tdd-tasks/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/sdd-tools/skills/create-tdd-tasks/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "create-tech-doc",
@@ -362490,6 +362742,18 @@
       "source": "github.com/phrazzld/claude-config"
     },
     {
+      "name": "cro-methodology",
+      "description": "Customer-centric conversion rate optimization methodology based on Karl Blanks & Ben Jesson's \"Making Websites Win\". Use when you need to: (1) audit landing pages and websites for conversion issues, (",
+      "repo": "wondelai/skills",
+      "path": "cro-methodology/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/cro-methodology/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "crockford",
       "description": "Douglas Crockford is the author of \"JavaScript: The Good Parts\" and creator of JSON. His philosophy centers on using only the reliable, well-designed parts of JavaScript while strictly avoiding the pr",
       "repo": "copyleftdev/sk1llz",
@@ -363303,6 +363567,18 @@
       "stars": 0,
       "install": "byteworthy/Upstream/.agents/skills/cross-validation-setup/SKILL.md",
       "source": "github.com/byteworthy/Upstream"
+    },
+    {
+      "name": "crossing-the-chasm",
+      "description": "Technology adoption and go-to-market strategy based on Geoffrey Moore's \"Crossing the Chasm\". Use when you need to: (1) identify where your product is in the adoption lifecycle, (2) choose a beachhead",
+      "repo": "wondelai/skills",
+      "path": "crossing-the-chasm/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/crossing-the-chasm/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "crossplane",
@@ -389732,6 +390008,18 @@
     },
     {
       "name": "deep-analysis",
+      "description": "Deep exploration and synthesis workflow using Agent Teams with dynamic planning and hub-and-spoke coordination. Use when asked for \"deep analysis\", \"deep understanding\", \"analyze codebase\", \"explore a",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/core-tools/skills/deep-analysis/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/core-tools/skills/deep-analysis/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
+      "name": "deep-analysis",
       "description": "Analytical thinking patterns for comprehensive evaluation, code audits, security analysis, and performance reviews. Provides structured templates for thorough investigation with extended thinking supp",
       "repo": "MaxMiksa/Auto-Company",
       "path": ".claude/skills/deep-analysis/SKILL.md",
@@ -394462,6 +394750,18 @@
       "stars": 0,
       "install": "cpa03/blueprintify/.opencode/skill/dependency-audit",
       "source": "github.com/cpa03/blueprintify"
+    },
+    {
+      "name": "dependency-audit",
+      "description": "Scans package.json, requirements.txt, go.mod, Cargo.toml, or Gemfile and produces\na report covering outdated packages, known CVEs, unused dependencies, license\nconflicts, and size impact. Falls back t",
+      "repo": "besslframework-stack/agent-skills",
+      "path": "skills/dependency-audit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "besslframework-stack/agent-skills/skills/dependency-audit/SKILL.md",
+      "source": "github.com/besslframework-stack/agent-skills"
     },
     {
       "name": "dependency-audit",
@@ -400051,6 +400351,18 @@
       "source": "github.com/mariotoffia/gobridge"
     },
     {
+      "name": "design-everyday-things",
+      "description": "Fundamental design principles based on Don Norman's \"The Design of Everyday Things\". Use when you need to: (1) design affordances and signifiers into interfaces, (2) analyze why products are confusing",
+      "repo": "wondelai/skills",
+      "path": "design-everyday-things/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/design-everyday-things/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "design-excellence",
       "description": "Design system and anti-patterns for professional UI. Ensures apps don't look  \"AI generated\". Defines color palettes, typography, spacing, animations, and  common anti-patterns to avoid. Used by Desig",
       "repo": "wasintoh/toh-framework",
@@ -401920,6 +402232,18 @@
       "stars": 0,
       "install": "mae616/ai-template/.claude/skills/design-split/SKILL.md",
       "source": "github.com/mae616/ai-template"
+    },
+    {
+      "name": "design-sprint",
+      "description": "Design Sprint methodology based on Jake Knapp's \"Sprint\" (Google Ventures). Use when you need to: (1) validate product ideas in 5 days instead of months, (2) rapidly prototype and test solutions, (3) ",
+      "repo": "wondelai/skills",
+      "path": "design-sprint/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/design-sprint/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "design-sprint",
@@ -412470,6 +412794,18 @@
     },
     {
       "name": "diagram-generator",
+      "description": "Mathematical diagram and visualization generation",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/science/mathematics/skills/diagram-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/science/mathematics/skills/diagram-generator/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "diagram-generator",
       "description": "Generate and edit various types of diagrams (including draw.io, Mermaid, and Excalidraw). This tool supports common diagram types such as flowcharts, sequence diagrams, class diagrams, Entity-Relation",
       "repo": "Matthewyin/mcp-skills",
       "path": "skills/diagram-generator/SKILL.md",
@@ -419091,6 +419427,18 @@
       "source": "github.com/athola/claude-night-market"
     },
     {
+      "name": "do-plan",
+      "description": "Execute a phased implementation plan using subagents. Use when asked to execute, run, or carry out a plan — especially one created by make-plan.",
+      "repo": "thedotmack/claude-mem",
+      "path": "openclaw/skills/do-plan/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "thedotmack/claude-mem/openclaw/skills/do-plan/SKILL.md",
+      "source": "github.com/thedotmack/claude-mem"
+    },
+    {
       "name": "do-platform-neon",
       "description": "Neon serverless PostgreSQL 전문가 - auto-scaling, database branching, PITR, connection pooling 지원. serverless 앱에서 PostgreSQL 필요시 사용",
       "repo": "yejune/git-sub",
@@ -424979,6 +425327,18 @@
       "stars": 0,
       "install": "datamaker-kr/synapse-claude-marketplace/plugins/platform-dev-team-common/agents/docs-manager/SKILL.md",
       "source": "github.com/datamaker-kr/synapse-claude-marketplace"
+    },
+    {
+      "name": "docs-manager",
+      "description": "Documentation management workflow for MkDocs sites and standalone markdown files — initialize, generate, update docs, and create change summaries. Use when asked to \"create docs\", \"write README\", \"upd",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/dev-tools/skills/docs-manager/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/dev-tools/skills/docs-manager/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "docs-manager",
@@ -437092,6 +437452,18 @@
       "stars": 0,
       "install": "shiiman/claude-code-plugins/plugins/shiiman-google/skills/drive-list/SKILL.md",
       "source": "github.com/shiiman/claude-code-plugins"
+    },
+    {
+      "name": "drive-motivation",
+      "description": "Motivation science framework based on Daniel Pink's \"Drive\". Use when you need to: (1) design features that leverage intrinsic motivation, (2) create progress systems that support mastery, (3) craft p",
+      "repo": "wondelai/skills",
+      "path": "drive-motivation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/drive-motivation/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "drive-permissions",
@@ -457171,6 +457543,18 @@
       "source": "github.com/deomiarn/website-template"
     },
     {
+      "name": "error-pattern-learner",
+      "description": "Remembers errors you have hit and how you fixed them. When the same or similar error\nappears again, it suggests the fix before you have to re-discover it. Like habit-formation\nbut specifically for err",
+      "repo": "besslframework-stack/agent-skills",
+      "path": "skills/error-pattern-learner/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "besslframework-stack/agent-skills/skills/error-pattern-learner/SKILL.md",
+      "source": "github.com/besslframework-stack/agent-skills"
+    },
+    {
       "name": "error-pattern-safety",
       "description": "Error Pattern Safety Guidelines for Agentic Engines",
       "repo": "githubnext/gh-aw",
@@ -458955,6 +459339,18 @@
       "stars": 0,
       "install": "sanand0/scientific-research/.claude/skills/etetoolkit/SKILL.md",
       "source": "github.com/sanand0/scientific-research"
+    },
+    {
+      "name": "etetoolkit",
+      "description": "Phylogenetic tree toolkit (ETE). Tree manipulation (Newick/NHX), evolutionary event detection, orthology/paralogy, NCBI taxonomy, visualization (PDF/SVG), for phylogenomics.",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/etetoolkit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/etetoolkit/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
     },
     {
       "name": "etetoolkit",
@@ -464988,6 +465384,18 @@
     },
     {
       "name": "execute-tasks",
+      "description": "Execute pending Claude Code Tasks in dependency order with wave-based concurrent execution and adaptive verification. Supports task group filtering and configurable parallelism. Use when user says \"ex",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/sdd-tools/skills/execute-tasks/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/sdd-tools/skills/execute-tasks/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
+      "name": "execute-tasks",
       "description": "Sequentially executes tasks from tasks.yaml with proper context gathering, skill invocation, and result tracking. Ensures consistent execution across all development tasks.",
       "repo": "Brownbull/khujta_sphere",
       "path": "skills/core/execute-tasks/skill.md",
@@ -464997,6 +465405,18 @@
       "stars": 0,
       "install": "Brownbull/khujta_sphere/skills/core/execute-tasks/skill.md",
       "source": "github.com/Brownbull/khujta_sphere"
+    },
+    {
+      "name": "execute-tdd-tasks",
+      "description": "Execute TDD task pairs autonomously with RED-GREEN-REFACTOR verification. Orchestrates wave-based execution with strategic parallelism, routing TDD tasks to tdd-executor agents and non-TDD tasks to st",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/sdd-tools/skills/execute-tdd-tasks/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/sdd-tools/skills/execute-tdd-tasks/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "executing-development-issues",
@@ -466738,6 +467158,18 @@
       "stars": 0,
       "install": "Hoang604/get-thing-done/.claude/skills/expand-backlog/SKILL.md",
       "source": "github.com/Hoang604/get-thing-done"
+    },
+    {
+      "name": "expand-tasks",
+      "description": "Expand all TaskMaster tasks with deep research via Perplexity before coding begins. Reads tasks.json, launches parallel research agents per task, writes findings back. Part of the prd-taskmaster toolk",
+      "repo": "anombyte93/prd-taskmaster",
+      "path": "companion-skills/expand-tasks/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "anombyte93/prd-taskmaster/companion-skills/expand-tasks/SKILL.md",
+      "source": "github.com/anombyte93/prd-taskmaster"
     },
     {
       "name": "expand-topic",
@@ -477680,6 +478112,18 @@
     },
     {
       "name": "fatigue-analysis",
+      "description": "Specialized skill for fatigue life assessment and durability prediction under cyclic loading conditions",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/science/mechanical-engineering/skills/fatigue-analysis/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/science/mechanical-engineering/skills/fatigue-analysis/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "fatigue-analysis",
       "description": "Fatigue analysis for offshore structures including S-N curves, rainflow counting, Miner's rule, and DNV standards",
       "repo": "vamseeachanta/workspace-hub",
       "path": "_archive/skills/sme/fatigue-analysis/SKILL.md",
@@ -478467,6 +478911,18 @@
       "stars": 0,
       "install": "techops-services/vibecode-template/.claude/skills/feature-dev",
       "source": "github.com/techops-services/vibecode-template"
+    },
+    {
+      "name": "feature-dev",
+      "description": "Feature development workflow with exploration, architecture, implementation, and review phases. Use for implementing new features or significant changes.",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/dev-tools/skills/feature-dev/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/dev-tools/skills/feature-dev/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "feature-dev",
@@ -522812,6 +523268,18 @@
     },
     {
       "name": "generate-tests",
+      "description": "Generate test files from acceptance criteria or existing code. Supports criteria-driven mode (from specs/tasks) and code-analysis mode (from source files). Auto-detects test framework and spawns test-",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/tdd-tools/skills/generate-tests/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/tdd-tools/skills/generate-tests/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
+      "name": "generate-tests",
       "description": "Generate comprehensive test files for new or existing code. Creates test suites with proper mocking, edge cases, and error handling.",
       "repo": "cbemister/claude-code-utils",
       "path": ".claude/skills/generate-tests/SKILL.md",
@@ -530962,6 +531430,18 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/github/git-commit/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "git-commit",
+      "description": "Commit staged changes with conventional commit message. Use when user says \"commit changes\", \"commit this\", \"save my changes\", or wants to create a git commit.",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/git-tools/skills/git-commit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/git-tools/skills/git-commit/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "git-commit",
@@ -554715,6 +555195,18 @@
       "source": "github.com/personamanagmentlayer/pcl"
     },
     {
+      "name": "graphql-federation",
+      "description": "GraphQL Federation skill for creating correct federation subgraphs. Use when: (1) Creating new federation subgraphs, (2) Adding entities with @key directives, (3) Extending types across subgraphs, (4)",
+      "repo": "wundergraph/graphql-federation-skill",
+      "path": "skills/graphql-federation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wundergraph/graphql-federation-skill/skills/graphql-federation/SKILL.md",
+      "source": "github.com/wundergraph/graphql-federation-skill"
+    },
+    {
       "name": "graphql-implementation",
       "description": "Builds GraphQL APIs with schema design, resolvers, error handling, and performance optimization using Apollo or Graphene. Use when creating flexible query APIs, migrating from REST, or implementing re",
       "repo": "secondsky/claude-skills",
@@ -558198,6 +558690,18 @@
     {
       "name": "gtars",
       "description": "High-performance toolkit for genomic interval analysis in Rust with Python bindings. Use when working with genomic regions, BED files, coverage tracks, overlap detection, tokenization for ML models, o",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/gtars/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/gtars/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "gtars",
+      "description": "High-performance toolkit for genomic interval analysis in Rust with Python bindings. Use when working with genomic regions, BED files, coverage tracks, overlap detection, tokenization for ML models, o",
       "repo": "aiskillstore/marketplace",
       "path": "skills/davila7/gtars/SKILL.md",
       "branch": "main",
@@ -559926,6 +560430,18 @@
       "stars": 0,
       "install": "nodnarbnitram/claude-code-extensions/.claude/skills/ha-voice/SKILL.md",
       "source": "github.com/nodnarbnitram/claude-code-extensions"
+    },
+    {
+      "name": "habit-formation",
+      "description": "Learns from your work patterns across sessions. Detects repeated corrections,\npreferences, and workflows, then automatically applies them in future sessions.\nUse when you want Claude to remember your ",
+      "repo": "besslframework-stack/agent-skills",
+      "path": "skills/habit-formation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "besslframework-stack/agent-skills/skills/habit-formation/SKILL.md",
+      "source": "github.com/besslframework-stack/agent-skills"
     },
     {
       "name": "habit-tracker",
@@ -569423,6 +569939,18 @@
       "source": "github.com/hookdeck/webhook-skills"
     },
     {
+      "name": "hooked-ux",
+      "description": "Hook Model framework for building habit-forming products based on Nir Eyal's \"Hooked\". Use when you need to: (1) increase user engagement and retention, (2) design habit loops in your product, (3) aud",
+      "repo": "wondelai/skills",
+      "path": "hooked-ux/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/hooked-ux/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "hookify",
       "description": "Hook creation and management system for React, Vue, and other frameworks with automated hook generation, testing, and documentation.",
       "repo": "ferg-cod3s/anthropic-plugin-converter",
@@ -573465,6 +573993,18 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/2025emma/hummingbot/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "hundred-million-offers",
+      "description": "Grand Slam Offer creation framework based on Alex Hormozi's \"$100M Offers\". Use when you need to: (1) create irresistible offers using the Value Equation, (2) design Grand Slam Offers with bonuses, gu",
+      "repo": "wondelai/skills",
+      "path": "hundred-million-offers/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/hundred-million-offers/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "hunt",
@@ -586503,6 +587043,18 @@
       "source": "github.com/plurigrid/asi"
     },
     {
+      "name": "influence-psychology",
+      "description": "Persuasion science framework based on Robert Cialdini's \"Influence: The Psychology of Persuasion\". Use when you need to: (1) design features that leverage social proof, (2) write persuasive copy and m",
+      "repo": "wondelai/skills",
+      "path": "influence-psychology/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/influence-psychology/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "influencer-analyzer",
       "description": "Track and analyze cardiology content creators (Topol, Attia, York Cardiology, Indian channels). Discovers content patterns, topics, engagement, and gap opportunities for your Hinglish content strategy",
       "repo": "drshailesh88/integrated_content_OS",
@@ -595048,6 +595600,18 @@
       "source": "github.com/jeffvincent/claude-config"
     },
     {
+      "name": "interview-system-designer",
+      "description": "This skill should be used when the user asks to \"design interview processes\", \"create hiring pipelines\", \"calibrate interview loops\", \"generate interview questions\", \"design competency matrices\", \"ana",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "engineering/interview-system-designer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/engineering/interview-system-designer/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills"
+    },
+    {
       "name": "interview-techniques",
       "description": "ユーザーインタビュー、要件ヒアリング、ステークホルダー聞き取り時に使用するスキル。オープンエンド質問、要求の深掘り、前提の明確化を通じて、ユーザーの真のニーズを引き出します。Anchors:• Interviewing Users (Steve Portigal) / 適用: インタビュー設計と実施 / 目的: バイアスを避け深い洞察を得る• Just Enough Research (Erika",
       "repo": "daishiman/AIWorkflowOrchestrator",
@@ -597435,6 +597999,18 @@
       "stars": 0,
       "install": "johnrogers/claude-swift-engineering/plugins/swift-engineering/skills/ios-hig",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "ios-hig-design",
+      "description": "Native iOS app design framework based on Apple's Human Interface Guidelines. Use when you need to: (1) design iPhone/iPad interfaces following Apple conventions, (2) build SwiftUI/UIKit components tha",
+      "repo": "wondelai/skills",
+      "path": "ios-hig-design/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/ios-hig-design/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "ios-ia-navigation",
@@ -606661,6 +607237,18 @@
       "stars": 0,
       "install": "deanpeters/Product-Manager-Skills/skills/jobs-to-be-done/SKILL.md",
       "source": "github.com/deanpeters/Product-Manager-Skills"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "description": "Strategic framework for discovering and designing product innovations based on Clayton Christensen's Jobs to Be Done (JTBD) theory from \"Competing Against Luck\". Use when you need to: (1) understand c",
+      "repo": "wondelai/skills",
+      "path": "jobs-to-be-done/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/jobs-to-be-done/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "jobs-to-be-done",
@@ -625229,6 +625817,18 @@
       "source": "github.com/sequenzia/claude-alchemy"
     },
     {
+      "name": "language-patterns",
+      "description": "Provides language-specific patterns for TypeScript, Python, and React including idioms, best practices, and common patterns. Use when implementing features in these languages.",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/core-tools/skills/language-patterns/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/core-tools/skills/language-patterns/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
       "name": "language-python",
       "description": "Python language patterns and best practices. Use when language python guidance is required or when selecting a primary language for non-trivial automation.",
       "repo": "CsHeng/dot-claude",
@@ -627054,6 +627654,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-writer/.claude/skills/latex-posters/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-writer"
+    },
+    {
+      "name": "latex-posters",
+      "description": "Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. Support for conference presentations, academic posters, and scientific communication. Includes layout design,",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/latex-posters/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/latex-posters/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
     },
     {
       "name": "latex-posters",
@@ -629393,6 +630005,18 @@
       "stars": 0,
       "install": "rwHiveAqua/_idea_spinner/.claude/skills/lean-startup/SKILL.md",
       "source": "github.com/rwHiveAqua/_idea_spinner"
+    },
+    {
+      "name": "lean-startup",
+      "description": "Lean Startup methodology based on Eric Ries' \"The Lean Startup\". Use when you need to: (1) design MVP scope for new product ideas, (2) define validated learning experiments, (3) create innovation acco",
+      "repo": "wondelai/skills",
+      "path": "lean-startup/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/lean-startup/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "lean-startup",
@@ -654422,6 +655046,18 @@
     },
     {
       "name": "made-to-stick",
+      "description": "Sticky messaging framework based on Chip & Dan Heath's \"Made to Stick\". Use when you need to: (1) make product messaging more memorable, (2) write sticky taglines and value propositions, (3) create co",
+      "repo": "wondelai/skills",
+      "path": "made-to-stick/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/made-to-stick/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
+      "name": "made-to-stick",
       "description": "Make your messages unforgettable using the Heath brothers' SUCCESs framework Use when: **Crafting a core message** for a product, campaign, or company that needs to stick; **Presenting complex ideas**",
       "repo": "guia-matthieu/clawfu-skills",
       "path": "skills/content/made-to-stick/SKILL.md",
@@ -655870,6 +656506,18 @@
       "stars": 0,
       "install": "tomcounsell/ai/.claude/skills/make-plan",
       "source": "github.com/tomcounsell/ai"
+    },
+    {
+      "name": "make-plan",
+      "description": "Create a detailed, phased implementation plan with documentation discovery. Use when asked to plan a feature, task, or multi-step implementation — especially before executing with do-plan.",
+      "repo": "thedotmack/claude-mem",
+      "path": "openclaw/skills/make-plan/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "thedotmack/claude-mem/openclaw/skills/make-plan/SKILL.md",
+      "source": "github.com/thedotmack/claude-mem"
     },
     {
       "name": "make-program-tutorial",
@@ -666786,6 +667434,18 @@
     {
       "name": "matlab",
       "description": "MATLAB and GNU Octave numerical computing for matrix operations, data analysis, visualization, and scientific computing. Use when writing MATLAB/Octave scripts for linear algebra, signal processing, i",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/matlab/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/matlab/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "matlab",
+      "description": "MATLAB and GNU Octave numerical computing for matrix operations, data analysis, visualization, and scientific computing. Use when writing MATLAB/Octave scripts for linear algebra, signal processing, i",
       "repo": "MAF2414/kyco",
       "path": ".claude/skills/matlab/SKILL.md",
       "branch": "main",
@@ -670901,6 +671561,18 @@
       "stars": 0,
       "install": "metabench/copilot-dl-news/docs/agi/skills/mcp-memory-server-surgery",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "mcp-mock-client",
+      "description": "Create mock MCP client for server testing with request/response simulation.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/cli-mcp-development/skills/mcp-mock-client/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/cli-mcp-development/skills/mcp-mock-client/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "mcp-narsil",
@@ -702730,6 +703402,18 @@
     {
       "name": "modal",
       "description": "Run Python code in the cloud with serverless containers, GPUs, and autoscaling. Use when deploying ML models, running batch processing jobs, scheduling compute-intensive tasks, or serving APIs that re",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/modal/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/modal/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "modal",
+      "description": "Run Python code in the cloud with serverless containers, GPUs, and autoscaling. Use when deploying ML models, running batch processing jobs, scheduling compute-intensive tasks, or serving APIs that re",
       "repo": "",
       "path": "",
       "branch": "main",
@@ -717615,6 +718299,18 @@
     {
       "name": "n8n-skills",
       "description": "n8n workflow automation knowledge base. Provides n8n node information, node functionality details, workflow patterns, and configuration examples. Covers triggers, data transformation, data input/outpu",
+      "repo": "pessini/langgraph-skills-agent",
+      "path": "graphs/skills_agent/skills/n8n-skills/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "pessini/langgraph-skills-agent/graphs/skills_agent/skills/n8n-skills/SKILL.md",
+      "source": "github.com/pessini/langgraph-skills-agent"
+    },
+    {
+      "name": "n8n-skills",
+      "description": "n8n workflow automation knowledge base. Provides n8n node information, node functionality details, workflow patterns, and configuration examples. Covers triggers, data transformation, data input/outpu",
       "repo": "haunchen/n8n-skills-pack",
       "path": "n8n-skills/skills/n8n-skills",
       "branch": "main",
@@ -721659,6 +722355,18 @@
       "source": "github.com/RefoundAI/lenny-skills"
     },
     {
+      "name": "negotiation",
+      "description": "Tactical negotiation framework based on Chris Voss's \"Never Split the Difference\". Use when you need to: (1) prepare for salary, contract, or business negotiations, (2) handle objections and difficult",
+      "repo": "wondelai/skills",
+      "path": "negotiation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/negotiation/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "negotiation-expert",
       "description": "Expert in commercial lease negotiation strategy using evidence-based persuasion techniques. Use when crafting responses to tenant objections, defending rent and lease terms, structuring counter-offers",
       "repo": "reggiechan74/vp-real-estate",
@@ -724751,6 +725459,18 @@
       "tags": [],
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/davila7/networkx/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "networkx",
+      "description": "Comprehensive toolkit for creating, analyzing, and visualizing complex networks and graphs in Python. Use when working with network/graph data structures, analyzing relationships between entities, com",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/networkx/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/networkx/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
     },
     {
@@ -745336,6 +746056,18 @@
       "source": "local"
     },
     {
+      "name": "obviously-awesome",
+      "description": "Product positioning framework based on April Dunford's \"Obviously Awesome\". Use when you need to: (1) define competitive alternatives your customers actually consider, (2) identify unique attributes t",
+      "repo": "wondelai/skills",
+      "path": "obviously-awesome/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/obviously-awesome/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "ocaml",
       "description": "OCaml ecosystem = opam + dune + merlin + ocamlformat.",
       "repo": "plurigrid/asi",
@@ -748732,6 +749464,18 @@
       "stars": 0,
       "install": "guia-matthieu/clawfu-skills/skills/leadership/one-on-ones/SKILL.md",
       "source": "github.com/guia-matthieu/clawfu-skills"
+    },
+    {
+      "name": "one-page-marketing",
+      "description": "End-to-end marketing plan framework based on Allan Dib's \"The 1-Page Marketing Plan\". Use when you need to: (1) define your target market using the PVP Index, (2) craft a compelling message and USP, (",
+      "repo": "wondelai/skills",
+      "path": "one-page-marketing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/one-page-marketing/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "one-pr-one-issue",
@@ -773276,6 +774020,18 @@
       "stars": 0,
       "install": "Sologa/codex-pipeline/.codex/skills/pdb-database",
       "source": ""
+    },
+    {
+      "name": "pdb-database",
+      "description": "Access RCSB PDB for 3D protein/nucleic acid structures. Search by text/sequence/structure, download coordinates (PDB/mmCIF), retrieve metadata, for structural biology and drug discovery.",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/pdb-database/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pdb-database/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
     },
     {
       "name": "pdb-database",
@@ -813278,6 +814034,18 @@
       "source": "local"
     },
     {
+      "name": "predictable-revenue",
+      "description": "Outbound sales methodology based on Aaron Ross' \"Predictable Revenue\". Use when you need to: (1) build a scalable outbound sales process, (2) implement Cold Calling 2.0, (3) structure sales team roles",
+      "repo": "wondelai/skills",
+      "path": "predictable-revenue/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/predictable-revenue/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "prediction-explanation",
       "description": "Explains machine learning predictions on omics data using SHAP values and LIME for feature attribution. Identifies which genes or features drive classifier decisions. Use when interpreting biomarker c",
       "repo": "mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
@@ -823432,6 +824200,18 @@
       "stars": 0,
       "install": "sequenzia/claude-alchemy/plugins/tools/skills/project-conventions/SKILL.md",
       "source": "github.com/sequenzia/claude-alchemy"
+    },
+    {
+      "name": "project-conventions",
+      "description": "Guides discovery and application of project-specific conventions including code patterns, naming, structure, and team practices. Use when exploring a codebase or implementing features to match existin",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/core-tools/skills/project-conventions/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/core-tools/skills/project-conventions/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "project-coordinator",
@@ -837241,6 +838021,18 @@
     {
       "name": "pyhealth",
       "description": "Comprehensive healthcare AI toolkit for developing, testing, and deploying machine learning models with clinical data. This skill should be used when working with electronic health records (EHR), clin",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/pyhealth/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pyhealth/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "pyhealth",
+      "description": "Comprehensive healthcare AI toolkit for developing, testing, and deploying machine learning models with clinical data. This skill should be used when working with electronic health records (EHR), clin",
       "repo": "Microck/ordinary-claude-skills",
       "path": "skills_all/pyhealth/SKILL.md",
       "branch": "main",
@@ -837813,6 +838605,18 @@
       "stars": 0,
       "install": "sanand0/scientific-research/.claude/skills/pymoo/SKILL.md",
       "source": "github.com/sanand0/scientific-research"
+    },
+    {
+      "name": "pymoo",
+      "description": "Multi-objective optimization framework. NSGA-II, NSGA-III, MOEA/D, Pareto fronts, constraint handling, benchmarks (ZDT, DTLZ), for engineering design and optimization problems.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/pymoo/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/pymoo/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "pymoo",
@@ -856890,6 +857694,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "rapid-iteration",
+      "description": "Optimizes for fast version cycling. Minimal questions, maximum output.\nAuto-diffs between versions and accepts terse feedback. Use when you need\nto iterate quickly on designs, code, or content. Ship-f",
+      "repo": "besslframework-stack/agent-skills",
+      "path": "skills/rapid-iteration/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "besslframework-stack/agent-skills/skills/rapid-iteration/SKILL.md",
+      "source": "github.com/besslframework-stack/agent-skills"
+    },
+    {
       "name": "rapid-manuscript-drafter",
       "description": "Draft research manuscripts quickly with structured sections, evidence links, and confidence ceilings.",
       "repo": "DNYoussef/context-cascade",
@@ -871811,6 +872627,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "refactoring-ui",
+      "description": "Practical UI design system based on Adam Wathan & Steve Schoger's \"Refactoring UI\". Use when you need to: (1) fix visual hierarchy problems, (2) choose consistent spacing and typography scales, (3) bu",
+      "repo": "wondelai/skills",
+      "path": "refactoring-ui/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/refactoring-ui/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "refactoring-workflow",
       "description": "Complete refactoring workflow with tracking, validation, and cross-layer impact\nchecklists. Integrates with beads for progress tracking and ensures no\nreferences to old names remain after refactoring.",
       "repo": "Kaakati/rails-enterprise-dev",
@@ -875459,6 +876287,18 @@
       "stars": 0,
       "install": "j0KZ/mcp-agents/starter-kit/template/.claude/skills/release-publishing-workflow",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "release-python-package",
+      "description": "Prepare and execute a Python package release with verification steps. Use for releasing Python packages with uv and ruff.",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/dev-tools/skills/release-python-package/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/dev-tools/skills/release-python-package/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "release-reports",
@@ -895367,6 +896207,18 @@
       "source": "github.com/reggiechan74/vp-real-estate"
     },
     {
+      "name": "right-sizing-executor",
+      "description": "Takes a plan or PRD and evaluates each story's size for AI execution.\nSplits oversized stories into context-window-friendly chunks, orders by dependency,\nand provides an execution framework. Use befor",
+      "repo": "besslframework-stack/agent-skills",
+      "path": "skills/right-sizing-executor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "besslframework-stack/agent-skills/skills/right-sizing-executor/SKILL.md",
+      "source": "github.com/besslframework-stack/agent-skills"
+    },
+    {
       "name": "rigorous-reasoning",
       "description": "\nTriggers: conflict, disagreement, debate, ethical, controversial, pushback\nPrevents sycophantic reasoning through checklist-based analysis, categorical\nintegrity, and evidence-following to uncomforta",
       "repo": "athola/claude-night-market",
@@ -911094,6 +911946,18 @@
       "source": "github.com/jykim/ai4pkm-vault"
     },
     {
+      "name": "sample-skill",
+      "description": "The Sample Text Processor is a simple skill designed to demonstrate the basic structure and functionality expected in the claude-skills ecosystem. This skill provides fundamental text processing capab",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "engineering/skill-tester/assets/sample-skill/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/engineering/skill-tester/assets/sample-skill/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills"
+    },
+    {
       "name": "sampleinfo",
       "description": "The SampleInfo process is the pipeline entry point that reads sample metadata files, performs statistical analyses, and generates visualization reports.",
       "repo": "pwwang/immunopipe",
@@ -920730,6 +921594,18 @@
     {
       "name": "scientific-writing",
       "description": "Core skill for the deep research and writing tool. Write scientific manuscripts in full paragraphs (never bullet points). Use two-stage process with (1) section outlines with key points using research",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/scientific-writing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/scientific-writing/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "scientific-writing",
+      "description": "Core skill for the deep research and writing tool. Write scientific manuscripts in full paragraphs (never bullet points). Use two-stage process with (1) section outlines with key points using research",
       "repo": "",
       "path": "",
       "branch": "main",
@@ -920918,6 +921794,18 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/davila7/scikit-bio/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "scikit-bio",
+      "description": "Biological data toolkit. Sequence analysis, alignments, phylogenetic trees, diversity metrics (alpha/beta, UniFrac), ordination (PCoA), PERMANOVA, FASTA/Newick I/O, for microbiome analysis.",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/scikit-bio/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/scikit-bio/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
     },
     {
       "name": "scikit-bio",
@@ -921425,6 +922313,18 @@
       "stars": 0,
       "install": "DavidROliverBA/ArchitectKB/.claude/skills/score-rfi/SKILL.md",
       "source": "github.com/DavidROliverBA/ArchitectKB"
+    },
+    {
+      "name": "scorecard-marketing",
+      "description": "Lead generation framework using quiz/assessment funnels based on Daniel Priestley's \"Scorecard Marketing\". Use when you need to: (1) create lead magnets that convert 30-50% vs traditional 3-10%, (2) b",
+      "repo": "wondelai/skills",
+      "path": "scorecard-marketing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/scorecard-marketing/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "scoring",
@@ -925094,6 +925994,18 @@
       "stars": 0,
       "install": "sandalsoft/sdk-generator/SKILL.md",
       "source": "github.com/sandalsoft/sdk-generator"
+    },
+    {
+      "name": "sdk-init-generator",
+      "description": "Generate SDK initialization wizards and scaffolding",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/sdk-init-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/sdk-init-generator/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "sdk-job-management",
@@ -942277,6 +943189,18 @@
     },
     {
       "name": "session-handoff",
+      "description": "Compresses the current session state into a handoff document for seamless\ncontinuation in the next session. Captures progress, decisions, blockers,\nand next steps. Use at the end of a session or when ",
+      "repo": "besslframework-stack/agent-skills",
+      "path": "skills/session-handoff/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "besslframework-stack/agent-skills/skills/session-handoff/SKILL.md",
+      "source": "github.com/besslframework-stack/agent-skills"
+    },
+    {
+      "name": "session-handoff",
       "description": "Creates comprehensive handoff documents for seamless AI agent session transfers. Triggered when: (1) user requests handoff/memory/context save, (2) context window approaches capacity, (3) major task m",
       "repo": "vjrivmon/Setup-Software-IA",
       "path": ".agents/skills/session-handoff/SKILL.md",
@@ -950324,6 +951248,18 @@
       "stars": 0,
       "install": "Ben8t/Ben8t.github.io/.claude/skills/ship/SKILL.md",
       "source": "github.com/Ben8t/Ben8t.github.io"
+    },
+    {
+      "name": "ship",
+      "description": "Automates the full code release pipeline — branch, commit, push, PR, wait for CI, merge, version bump, release, cleanup.",
+      "repo": "bitwize-music-studio/claude-ai-music-skills",
+      "path": "skills/ship/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "bitwize-music-studio/claude-ai-music-skills/skills/ship/SKILL.md",
+      "source": "github.com/bitwize-music-studio/claude-ai-music-skills"
     },
     {
       "name": "ship",
@@ -964336,6 +965272,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "skill-tester",
+      "description": "The Skill Tester is a comprehensive meta-skill designed to validate, test, and score the quality of skills within the claude-skills ecosystem. This powerful quality assurance tool ensures that all ski",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "engineering/skill-tester/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/engineering/skill-tester/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills"
+    },
+    {
       "name": "skill-testing-framework",
       "description": "Provides test cases and validation tools for skills. Use when creating tests for a new skill, adding regression tests after skill updates, running test suites to verify skill functionality, or validat",
       "repo": "Exploration-labs/Nates-Substack-Skills",
@@ -967449,7 +968397,7 @@
     },
     {
       "name": "slack",
-      "description": "This skill should be used when interacting with a Slack workspace — posting messages, reading channels, searching, reacting, uploading files, managing channels/users, or running the Claudius daemon (p",
+      "description": "Slack workspace integration: 8 on-demand scripts (post, read, delete, search, react, upload, channels, users) + Session Bridge (connect any Claude Code session to Slack via background listener + inbox",
       "repo": "tdimino/claude-code-minoan",
       "path": "skills/integration-automation/slack/SKILL.md",
       "branch": "main",
@@ -967470,6 +968418,18 @@
       "stars": 0,
       "install": "az9713/openclaw/skills/slack/SKILL.md",
       "source": "github.com/az9713/openclaw"
+    },
+    {
+      "name": "slack",
+      "description": "Slack workspace integration: 7 on-demand scripts (post, read, search, react, upload, channels, users) + Session Bridge (connect any Claude Code session to Slack via background listener + inbox.jsonl) ",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/slack/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/slack/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
     },
     {
       "name": "slack",
@@ -968274,6 +969234,30 @@
       "stars": 0,
       "install": "linehaul-ai/linehaulai-claude-marketplace/plugins/slack-go-sdk/skills/slack-realtime-events",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "slack-respond",
+      "description": "Process unhandled Slack messages as Claudius with persistent memory. Loads user models and soul state, posts terminal-styled thinking messages, generates cognitive-step responses, updates memory based",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/integration-automation/slack-respond/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/integration-automation/slack-respond/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
+    },
+    {
+      "name": "slack-respond",
+      "description": "Process unhandled Slack messages as Claudius. Reads inbox, adopts soul.md personality, generates cognitive-step responses (internalMonologue/externalDialog/mentalQuery), extracts dialogue, posts to Sl",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/slack-respond/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/slack-respond/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
     },
     {
       "name": "slack-rich-output",
@@ -981386,6 +982370,18 @@
       "stars": 0,
       "install": "xodnjs1219-cpu/vmc-c7-/.claude/skills/spec_to_plan",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "spec-to-qa",
+      "description": "Reads any PRD, spec, or requirements document and generates comprehensive QA\ntest scenarios. Covers happy paths, edge cases, error handling, and accessibility.\nUse when you have a spec and need a test",
+      "repo": "besslframework-stack/agent-skills",
+      "path": "skills/spec-to-qa/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "besslframework-stack/agent-skills/skills/spec-to-qa/SKILL.md",
+      "source": "github.com/besslframework-stack/agent-skills"
     },
     {
       "name": "spec-ui-component",
@@ -998184,6 +999180,18 @@
       "stars": 0,
       "install": "TheBushidoCollective/han/jutsu/jutsu-storybook/skills/storybook-story-writing",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "storybrand-messaging",
+      "description": "StoryBrand messaging framework based on Donald Miller's \"Building a StoryBrand\". Use when you need to: (1) clarify your brand message so customers understand it, (2) create website copy that converts,",
+      "repo": "wondelai/skills",
+      "path": "storybrand-messaging/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/storybrand-messaging/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "StoryExplanation",
@@ -1027061,6 +1028069,18 @@
       "stars": 0,
       "install": "tikazyq/agentic-spec-forge/AGENTIC_SPEC_FORGE/spec_stage_skill/execspec_fulfill/tdd-cycle/SKILL.md",
       "source": "github.com/tikazyq/agentic-spec-forge"
+    },
+    {
+      "name": "tdd-cycle",
+      "description": "Run a full RED-GREEN-REFACTOR TDD workflow for a feature. Accepts a feature description, task ID, or spec section as input. Presents a plan for confirmation then runs autonomously through all TDD phas",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/tdd-tools/skills/tdd-cycle/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/tdd-tools/skills/tdd-cycle/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "tdd-cycle",
@@ -1059661,6 +1060681,18 @@
       "source": "github.com/cuioss/plan-marshall"
     },
     {
+      "name": "top-design",
+      "description": "Award-winning web design framework inspired by elite agencies (Locomotive, Studio Freight, AREA 17). Use when you need to: (1) build premium portfolio sites and brand websites, (2) create immersive we",
+      "repo": "wondelai/skills",
+      "path": "top-design/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/top-design/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "top-down-learning",
       "description": "Comprehensive codebase understanding through structured documentation and guided learning. Use when Claude needs to help a user understand how a project works by exploring and documenting the codebase",
       "repo": "ctdio/dotfiles",
@@ -1060714,7 +1061746,7 @@
       "repo": "a5c-ai/babysitter",
       "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/sales/skills/totango-health/SKILL.md",
       "branch": "main",
-      "category": "data",
+      "category": "other",
       "tags": [],
       "stars": 0,
       "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/sales/skills/totango-health/SKILL.md",
@@ -1061892,6 +1062924,18 @@
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/plugins/crypto/token-launch-tracker/skills/tracking-token-launches",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "traction-eos",
+      "description": "Entrepreneurial Operating System (EOS) based on Gino Wickman's \"Traction\". Use when you need to: (1) implement a complete business operating system, (2) create Vision/Traction Organizer (V/TO), (3) se",
+      "repo": "wondelai/skills",
+      "path": "traction-eos/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/traction-eos/SKILL.md",
+      "source": "github.com/wondelai/skills"
     },
     {
       "name": "trade-study",
@@ -1095087,6 +1096131,18 @@
       "source": "github.com/erichowens/some_claude_skills"
     },
     {
+      "name": "ux-heuristics",
+      "description": "Usability heuristics and principles based on Steve Krug's \"Don't Make Me Think\" and Jakob Nielsen's 10 heuristics. Use when you need to: (1) audit a UI for usability problems, (2) identify why users a",
+      "repo": "wondelai/skills",
+      "path": "ux-heuristics/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/ux-heuristics/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "ux-honeycomb",
       "description": "Framework de Peter Morville con 7 facetas de UX. Use cuando evalúe la experiencia completa de un producto o defina criterios de calidad UX.",
       "repo": "vjrivmon/handwriting-ocr",
@@ -1125236,6 +1126292,18 @@
       "source": "github.com/deancochran/gradientpeak"
     },
     {
+      "name": "web-typography",
+      "description": "Web typography framework based on Jason Santa Maria's \"On Web Typography\". Use when you need to: (1) select typefaces for body text, headlines, and UI, (2) evaluate typeface quality for screen readabi",
+      "repo": "wondelai/skills",
+      "path": "web-typography/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/web-typography/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "web-ui-analysis",
       "description": "Analyze web interfaces for UX issues, accessibility compliance (WCAG 2.1), color contrast, typography hierarchy, responsive design, and Core Web Vitals. Returns actionable improvements with code examp",
       "repo": "ils15/copilot-global-config",
@@ -1137705,6 +1138773,18 @@
       "stars": 0,
       "install": "eddiebe147/claude-settings/skills/workflow-automator",
       "source": "github.com/eddiebe147/claude-settings"
+    },
+    {
+      "name": "workflow-automator",
+      "description": "Operational workflow automation skill with task sequencing, approval routing, and exception handling",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/operations/skills/workflow-automator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/operations/skills/workflow-automator/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "workflow-automator",
@@ -1152314,6 +1153394,18 @@
       "stars": 0,
       "install": "vanman2024/cli-builder/plugins/cli-builder/skills/yargs-patterns",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "yargs-scaffolder",
+      "description": "Generate Yargs-based CLI applications with commands, positional args, middleware, and TypeScript support. Creates a complete scaffolded CLI application with modern patterns.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/cli-mcp-development/skills/yargs-scaffolder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/cli-mcp-development/skills/yargs-scaffolder/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "yarn",
