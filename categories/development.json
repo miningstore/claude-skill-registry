@@ -1,7 +1,7 @@
 {
   "category": "development",
-  "count": 12322,
-  "updated_at": "2026-02-17T01:47:45.019351Z",
+  "count": 12321,
+  "updated_at": "2026-02-18T01:50:03.998301Z",
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -1365,18 +1365,6 @@
       "tags": [],
       "stars": 3392,
       "install": "parcadei/Continuous-Claude-v3/.claude/skills/review/SKILL.md",
-      "source": "github.com/parcadei/Continuous-Claude-v3"
-    },
-    {
-      "name": "tldr-code",
-      "description": "Token-efficient code analysis via 5-layer stack (AST, Call Graph, CFG, DFG, PDG). 95% token savings.",
-      "repo": "parcadei/Continuous-Claude-v3",
-      "path": ".claude/skills/tldr-code/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 3392,
-      "install": "parcadei/Continuous-Claude-v3/.claude/skills/tldr-code/SKILL.md",
       "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {

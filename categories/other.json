@@ -1,7 +1,7 @@
 {
   "category": "other",
-  "count": 58263,
-  "updated_at": "2026-02-17T01:47:45.451772Z",
+  "count": 58399,
+  "updated_at": "2026-02-18T01:50:04.429735Z",
   "skills": [
     {
       "name": "agent-memory-yamadashy-repomix",
@@ -29106,6 +29106,18 @@
       "source": "github.com/Tony363/SuperClaude"
     },
     {
+      "name": "agent-byzantine-coordinator",
+      "description": "Agent skill for byzantine-coordinator - invoke with $agent-byzantine-coordinator",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-byzantine-coordinator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-byzantine-coordinator/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "agent-canvas",
       "description": "Interactive element picker for web pages. Opens a browser with click-to-select UI overlay. Use when you need to let users visually select DOM elements, identify element selectors, or get detailed elem",
       "repo": "edrouhardmicrosoft/agent-canvas-skills",
@@ -29283,6 +29295,18 @@
       "tags": [],
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-code-goal-planner/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "agent-code-review-swarm",
+      "description": "Agent skill for code-review-swarm - invoke with $agent-code-review-swarm",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-code-review-swarm/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-code-review-swarm/SKILL.md",
       "source": "github.com/ruvnet/claude-flow"
     },
     {
@@ -30546,6 +30570,18 @@
       "source": "github.com/Tony363/SuperClaude"
     },
     {
+      "name": "agent-gossip-coordinator",
+      "description": "Agent skill for gossip-coordinator - invoke with $agent-gossip-coordinator",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-gossip-coordinator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-gossip-coordinator/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "agent-governance",
       "description": "Implement hooks for permission control and security in custom agents. Use when adding security controls, blocking dangerous operations, implementing audit trails, or designing permission governance.",
       "repo": "melodic-software/claude-code-plugins",
@@ -30786,6 +30822,18 @@
       "source": "github.com/Tony363/SuperClaude"
     },
     {
+      "name": "agent-issue-tracker",
+      "description": "Agent skill for issue-tracker - invoke with $agent-issue-tracker",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-issue-tracker/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-issue-tracker/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "agent-java-architect",
       "description": "Senior Java architect specializing in enterprise-grade applications, Spring ecosystem, and cloud-native development. Masters modern Java features, reactive programming, and microservices patterns with",
       "repo": "Tony363/SuperClaude",
@@ -30880,6 +30928,18 @@
       "stars": 0,
       "install": "Tony363/SuperClaude/.claude/skills/DEPRECATED/agent-llm-architect/SKILL.md",
       "source": "github.com/Tony363/SuperClaude"
+    },
+    {
+      "name": "agent-load-balancer",
+      "description": "Agent skill for load-balancer - invoke with $agent-load-balancer",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-load-balancer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-load-balancer/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "agent-mail",
@@ -31000,6 +31060,18 @@
       "stars": 0,
       "install": "Tony363/SuperClaude/.claude/skills/DEPRECATED/agent-market-researcher/SKILL.md",
       "source": "github.com/Tony363/SuperClaude"
+    },
+    {
+      "name": "agent-matrix-optimizer",
+      "description": "Agent skill for matrix-optimizer - invoke with $agent-matrix-optimizer",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-matrix-optimizer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-matrix-optimizer/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "agent-mcp-developer",
@@ -31410,6 +31482,18 @@
       "source": "github.com/Tony363/SuperClaude"
     },
     {
+      "name": "agent-multi-repo-swarm",
+      "description": "Agent skill for multi-repo-swarm - invoke with $agent-multi-repo-swarm",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-multi-repo-swarm/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-multi-repo-swarm/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "agent-native-architecture",
       "description": "This skill should be used when building AI agents using prompt-native architecture where features are defined in prompts, not code. Use it when creating autonomous agents, designing MCP servers, imple",
       "repo": "nbbaier/compound-engineering-amp",
@@ -31480,6 +31564,18 @@
       "stars": 0,
       "install": "Tony363/SuperClaude/.claude/skills/DEPRECATED/agent-network-engineer/SKILL.md",
       "source": "github.com/Tony363/SuperClaude"
+    },
+    {
+      "name": "agent-neural-network",
+      "description": "Agent skill for neural-network - invoke with $agent-neural-network",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-neural-network/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-neural-network/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "agent-nextjs-developer",
@@ -32202,6 +32298,18 @@
       "source": "github.com/weholt/script-cast"
     },
     {
+      "name": "agent-optimize",
+      "description": "Optimize a document for AI agent consumption. Restructures prose into formats that agents parse efficiently while preserving meaning.",
+      "repo": "nakane1chome/claude-skills",
+      "path": "skills/agent-optimize/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "nakane1chome/claude-skills/skills/agent-optimize/SKILL.md",
+      "source": "github.com/nakane1chome/claude-skills"
+    },
+    {
       "name": "agent-orchestration",
       "description": "Multi-agent coordination patterns for building effective AI teams",
       "repo": "frankxai/arcanea",
@@ -32475,6 +32583,18 @@
       "tags": [],
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-performance-analyzer/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "agent-performance-benchmarker",
+      "description": "Agent skill for performance-benchmarker - invoke with $agent-performance-benchmarker",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-performance-benchmarker/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-performance-benchmarker/SKILL.md",
       "source": "github.com/ruvnet/claude-flow"
     },
     {
@@ -32778,6 +32898,30 @@
       "source": "github.com/Tony363/SuperClaude"
     },
     {
+      "name": "agent-queen-coordinator",
+      "description": "Agent skill for queen-coordinator - invoke with $agent-queen-coordinator",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-queen-coordinator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-queen-coordinator/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "agent-quorum-manager",
+      "description": "Agent skill for quorum-manager - invoke with $agent-quorum-manager",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-quorum-manager/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-quorum-manager/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "agent-raft-manager",
       "description": "Agent skill for raft-manager - invoke with $agent-raft-manager",
       "repo": "ruvnet/claude-flow",
@@ -32994,6 +33138,18 @@
       "source": "github.com/civitai/civitai"
     },
     {
+      "name": "agent-reviewer",
+      "description": "Agent skill for reviewer - invoke with $agent-reviewer",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-reviewer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-reviewer/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "agent-risk-manager",
       "description": "Expert risk manager specializing in comprehensive risk assessment, mitigation strategies, and compliance frameworks. Masters risk modeling, stress testing, and regulatory compliance with focus on prot",
       "repo": "Tony363/SuperClaude",
@@ -33136,6 +33292,18 @@
       "stars": 0,
       "install": "iamgrewal/rolesense/.agent/skills/agent-scorer/SKILL.md",
       "source": "github.com/iamgrewal/rolesense"
+    },
+    {
+      "name": "agent-scout-explorer",
+      "description": "Agent skill for scout-explorer - invoke with $agent-scout-explorer",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-scout-explorer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-scout-explorer/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "agent-scrum-master",
@@ -33642,6 +33810,18 @@
       "source": "github.com/Tony363/SuperClaude"
     },
     {
+      "name": "agent-sync-coordinator",
+      "description": "Agent skill for sync-coordinator - invoke with $agent-sync-coordinator",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-sync-coordinator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-sync-coordinator/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "agent-tailor",
       "description": "Create tailored resume from job + source resume. Orchestrates the rewriting of bullet points to emphasize relevant experience without fabrication.",
       "repo": "iamgrewal/rolesense",
@@ -33870,6 +34050,18 @@
       "source": "github.com/Tony363/SuperClaude"
     },
     {
+      "name": "agent-topology-optimizer",
+      "description": "Agent skill for topology-optimizer - invoke with $agent-topology-optimizer",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-topology-optimizer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-topology-optimizer/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "agent-trace",
       "description": "Agent Trace仕様に基づくAI生成コードの帰属追跡・統計・管理スキル。編集履歴の確認、AI/人間の貢献率分析、コンプライアンス対応レポート生成。",
       "repo": "taiyousan15/taisun_agent",
@@ -33978,6 +34170,30 @@
       "source": "github.com/ruvnet/claude-flow"
     },
     {
+      "name": "agent-v3-memory-specialist",
+      "description": "Agent skill for v3-memory-specialist - invoke with $agent-v3-memory-specialist",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-v3-memory-specialist/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-v3-memory-specialist/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "agent-v3-performance-engineer",
+      "description": "Agent skill for v3-performance-engineer - invoke with $agent-v3-performance-engineer",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-v3-performance-engineer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-v3-performance-engineer/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "agent-v3-queen-coordinator",
       "description": "Agent skill for v3-queen-coordinator - invoke with $agent-v3-queen-coordinator",
       "repo": "ruvnet/claude-flow",
@@ -33987,6 +34203,18 @@
       "tags": [],
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-v3-queen-coordinator/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "agent-v3-security-architect",
+      "description": "Agent skill for v3-security-architect - invoke with $agent-v3-security-architect",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/agent-v3-security-architect/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/agent-v3-security-architect/SKILL.md",
       "source": "github.com/ruvnet/claude-flow"
     },
     {
@@ -34617,6 +34845,18 @@
       "name": "agentdb-optimization",
       "description": "Optimize AgentDB performance with quantization (4-32x memory reduction), HNSW indexing (150x faster search), caching, and batch operations. Use when optimizing memory usage, improving search speed, or",
       "repo": "ruvnet/claude-flow",
+      "path": "v2/.claude/skills/agentdb-optimization/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/v2/.claude/skills/agentdb-optimization/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "agentdb-optimization",
+      "description": "Optimize AgentDB performance with quantization (4-32x memory reduction), HNSW indexing (150x faster search), caching, and batch operations. Use when optimizing memory usage, improving search speed, or",
+      "repo": "ruvnet/claude-flow",
       "path": ".agents/skills/agentdb-optimization/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -34744,6 +34984,18 @@
       "stars": 0,
       "install": "Dmccarty30/Journeyman-Jobs/.claude/skills/agentdb-vector-search/SKILL.md",
       "source": "github.com/Dmccarty30/Journeyman-Jobs"
+    },
+    {
+      "name": "agentdb-vector-search",
+      "description": "Implement semantic vector search with AgentDB for intelligent document retrieval, similarity matching, and context-aware querying. Use when building RAG systems, semantic search engines, or intelligen",
+      "repo": "ruvnet/claude-flow",
+      "path": "v2/.claude/skills/agentdb-vector-search/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/v2/.claude/skills/agentdb-vector-search/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "agentdb-vector-search",
@@ -35382,6 +35634,18 @@
       "source": "github.com/ma1orek/replay"
     },
     {
+      "name": "agentic-workflow",
+      "description": "Agentic Workflow Pattern",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/agentic-workflow/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/agentic-workflow/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "agentic-workflow-automation",
       "description": "Transition from static LLM chats to autonomous agents that execute multi-step tasks. Use this when you need to automate cross-platform reports (e.g., Snowflake to Google Docs), build self-service tool",
       "repo": "samarv/Shanon",
@@ -35560,6 +35824,18 @@
       "stars": 0,
       "install": "namesreallyblank/Clorch/skills/agentica-server/SKILL.md",
       "source": "github.com/namesreallyblank/Clorch"
+    },
+    {
+      "name": "agentica-server",
+      "description": "Agentica server + Claude proxy setup - architecture, startup sequence, debugging",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/agentica-server/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/agentica-server/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "agentica-spawn",
@@ -51147,6 +51423,18 @@
       "tags": [],
       "stars": 0,
       "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/game-development/skills/animation-rigging/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "animation-state-machines",
+      "description": "Animation state machine skill for transitions.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/game-development/skills/animation-state-machines/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/game-development/skills/animation-state-machines/SKILL.md",
       "source": "github.com/a5c-ai/babysitter"
     },
     {
@@ -83742,6 +84030,18 @@
       "source": "github.com/Ven0m0/claude-config"
     },
     {
+      "name": "background-agent-pings",
+      "description": "Background Agent Pings",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/background-agent-pings/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/background-agent-pings/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "background-blend-composer",
       "description": "Design layered backgrounds that make PNG assets blend naturally. Use when hero assets float awkwardly on gradients, multiple images don't blend, or need seamless foreground/background integration. Out",
       "repo": "laurenj3250-debug/vethub2.0",
@@ -90053,6 +90353,18 @@
       "tags": [],
       "stars": 0,
       "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/marketing/skills/bi-dashboards/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "bi-reporting",
+      "description": "Business intelligence and dashboard creation for marketing analytics and reporting",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/digital-marketing/skills/bi-reporting/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/digital-marketing/skills/bi-reporting/SKILL.md",
       "source": "github.com/a5c-ai/babysitter"
     },
     {
@@ -98432,6 +98744,18 @@
       "source": "github.com/majiayu000/claude-skill-registry"
     },
     {
+      "name": "brand-tracking",
+      "description": "Brand health measurement and tracking platform integration",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/marketing/skills/brand-tracking/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/marketing/skills/brand-tracking/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "brand-voice",
       "description": "Define and establish your unique brand voice with personality dimensions, voice guidelines, and consistency frameworks. Use when creating brand guidelines, ensuring messaging consistency, or developin",
       "repo": "sanky369/vibe-building-skills",
@@ -100268,6 +100592,18 @@
       "source": "github.com/vamseeachanta/digitalmodel"
     },
     {
+      "name": "bsp",
+      "description": "BSP geometry skill for Unreal brushes and CSG.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/game-development/skills/bsp/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/game-development/skills/bsp/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "btc-connect",
       "description": "专业的比特币钱包连接技能，支持btc-connect core、react、vue包在React、Vue、Next.js、Nuxt 3项目中的完整集成，包含UniSat和OKX钱包适配、网络切换功能、SSR环境配置、统一Hook API和v0.5.0最新特性",
       "repo": "Microck/ordinary-claude-skills",
@@ -101094,6 +101430,18 @@
       "stars": 0,
       "install": "rohunj/claude-build-workflow/skills/bugs-to-stories",
       "source": "github.com/rohunj/claude-build-workflow"
+    },
+    {
+      "name": "build",
+      "description": "Workflow orchestrator that chains existing skills for feature development",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/build/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/build/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "build",
@@ -110360,6 +110708,18 @@
       "source": "github.com/namesreallyblank/Clorch"
     },
     {
+      "name": "categories-functors",
+      "description": "Problem-solving strategies for categories functors in category theory",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math/category-theory/categories-functors/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/category-theory/categories-functors/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "categorizing-bsky-accounts",
       "description": "Analyze and categorize Bluesky accounts by topic using keyword extraction. Use when users mention Bluesky account analysis, following/follower lists, topic discovery, account curation, or network anal",
       "repo": "oaustegard/claude-skills",
@@ -114870,6 +115230,18 @@
       "stars": 0,
       "install": "namesreallyblank/Clorch/skills/math/information-theory/channel-capacity/SKILL.md",
       "source": "github.com/namesreallyblank/Clorch"
+    },
+    {
+      "name": "channel-capacity",
+      "description": "Problem-solving strategies for channel capacity in information theory",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math/information-theory/channel-capacity/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/information-theory/channel-capacity/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "channel-lister",
@@ -130016,6 +130388,18 @@
       "source": "github.com/Agentient/vibekit"
     },
     {
+      "name": "cloud-security-testing",
+      "description": "Multi-cloud security assessment and penetration testing capabilities. Execute Prowler/ScoutSuite assessments, analyze IAM policies, identify cloud misconfigurations, test permissions, and enumerate cl",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/security-research/skills/cloud-security-testing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/security-research/skills/cloud-security-testing/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "cloud-setup",
       "description": "Set up Claude Code cloud/mobile environments for AILANG development. Use when starting a new cloud session, when tools are missing (Go, make, gh), or when user says \"setup cloud\", \"setup environment\",",
       "repo": "sunholo-data/ailang",
@@ -145017,6 +145401,18 @@
     },
     {
       "name": "commit",
+      "description": "Create git commits with user approval and no Claude attribution",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/commit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/commit/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
+      "name": "commit",
       "description": "Quick commit with build verification",
       "repo": "Pjpj42/GridRacer",
       "path": ".claude/skills/commit/SKILL.md",
@@ -148313,6 +148709,18 @@
       "tags": [],
       "stars": 0,
       "install": "parcadei/Continuous-Claude-v3/.claude/skills/complete-skill",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
+      "name": "complete-skill",
+      "description": "A complete skill for E2E testing",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/complete-skill/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/complete-skill/SKILL.md",
       "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
@@ -155141,6 +155549,18 @@
       "tags": [],
       "stars": 0,
       "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/optimization/constrained-optimization",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
+      "name": "constrained-optimization",
+      "description": "Problem-solving strategies for constrained optimization in optimization",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math/optimization/constrained-optimization/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/optimization/constrained-optimization/SKILL.md",
       "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
@@ -169712,6 +170132,18 @@
       "source": "github.com/MitchellkellerLG/claude-workspace-template"
     },
     {
+      "name": "create-handoff",
+      "description": "Create handoff document for transferring work to another session",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/create_handoff/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/create_handoff/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "create-hive-issue",
       "description": "Create a GitHub issue with extra review and triage detail; use when a thorough or multi-perspective issue write-up is needed.",
       "repo": "rdfitted/Claude-Code-Setup",
@@ -170741,6 +171173,18 @@
       "tags": [],
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/cloud-officer/create-pr/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "create-pr",
+      "description": "Create pull requests following Sentry conventions. Use when opening PRs, writing PR descriptions, or preparing changes for review. Follows Sentry's code review guidelines.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/create-pr/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/create-pr/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
     },
     {
@@ -188172,6 +188616,18 @@
       "source": "github.com/G1Joshi/Agent-Skills"
     },
     {
+      "name": "dbr-scheduler",
+      "description": "Drum-Buffer-Rope scheduling skill for constraint-based production pacing with buffer management",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/operations/skills/dbr-scheduler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/operations/skills/dbr-scheduler/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "dbsnp-queries",
       "description": "Query dbSNP for rsID lookups, variant annotations, and cross-references to other databases. Use when mapping between rsIDs and genomic coordinates or retrieving basic variant information.",
       "repo": "GPTomics/bioSkills",
@@ -189970,6 +190426,18 @@
       "stars": 0,
       "install": "tfunk1030/vibe/.claude/skills/debug-hooks/SKILL.md",
       "source": "github.com/tfunk1030/vibe"
+    },
+    {
+      "name": "debug-hooks",
+      "description": "Systematic hook debugging workflow. Use when hooks aren't firing, producing wrong output, or behaving unexpectedly.",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/debug-hooks/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/debug-hooks/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "debug-knowledge",
@@ -195706,6 +196174,18 @@
       "stars": 0,
       "install": "intent-solutions-io/plugins-nixtla/010-archive/backups-20251108/skills-migration-20251108-070147/plugins/security/dependency-checker/skills/dependency-checker/SKILL.md",
       "source": "github.com/intent-solutions-io/plugins-nixtla"
+    },
+    {
+      "name": "dependency-checker",
+      "description": "Analyzes the Agent Alchemy plugin ecosystem to detect dependency issues across all plugin groups.\nIdentifies circular dependencies, missing components, broken cross-plugin paths, orphaned\nskills/agent",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/plugin-tools/skills/dependency-checker/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/plugin-tools/skills/dependency-checker/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "dependency-conflict-resolver",
@@ -218716,6 +219196,18 @@
       "source": "github.com/Andrejones92/canifi-life-os"
     },
     {
+      "name": "docusign-contracts",
+      "description": "DocuSign contract and e-signature integration for deal closure",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/sales/skills/docusign-contracts/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/sales/skills/docusign-contracts/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "docx",
       "description": "研究 codex 使用 skill 生成 survey 這件事",
       "repo": "Sologa/codex-pipeline",
@@ -223045,6 +223537,18 @@
       "tags": [],
       "stars": 0,
       "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/technical-documentation/skills/doxygen-javadoc/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "dp-optimizer",
+      "description": "Apply advanced DP optimizations automatically",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/algorithms-optimization/skills/dp-optimizer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/algorithms-optimization/skills/dp-optimizer/SKILL.md",
       "source": "github.com/a5c-ai/babysitter"
     },
     {
@@ -231786,6 +232290,18 @@
     {
       "name": "ena-database",
       "description": "Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences, raw reads (FASTQ), genome assemblies by accession, for genomics and bioinformatics pipelines. Supports multiple formats.",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/ena-database/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/ena-database/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "ena-database",
+      "description": "Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences, raw reads (FASTQ), genome assemblies by accession, for genomics and bioinformatics pipelines. Supports multiple formats.",
       "repo": "aiskillstore/marketplace",
       "path": "skills/davila7/ena-database/SKILL.md",
       "branch": "main",
@@ -237319,6 +237835,18 @@
       "name": "esm",
       "description": "Comprehensive toolkit for protein language models including ESM3 (generative multimodal protein design across sequence, structure, and function) and ESM C (efficient protein embeddings and representat",
       "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/esm/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/esm/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "esm",
+      "description": "Comprehensive toolkit for protein language models including ESM3 (generative multimodal protein design across sequence, structure, and function) and ESM C (efficient protein embeddings and representat",
+      "repo": "aiskillstore/marketplace",
       "path": "skills/davila7/esm/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -237758,6 +238286,18 @@
       "stars": 0,
       "install": "sanand0/scientific-research/.claude/skills/etetoolkit/SKILL.md",
       "source": "github.com/sanand0/scientific-research"
+    },
+    {
+      "name": "etetoolkit",
+      "description": "Phylogenetic tree toolkit (ETE). Tree manipulation (Newick/NHX), evolutionary event detection, orthology/paralogy, NCBI taxonomy, visualization (PDF/SVG), for phylogenomics.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/etetoolkit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/etetoolkit/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "etetoolkit",
@@ -254368,6 +254908,18 @@
       "source": "github.com/namesreallyblank/Clorch"
     },
     {
+      "name": "fields",
+      "description": "Problem-solving strategies for fields in abstract algebra",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math/abstract-algebra/fields/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/abstract-algebra/fields/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "fieldy-analysis",
       "description": "Analyze Field Labs coaching transcription data, calculate session metrics, and generate daily summaries. Use for processing Fieldy voice transcriptions and creating coaching reports.",
       "repo": "dglowacki/mega-agent-v2",
@@ -260968,6 +261520,18 @@
       "source": "github.com/ianwatts22/codex-config"
     },
     {
+      "name": "flesh-out",
+      "description": "Transform raw/crude document drafts into structured content. Use when a document is a skeleton of ideas, notes, or stream-of-consciousness that needs generative expansion rather than review polish.",
+      "repo": "nakane1chome/claude-skills",
+      "path": "skills/flesh-out/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "nakane1chome/claude-skills/skills/flesh-out/SKILL.md",
+      "source": "github.com/nakane1chome/claude-skills"
+    },
+    {
       "name": "flights",
       "description": "Track flight status, delays, and search routes. Uses FlightAware data.",
       "repo": "clawdbot/skills",
@@ -261386,6 +261950,18 @@
       "stars": 0,
       "install": "Geralt1983/Thanos/.claude/skills/flow-nexus-platform/SKILL.md",
       "source": "github.com/Geralt1983/Thanos"
+    },
+    {
+      "name": "flow-nexus-platform",
+      "description": "Comprehensive Flow Nexus platform management - authentication, sandboxes, app deployment, payments, and challenges",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/flow-nexus-platform/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/flow-nexus-platform/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "flow-nexus-platform.backup_dir",
@@ -271528,6 +272104,18 @@
       "source": "github.com/a5c-ai/babysitter"
     },
     {
+      "name": "fsm-design",
+      "description": "Specialized skill for finite state machine design and optimization in FPGAs",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/fpga-programming/skills/fsm-design/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/fpga-programming/skills/fsm-design/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "fswatch-duckdb",
       "description": "FileSystemWatcher over /tmp with DuckDB/DuckLake persistence. Auto-starts on Amp sessions for resilient file monitoring with temporal queries.",
       "repo": "plurigrid/asi",
@@ -274670,6 +275258,18 @@
       "stars": 0,
       "install": "doctorduke/claude-config/skills/gap-analysis-framework/SKILL.md",
       "source": "github.com/doctorduke/claude-config"
+    },
+    {
+      "name": "garbage-collection",
+      "description": "Expert skill for garbage collector design and implementation including various collection algorithms",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/programming-languages/skills/garbage-collection/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/programming-languages/skills/garbage-collection/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "gardening-skills-wiki",
@@ -280470,6 +281070,18 @@
     {
       "name": "geniml",
       "description": "This skill should be used when working with genomic interval data (BED files) for machine learning tasks. Use for training region embeddings (Region2Vec, BEDspace), single-cell ATAC-seq analysis (scEm",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/geniml/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/geniml/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "geniml",
+      "description": "This skill should be used when working with genomic interval data (BED files) for machine learning tasks. Use for training region embeddings (Region2Vec, BEDspace), single-cell ATAC-seq analysis (scEm",
       "repo": "K-Dense-AI/claude-scientific-skills",
       "path": "scientific-skills/geniml/SKILL.md",
       "branch": "main",
@@ -280478,6 +281090,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/geniml/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "geniml",
+      "description": "This skill should be used when working with genomic interval data (BED files) for machine learning tasks. Use for training region embeddings (Region2Vec, BEDspace), single-cell ATAC-seq analysis (scEm",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/geniml/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/geniml/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "genkit-production-expert",
@@ -285510,6 +286134,18 @@
     {
       "name": "git-commits",
       "description": "Git Commit Rules",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/git-commits/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/git-commits/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
+      "name": "git-commits",
+      "description": "Git Commit Rules",
       "repo": "carmandale/agent-config",
       "path": "skills/cc3/git-commits/SKILL.md",
       "branch": "main",
@@ -289362,6 +289998,18 @@
     {
       "name": "github-code-review",
       "description": "Comprehensive GitHub code review with AI-powered swarm coordination",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/github-code-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/github-code-review/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "github-code-review",
+      "description": "Comprehensive GitHub code review with AI-powered swarm coordination",
       "repo": "eysenfalk/git-review",
       "path": ".claude/skills/github-code-review/SKILL.md",
       "branch": "main",
@@ -291210,6 +291858,18 @@
     {
       "name": "github-search",
       "description": "Search GitHub code, repositories, issues, and PRs via MCP",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/github-search/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/github-search/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
+      "name": "github-search",
+      "description": "Search GitHub code, repositories, issues, and PRs via MCP",
       "repo": "MitchellkellerLG/claude-workspace-template",
       "path": ".claude/skills/github-search/SKILL.md",
       "branch": "main",
@@ -291578,6 +292238,18 @@
       "stars": 0,
       "install": "adebold/warehouse-network/.claude/skills/github-workflow-automation/SKILL.md",
       "source": "github.com/adebold/warehouse-network"
+    },
+    {
+      "name": "github-workflow-automation",
+      "description": "Advanced GitHub Actions workflow automation with AI swarm coordination, intelligent CI/CD pipelines, and comprehensive repository management",
+      "repo": "ruvnet/claude-flow",
+      "path": "v2/.claude/skills/github-workflow-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/v2/.claude/skills/github-workflow-automation/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "github-workflow-automation",
@@ -300388,6 +301060,18 @@
       "source": "github.com/TheBushidoCollective/han"
     },
     {
+      "name": "graphql-mobile",
+      "description": "GraphQL client integration for mobile applications",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/mobile-development/skills/graphql-mobile/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/mobile-development/skills/graphql-mobile/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "graphql-mutation-builder",
       "description": "Build graphql mutation builder operations. Auto-activating skill for API Development.\nTriggers on: graphql mutation builder, graphql mutation builder\nPart of the API Development skill category. Use wh",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
@@ -302893,6 +303577,18 @@
       "tags": [],
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/davila7/gtars/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "gtars",
+      "description": "High-performance toolkit for genomic interval analysis in Rust with Python bindings. Use when working with genomic regions, BED files, coverage tracks, overlap detection, tokenization for ML models, o",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/gtars/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/gtars/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
     },
     {
@@ -305992,6 +306688,18 @@
       "source": "github.com/rayzru/info-web"
     },
     {
+      "name": "health-check-endpoint",
+      "description": "Implement health check and readiness endpoints for SDK consumers",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/health-check-endpoint/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/health-check-endpoint/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "health-checks",
       "description": "Post-deployment validation and health check scripts for validating HTTP endpoints, APIs, MCP servers, SSL/TLS certificates, and performance metrics. Use when deploying applications, validating deploym",
       "repo": "vanman2024/dev-lifecycle-marketplace",
@@ -308284,6 +308992,18 @@
       "source": "github.com/hgeldenhuys/claude-code-sdk"
     },
     {
+      "name": "hip-rocm",
+      "description": "AMD HIP and ROCm ecosystem for cross-platform GPU development. Execute hipify conversion tools, generate HIP-compatible kernel code, handle CUDA/HIP API differences, configure ROCm toolchain, and prof",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/gpu-programming/skills/hip-rocm/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/gpu-programming/skills/hip-rocm/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "hipaa-audit-helper",
       "description": "Assist with hipaa audit helper operations. Auto-activating skill for Security Advanced.\nTriggers on: hipaa audit helper, hipaa audit helper\nPart of the Security Advanced skill category. Use when analy",
       "repo": "Brmbobo/Web2podcast",
@@ -308426,6 +309146,18 @@
       "stars": 0,
       "install": "Sologa/codex-pipeline/.codex/skills/histolab",
       "source": ""
+    },
+    {
+      "name": "histolab",
+      "description": "Digital pathology image processing toolkit for whole slide images (WSI). Use this skill when working with histopathology slides, processing H&E or IHC stained tissue images, extracting tiles from giga",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/histolab/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/histolab/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "histolab",
@@ -309794,6 +310526,18 @@
       "stars": 0,
       "install": "tfunk1030/vibe/.claude/skills/hook-developer/SKILL.md",
       "source": "github.com/tfunk1030/vibe"
+    },
+    {
+      "name": "hook-developer",
+      "description": "Complete Claude Code hooks reference - input/output schemas, registration, testing patterns",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/hook-developer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/hook-developer/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "hook-development",
@@ -314104,6 +314848,18 @@
       "source": "github.com/arbgjr/sdlc_agentico"
     },
     {
+      "name": "iac-generator",
+      "description": "Generate Infrastructure as Code from existing infrastructure with Terraform/CloudFormation support",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/code-migration-modernization/skills/iac-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/code-migration-modernization/skills/iac-generator/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "iac-planner",
       "description": "Use this skill to take a user's infrastructure request (e.g., \"deploy a new web server\") and create a complete Terraform (HCL) file and a corresponding execution plan. This skill ONLY plans; it NEVER ",
       "repo": "jgtolentino/insightpulse-odoo",
@@ -315362,6 +316118,18 @@
       "stars": 0,
       "install": "namesreallyblank/Clorch/skills/idempotent-redundancy/SKILL.md",
       "source": "github.com/namesreallyblank/Clorch"
+    },
+    {
+      "name": "idempotent-redundancy",
+      "description": "Idempotent Redundancy",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/idempotent-redundancy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/idempotent-redundancy/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "identify-architecture",
@@ -322384,6 +323152,42 @@
       "source": "github.com/claudiodearaujo/IzaCenter"
     },
     {
+      "name": "inngest-durable-functions",
+      "description": "Create and configure Inngest durable functions. Covers triggers (events, cron, invoke), step execution and memoization, idempotency, cancellation, error handling, retries, logging, and observability.",
+      "repo": "inngest/inngest-skills",
+      "path": "inngest-durable-functions/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/inngest-durable-functions/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
+      "name": "inngest-events",
+      "description": "Design and send Inngest events. Covers event schema and payload format, naming conventions, IDs for idempotency, the ts param, fan-out patterns, and system events like inngest/function.failed.",
+      "repo": "inngest/inngest-skills",
+      "path": "inngest-events/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/inngest-events/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
+      "name": "inngest-flow-control",
+      "description": "Configure Inngest flow control for functions. Covers concurrency limits with keys, throttling, rate limiting, debounce, priority, singleton, and event batching.",
+      "repo": "inngest/inngest-skills",
+      "path": "inngest-flow-control/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/inngest-flow-control/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
       "name": "inngest-handler",
       "description": "Create and manage Inngest functions for reliable background jobs, workflows, and scheduled tasks.",
       "repo": "AayushBaniya2006/blinkfund",
@@ -322394,6 +323198,42 @@
       "stars": 0,
       "install": "AayushBaniya2006/blinkfund/.claude/skills/inngest-handler",
       "source": "github.com/AayushBaniya2006/blinkfund"
+    },
+    {
+      "name": "inngest-middleware",
+      "description": "Create and use Inngest middleware for cross-cutting concerns. Covers the middleware lifecycle, creating custom middleware, dependency injection, and built-in middleware for encryption and error tracki",
+      "repo": "inngest/inngest-skills",
+      "path": "inngest-middleware/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/inngest-middleware/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
+      "name": "inngest-setup",
+      "description": "Set up Inngest in a TypeScript project. Install the SDK, create a client, configure environment variables, serve endpoints or connect as a worker, and run the local dev server.",
+      "repo": "inngest/inngest-skills",
+      "path": "inngest-setup/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/inngest-setup/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
+      "name": "inngest-steps",
+      "description": "Use Inngest step methods to build durable workflows. Covers step.run, step.sleep, step.waitForEvent, step.waitForSignal, step.sendEvent, step.invoke, step.ai, and patterns for loops and parallel execu",
+      "repo": "inngest/inngest-skills",
+      "path": "inngest-steps/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/inngest-steps/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
     },
     {
       "name": "inngest-workflow",
@@ -324326,6 +325166,18 @@
       "stars": 0,
       "install": "scooter-lacroix/Maestro/maestro/skills/math/math/measure-theory/integration-theory/SKILL.md",
       "source": "github.com/scooter-lacroix/Maestro"
+    },
+    {
+      "name": "integration-theory",
+      "description": "Problem-solving strategies for integration theory in measure theory",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math/measure-theory/integration-theory/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/measure-theory/integration-theory/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "integration-validator",
@@ -326510,6 +327362,18 @@
       "stars": 0,
       "install": "JordanGunn/skills/skills/task/invalidate/SKILL.md",
       "source": "github.com/JordanGunn/skills"
+    },
+    {
+      "name": "invariant-analyzer",
+      "description": "Identify and verify loop invariants for correctness proofs",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/algorithms-optimization/skills/invariant-analyzer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/algorithms-optimization/skills/invariant-analyzer/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "invariant-measure",
@@ -347372,6 +348236,18 @@
       "source": "github.com/kishorkukreja/awesome-supply-chain"
     },
     {
+      "name": "lean-proof-assistant",
+      "description": "Interface with Lean 4 proof assistant for formal theorem verification",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/science/mathematics/skills/lean-proof-assistant/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/science/mathematics/skills/lean-proof-assistant/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "lean-proof-walk",
       "description": "GF(3)-balanced random walk through Lean proof states. Use when generating formal proof chains with parallel triad verification. Invokes 3 agents (Generator +1, Coordinator 0, Validator -1) to traverse",
       "repo": "plurigrid/asi",
@@ -352256,6 +353132,18 @@
       "source": "github.com/namesreallyblank/Clorch"
     },
     {
+      "name": "limits-colimits",
+      "description": "Problem-solving strategies for limits colimits in category theory",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math/category-theory/limits-colimits/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/category-theory/limits-colimits/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "lindquist-chrome-devtools",
       "description": "Control and inspect Chrome browser using Chrome DevTools Protocol - navigate pages, debug network requests, analyze performance, take screenshots, interact with elements, and automate browser tasks.",
       "repo": "",
@@ -353466,6 +354354,18 @@
       "stars": 0,
       "install": "Svenja-dev/claude-code-skills/skills/linkedin-engagement",
       "source": "github.com/Svenja-dev/claude-code-skills"
+    },
+    {
+      "name": "linkedin-export",
+      "description": "Parse, search, analyze, and ingest LinkedIn GDPR data exports. This skill should be used when working with LinkedIn data — searching messages, analyzing connections, exporting to Markdown, or ingestin",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/integration-automation/linkedin-export/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/integration-automation/linkedin-export/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
     },
     {
       "name": "linkedin-personal-branding",
@@ -357077,6 +357977,18 @@
       "tags": [],
       "stars": 0,
       "install": "parcadei/Continuous-Claude-v3/.claude/skills/llm-tuning-patterns",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
+      "name": "llm-tuning-patterns",
+      "description": "LLM Tuning Patterns",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/llm-tuning-patterns/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/llm-tuning-patterns/SKILL.md",
       "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
@@ -360822,6 +361734,18 @@
       "stars": 0,
       "install": "phrazzld/claude-config/skills/log-product-standards-issues/SKILL.md",
       "source": "github.com/phrazzld/claude-config"
+    },
+    {
+      "name": "log-schema-generator",
+      "description": "Generate structured logging schemas with correlation ID patterns and ELK/Splunk integration",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/software-architecture/skills/log-schema-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/software-architecture/skills/log-schema-generator/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "log-session",
@@ -371708,6 +372632,18 @@
       "source": "github.com/namesreallyblank/Clorch"
     },
     {
+      "name": "math-help",
+      "description": "Guide to the math cognitive stack - what tools exist and when to use each",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math-help/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math-help/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "math-intuition-builder",
       "description": "Develops mathematical understanding through examples, visualization, and analogy",
       "repo": "namesreallyblank/Clorch",
@@ -371780,6 +372716,18 @@
       "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
+      "name": "math-progress-monitor",
+      "description": "Metacognitive check-ins during problem solving - detects when to pivot or persist",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math/math-progress-monitor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/math-progress-monitor/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "math-review",
       "description": "- Quick Start",
       "repo": "athola/claude-night-market",
@@ -371826,6 +372774,18 @@
       "stars": 0,
       "install": "carmandale/agent-config/skills/cc3/math-router/SKILL.md",
       "source": "github.com/carmandale/agent-config"
+    },
+    {
+      "name": "math-router",
+      "description": "Deterministic router for math cognitive stack - maps user intent to exact CLI commands",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math-router/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math-router/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "math-teacher",
@@ -372330,6 +373290,18 @@
       "stars": 0,
       "install": "matthewharwood/engmanager.xyz/.claude/skills/maud-syntax-fundamentals/SKILL.md",
       "source": "github.com/matthewharwood/engmanager.xyz"
+    },
+    {
+      "name": "maui-project-generator",
+      "description": "Generate .NET MAUI project with platform-specific handlers for desktop and mobile",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/desktop-development/skills/maui-project-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/desktop-development/skills/maui-project-generator/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "maven-build",
@@ -375306,6 +376278,18 @@
       "stars": 0,
       "install": "namesreallyblank/Clorch/skills/mcp-scripts/SKILL.md",
       "source": "github.com/namesreallyblank/Clorch"
+    },
+    {
+      "name": "mcp-scripts",
+      "description": "MCP Script Rules",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/mcp-scripts/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/mcp-scripts/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "mcp-security",
@@ -399188,6 +400172,18 @@
       "source": "github.com/scooter-lacroix/Maestro"
     },
     {
+      "name": "modular-arithmetic",
+      "description": "Problem-solving strategies for modular arithmetic in graph number theory",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math/graph-number-theory/modular-arithmetic/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/graph-number-theory/modular-arithmetic/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "modular-code",
       "description": "Modular Code Organization",
       "repo": "majiayu000/claude-skill-registry",
@@ -408886,6 +409882,18 @@
       "stars": 0,
       "install": "scooter-lacroix/Maestro/maestro/skills/math/math/category-theory/natural-transformations/SKILL.md",
       "source": "github.com/scooter-lacroix/Maestro"
+    },
+    {
+      "name": "natural-transformations",
+      "description": "Problem-solving strategies for natural transformations in category theory",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math/category-theory/natural-transformations/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/category-theory/natural-transformations/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "natural-writing",
@@ -427464,6 +428472,18 @@
       "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
+      "name": "opc-architecture",
+      "description": "OPC Architecture Understanding",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/opc-architecture/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/opc-architecture/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "open-agreements",
       "description": "Fill standard legal agreement templates (NDAs, cloud service agreements, SAFEs) and produce signable DOCX files. Supports Common Paper, Bonterms, and Y Combinator templates. Use when the user needs to",
       "repo": "open-agreements/open-agreements",
@@ -432081,6 +433101,18 @@
       "tags": [],
       "stars": 0,
       "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/functional-analysis/operator-theory",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
+      "name": "operator-theory",
+      "description": "Problem-solving strategies for operator theory in functional analysis",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/math/functional-analysis/operator-theory/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/math/functional-analysis/operator-theory/SKILL.md",
       "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
@@ -438888,6 +439920,18 @@
       "source": "github.com/mgd34msu/goodvibes-gemini"
     },
     {
+      "name": "pandadoc-proposals",
+      "description": "PandaDoc document automation for proposals and contracts",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/sales/skills/pandadoc-proposals/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/sales/skills/pandadoc-proposals/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "pandas",
       "description": "Pandas data manipulation with DataFrames. Use for data analysis.",
       "repo": "G1Joshi/Agent-Skills",
@@ -442462,6 +443506,18 @@
       "stars": 0,
       "install": "astoeffer/plugin-marketplace/plugins/plugin-builder/commands/pb/create-skill.md",
       "source": "github.com/astoeffer/plugin-marketplace"
+    },
+    {
+      "name": "pbr-rendering",
+      "description": "Physically-based rendering skill for BRDF models and material workflows.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/game-development/skills/pbr-rendering/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/game-development/skills/pbr-rendering/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "pc-games",
@@ -446650,6 +447706,18 @@
       "stars": 0,
       "install": "Geralt1983/Thanos/.claude/skills/performance-analysis/SKILL.md",
       "source": "github.com/Geralt1983/Thanos"
+    },
+    {
+      "name": "performance-analysis",
+      "description": "Comprehensive performance analysis, bottleneck detection, and optimization recommendations for Claude Flow swarms",
+      "repo": "ruvnet/claude-flow",
+      "path": ".claude/skills/performance-analysis/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.claude/skills/performance-analysis/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "performance-analysis",
@@ -450862,6 +451930,18 @@
       "stars": 0,
       "install": "nethercore-systems/nethercore-ai-plugins/zx-game-design/skills/physics-collision/SKILL.md",
       "source": "github.com/nethercore-systems/nethercore-ai-plugins"
+    },
+    {
+      "name": "physics-engine",
+      "description": "Physics engine integration skill for rigid body dynamics and collision detection.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/game-development/skills/physics-engine/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/game-development/skills/physics-engine/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "physics-rendering-expert",
@@ -458568,6 +459648,18 @@
       "source": "github.com/cuioss/plan-marshall"
     },
     {
+      "name": "plugin-manifest-schema",
+      "description": "Define plugin manifest schema with versioning and dependency declarations.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/cli-mcp-development/skills/plugin-manifest-schema/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/cli-mcp-development/skills/plugin-manifest-schema/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "plugin-marketplace",
       "description": "Guide for creating and managing Claude Code plugin marketplaces. Use when setting up a marketplace, validating marketplace.json, or distributing plugins.",
       "repo": "vinnie357/claude-skills",
@@ -460404,6 +461496,18 @@
       "source": "github.com/oimiragieo/agent-studio"
     },
     {
+      "name": "point-cloud-processing",
+      "description": "Specialized skill for 3D point cloud processing and analysis using PCL and Open3D",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/robotics-simulation/skills/point-cloud-processing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/robotics-simulation/skills/point-cloud-processing/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "poka-yoke",
       "description": "Diseño a prueba de errores que hace imposible el uso incorrecto. Use cuando diseñe flujos críticos, formularios, o sistemas donde los errores tienen consecuencias.",
       "repo": "vjrivmon/Setup-Software-IA",
@@ -462082,6 +463186,18 @@
       "stars": 0,
       "install": "claudiodearaujo/Sistema-de-narra-o-de-livro-front/.claude/skills/popup-cro/SKILL.md",
       "source": "github.com/claudiodearaujo/Sistema-de-narra-o-de-livro-front"
+    },
+    {
+      "name": "port-plugin",
+      "description": "Converts Agent Alchemy plugins into formats compatible with other AI coding platforms.\nUses an extensible adapter framework, platform research, and interactive conversion workflows.\nMVP target: OpenCo",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/plugin-tools/skills/port-plugin/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/plugin-tools/skills/port-plugin/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "port-scanner",
@@ -485140,6 +486256,18 @@
       "source": "github.com/aiskillstore/marketplace"
     },
     {
+      "name": "pydicom",
+      "description": "Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. Use this skill when reading, writing, or modifying medical imaging data in DICOM format, extracting pixel ",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/pydicom/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pydicom/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
       "name": "pydub-automation",
       "description": "Automate repetitive audio tasks with Python using PyDub for batch processing, format conversion, normalization, and content assembly. Use when: Processing large numbers of audio files consistently; Co",
       "repo": "guia-matthieu/clawfu-skills",
@@ -485186,6 +486314,18 @@
       "stars": 0,
       "install": "drshailesh88/integrated_content_OS/skills/scientific/pyhealth",
       "source": "github.com/drshailesh88/integrated_content_OS"
+    },
+    {
+      "name": "pyhealth",
+      "description": "Comprehensive healthcare AI toolkit for developing, testing, and deploying machine learning models with clinical data. This skill should be used when working with electronic health records (EHR), clin",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/pyhealth/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/pyhealth/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "pyhealth",
@@ -485599,6 +486739,18 @@
       "name": "pymoo",
       "description": "Multi-objective optimization framework. NSGA-II, NSGA-III, MOEA/D, Pareto fronts, constraint handling, benchmarks (ZDT, DTLZ), for engineering design and optimization problems.",
       "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/pymoo/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/pymoo/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "pymoo",
+      "description": "Multi-objective optimization framework. NSGA-II, NSGA-III, MOEA/D, Pareto fronts, constraint handling, benchmarks (ZDT, DTLZ), for engineering design and optimization problems.",
+      "repo": "aiskillstore/marketplace",
       "path": "skills/k-dense-ai/pymoo/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -485713,6 +486865,18 @@
       "tags": [],
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/k-dense-ai/pyopenms/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "pyopenms",
+      "description": "Python interface to OpenMS for mass spectrometry data analysis. Use for LC-MS/MS proteomics and metabolomics workflows including file handling (mzML, mzXML, mzTab, FASTA, pepXML, protXML, mzIdentML), ",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/pyopenms/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/pyopenms/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
     },
     {
@@ -485978,6 +487142,18 @@
       "stars": 0,
       "install": "sanand0/scientific-research/.claude/skills/pytdc/SKILL.md",
       "source": "github.com/sanand0/scientific-research"
+    },
+    {
+      "name": "pytdc",
+      "description": "Therapeutics Data Commons. AI-ready drug discovery datasets (ADME, toxicity, DTI), benchmarks, scaffold splits, molecular oracles, for therapeutic ML and pharmacological prediction.",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/pytdc/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pytdc/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills"
     },
     {
       "name": "pytdc",
@@ -491176,6 +492352,18 @@
       "source": "github.com/tfunk1030/vibe"
     },
     {
+      "name": "qlty-check",
+      "description": "Code quality checks, formatting, and metrics via qlty CLI",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/qlty-check/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/qlty-check/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "qlty-during-development",
       "description": "QLTY During Development",
       "repo": "parcadei/Continuous-Claude-v3",
@@ -494438,6 +495626,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/qutip/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "qutip",
+      "description": "Quantum physics simulation library for open quantum systems. Use when studying master equations, Lindblad dynamics, decoherence, quantum optics, or cavity QED. Best for physics research, open system d",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/qutip/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/qutip/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "qutip",
@@ -501160,6 +502360,18 @@
       "source": "github.com/RipKDR/Steps-to-recovery"
     },
     {
+      "name": "react-native-dev",
+      "description": "Deep integration with React Native ecosystem for cross-platform mobile development",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/mobile-development/skills/react-native-dev/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/mobile-development/skills/react-native-dev/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "react-native-expert",
       "description": "React Native core patterns, navigation, state management, and performance optimization.",
       "repo": "timequity/vibe-coder",
@@ -504338,6 +505550,18 @@
       "stars": 0,
       "install": "smith-horn/skillsmith/.claude/skills/reasoningbank-agentdb",
       "source": "github.com/smith-horn/skillsmith"
+    },
+    {
+      "name": "reasoningbank-agentdb",
+      "description": "Implement ReasoningBank adaptive learning with AgentDB's 150x faster vector database. Includes trajectory tracking, verdict judgment, memory distillation, and pattern recognition. Use when building se",
+      "repo": "ruvnet/claude-flow",
+      "path": ".claude/skills/reasoningbank-agentdb/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.claude/skills/reasoningbank-agentdb/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "reasoningbank-agentdb",
@@ -511262,6 +512486,18 @@
       "stars": 0,
       "install": "carmandale/agent-config/skills/cc3/remember/SKILL.md",
       "source": "github.com/carmandale/agent-config"
+    },
+    {
+      "name": "remember",
+      "description": "Store a learning, pattern, or decision in the memory system for future recall",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/remember/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/remember/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "remember",
@@ -520336,6 +521572,18 @@
       "source": "github.com/MitchellkellerLG/claude-workspace-template"
     },
     {
+      "name": "resume-handoff",
+      "description": "Resume work from handoff document with context analysis and validation",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/resume_handoff/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/resume_handoff/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "resume-latex-pdf-generator",
       "description": "Generates and compiles a single-page US Letter LaTeX resume using selected experiences.",
       "repo": "marswangyang/Roger",
@@ -522904,6 +524152,18 @@
       "source": "github.com/peterstorm/.dotfiles"
     },
     {
+      "name": "review-skill",
+      "description": "Review a SKILL.md file or skill directory for quality, correctness, and alignment with Claude Code skill conventions. Use when you've written a new skill and want to check it before committing, or whe",
+      "repo": "nakane1chome/claude-skills",
+      "path": "skills/review-skill/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "nakane1chome/claude-skills/skills/review-skill/SKILL.md",
+      "source": "github.com/nakane1chome/claude-skills"
+    },
+    {
       "name": "review-skills",
       "description": "Review and analyze a skill against best practices for length, intent scope, and trigger patterns",
       "repo": "base44/skills",
@@ -522998,6 +524258,18 @@
       "stars": 0,
       "install": "Synthesys-Lab/assassyn/.claude/skills/review-standard/SKILL.md",
       "source": "github.com/Synthesys-Lab/assassyn"
+    },
+    {
+      "name": "review-steps",
+      "description": "Structured review for polishing documents. Fixes language, improves clarity, checks structural consistency, and compares against best practice. Use when a draft has structure but needs a thorough revi",
+      "repo": "nakane1chome/claude-skills",
+      "path": "skills/review-steps/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "nakane1chome/claude-skills/skills/review-steps/SKILL.md",
+      "source": "github.com/nakane1chome/claude-skills"
     },
     {
       "name": "review-story",
@@ -526706,6 +527978,18 @@
       "stars": 0,
       "install": "johnlindquist/script-kit-next/.opencode/skill/ropey",
       "source": "github.com/johnlindquist/script-kit-next"
+    },
+    {
+      "name": "ros-integration",
+      "description": "Deep integration with ROS/ROS2 middleware for node development, launch files, package management, and robot communication. Execute ros2 commands, create and validate packages, configure publishers/sub",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/robotics-simulation/skills/ros-integration/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/robotics-simulation/skills/ros-integration/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "ros2-control",
@@ -534258,6 +535542,18 @@
       "stars": 0,
       "install": "rchanda1392/VibeCodeProjects/.claude/skills/salesforce-query/SKILL.md",
       "source": "github.com/rchanda1392/VibeCodeProjects"
+    },
+    {
+      "name": "salesloft-cadences",
+      "description": "SalesLoft cadence and sales engagement integration",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/sales/skills/salesloft-cadences/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/sales/skills/salesloft-cadences/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "sam-ceo-communication",
@@ -544304,6 +545600,18 @@
       "source": "github.com/cncorp/arsenal"
     },
     {
+      "name": "sdlc-cross-review",
+      "description": "Review a document against its SDLC lifecycle context — assess completeness and check consistency with parent documents in the document hierarchy.",
+      "repo": "nakane1chome/claude-skills",
+      "path": "skills/sdlc-cross-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "nakane1chome/claude-skills/skills/sdlc-cross-review/SKILL.md",
+      "source": "github.com/nakane1chome/claude-skills"
+    },
+    {
       "name": "sdlc-develop",
       "description": "Orchestrates 6-phase SDLC pipeline for feature development. Use when user runs /develop command, requests guided feature development, wants to create implementation plans, or mentions \"develop\", \"feat",
       "repo": "joaquimscosta/arkhe-claude-plugins",
@@ -544542,6 +545850,18 @@
       "stars": 0,
       "install": "G1Joshi/Agent-Skills/skills/ai-ml/seaborn/SKILL.md",
       "source": "github.com/G1Joshi/Agent-Skills"
+    },
+    {
+      "name": "seaborn",
+      "description": "Statistical visualization with pandas integration. Use for quick exploration of distributions, relationships, and categorical comparisons with attractive defaults. Best for box plots, violin plots, pa",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/seaborn/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/seaborn/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "seamless",
@@ -544937,6 +546257,18 @@
       "tags": [],
       "stars": 0,
       "install": "parcadei/Continuous-Claude-v3/.claude/skills/search-router",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
+      "name": "search-router",
+      "description": "Choose the right search tool for each query type",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/search-router/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/search-router/SKILL.md",
       "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
@@ -559136,6 +560468,18 @@
       "source": "github.com/Bbeierle12/Skill-MCP-Claude"
     },
     {
+      "name": "shader-effects",
+      "description": "Common shader effects skill for dissolve, outline, hologram, toon, water, fire effects.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/game-development/skills/shader-effects/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/game-development/skills/shader-effects/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "shader-noise",
       "description": "Procedural noise functions in GLSL—Perlin, simplex, Worley/cellular, value noise, FBM (Fractal Brownian Motion), turbulence, and domain warping. Use when creating organic textures, terrain, clouds, wa",
       "repo": "Bbeierle12/Skill-MCP-Claude",
@@ -568305,6 +569649,18 @@
     },
     {
       "name": "skill-developer",
+      "description": "Meta-skill for creating and managing Claude Code skills",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/skill-developer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/skill-developer/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
+      "name": "skill-developer",
       "description": "Create and manage Claude Code skills following Anthropic best practices. Use when creating new skills, modifying skill-rules.json, understanding trigger patterns, working with hooks, debugging skill a",
       "repo": "claudiodearaujo/Sistema-de-narra-o-de-livro-front",
       "path": ".cursor/skills/skill-developer/SKILL.md",
@@ -568494,6 +569850,18 @@
       "stars": 0,
       "install": "OshanKHZ/cc-swiss-knife/plugins/claude-code-forge/skills/skill-development/SKILL.md",
       "source": "github.com/OshanKHZ/cc-swiss-knife"
+    },
+    {
+      "name": "skill-development",
+      "description": "Skill Development Rules",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/skill-development/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/skill-development/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "skill-development",
@@ -573285,7 +574653,7 @@
     },
     {
       "name": "slack",
-      "description": "Slack workspace integration: 7 on-demand scripts (post, read, search, react, upload, channels, users) + Session Bridge (connect any Claude Code session to Slack via background listener + inbox.jsonl) ",
+      "description": "Slack workspace integration: 7 on-demand scripts (post, read, search, react, upload, channels, users) + Session Bridge (connect any Claude Code session to Slack via background listener + inbox.jsonl).",
       "repo": "tdimino/claude-code-minoan",
       "path": "skills/slack/SKILL.md",
       "branch": "main",
@@ -574462,6 +575830,18 @@
     {
       "name": "slidev",
       "description": "Create and present web-based slides for developers using Markdown, Vue components, code highlighting, animations, and interactive features. Use when building technical presentations, conference talks,",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/antfu/slidev/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/antfu/slidev/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "slidev",
+      "description": "Create and present web-based slides for developers using Markdown, Vue components, code highlighting, animations, and interactive features. Use when building technical presentations, conference talks,",
       "repo": "ajiu9/skills",
       "path": "skills/slidev/SKILL.md",
       "branch": "main",
@@ -575046,6 +576426,18 @@
       "stars": 0,
       "install": "monicajeon28/GMcruise/.claude/skills/smart-context/SKILL.md",
       "source": "github.com/monicajeon28/GMcruise"
+    },
+    {
+      "name": "smart-contract-analysis",
+      "description": "Ethereum and blockchain smart contract security analysis",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/security-research/skills/smart-contract-analysis/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/security-research/skills/smart-contract-analysis/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "smart-contracts",
@@ -580254,6 +581646,18 @@
       "stars": 0,
       "install": "adebold/warehouse-network/.claude/skills/sparc-methodology/SKILL.md",
       "source": "github.com/adebold/warehouse-network"
+    },
+    {
+      "name": "sparc-methodology",
+      "description": "SPARC development workflow: Specification, Pseudocode, Architecture, Refinement, Completion. A structured approach for complex implementations that ensures thorough planning before coding. Use when: n",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/sparc-methodology/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/sparc-methodology/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "sparc-methodology",
@@ -590600,6 +592004,18 @@
       "source": "github.com/RefoundAI/lenny-skills"
     },
     {
+      "name": "startup-time-profiler",
+      "description": "Profile and optimize application startup time for desktop applications",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/desktop-development/skills/startup-time-profiler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/desktop-development/skills/startup-time-profiler/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "startupO",
       "description": "Initialize session as ORCHESTRATOR agent with multi-agent coordination capability. Use for complex tasks requiring parallel agent spawning and result synthesis.",
       "repo": "Euda1mon1a/Autonomous-Assignment-Program-Manager",
@@ -595280,6 +596696,18 @@
       "source": "github.com/vuralserhat86/antigravity-agentic-skills"
     },
     {
+      "name": "strong-edit",
+      "description": "Critical editorial analysis of articles. Examines structure, argument strength, relevance, and readability. Use for substantive editing - challenging what's said and how, not just polish.",
+      "repo": "nakane1chome/claude-skills",
+      "path": "skills/strong-edit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "nakane1chome/claude-skills/skills/strong-edit/SKILL.md",
+      "source": "github.com/nakane1chome/claude-skills"
+    },
+    {
       "name": "strongs-doctor",
       "description": "Expert assistant for diagnosing and fixing Strong's concordance issues in the Raamattu Nyt project. Use when (1) debugging infinite loops or performance issues with Strong's lookups, (2) validating le",
       "repo": "Spectaculous-Code/raamattu-nyt",
@@ -596394,6 +597822,18 @@
       "stars": 0,
       "install": "namesreallyblank/Clorch/skills/sub-agents/SKILL.md",
       "source": "github.com/namesreallyblank/Clorch"
+    },
+    {
+      "name": "sub-agents",
+      "description": "Create and configure Claude Code sub-agents with custom prompts, tools, and models",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/sub-agents/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/sub-agents/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "sub-agents",
@@ -603222,6 +604662,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/sympy/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "sympy",
+      "description": "Use this skill when working with symbolic mathematics in Python. This skill should be used for symbolic computation tasks including solving equations algebraically, performing calculus operations (der",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/sympy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/sympy/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "synalinks",
@@ -616074,6 +617526,18 @@
       "stars": 0,
       "install": "MarcelLeon/skills-zh/template/SKILL.md",
       "source": "github.com/MarcelLeon/skills-zh"
+    },
+    {
+      "name": "template",
+      "description": "What this skill does and when to use it. Claude uses this to decide when to load the skill automatically.\n",
+      "repo": "nakane1chome/claude-skills",
+      "path": "skills/_template/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "nakane1chome/claude-skills/skills/_template/SKILL.md",
+      "source": "github.com/nakane1chome/claude-skills"
     },
     {
       "name": "template",
@@ -629640,6 +631104,18 @@
       "source": "github.com/sskim91/dotfiles"
     },
     {
+      "name": "tile-based",
+      "description": "Tile-based level design skill for autotiling.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/game-development/skills/tile-based/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/game-development/skills/tile-based/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "tilt",
       "description": "Queries Tilt resource status, logs, and manages dev environments. Use when checking deployment health, investigating errors, reading logs, or working with Tiltfiles.",
       "repo": "0xBigBoss/claude-code",
@@ -630454,6 +631930,18 @@
       "stars": 0,
       "install": "namesreallyblank/Clorch/skills/tldr-code/SKILL.md",
       "source": "github.com/namesreallyblank/Clorch"
+    },
+    {
+      "name": "tldr-code",
+      "description": "Token-efficient code analysis via 5-layer stack (AST, Call Graph, CFG, DFG, PDG). 95% token savings.",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/tldr-code/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/tldr-code/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
     },
     {
       "name": "tldr-deep",
@@ -650652,6 +652140,18 @@
       "source": "github.com/kmylpenter/KFG-CCv2-Installer-Stable"
     },
     {
+      "name": "update-ported-plugin",
+      "description": "Updates previously-ported plugins when source plugins change or the target platform evolves.\nDetects source diffs and platform changes, applies incremental updates, and refreshes metadata.\n",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/plugin-tools/skills/update-ported-plugin/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/plugin-tools/skills/update-ported-plugin/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
       "name": "update-pr",
       "description": "Complete PR update workflow - updates both title and description with project-aware content. Orchestrates update-pr-title and update-pr-desc commands.",
       "repo": "datamaker-kr/synapse-claude-marketplace",
@@ -657578,6 +659078,18 @@
     {
       "name": "v3-ddd-architecture",
       "description": "Domain-Driven Design architecture for claude-flow v3. Implements modular, bounded context architecture with clean separation of concerns and microkernel pattern.",
+      "repo": "ruvnet/claude-flow",
+      "path": ".claude/skills/v3-ddd-architecture/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.claude/skills/v3-ddd-architecture/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "v3-ddd-architecture",
+      "description": "Domain-Driven Design architecture for claude-flow v3. Implements modular, bounded context architecture with clean separation of concerns and microkernel pattern.",
       "repo": "Geralt1983/Thanos",
       "path": ".claude/skills/v3-ddd-architecture/SKILL.md",
       "branch": "main",
@@ -657660,6 +659172,18 @@
       "source": "github.com/Geralt1983/Thanos"
     },
     {
+      "name": "v3-integration-deep",
+      "description": "Deep agentic-flow@alpha integration implementing ADR-001. Eliminates 10,000+ duplicate lines by building claude-flow as specialized extension rather than parallel implementation.",
+      "repo": "ruvnet/claude-flow",
+      "path": ".claude/skills/v3-integration-deep/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.claude/skills/v3-integration-deep/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "v3-mcp-optimization",
       "description": "MCP server optimization and transport layer enhancement for claude-flow v3. Implements connection pooling, load balancing, tool registry optimization, and performance monitoring for sub-100ms response",
       "repo": "proffesor-for-testing/agentic-qe",
@@ -657710,6 +659234,30 @@
     {
       "name": "v3-mcp-optimization",
       "description": "MCP server optimization and transport layer enhancement for claude-flow v3. Implements connection pooling, load balancing, tool registry optimization, and performance monitoring for sub-100ms response",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/v3-mcp-optimization/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/v3-mcp-optimization/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "v3-mcp-optimization",
+      "description": "MCP server optimization and transport layer enhancement for claude-flow v3. Implements connection pooling, load balancing, tool registry optimization, and performance monitoring for sub-100ms response",
+      "repo": "ruvnet/claude-flow",
+      "path": ".claude/skills/v3-mcp-optimization/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.claude/skills/v3-mcp-optimization/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "v3-mcp-optimization",
+      "description": "MCP server optimization and transport layer enhancement for claude-flow v3. Implements connection pooling, load balancing, tool registry optimization, and performance monitoring for sub-100ms response",
       "repo": "Geralt1983/Thanos",
       "path": ".claude/skills/v3-mcp-optimization/SKILL.md",
       "branch": "main",
@@ -657754,6 +659302,18 @@
       "stars": 0,
       "install": "EarthmanWeb/claude-flow-plugin/v3/@claude-flow/mcp/.claude/skills/v3-memory-unification/SKILL.md",
       "source": "github.com/EarthmanWeb/claude-flow-plugin"
+    },
+    {
+      "name": "v3-memory-unification",
+      "description": "Unify 6+ memory systems into AgentDB with HNSW indexing for 150x-12,500x search improvements. Implements ADR-006 (Unified Memory Service) and ADR-009 (Hybrid Memory Backend).",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/v3-memory-unification/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/v3-memory-unification/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "v3-memory-unification",
@@ -658008,6 +659568,18 @@
       "source": "github.com/ruvnet/claude-flow"
     },
     {
+      "name": "v3-security-overhaul",
+      "description": "Complete security architecture overhaul for claude-flow v3. Addresses critical CVEs (CVE-1, CVE-2, CVE-3) and implements secure-by-default patterns. Use for security-first v3 implementation.",
+      "repo": "ruvnet/claude-flow",
+      "path": ".claude/skills/v3-security-overhaul/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.claude/skills/v3-security-overhaul/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
       "name": "v3-swarm-coordination",
       "description": "15-agent hierarchical mesh coordination for v3 implementation. Orchestrates parallel execution across security, core, and integration domains following 10 ADRs with 14-week timeline.",
       "repo": "proffesor-for-testing/agentic-qe",
@@ -658054,6 +659626,18 @@
       "stars": 0,
       "install": "Geralt1983/Thanos/.claude/skills/v3-swarm-coordination/SKILL.md",
       "source": "github.com/Geralt1983/Thanos"
+    },
+    {
+      "name": "v3-swarm-coordination",
+      "description": "15-agent hierarchical mesh coordination for v3 implementation. Orchestrates parallel execution across security, core, and integration domains following 10 ADRs with 14-week timeline.",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/v3-swarm-coordination/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/v3-swarm-coordination/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "v3-swarm-coordination",
@@ -658450,6 +660034,18 @@
       "stars": 0,
       "install": "JordanGunn/skills/skills/task/validate/SKILL.md",
       "source": "github.com/JordanGunn/skills"
+    },
+    {
+      "name": "validate-adapter",
+      "description": "Validates adapter files against live platform documentation to detect stale mappings,\nmissing features, and outdated version information. Can optionally apply updates in-place.\n",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/plugin-tools/skills/validate-adapter/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/plugin-tools/skills/validate-adapter/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "validate-agent",
@@ -663970,6 +665566,18 @@
       "stars": 0,
       "install": "Geralt1983/Thanos/.claude/skills/verification-quality/SKILL.md",
       "source": "github.com/Geralt1983/Thanos"
+    },
+    {
+      "name": "verification-quality",
+      "description": "Comprehensive truth scoring, code quality verification, and automatic rollback system with 0.95 accuracy threshold for ensuring high-quality agent outputs and codebase reliability.",
+      "repo": "ruvnet/claude-flow",
+      "path": ".claude/skills/verification-quality/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.claude/skills/verification-quality/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "verification-validator",
@@ -686314,6 +687922,18 @@
       "source": "github.com/namesreallyblank/Clorch"
     },
     {
+      "name": "workflow-router",
+      "description": "Goal-based workflow orchestration - routes tasks to specialist agents based on user goals",
+      "repo": "parcadei/Continuous-Claude-v3",
+      "path": ".claude/skills/workflow-router/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "parcadei/Continuous-Claude-v3/.claude/skills/workflow-router/SKILL.md",
+      "source": "github.com/parcadei/Continuous-Claude-v3"
+    },
+    {
       "name": "workflow-security-audit",
       "description": "Comprehensive security assessment and remediation. Use for security reviews, compliance checks, vulnerability assessments.",
       "repo": "NickCrew/claude-cortex",
@@ -696656,6 +698276,18 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/zarr-python/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills"
+    },
+    {
+      "name": "zarr-python",
+      "description": "Chunked N-D arrays for cloud storage. Compressed arrays, parallel I/O, S3/GCS integration, NumPy/Dask/Xarray compatible, for large-scale scientific computing pipelines.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/zarr-python/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/zarr-python/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "zeberg-salomon-rotator",
