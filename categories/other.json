@@ -1,7 +1,7 @@
 {
   "category": "other",
-  "count": 58399,
-  "updated_at": "2026-02-18T01:50:04.429735Z",
+  "count": 58538,
+  "updated_at": "2026-02-19T01:49:25.391920Z",
   "skills": [
     {
       "name": "agent-memory-yamadashy-repomix",
@@ -19588,6 +19588,18 @@
       "source": "github.com/gtmagents/gtm-agents"
     },
     {
+      "name": "ab-testing",
+      "description": "A/B testing skill for player segmentation.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/game-development/skills/ab-testing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/game-development/skills/ab-testing/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "ab-testing-analyzer",
       "description": "全面的AB测试分析工具，支持实验设计、统计检验、用户分群分析和可视化报告生成。用于分析产品改版、营销活动、功能优化等AB测试结果，提供统计显著性检验和深度洞察。",
       "repo": "liangdabiao/claude-data-analysis-ultra-main",
@@ -23272,6 +23284,18 @@
       "source": "github.com/MenachemShanowitz/LubavitchRV"
     },
     {
+      "name": "activate-site",
+      "description": "This skill should be used when the user asks to \"activate site\", \"provision website\", \"activate a Power Pages website\", \"activate portal\", \"provision portal\", \"turn on my site\", \"enable website\", or w",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/power-pages/skills/activate-site/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/power-pages/skills/activate-site/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills"
+    },
+    {
       "name": "activation-map",
       "description": "Use to link segments and insights to GTM plays, owners, and measurement plans.",
       "repo": "gtmagents/gtm-agents",
@@ -23390,6 +23414,18 @@
       "stars": 0,
       "install": "dengineproblem/agents-monorepo/.claude/skills/active-learning-system/SKILL.md",
       "source": "github.com/dengineproblem/agents-monorepo"
+    },
+    {
+      "name": "activecampaign-automation",
+      "description": "Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/activecampaign-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/activecampaign-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "activepieces",
@@ -25036,6 +25072,18 @@
       "source": "github.com/inclusionAI/AReaL"
     },
     {
+      "name": "add-sample-data",
+      "description": "This skill should be used when the user asks to \"add sample data\", \"populate tables\", \"seed data\", \"add test records\", \"generate sample records\", \"insert demo data\", \"fill tables with data\", \"create t",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/power-pages/skills/add-sample-data/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/power-pages/skills/add-sample-data/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills"
+    },
+    {
       "name": "add-section",
       "description": "Create a new HUD section (tab) with lifecycle, persistent state, and registry registration",
       "repo": "Ariedam64/Gemini",
@@ -25046,6 +25094,18 @@
       "stars": 0,
       "install": "Ariedam64/Gemini/.claude/skills/add-section/SKILL.md",
       "source": "github.com/Ariedam64/Gemini"
+    },
+    {
+      "name": "add-seo",
+      "description": "This skill should be used when the user asks to \"add SEO\", \"add meta tags\", \"add robots.txt\", \"add sitemap\", \"improve SEO\", \"search engine optimization\", \"add open graph tags\", \"add favicon\", \"make si",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/power-pages/skills/add-seo/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/power-pages/skills/add-seo/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills"
     },
     {
       "name": "add-shadcn-component",
@@ -36186,6 +36246,18 @@
       "source": "github.com/ericmjl/skills"
     },
     {
+      "name": "agents-md-manager",
+      "description": "This skill should be used when creating, auditing, or maintaining AGENTS.md files and Codex CLI configuration for any project—including initializing AGENTS.md for cross-agent compatibility (Codex, Cur",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/core-development/agents-md-manager/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/core-development/agents-md-manager/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
+    },
+    {
       "name": "agents-sdk",
       "description": "Build stateful AI agents using the Cloudflare Agents SDK. Load when creating agents with persistent state, scheduling, RPC, MCP servers, email handling, or streaming chat. Covers Agent class, AIChatAg",
       "repo": "cloudflare/skills",
@@ -45822,6 +45894,18 @@
       "source": "github.com/tbroadley/dotfiles"
     },
     {
+      "name": "airtable-automation",
+      "description": "Automate Airtable tasks via Rube MCP (Composio): records, bases, tables, fields, views. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/airtable-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/airtable-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "airtable-sync-specialist",
       "description": "Debug and implement Airtable synchronization logic including duplicate prevention, cache management, change detection, and RLS considerations; use when debugging sync failures, stale cache issues, or ",
       "repo": "JaveedIshaq/ai-workflow-orchestrator",
@@ -48112,6 +48196,18 @@
       "stars": 0,
       "install": "Andrejones92/canifi-life-os/skills/amplitude/SKILL.md",
       "source": "github.com/Andrejones92/canifi-life-os"
+    },
+    {
+      "name": "amplitude-automation",
+      "description": "Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identification. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/amplitude-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/amplitude-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "amq-cli",
@@ -51640,6 +51736,18 @@
       "stars": 0,
       "install": "robinbarvaag/poynt/.github/skills/anndata/SKILL.md",
       "source": "github.com/robinbarvaag/poynt"
+    },
+    {
+      "name": "anndata",
+      "description": "Data structure for annotated matrices in single-cell analysis. Use when working with .h5ad files or integrating with the scverse ecosystem. This is the data format skill—for analysis workflows use sca",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/anndata/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/anndata/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "annotations",
@@ -61113,6 +61221,18 @@
       "name": "arboreto",
       "description": "Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). Use when analyzing transcriptomics data (bulk RNA-seq, single-cell RNA-seq) to identify t",
       "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/arboreto/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/arboreto/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "arboreto",
+      "description": "Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). Use when analyzing transcriptomics data (bulk RNA-seq, single-cell RNA-seq) to identify t",
+      "repo": "aiskillstore/marketplace",
       "path": "skills/davila7/arboreto/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -65500,6 +65620,18 @@
       "stars": 0,
       "install": "TechNickAI/openclaw-config/skills/asana/SKILL.md",
       "source": "github.com/TechNickAI/openclaw-config"
+    },
+    {
+      "name": "asana-automation",
+      "description": "Automate Asana tasks via Rube MCP (Composio): tasks, projects, sections, teams, workspaces. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/asana-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/asana-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "asana-pat",
@@ -70756,6 +70888,18 @@
       "stars": 0,
       "install": "avvale/aurora-back/.claude/skills/aurora-tools-scripts",
       "source": "github.com/avvale/aurora-back"
+    },
+    {
+      "name": "aussie-business-english",
+      "description": "Australian business English writing style for professional communications. Warm, direct, EN-AU spelling. Use when writing emails, chat messages, proposals, client communications, or any business writi",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/aussie-business-english/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/aussie-business-english/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "australian",
@@ -76095,6 +76239,18 @@
       "tags": [],
       "stars": 0,
       "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/qa-testing-automation/skills/axe-accessibility/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "axe-accessibility",
+      "description": "Automated accessibility testing using axe-core API for WCAG compliance validation. Run accessibility scans, generate violation reports, suggest code fixes, and track accessibility debt.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/ux-ui-design/skills/axe-accessibility/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/ux-ui-design/skills/axe-accessibility/SKILL.md",
       "source": "github.com/a5c-ai/babysitter"
     },
     {
@@ -84882,6 +85038,18 @@
       "source": "github.com/Andrejones92/canifi-life-os"
     },
     {
+      "name": "bamboohr-automation",
+      "description": "Automate BambooHR tasks via Rube MCP (Composio): employees, time-off, benefits, dependents, employee updates. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/bamboohr-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/bamboohr-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "banach-spaces",
       "description": "Problem-solving strategies for banach spaces in functional analysis",
       "repo": "parcadei/Continuous-Claude-v3",
@@ -85924,6 +86092,18 @@
       "stars": 0,
       "install": "cisco-ai-defense/skill-scanner/evals/skills/obfuscation/base64-payload/SKILL.md",
       "source": "github.com/cisco-ai-defense/skill-scanner"
+    },
+    {
+      "name": "basecamp-automation",
+      "description": "Automate Basecamp project management, to-dos, messages, people, and to-do list organization via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/basecamp-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/basecamp-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "basecamp-cli",
@@ -88725,6 +88905,18 @@
     },
     {
       "name": "behavior-trees",
+      "description": "Behavior tree design and implementation for robot decision making",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/robotics-simulation/skills/behavior-trees/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/robotics-simulation/skills/behavior-trees/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "behavior-trees",
       "description": "Behavior tree design and implementation skill for game AI. Enables creation of behavior tree structures, custom nodes, decorators, composites, and integration with game engines for NPC and enemy AI sy",
       "repo": "a5c-ai/babysitter",
       "path": "plugins/babysitter/skills/babysit/process/specializations/game-development/skills/behavior-trees/SKILL.md",
@@ -90438,6 +90630,18 @@
       "stars": 0,
       "install": "Spectaculous-Code/raamattu-nyt/.claude/skills/bible-lookup-helper/SKILL.md",
       "source": "github.com/Spectaculous-Code/raamattu-nyt"
+    },
+    {
+      "name": "biblical-segmentation",
+      "description": "Use when helping users divide biblical books into sessions for sermon series, Bible study, or devotional reading. Use when user asks to segment, divide, or outline any biblical book.",
+      "repo": "davebream/claude-of-alexandria",
+      "path": "plugins/claude-of-alexandria/skills/biblical-segmentation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davebream/claude-of-alexandria/plugins/claude-of-alexandria/skills/biblical-segmentation/SKILL.md",
+      "source": "github.com/davebream/claude-of-alexandria"
     },
     {
       "name": "bicep",
@@ -92238,6 +92442,18 @@
       "stars": 0,
       "install": "HelixDevelopment/HelixAgent/skills/openhands/bitbucket/SKILL.md",
       "source": "github.com/HelixDevelopment/HelixAgent"
+    },
+    {
+      "name": "bitbucket-automation",
+      "description": "Automate Bitbucket repositories, pull requests, branches, issues, and workspace management via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/bitbucket-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/bitbucket-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "bitcoin",
@@ -96226,6 +96442,18 @@
     {
       "name": "box-automation",
       "description": "Automate Box cloud storage operations including file upload/download, search, folder management, sharing, collaborations, and metadata queries via Rube MCP (Composio). Always search tools first for cu",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/box-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/box-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
+      "name": "box-automation",
+      "description": "Automate Box cloud storage operations including file upload/download, search, folder management, sharing, collaborations, and metadata queries via Rube MCP (Composio). Always search tools first for cu",
       "repo": "YPYT1/All-skills",
       "path": "skills/antigravity-awesome-skills/box-automation/SKILL.md",
       "branch": "main",
@@ -99162,6 +99390,18 @@
       "stars": 0,
       "install": "Ramblurr/nix-devenv/prompts/skills/brepl",
       "source": "github.com/Ramblurr/nix-devenv"
+    },
+    {
+      "name": "brevo-automation",
+      "description": "Automate Brevo (Sendinblue) tasks via Rube MCP (Composio): manage email campaigns, create/edit templates, track senders, and monitor campaign performance. Always search tools first for current schemas",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/brevo-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/brevo-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "brevo-automation",
@@ -104072,6 +104312,18 @@
       "source": "github.com/sequenzia/claude-alchemy"
     },
     {
+      "name": "bump-plugin-version",
+      "description": "Bumps plugin versions across the Agent Alchemy ecosystem",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/plugin-tools/skills/bump-plugin-version/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/plugin-tools/skills/bump-plugin-version/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
       "name": "bump-release",
       "description": "This skill should be used when the user asks to \"bump release\", \"cut a release\", \"tag a release\", \"bump version\", \"create a new release\", or mentions release versioning, changelog updates, or version ",
       "repo": "PaulRBerg/agent-skills",
@@ -106964,6 +107216,18 @@
       "source": "github.com/trailofbits/skills"
     },
     {
+      "name": "cal-com-automation",
+      "description": "Automate Cal.com tasks via Rube MCP (Composio): manage bookings, check availability, configure webhooks, and handle teams. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/cal-com-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/cal-com-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "calc_bode",
       "description": "python-controlを使用して、メカニカルシステムの状態空間モデルから伝達関数（Bode Plot）を計算・表示する",
       "repo": "tatsuki-washimi/gwexpy",
@@ -107346,6 +107610,18 @@
       "stars": 0,
       "install": "vamseeachanta/digitalmodel/.claude/skills/communication/calendly-api/SKILL.md",
       "source": "github.com/vamseeachanta/digitalmodel"
+    },
+    {
+      "name": "calendly-automation",
+      "description": "Automate Calendly scheduling, event management, invitee tracking, availability checks, and organization administration via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/calendly-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/calendly-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "calendly-scheduling",
@@ -120140,6 +120416,18 @@
       "source": "github.com/NammDev/Goads-Krea"
     },
     {
+      "name": "circleci-automation",
+      "description": "Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor workflows/jobs, retrieve artifacts and test metadata. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/circleci-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/circleci-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "circom-dev",
       "description": "Zero-knowledge proof circuit development using circom. Use when implementing arithmetic circuits for zkSNARKs, including circuit design, constraint verification, witness generation, and testing. Trigg",
       "repo": "eyepyon/car",
@@ -121040,6 +121328,18 @@
       "source": "github.com/pekral/cursor-rules"
     },
     {
+      "name": "classical-887",
+      "description": "This skill should be used when checking what's playing on WRHV 88.7 FM (Classical WMHT) in the Hudson Valley, fetching recent tracks, building playlist reports, searching for pieces, or creating Spoti",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/integration-automation/classical-887/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/integration-automation/classical-887/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
+    },
+    {
       "name": "classification-helper",
       "description": "Quick classifier training with automatic model selection, hyperparameter tuning, and comprehensive evaluation metrics.",
       "repo": "dkyazzentwatwa/chatgpt-skills",
@@ -121410,6 +121710,18 @@
       "stars": 0,
       "install": "aaronbassett/claude-bell/plugins/core/skills/claude-bell/SKILL.md",
       "source": "github.com/aaronbassett/claude-bell"
+    },
+    {
+      "name": "claude-capabilities",
+      "description": "Current Claude AI and Claude Code capabilities, features, and limits. Consult before making claims about what Claude can or cannot do, what features exist, model availability, pricing, or environment ",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/claude-capabilities/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/claude-capabilities/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "claude-chrome",
@@ -128120,6 +128432,18 @@
       "source": "github.com/haniakrim21/everything-claude-code"
     },
     {
+      "name": "clickup-automation",
+      "description": "Automate ClickUp project management including tasks, spaces, folders, lists, comments, and team operations via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/clickup-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/clickup-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "clickup-integration-agent",
       "description": "Specialized agent for ClickUp integration using the @taazkareem/clickup-mcp-server. Handles task management, time tracking, and workspace operations through 36 MCP tools.",
       "repo": "Zura1555/agents",
@@ -129666,6 +129990,18 @@
       "stars": 0,
       "install": "arttttt/CMIDCABot/.codex/skills/close/SKILL.md",
       "source": "github.com/arttttt/CMIDCABot"
+    },
+    {
+      "name": "close-automation",
+      "description": "Automate Close CRM tasks via Rube MCP (Composio): create leads, manage calls/SMS, handle tasks, and track notes. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/close-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/close-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "close-case-artifact",
@@ -132140,6 +132476,18 @@
       "source": "github.com/brendadeeznuts1111/tier-1380-omega"
     },
     {
+      "name": "cloudflare-worker-builder",
+      "description": "Scaffold and deploy Cloudflare Workers with Hono routing, Vite plugin, and Static Assets. Workflow: describe project, scaffold structure, configure bindings, deploy. Use when creating Workers projects",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/cloudflare-worker-builder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/cloudflare-worker-builder/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "cloudflare-worker-deployment",
       "description": "Use this skill whenever the user wants to deploy, configure, or refine deployment of a Hono/TypeScript backend (or similar Worker) to Cloudflare Workers/Pages using Wrangler, including wrangler.toml, ",
       "repo": "AgentiveCity/SkillFactory",
@@ -133484,6 +133832,18 @@
       "source": "github.com/aiskillstore/marketplace"
     },
     {
+      "name": "cobrapy",
+      "description": "Constraint-based metabolic modeling (COBRA). FBA, FVA, gene knockouts, flux sampling, SBML models, for systems biology and metabolic engineering analysis.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/cobrapy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/cobrapy/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
       "name": "cockpit",
       "description": "Display full ecosystem cockpit with dependency graph, repo health, and proactive alerts. The airplane cockpit that sees everything across all repos.",
       "repo": "zeyxx/CYNIC",
@@ -134154,6 +134514,18 @@
       "stars": 0,
       "install": "5t111111/tailwind-theme-figma-variables/.github/skills/code-conventions/SKILL.md",
       "source": "github.com/5t111111/tailwind-theme-figma-variables"
+    },
+    {
+      "name": "code-coverage",
+      "description": "Multi-language code coverage analysis, reporting, and quality gate enforcement",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/qa-testing-automation/skills/code-coverage/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/qa-testing-automation/skills/code-coverage/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "code-coverage-analysis",
@@ -143181,7 +143553,7 @@
     },
     {
       "name": "color-palette",
-      "description": "Generate complete, accessible color palettes from a single brand hex. Creates 11-shade scale (50-950), semantic tokens (background, foreground, card, muted), and dark mode variants. Includes WCAG cont",
+      "description": "Generate complete, accessible colour palettes from a single brand hex. Produces 11-shade scale (50-950), semantic tokens, dark mode variants, and Tailwind v4 CSS output. Includes WCAG contrast checkin",
       "repo": "jezweb/claude-skills",
       "path": "skills/color-palette/SKILL.md",
       "branch": "main",
@@ -154424,6 +154796,18 @@
       "source": "github.com/Lobbi-Docs/claude"
     },
     {
+      "name": "confluence-automation",
+      "description": "Automate Confluence page creation, content search, space management, labels, and hierarchy navigation via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/confluence-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/confluence-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "confluence-docs",
       "description": "Documentation templates for ADRs, runbooks, and architecture docs. Use when creating architectural decision records, operational runbooks, or technical documentation.",
       "repo": "bybren-llc/safe-agentic-workflow",
@@ -159225,6 +159609,18 @@
     },
     {
       "name": "context-manager",
+      "description": "Audit and manage the full project context landscape: CLAUDE.md memory hierarchy, project documentation, markdown footprint, and content overlap. Detects project type, scores quality, flags stale docs,",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/context-manager/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/context-manager/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "context-manager",
       "description": "Elite AI context engineering specialist mastering dynamic context management, vector databases, knowledge graphs, and intelligent memory systems. Orchestrates context across multi-agent workflows, ent",
       "repo": "YPYT1/All-skills",
       "path": "skills/antigravity-awesome-skills/context-manager/SKILL.md",
@@ -162618,6 +163014,18 @@
       "stars": 0,
       "install": "edheltzel/atlas/.atlasOG/exports/modules/skills/skills/converting-slash-commands",
       "source": "github.com/edheltzel/atlas"
+    },
+    {
+      "name": "convertkit-automation",
+      "description": "Automate ConvertKit (Kit) tasks via Rube MCP (Composio): manage subscribers, tags, broadcasts, and broadcast stats. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/convertkit-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/convertkit-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "convex",
@@ -171668,6 +172076,18 @@
       "source": "github.com/madooei/backend-template"
     },
     {
+      "name": "create-site",
+      "description": "This skill should be used when the user asks to \"create a power pages site\", \"build a code site\", \"scaffold a website\", \"create a portal\", \"make a new site\", or wants to create a new Power Pages code ",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/power-pages/skills/create-site/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/power-pages/skills/create-site/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills"
+    },
+    {
       "name": "create-skill",
       "description": "Add a new skill to the LaunchDarkly agent-skills repo. Use when creating a new SKILL.md, updating the skills catalog, and aligning with repo conventions.",
       "repo": "launchdarkly/agent-skills",
@@ -172518,6 +172938,18 @@
       "stars": 0,
       "install": "PabloLION/bmad-plugin/plugins/bmad/skills/create-ux-design",
       "source": "github.com/PabloLION/bmad-plugin"
+    },
+    {
+      "name": "create-webroles",
+      "description": "This skill should be used when the user asks to \"create web roles\", \"add web roles\", \"set up web roles\", \"add roles\", \"create roles for my site\", \"manage web roles\", \"add authenticated role\", \"add ano",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/power-pages/skills/create-webroles/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/power-pages/skills/create-webroles/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills"
     },
     {
       "name": "create-wireframe",
@@ -174966,6 +175398,18 @@
       "stars": 0,
       "install": "guia-matthieu/clawfu-skills/skills/revops/crm-hygiene/SKILL.md",
       "source": "github.com/guia-matthieu/clawfu-skills"
+    },
+    {
+      "name": "crm-integration",
+      "description": "CRM data synchronization and sales-marketing alignment operations",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/marketing/skills/crm-integration/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/marketing/skills/crm-integration/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "crm-integration-skill",
@@ -179886,6 +180330,18 @@
       "stars": 0,
       "install": "onurkanbakirci/awesome-skills/public/skills/d0e1f2a3-b4c5-4d5e-8f9a-0b1c2d3e4f5a/SKILL.md",
       "source": "github.com/onurkanbakirci/awesome-skills"
+    },
+    {
+      "name": "d1-drizzle-schema",
+      "description": "Generate Drizzle ORM schemas for Cloudflare D1 databases with correct D1-specific patterns. Produces schema files, migration commands, type exports, and DATABASE_SCHEMA.md documentation. Handles D1 qu",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/d1-drizzle-schema/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/d1-drizzle-schema/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "d2-diagram-creator",
@@ -187764,6 +188220,18 @@
       "source": "github.com/OpenHands/skills"
     },
     {
+      "name": "datadog-automation",
+      "description": "Automate Datadog tasks via Rube MCP (Composio): query metrics, search logs, manage monitors/dashboards, create events and downtimes. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/datadog-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/datadog-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "datadog-cli",
       "description": "Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging production issues or working with Datadog observability.",
       "repo": "davila7/claude-code-templates",
@@ -193608,6 +194076,18 @@
       "source": "github.com/aiskillstore/marketplace"
     },
     {
+      "name": "deepchem",
+      "description": "Molecular ML with diverse featurizers and pre-built datasets. Use for property prediction (ADMET, toxicity) with traditional ML or GNNs when you want extensive featurization options and MoleculeNet be",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/deepchem/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/deepchem/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
       "name": "deepeval",
       "description": "Use when discussing or working with DeepEval (the python AI evaluation framework)",
       "repo": "sammcj/agentic-coding",
@@ -195746,6 +196226,18 @@
     {
       "name": "denario",
       "description": "Multiagent AI system for scientific research assistance that automates research workflows from data analysis to publication. This skill should be used when generating research ideas from datasets, dev",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/denario/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/denario/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "denario",
+      "description": "Multiagent AI system for scientific research assistance that automates research workflows from data analysis to publication. This skill should be used when generating research ideas from datasets, dev",
       "repo": "YPYT1/All-skills",
       "path": "skills/claude-scientific-skills/denario/SKILL.md",
       "branch": "main",
@@ -196177,7 +196669,7 @@
     },
     {
       "name": "dependency-checker",
-      "description": "Analyzes the Agent Alchemy plugin ecosystem to detect dependency issues across all plugin groups.\nIdentifies circular dependencies, missing components, broken cross-plugin paths, orphaned\nskills/agent",
+      "description": "Analyzes the Agent Alchemy plugin ecosystem to detect dependency issues across all plugin groups",
       "repo": "sequenzia/agent-alchemy",
       "path": "claude/plugin-tools/skills/dependency-checker/SKILL.md",
       "branch": "main",
@@ -197110,6 +197602,18 @@
       "stars": 0,
       "install": "anton-abyzov/specweave/plugins/specweave-infrastructure/skills/deploy-router",
       "source": "github.com/anton-abyzov/specweave"
+    },
+    {
+      "name": "deploy-site",
+      "description": "This skill should be used when the user asks to \"deploy to power pages\", \"upload site\", \"publish site\", \"deploy site\", \"push to power pages\", \"upload code site\", or wants to deploy/upload an existing ",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/power-pages/skills/deploy-site/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/power-pages/skills/deploy-site/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills"
     },
     {
       "name": "deploy-stack",
@@ -204096,6 +204600,18 @@
       "source": "github.com/aiskillstore/marketplace"
     },
     {
+      "name": "dev-session",
+      "description": "Manage long development sessions with structured progress tracking. Creates SESSION.md files for multi-session handoff, checkpoints progress with WIP commits, and captures learnings to CLAUDE.md. Trig",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/dev-session/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/dev-session/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "dev-standards-majo",
       "description": "Apply Mark's core development standards to ensure consistent, maintainable code across all\nprojects. Use when starting work on any codebase, generating new code, refactoring, or when\nunsure about docu",
       "repo": "markjoshwel/skills",
@@ -207472,6 +207988,18 @@
       "source": "github.com/FelixWayne0318/AItrader"
     },
     {
+      "name": "diagnose",
+      "description": "Analyze Claude Code session bloat — shows token count, context usage %, and bloat breakdown. Use when the user asks about session size, context usage, or when you notice the context window is getting ",
+      "repo": "Ruya-AI/cozempic",
+      "path": "plugin/skills/diagnose/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Ruya-AI/cozempic/plugin/skills/diagnose/SKILL.md",
+      "source": "github.com/Ruya-AI/cozempic"
+    },
+    {
       "name": "diagnose-generation-failure",
       "description": "When SDK generation fails, determine the root cause and fix strategy.",
       "repo": "speakeasy-api/speakeasy",
@@ -209462,6 +209990,18 @@
       "stars": 0,
       "install": "az9713/openclaw/skills/discord/SKILL.md",
       "source": "github.com/az9713/openclaw"
+    },
+    {
+      "name": "discord-automation",
+      "description": "Automate Discord tasks via Rube MCP (Composio): messages, channels, roles, webhooks, reactions. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/discord-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/discord-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "discord-bot",
@@ -216988,6 +217528,18 @@
       "source": "github.com/JordanGunn/skills"
     },
     {
+      "name": "doctor",
+      "description": "Run health checks on Claude Code configuration and sessions. Use when troubleshooting Claude Code issues.",
+      "repo": "Ruya-AI/cozempic",
+      "path": "plugin/skills/doctor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Ruya-AI/cozempic/plugin/skills/doctor/SKILL.md",
+      "source": "github.com/Ruya-AI/cozempic"
+    },
+    {
       "name": "doctrine-batch-processing",
       "description": "Use when symfony doctrine batch processing",
       "repo": "MakFly/superpowers-symfony",
@@ -219194,6 +219746,18 @@
       "stars": 0,
       "install": "Andrejones92/canifi-life-os/skills/docusign",
       "source": "github.com/Andrejones92/canifi-life-os"
+    },
+    {
+      "name": "docusign-automation",
+      "description": "Automate DocuSign tasks via Rube MCP (Composio): templates, envelopes, signatures, document management. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/docusign-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/docusign-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "docusign-contracts",
@@ -223561,6 +224125,18 @@
       "tags": [],
       "stars": 0,
       "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/algorithms-optimization/skills/dp-pattern-library/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "dp-state-designer",
+      "description": "Assist in designing optimal DP states and transitions",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/algorithms-optimization/skills/dp-state-designer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/algorithms-optimization/skills/dp-state-designer/SKILL.md",
       "source": "github.com/a5c-ai/babysitter"
     },
     {
@@ -230345,7 +230921,7 @@
     },
     {
       "name": "elevenlabs-agents",
-      "description": "Build conversational AI voice agents with ElevenLabs Platform. Configure agents, tools, RAG knowledge bases, agent versioning with A/B testing, and MCP security. React, React Native, or Swift SDKs. Pr",
+      "description": "Build conversational AI voice agents with ElevenLabs Platform. Workflow: configure agent, add tools and knowledge base, integrate SDK, test, deploy. Supports React, React Native, and Swift SDKs. Use w",
       "repo": "jezweb/claude-skills",
       "path": "skills/elevenlabs-agents/SKILL.md",
       "branch": "main",
@@ -243532,6 +244108,18 @@
       "source": "github.com/Meme-Lords/granhackaria-run1"
     },
     {
+      "name": "exegetical-notes",
+      "description": "Use when producing structured exegetical analysis of a biblical passage. Use when user asks for exegetical notes, verse analysis, passage study, word study with morphology, or detailed interpretive fr",
+      "repo": "davebream/claude-of-alexandria",
+      "path": "plugins/claude-of-alexandria/skills/exegetical-notes/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davebream/claude-of-alexandria/plugins/claude-of-alexandria/skills/exegetical-notes/SKILL.md",
+      "source": "github.com/davebream/claude-of-alexandria"
+    },
+    {
       "name": "exercise-designer",
       "description": "Designs deliberate practice exercises applying evidence-based learning strategies like retrieval practice, spaced repetition, and interleaving. Activate when educators need varied exercise types (fill",
       "repo": "panaversity/agentfactory",
@@ -251285,7 +251873,7 @@
     },
     {
       "name": "favicon-gen",
-      "description": "Generate custom favicons from logos, text, or brand colors - prevents launching with CMS defaults. Extract icons from logos, create monogram favicons from initials, or use branded shapes. Outputs all ",
+      "description": "Generate custom favicons from logos, text, or brand colours. Produces all required formats: favicon.svg, favicon.ico, apple-touch-icon.png, icon-192/512.png, and web manifest. Use when initialising we",
       "repo": "jezweb/claude-skills",
       "path": "skills/favicon-gen/SKILL.md",
       "branch": "main",
@@ -255098,6 +255686,18 @@
       "stars": 0,
       "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/ux-ui-design/skills/figma-api/SKILL.md",
       "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "figma-automation",
+      "description": "Automate Figma tasks via Rube MCP (Composio): files, components, design tokens, comments, exports. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/figma-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/figma-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "figma-design",
@@ -259037,7 +259637,7 @@
     },
     {
       "name": "firecrawl",
-      "description": "Use Firecrawl and Jina for fetching web content. ALWAYS prefer Firecrawl over WebFetch for all web fetching tasks—it produces cleaner output, handles JavaScript-heavy pages, and has no content truncat",
+      "description": "Firecrawl produces cleaner markdown than WebFetch, handles JavaScript-heavy pages, and avoids content truncation. This skill should be used when fetching URLs, scraping web pages, converting URLs to m",
       "repo": "tdimino/claude-code-minoan",
       "path": "skills/research/Firecrawl/SKILL.md",
       "branch": "main",
@@ -266920,6 +267520,18 @@
       "source": "github.com/Andrejones92/canifi-life-os"
     },
     {
+      "name": "freshdesk-automation",
+      "description": "Automate Freshdesk helpdesk operations including tickets, contacts, companies, notes, and replies via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/freshdesk-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/freshdesk-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "freshness-latency",
       "description": "Monitoring and optimizing how quickly data flows through pipelines and ensuring it meets timeliness requirements.",
       "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
@@ -266954,6 +267566,18 @@
       "stars": 0,
       "install": "Andrejones92/canifi-life-os/skills/freshsales",
       "source": "github.com/Andrejones92/canifi-life-os"
+    },
+    {
+      "name": "freshservice-automation",
+      "description": "Automate Freshservice ITSM tasks via Rube MCP (Composio): create/update tickets, bulk operations, service requests, and outbound emails. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/freshservice-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/freshservice-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "frigate-configurator",
@@ -278392,6 +279016,18 @@
       "source": "github.com/DNYoussef/context-cascade"
     },
     {
+      "name": "gemini-peer-review",
+      "description": "Get a second opinion from Gemini on code, architecture, debugging, or security. Uses gemini-coach CLI with AI-to-AI prompting for clear, actionable analysis. Trigger with 'ask gemini', 'gemini review'",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/gemini-peer-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/gemini-peer-review/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "gemini-pro",
       "description": "Use Gemini Pro for deep reasoning: complex analysis, domain expertise, nuanced explanations, research, detailed knowledge.",
       "repo": "metrovoc/cc-skill-opencode",
@@ -281150,6 +281786,18 @@
       "stars": 0,
       "install": "GPTomics/bioSkills/data-visualization/genome-tracks/SKILL.md",
       "source": "github.com/GPTomics/bioSkills"
+    },
+    {
+      "name": "genpage",
+      "description": "Creates, updates, and deploys Power Apps generative pages for model-driven apps using React v17, TypeScript, and Fluent UI V9. Completes workflow from requirements to deployment. Uses PAC CLI to deplo",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/power-apps/skills/genpage/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/power-apps/skills/genpage/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills"
     },
     {
       "name": "genre-conventions",
@@ -289781,6 +290429,18 @@
     },
     {
       "name": "github-automation",
+      "description": "Automate GitHub repositories, issues, pull requests, branches, CI/CD, and permissions via Rube MCP (Composio). Manage code workflows, review PRs, search code, and handle deployments programmatically.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/github-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/github-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
+      "name": "github-automation",
       "description": "GitHub workflow automation, PR management, issue tracking, and code review coordination. Integrates with GitHub Actions and repository management. Use when: PR creation, code review, issue management,",
       "repo": "ruvnet/claude-flow",
       "path": ".agents/skills/github-automation/SKILL.md",
@@ -291530,6 +292190,18 @@
       "stars": 0,
       "install": "longbridge/gpui-component/.claude/skills/github-pull-request-description/SKILL.md",
       "source": "github.com/longbridge/gpui-component"
+    },
+    {
+      "name": "github-release",
+      "description": "Prepare and publish GitHub releases. Sanitizes code for public release (secrets scan, personal artifacts, LICENSE/README validation), creates version tags, and publishes via gh CLI. Trigger with 'rele",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/github-release/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/github-release/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "github-release-best-practices",
@@ -294568,6 +295240,18 @@
       "source": "github.com/plurigrid/asi"
     },
     {
+      "name": "gmail-automation",
+      "description": "Automate Gmail tasks via Rube MCP (Composio): send/reply, search, labels, drafts, attachments. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/gmail-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/gmail-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "gmail-draft",
       "description": "Gmail で下書きを作成する。「下書き作成」「メールの下書き」「下書きを保存」「下書きで保存」などで起動。",
       "repo": "shiiman/claude-code-plugins",
@@ -297580,6 +298264,18 @@
       "source": "github.com/brendadeeznuts1111/tier-1380-omega"
     },
     {
+      "name": "google-apps-script",
+      "description": "Build Google Apps Script automation for Sheets and Workspace apps. Produces scripts with custom menus, triggers, dialogs, email automation, PDF export, and external API integration.",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/google-apps-script/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/google-apps-script/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "google-calendar",
       "description": "View and manage Google Calendar events. Check today's schedule, upcoming meetings, and calendar availability.",
       "repo": "tbroadley/dotfiles",
@@ -297614,6 +298310,18 @@
       "stars": 0,
       "install": "Kjdragan/universal_agent/.claude/skills/google_calendar/SKILL.md",
       "source": "github.com/Kjdragan/universal_agent"
+    },
+    {
+      "name": "google-calendar-automation",
+      "description": "Automate Google Calendar events, scheduling, availability checks, and attendee management via Rube MCP (Composio). Create events, find free slots, manage attendees, and list calendars programmatically",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/google-calendar-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/google-calendar-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "google-calendar-automation",
@@ -297686,6 +298394,18 @@
       "stars": 0,
       "install": "brendadeeznuts1111/tier-1380-omega/skills/google-chat-api/SKILL.md",
       "source": "github.com/brendadeeznuts1111/tier-1380-omega"
+    },
+    {
+      "name": "google-chat-messages",
+      "description": "Send Google Chat messages via webhook — text, rich cards (cardsV2), threaded replies. Includes TypeScript types, card builder utility, and widget reference.",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/google-chat-messages/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/google-chat-messages/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "google-cli",
@@ -297890,6 +298610,18 @@
       "stars": 0,
       "install": "tbroadley/dotfiles/claude/skills/google-drive",
       "source": "github.com/tbroadley/dotfiles"
+    },
+    {
+      "name": "google-drive-automation",
+      "description": "Automate Google Drive file operations (upload, download, search, share, organize) via Rube MCP (Composio). Upload/download files, manage folders, share with permissions, and search across drives progr",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/google-drive-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/google-drive-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "google-drive-automation",
@@ -298466,6 +299198,18 @@
       "stars": 0,
       "install": "cityfish91159/maihouses/.claude/skills/google_grade_reviewer",
       "source": "github.com/cityfish91159/maihouses"
+    },
+    {
+      "name": "googlesheets-automation",
+      "description": "Automate Google Sheets operations (read, write, format, filter, manage spreadsheets) via Rube MCP (Composio). Read/write data, manage tabs, apply formatting, and search rows programmatically.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/googlesheets-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/googlesheets-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "goose-introspection",
@@ -303748,6 +304492,18 @@
       "source": "github.com/OpenSQZ/GTPlanner"
     },
     {
+      "name": "guard",
+      "description": "Start a background sentinel that monitors session size and auto-prunes before compaction triggers.",
+      "repo": "Ruya-AI/cozempic",
+      "path": "plugin/skills/guard/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Ruya-AI/cozempic/plugin/skills/guard/SKILL.md",
+      "source": "github.com/Ruya-AI/cozempic"
+    },
+    {
       "name": "guardian",
       "description": "Proactively audit Cloudflare configurations for security vulnerabilities, resilience gaps, cost traps, AND budget/privacy risks. Use this skill when reviewing wrangler configs, before deployments, inv",
       "repo": "littlebearapps/cloudflare-engineer",
@@ -306448,6 +307204,18 @@
       "source": "github.com/tbroadley/dotfiles"
     },
     {
+      "name": "haystack-pipeline",
+      "description": "Haystack NLP pipeline configuration for document processing and QA",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/ai-agents-conversational/skills/haystack-pipeline/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/ai-agents-conversational/skills/haystack-pipeline/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "haystack-router",
       "description": "Route and execute optimal token swaps on Algorand using Haystack Router, a DEX aggregator and smart order routing protocol. Use when building swap interfaces, getting best-price quotes across multiple",
       "repo": "TxnLab/skills",
@@ -307720,6 +308488,18 @@
       "source": "github.com/mjunaidca/mjs-agent-skills"
     },
     {
+      "name": "helm-charts",
+      "description": "Expert Helm chart development and management skill for Kubernetes package management",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/devops-sre-platform/skills/helm-charts/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/devops-sre-platform/skills/helm-charts/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "helm-charts-setup",
       "description": "Create and manage Helm charts for Todo application deployment",
       "repo": "maneeshanif/todo-spec-driven",
@@ -307982,6 +308762,18 @@
       "stars": 0,
       "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/cli-mcp-development/skills/help-text-formatter/SKILL.md",
       "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "helpdesk-automation",
+      "description": "Automate HelpDesk tasks via Rube MCP (Composio): list tickets, manage views, use canned responses, and configure custom fields. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/helpdesk-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/helpdesk-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "helpdesk-integration",
@@ -310264,6 +311056,18 @@
       "source": "github.com/fellipeutaka/leon"
     },
     {
+      "name": "hono-api-scaffolder",
+      "description": "Scaffold Hono API routes for Cloudflare Workers. Produces route files, middleware, typed bindings, Zod validation, error handling, and API_ENDPOINTS.md documentation. Use after a project is set up wit",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/hono-api-scaffolder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/hono-api-scaffolder/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "hono-app-scaffold",
       "description": "Use this skill whenever the user wants to create, restructure, or standardize a Hono + TypeScript backend/API project, including project layout, runtime targeting (Node/Cloudflare/Vercel Edge), routin",
       "repo": "AgentiveCity/SkillFactory",
@@ -312410,6 +313214,18 @@
       "stars": 0,
       "install": "clawdbot/skills/skills/kwall1/hubspot",
       "source": "github.com/clawdbot/skills"
+    },
+    {
+      "name": "hubspot-automation",
+      "description": "Automate HubSpot CRM operations (contacts, companies, deals, tickets, properties) via Rube MCP using Composio integration.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/hubspot-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/hubspot-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "hubspot-connector",
@@ -315472,6 +316288,18 @@
       "source": "github.com/Michael0520/milo-claudekit"
     },
     {
+      "name": "icon-set-generator",
+      "description": "Generate cohesive, project-specific SVG icon sets for websites and applications. Use this skill whenever the user needs custom icons, an icon set for a website or app, icons for a client project, or m",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/icon-set-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/icon-set-generator/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "icons",
       "description": "Icon usage conventions and semantic mappings. Use when adding, modifying, or choosing icons.",
       "repo": "antoncoding/monarch",
@@ -316610,6 +317438,18 @@
       "stars": 0,
       "install": "MAF2414/kyco/.codex/skills/idor-vulnerability-testing/SKILL.md",
       "source": "github.com/MAF2414/kyco"
+    },
+    {
+      "name": "idp-configurator",
+      "description": "Configure Internal Developer Platform (IDP) components",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/idp-configurator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/idp-configurator/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "idx-md",
@@ -320176,6 +321016,18 @@
       "source": "github.com/Agentient/vibekit"
     },
     {
+      "name": "improve-retention",
+      "description": "Behavior design framework based on BJ Fogg's \"Tiny Habits\". Use when you need to: (1) diagnose why users aren't completing key actions, (2) reduce friction using the Ability Chain, (3) design effectiv",
+      "repo": "wondelai/skills",
+      "path": "improve-retention/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wondelai/skills/improve-retention/SKILL.md",
+      "source": "github.com/wondelai/skills"
+    },
+    {
       "name": "improve-skill",
       "description": "Analyze coding agent session transcripts to improve existing skills or create new ones. Use when asked to improve a skill based on a session, or extract a new skill from session history.",
       "repo": "alexanderop/workoutTracker",
@@ -323201,7 +324053,7 @@
     },
     {
       "name": "inngest-middleware",
-      "description": "Create and use Inngest middleware for cross-cutting concerns. Covers the middleware lifecycle, creating custom middleware, dependency injection, and built-in middleware for encryption and error tracki",
+      "description": "Create and use Inngest middleware for cross-cutting concerns. Covers the middleware lifecycle, creating custom middleware, dependency injection with dependencyInjectionMiddleware, encryption via @inng",
       "repo": "inngest/inngest-skills",
       "path": "inngest-middleware/SKILL.md",
       "branch": "main",
@@ -323642,6 +324494,18 @@
       "stars": 0,
       "install": "olivenet-iot/olivenet-social-bot/.claude/skills/instagram-api/SKILL.md",
       "source": "github.com/olivenet-iot/olivenet-social-bot"
+    },
+    {
+      "name": "instagram-automation",
+      "description": "Automate Instagram tasks via Rube MCP (Composio): create posts, carousels, manage media, get insights, and publishing limits. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/instagram-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/instagram-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "instagram-strategist",
@@ -324686,6 +325550,18 @@
       "stars": 0,
       "install": "madooei/backend-template/.claude/skills/integrate-routes/SKILL.md",
       "source": "github.com/madooei/backend-template"
+    },
+    {
+      "name": "integrate-webapi",
+      "description": "This skill should be used when the user asks to \"integrate web api\", \"add web api\", \"connect to dataverse\", \"add api integration\", \"set up web api calls\", \"integrate api for my tables\", \"add crud oper",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/power-pages/skills/integrate-webapi/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/power-pages/skills/integrate-webapi/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills"
     },
     {
       "name": "integrate-whatsapp",
@@ -325850,6 +326726,18 @@
       "stars": 0,
       "install": "pulzze/interactor-docs/.claude/skills/i/interactor-workflows",
       "source": "github.com/pulzze/interactor-docs"
+    },
+    {
+      "name": "intercom-automation",
+      "description": "Automate Intercom tasks via Rube MCP (Composio): conversations, contacts, companies, segments, admins. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/intercom-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/intercom-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "interface-design",
@@ -333632,6 +334520,18 @@
       "source": "github.com/dawiddutoit/custom-claude"
     },
     {
+      "name": "jira-automation",
+      "description": "Automate Jira tasks via Rube MCP (Composio): issues, projects, sprints, boards, comments, users. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/jira-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/jira-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "jira-backlog-summary",
       "description": "This skill should be used when summarizing backlog tickets for sprint planning, when analyzing top tickets from a JIRA project, or when the user needs AI-powered sprint planning recommendations.",
       "repo": "bcowdery/claude-skills",
@@ -334602,6 +335502,18 @@
       "stars": 0,
       "install": "dengineproblem/agents-monorepo/.claude/skills/job-description-generator/SKILL.md",
       "source": "github.com/dengineproblem/agents-monorepo"
+    },
+    {
+      "name": "job-evaluation",
+      "description": "Analyze and evaluate jobs for internal equity and leveling using point-factor methods",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/business/human-resources/skills/job-evaluation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/human-resources/skills/job-evaluation/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "job-fit-analysis",
@@ -335994,6 +336906,18 @@
       "stars": 0,
       "install": "ckanner/agent-skills/jta/SKILL.md",
       "source": "github.com/ckanner/agent-skills"
+    },
+    {
+      "name": "jtag-swd-debug",
+      "description": "Deep integration with JTAG/SWD debug probes for hardware-level debugging and flash programming",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/embedded-systems/skills/jtag-swd-debug/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/embedded-systems/skills/jtag-swd-debug/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "jtbd-canvas",
@@ -340390,6 +341314,18 @@
     {
       "name": "klaviyo-automation",
       "description": "Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign messages, track tags, and monitor send jobs. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/klaviyo-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/klaviyo-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
+      "name": "klaviyo-automation",
+      "description": "Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign messages, track tags, and monitor send jobs. Always search tools first for current schemas.",
       "repo": "haniakrim21/everything-claude-code",
       "path": "skills/klaviyo-automation/SKILL.md",
       "branch": "main",
@@ -342860,6 +343796,18 @@
       "source": "github.com/timequity/vibe-coder"
     },
     {
+      "name": "kubernetes-ops",
+      "description": "Deep integration with Kubernetes clusters for deployments, debugging, and operations. Execute kubectl commands, analyze pod logs/events/resources, generate and validate manifests, and debug cluster is",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/devops-sre-platform/skills/kubernetes-ops/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/devops-sre-platform/skills/kubernetes-ops/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "kubernetes-platform",
       "description": "Production Kubernetes platform patterns covering cluster architecture, security, GitOps, observability, autoscaling, and operational guardrails",
       "repo": "AmnadTaowsoam/CerebraSkills",
@@ -344658,6 +345606,18 @@
       "stars": 0,
       "install": "oimiragieo/agent-studio/.claude/skills/langchain-tools",
       "source": "github.com/oimiragieo/agent-studio"
+    },
+    {
+      "name": "langchain-tools",
+      "description": "LangChain tool creation and integration utilities for agent systems",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/ai-agents-conversational/skills/langchain-tools/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/ai-agents-conversational/skills/langchain-tools/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "langchain4j-ai-services-patterns",
@@ -353804,6 +354764,18 @@
       "source": "github.com/aiskillstore/marketplace"
     },
     {
+      "name": "linear-a-decipherment",
+      "description": "Computational analysis of Linear A inscriptions using Cyrus H. Gordon's Semitic hypothesis. This skill should be used when working with Linear A transliterations, Minoan language decipherment, inscrip",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/research/linear-a-decipherment/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/research/linear-a-decipherment/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
+    },
+    {
       "name": "linear-agent-api",
       "description": "Linear Agent API expertise - sessions, activities, signals, and best practices. Use when working with Linear agent integration, verifying dialogue population, or implementing two-way communication.",
       "repo": "5dlabs/cto",
@@ -353814,6 +354786,18 @@
       "stars": 0,
       "install": "5dlabs/cto/.factory/skills/linear-agent-api",
       "source": "github.com/5dlabs/cto"
+    },
+    {
+      "name": "linear-automation",
+      "description": "Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/linear-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/linear-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "linear-claude-skill",
@@ -354294,6 +355278,18 @@
       "stars": 0,
       "install": "xavierfuentes/xavierfuentes.com/.claude/skills/linkedin/SKILL.md",
       "source": "github.com/xavierfuentes/xavierfuentes.com"
+    },
+    {
+      "name": "linkedin-automation",
+      "description": "Automate LinkedIn tasks via Rube MCP (Composio): create posts, manage profile, company info, comments, and image uploads. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/linkedin-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/linkedin-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "linkedin-content",
@@ -365816,6 +366812,18 @@
       "source": "github.com/IvanCampos/agents"
     },
     {
+      "name": "mailchimp-automation",
+      "description": "Automate Mailchimp email marketing including campaigns, audiences, subscribers, segments, and analytics via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/mailchimp-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/mailchimp-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "mailgun",
       "description": "Comprehensive assistance with mailgun",
       "repo": "enuno/claude-command-and-control",
@@ -366186,6 +367194,18 @@
       "stars": 0,
       "install": "mauromedda/agent-toolkit/skills/make",
       "source": "github.com/mauromedda/agent-toolkit"
+    },
+    {
+      "name": "make-automation",
+      "description": "Automate Make (Integromat) tasks via Rube MCP (Composio): operations, enums, language and timezone lookups. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/make-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/make-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "make-commit",
@@ -374622,6 +375642,18 @@
       "stars": 0,
       "install": "claudiodearaujo/IzaCenter/.gemini/skills/mcp-builder/SKILL.md",
       "source": "github.com/claudiodearaujo/IzaCenter"
+    },
+    {
+      "name": "mcp-builder",
+      "description": "Build MCP servers in Python with FastMCP. Workflow: define tools and resources, build server, test locally, deploy to FastMCP Cloud or Docker. Use when creating MCP servers, exposing tools/resources/p",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/mcp-builder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/mcp-builder/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "mcp-builder",
@@ -384200,6 +385232,18 @@
       "source": "github.com/MicrosoftDocs/mcp"
     },
     {
+      "name": "microsoft-teams-automation",
+      "description": "Automate Microsoft Teams tasks via Rube MCP (Composio): send messages, manage channels, create meetings, handle chats, and search messages. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/microsoft-teams-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/microsoft-teams-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "middleware-patterns",
       "description": "Next.js middleware runs before every request. StepLeague uses it for auth protection and redirects.",
       "repo": "vassovass/scl-v3",
@@ -384474,6 +385518,18 @@
       "stars": 0,
       "install": "Edgame2/castiel2/.cursor/skills/migrate-service-to-container/SKILL.md",
       "source": "github.com/Edgame2/castiel2"
+    },
+    {
+      "name": "migrate-to-plugin-framework",
+      "description": "This skill should be used when migrating Terraform provider data sources or resources from hashicorp/terraform-plugin-sdk/v2 to hashicorp/terraform-plugin-framework. Trigger phrases include \"migrate t",
+      "repo": "burythehammer/claude-code-plugins",
+      "path": "plugins/terraform-migration/skills/migrate-to-plugin-framework/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "burythehammer/claude-code-plugins/plugins/terraform-migration/skills/migrate-to-plugin-framework/SKILL.md",
+      "source": "github.com/burythehammer/claude-code-plugins"
     },
     {
       "name": "migrate-to-skills",
@@ -385988,6 +387044,18 @@
       "source": "github.com/vamseeachanta/workspace-hub"
     },
     {
+      "name": "miro-automation",
+      "description": "Automate Miro tasks via Rube MCP (Composio): boards, items, sticky notes, frames, sharing, connectors. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/miro-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/miro-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "misc",
       "description": "阮一峰的网络日志",
       "repo": "yihuaxiang/ossblog",
@@ -386574,6 +387642,18 @@
       "stars": 0,
       "install": "Daisuke134/anicca.ai/.codex/skills/mixpanel-automation/SKILL.md",
       "source": "github.com/Daisuke134/anicca.ai"
+    },
+    {
+      "name": "mixpanel-automation",
+      "description": "Automate Mixpanel tasks via Rube MCP (Composio): events, segmentation, funnels, cohorts, user profiles, JQL queries. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/mixpanel-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/mixpanel-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "mjml-email-templates",
@@ -419220,6 +420300,18 @@
       "source": "github.com/AztecProtocol/aztec-packages"
     },
     {
+      "name": "noise-modeler",
+      "description": "Quantum noise modeling skill for simulation and hardware characterization",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/domains/science/quantum-computing/skills/noise-modeler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/science/quantum-computing/skills/noise-modeler/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "noise-settings",
       "description": "Terrain generation and noise settings customization guide",
       "repo": "ksoichiro/ChronoDawn",
@@ -420766,6 +421858,18 @@
       "stars": 0,
       "install": "aAAaqwq/AGI-Super-Skills/skills/misc/notion-automation/SKILL.md",
       "source": "github.com/aAAaqwq/AGI-Super-Skills"
+    },
+    {
+      "name": "notion-automation",
+      "description": "Automate Notion tasks via Rube MCP (Composio): pages, databases, blocks, comments, users. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/notion-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/notion-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "notion-cms",
@@ -437676,6 +438780,30 @@
       "source": "github.com/swiffc/PV_BOT"
     },
     {
+      "name": "outlook-automation",
+      "description": "Automate Outlook tasks via Rube MCP (Composio): emails, calendar, contacts, folders, attachments. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/outlook-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/outlook-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
+      "name": "outlook-calendar-automation",
+      "description": "Automate Outlook Calendar tasks via Rube MCP (Composio): create events, manage attendees, find meeting times, and handle invitations. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/outlook-calendar-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/outlook-calendar-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "outpost",
       "description": "Sets up and configures Hookdeck Outpost for outbound event delivery to customer endpoints. Use when sending webhooks to customers, configuring delivery destinations like HTTP, SQS, RabbitMQ, Pub/Sub, ",
       "repo": "hookdeck/agent-skills",
@@ -439330,6 +440458,18 @@
       "stars": 0,
       "install": "tuannvm/pagent/.claude/skills/pagent/SKILL.md",
       "source": "github.com/tuannvm/pagent"
+    },
+    {
+      "name": "pagerduty-automation",
+      "description": "Automate PagerDuty tasks via Rube MCP (Composio): manage incidents, services, schedules, escalation policies, and on-call rotations. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/pagerduty-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/pagerduty-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "pages",
@@ -448800,6 +449940,18 @@
       "source": "github.com/pymc-labs/CausalPy"
     },
     {
+      "name": "pericope-delimitation",
+      "description": "Use when validating whether a biblical passage constitutes a coherent discourse unit. Use when user asks to check passage boundaries, evaluate if a text range is a natural pericope, or needs to know i",
+      "repo": "davebream/claude-of-alexandria",
+      "path": "plugins/claude-of-alexandria/skills/pericope-delimitation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davebream/claude-of-alexandria/plugins/claude-of-alexandria/skills/pericope-delimitation/SKILL.md",
+      "source": "github.com/davebream/claude-of-alexandria"
+    },
+    {
       "name": "perigon-agent",
       "description": "Pointers for Copilot/agents to apply Perigon conventions",
       "repo": "aiskillstore/marketplace",
@@ -452818,6 +453970,18 @@
       "stars": 0,
       "install": "Andrejones92/canifi-life-os/skills/pipedrive/SKILL.md",
       "source": "github.com/Andrejones92/canifi-life-os"
+    },
+    {
+      "name": "pipedrive-automation",
+      "description": "Automate Pipedrive CRM operations including deals, contacts, organizations, activities, notes, and pipeline management via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/pipedrive-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/pipedrive-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "pipeline",
@@ -463189,7 +464353,7 @@
     },
     {
       "name": "port-plugin",
-      "description": "Converts Agent Alchemy plugins into formats compatible with other AI coding platforms.\nUses an extensible adapter framework, platform research, and interactive conversion workflows.\nMVP target: OpenCo",
+      "description": "Converts Agent Alchemy plugins into formats compatible with other AI coding platforms",
       "repo": "sequenzia/agent-alchemy",
       "path": "claude/plugin-tools/skills/port-plugin/SKILL.md",
       "branch": "main",
@@ -465304,6 +466468,18 @@
       "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
+      "name": "posthog-automation",
+      "description": "Automate PostHog tasks via Rube MCP (Composio): events, feature flags, projects, user profiles, annotations. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/posthog-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/posthog-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "posthog-ci-integration",
       "description": "Configure PostHog CI/CD integration with GitHub Actions and testing.\nUse when setting up automated testing, configuring CI pipelines,\nor integrating PostHog tests into your build process.\nTrigger with",
       "repo": "jeremylongshore/claude-code-plugins-plus-skills",
@@ -465638,6 +466814,18 @@
       "stars": 0,
       "install": "manastalukdar/claude-devstudio/skills/postman-convert/SKILL.md",
       "source": "github.com/manastalukdar/claude-devstudio"
+    },
+    {
+      "name": "postmark-automation",
+      "description": "Automate Postmark email delivery tasks via Rube MCP (Composio): send templated emails, manage templates, monitor delivery stats and bounces. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/postmark-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/postmark-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "postmark-webhooks",
@@ -486319,6 +487507,18 @@
       "name": "pyhealth",
       "description": "Comprehensive healthcare AI toolkit for developing, testing, and deploying machine learning models with clinical data. This skill should be used when working with electronic health records (EHR), clin",
       "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/pyhealth/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/pyhealth/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "pyhealth",
+      "description": "Comprehensive healthcare AI toolkit for developing, testing, and deploying machine learning models with clinical data. This skill should be used when working with electronic health records (EHR), clin",
+      "repo": "aiskillstore/marketplace",
       "path": "skills/davila7/pyhealth/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -496730,6 +497930,18 @@
       "stars": 0,
       "install": "unknown/rag-exploitation",
       "source": "local"
+    },
+    {
+      "name": "rag-hybrid-search",
+      "description": "Hybrid search combining semantic and keyword retrieval for RAG pipelines. Implement BM25 + dense vector search with fusion strategies.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/ai-agents-conversational/skills/rag-hybrid-search/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/ai-agents-conversational/skills/rag-hybrid-search/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "rag-implementation",
@@ -507592,6 +508804,18 @@
       "source": "github.com/alinaqi/claude-bootstrap"
     },
     {
+      "name": "reddit-automation",
+      "description": "Automate Reddit tasks via Rube MCP (Composio): search subreddits, create posts, manage comments, and browse top content. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/reddit-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/reddit-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "reddit-commenter",
       "description": "A skill for writing natural and valuable comments on Reddit communities. Includes the complete workflow from subreddit exploration, comment writing, review, posting, to tracking.",
       "repo": "rokpiy/auto-commenter",
@@ -512416,6 +513640,18 @@
       "source": "github.com/bivex/loreSystem"
     },
     {
+      "name": "reload",
+      "description": "Treat the current session and auto-resume in a new terminal window.",
+      "repo": "Ruya-AI/cozempic",
+      "path": "plugin/skills/reload/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Ruya-AI/cozempic/plugin/skills/reload/SKILL.md",
+      "source": "github.com/Ruya-AI/cozempic"
+    },
+    {
       "name": "rem-sleep-skill",
       "description": "Memory consolidation and defragmentation for long-term memory maintenance. Use when asked to consolidate memories, defrag memory, run REM sleep, clean up memory files, or process session logs into dur",
       "repo": "stewnight/rem-sleep-skill",
@@ -515966,6 +517202,18 @@
       "stars": 0,
       "install": "byteworthy/Upstream/.agents/skills/request-body-validator/SKILL.md",
       "source": "github.com/byteworthy/Upstream"
+    },
+    {
+      "name": "request-debugger",
+      "description": "HTTP request/response debugging and inspection tools",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/request-debugger/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/sdk-platform-development/skills/request-debugger/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "request-design-fix",
@@ -535436,6 +536684,18 @@
       "source": "github.com/Andrejones92/canifi-life-os"
     },
     {
+      "name": "salesforce-automation",
+      "description": "Automate Salesforce tasks via Rube MCP (Composio): leads, contacts, accounts, opportunities, SOQL queries. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/salesforce-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/salesforce-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "salesforce-crm-ops",
       "description": "Operate Salesforce as the VC associate CRM: authenticate via OAuth, query with SOQL, upsert Leads/Accounts, create Opportunities, and log Activities/Tasks for dealflow and portfolio support. Includes ",
       "repo": "evalops/open-associate-skills",
@@ -550496,6 +551756,18 @@
       "source": "github.com/Orchestra-Research/AI-Research-SKILLs"
     },
     {
+      "name": "segment-automation",
+      "description": "Automate Segment tasks via Rube MCP (Composio): track events, identify users, manage groups, page views, aliases, batch operations. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/segment-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/segment-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "segment-cdp",
       "description": "Expert patterns for Segment Customer Data Platform including Analytics.js, server-side tracking, tracking plans with Protocols, identity resolution, destinations configuration, and data governance bes",
       "repo": "AxelMrak/ai",
@@ -551394,6 +552666,18 @@
       "stars": 0,
       "install": "mgd34msu/goodvibes-gemini/skills/sendgrid/SKILL.md",
       "source": "github.com/mgd34msu/goodvibes-gemini"
+    },
+    {
+      "name": "sendgrid-automation",
+      "description": "Automate SendGrid email operations including sending emails, managing contacts/lists, sender identities, templates, and analytics via Rube MCP (Composio). Always search tools first for current schemas",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/sendgrid-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/sendgrid-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "sendgrid-email",
@@ -554514,6 +555798,18 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/cleanexpo/seo-leak/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "seo-local-business",
+      "description": "Generate complete SEO setup for local business websites — HTML head tags, JSON-LD LocalBusiness schema, robots.txt, sitemap.xml. Australian-optimised with +61 phone, ABN, suburb patterns.",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/seo-local-business/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/seo-local-business/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "seo-lookup",
@@ -558848,6 +560144,18 @@
       "source": "github.com/ryanthedev/code-foundations"
     },
     {
+      "name": "setup-auth",
+      "description": "This skill should be used when the user asks to \"set up authentication\", \"add login\", \"add logout\", \"configure Entra ID\", \"set up Azure AD auth\", \"add Microsoft login\", \"enable authentication\", \"set u",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/power-pages/skills/setup-auth/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/power-pages/skills/setup-auth/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills"
+    },
+    {
       "name": "setup-batch-job-workers",
       "description": "Sets up scheduled batch jobs via RabbitMQ following ModuleImplementationGuide.md §9.6. Creates BatchJobScheduler (node-cron, publish workflow.job.trigger) in workflow-orchestrator and BatchJobWorker (",
       "repo": "Edgame2/castiel2",
@@ -558918,6 +560226,18 @@
       "stars": 0,
       "install": "adenhq/hive/.claude/skills/setup-credentials/SKILL.md",
       "source": "github.com/adenhq/hive"
+    },
+    {
+      "name": "setup-datamodel",
+      "description": "This skill should be used when the user asks to \"create Dataverse tables\", \"set up the data model\", \"setup dataverse\", \"create tables for my site\", \"setup dataverse schema\", \"create the database\", \"bu",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/power-pages/skills/setup-datamodel/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/power-pages/skills/setup-datamodel/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills"
     },
     {
       "name": "setup-deps",
@@ -560214,6 +561534,18 @@
       "stars": 0,
       "install": "SlanyCukr/riot-api-project/.claude/skills/frontend/shadcn-ui/SKILL.md",
       "source": "github.com/SlanyCukr/riot-api-project"
+    },
+    {
+      "name": "shadcn-ui",
+      "description": "Install and configure shadcn/ui components for React projects. Guides component selection, installation order, dependency management, customisation with semantic tokens, and common UI recipes (forms, ",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/shadcn-ui/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/shadcn-ui/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "shadcn-ui",
@@ -563106,6 +564438,18 @@
       "stars": 0,
       "install": "alinaqi/claude-bootstrap/skills/shopify-apps/SKILL.md",
       "source": "github.com/alinaqi/claude-bootstrap"
+    },
+    {
+      "name": "shopify-automation",
+      "description": "Automate Shopify tasks via Rube MCP (Composio): products, orders, customers, inventory, collections. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/shopify-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/shopify-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "shopify-billing",
@@ -568065,7 +569409,7 @@
     },
     {
       "name": "skill-creator",
-      "description": "Design effective Claude Code skills with optimal descriptions, progressive disclosure, and error prevention patterns. Covers freedom levels, token efficiency, and quality standards.\n\nUse when: creatin",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workfl",
       "repo": "jezweb/claude-skills",
       "path": "skills/skill-creator/SKILL.md",
       "branch": "main",
@@ -574629,7 +575973,7 @@
     },
     {
       "name": "slack",
-      "description": "Slack workspace integration: 8 on-demand scripts (post, read, delete, search, react, upload, channels, users) + Session Bridge (connect any Claude Code session to Slack via background listener + inbox",
+      "description": "Slack workspace integration: 7 on-demand scripts (post, read, search, react, upload, channels, users) + Session Bridge (connect any Claude Code session to Slack via background listener + inbox.jsonl).",
       "repo": "tdimino/claude-code-minoan",
       "path": "skills/integration-automation/slack/SKILL.md",
       "branch": "main",
@@ -588884,6 +590228,18 @@
       "source": "github.com/sendaifun/skills"
     },
     {
+      "name": "square-automation",
+      "description": "Automate Square tasks via Rube MCP (Composio): payments, orders, invoices, locations. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/square-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/square-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "squared-package",
       "description": "Critical architecture knowledge for the squared component library package. Use this skill when working on squared package components, troubleshooting build/transpilation issues, or setting up apps to ",
       "repo": "lsst-sqre/squareone",
@@ -596252,6 +597608,18 @@
       "source": "github.com/DecisioNaut/skill-smith"
     },
     {
+      "name": "stripe-automation",
+      "description": "Automate Stripe tasks via Rube MCP (Composio): customers, charges, subscriptions, invoices, products, refunds. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/stripe-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/stripe-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "stripe-best-practices",
       "description": "Best practices for building a Stripe integrations",
       "repo": "w3bsuki/amazong",
@@ -599948,6 +601316,18 @@
       "source": "github.com/jgtolentino/insightpulse-odoo"
     },
     {
+      "name": "supabase-automation",
+      "description": "Automate Supabase database queries, table management, project administration, storage, edge functions, and SQL execution via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/supabase-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/supabase-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "supabase-ci-integration",
       "description": "Configure Supabase CI/CD integration with GitHub Actions and testing.\nUse when setting up automated testing, configuring CI pipelines,\nor integrating Supabase tests into your build process.\nTrigger wi",
       "repo": "NovaAI-innovation/Infinite-Agency",
@@ -602576,6 +603956,18 @@
       "source": "github.com/Brmbobo/Web2podcast"
     },
     {
+      "name": "swagger-ui-deployer",
+      "description": "Deploy interactive API documentation using Swagger UI with custom branding",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/software-architecture/skills/swagger-ui-deployer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/software-architecture/skills/swagger-ui-deployer/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
+    },
+    {
       "name": "swan-design",
       "description": "Craft elegant technical specifications with ASCII artistry, flow diagrams, and the Grove voice. The swan glides with purpose—vision first, then form, then perfection. Use when creating specs, reviewin",
       "repo": "AutumnsGrove/GroveEngine",
@@ -604230,6 +605622,18 @@
       "stars": 0,
       "install": "audunstrand/status-app/.github/skills/switch-persona",
       "source": "github.com/audunstrand/status-app"
+    },
+    {
+      "name": "switch-sdk",
+      "description": "Nintendo Switch SDK skill for Joy-Con features.",
+      "repo": "a5c-ai/babysitter",
+      "path": "plugins/babysitter/skills/babysit/process/specializations/game-development/skills/switch-sdk/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/game-development/skills/switch-sdk/SKILL.md",
+      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "switchai-architect",
@@ -607760,6 +609164,18 @@
       "source": "github.com/Fancu1/dotfile"
     },
     {
+      "name": "tailored-resume-generator",
+      "description": "Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/tailored-resume-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/tailored-resume-generator/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "tailscale-file-transfer",
       "description": "Tailscale mesh VPN file transfer with open games semantics (play/coplay)",
       "repo": "plurigrid/asi",
@@ -608430,6 +609846,18 @@
       "stars": 0,
       "install": "enuno/claude-command-and-control/skills/tailwind-skill/SKILL.md",
       "source": "github.com/enuno/claude-command-and-control"
+    },
+    {
+      "name": "tailwind-theme-builder",
+      "description": "Set up Tailwind v4 with shadcn/ui themed UI. Workflow: install dependencies, configure CSS variables with @theme inline, set up dark mode, verify. Use when initialising React projects with Tailwind v4",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/tailwind-theme-builder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/tailwind-theme-builder/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "tailwind-turbopack",
@@ -616976,6 +618404,18 @@
       "source": "github.com/Kjdragan/universal_agent"
     },
     {
+      "name": "telegram-automation",
+      "description": "Automate Telegram tasks via Rube MCP (Composio): send messages, manage chats, share photos/documents, and handle bot commands. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/telegram-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/telegram-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "telegram-bot",
       "description": "Telegram bot komutlari ve handler referansi. Use when working with Telegram bot commands, callbacks, or approval workflows.",
       "repo": "olivenet-iot/olivenet-social-bot",
@@ -618006,6 +619446,18 @@
       "stars": 0,
       "install": "huydepzai121/skill/.claude/skills/template-skill/SKILL.md",
       "source": "github.com/huydepzai121/skill"
+    },
+    {
+      "name": "template-skill",
+      "description": "Replace with description of the skill and when Claude should use it.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/template-skill/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/template-skill/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "template-skill",
@@ -630986,6 +632438,18 @@
     {
       "name": "tiktok-automation",
       "description": "Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user profiles/stats. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/tiktok-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/tiktok-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
+      "name": "tiktok-automation",
+      "description": "Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user profiles/stats. Always search tools first for current schemas.",
       "repo": "Daisuke134/anicca.ai",
       "path": ".codex/skills/tiktok-automation/SKILL.md",
       "branch": "main",
@@ -632962,6 +634426,18 @@
       "stars": 0,
       "install": "vamseeachanta/digitalmodel/.claude/skills/productivity/todoist-api/SKILL.md",
       "source": "github.com/vamseeachanta/digitalmodel"
+    },
+    {
+      "name": "todoist-automation",
+      "description": "Automate Todoist task management, projects, sections, filtering, and bulk operations via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/todoist-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/todoist-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "todoist-cli",
@@ -638076,6 +639552,18 @@
       "source": "github.com/johnlindquist/script-kit-next"
     },
     {
+      "name": "treat",
+      "description": "Prune bloated session with a prescription. Removes progress ticks, stale reads, duplicate content, and more.",
+      "repo": "Ruya-AI/cozempic",
+      "path": "plugin/skills/treat/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Ruya-AI/cozempic/plugin/skills/treat/SKILL.md",
+      "source": "github.com/Ruya-AI/cozempic"
+    },
+    {
       "name": "treatment",
       "description": "Produce a treatment note that combines diagnosis, confidence, supporting\nevidence, alternative explanations, and proposed treatment options.\nCreates an artifact, not execution.\n",
       "repo": "JordanGunn/skills",
@@ -638914,6 +640402,18 @@
       "stars": 0,
       "install": "vamseeachanta/workspace-hub/.claude/skills/productivity/trello-api",
       "source": "github.com/vamseeachanta/workspace-hub"
+    },
+    {
+      "name": "trello-automation",
+      "description": "Automate Trello boards, cards, and workflows via Rube MCP (Composio). Create cards, manage lists, assign members, and search across boards programmatically.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/trello-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/trello-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "trello-manager",
@@ -641054,6 +642554,18 @@
     {
       "name": "turborepo",
       "description": "Turborepo monorepo build system guidance. Triggers on: turbo.json, task pipelines,\ndependsOn, caching, remote cache, the \"turbo\" CLI, --filter, --affected, CI optimization, environment\nvariables, inte",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/antfu/turborepo/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/antfu/turborepo/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "turborepo",
+      "description": "Turborepo monorepo build system guidance. Triggers on: turbo.json, task pipelines,\ndependsOn, caching, remote cache, the \"turbo\" CLI, --filter, --affected, CI optimization, environment\nvariables, inte",
       "repo": "fellipeutaka/leon",
       "path": "skills/turborepo/SKILL.md",
       "branch": "main",
@@ -641818,6 +643330,18 @@
       "stars": 0,
       "install": "ai-wes/glassbox-operator/awesome-claude-skills/twitter-algorithm-optimizer",
       "source": ""
+    },
+    {
+      "name": "twitter-algorithm-optimizer",
+      "description": "Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit user tweets to improve engagement and visibility based on how the recommendation system r",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/twitter-algorithm-optimizer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/twitter-algorithm-optimizer/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "twitter-algorithm-optimizer",
@@ -652141,7 +653665,7 @@
     },
     {
       "name": "update-ported-plugin",
-      "description": "Updates previously-ported plugins when source plugins change or the target platform evolves.\nDetects source diffs and platform changes, applies incremental updates, and refreshes metadata.\n",
+      "description": "Updates previously-ported plugins when source plugins change or the target platform evolves",
       "repo": "sequenzia/agent-alchemy",
       "path": "claude/plugin-tools/skills/update-ported-plugin/SKILL.md",
       "branch": "main",
@@ -657841,6 +659365,18 @@
     },
     {
       "name": "ux-audit",
+      "description": "Run UX walkthroughs and QA sweeps on live web apps using browser automation. Walks through apps as a real user, flags friction points and usability issues, tests CRUD operations, and produces ranked a",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/ux-audit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/ux-audit/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "ux-audit",
       "description": "Perform comprehensive UX audits on pages, components, or features. Use when the user asks to \"audit UX\", \"review usability\", \"evaluate the interface\", \"UX review\", or wants a systematic evaluation of ",
       "repo": "aiskillstore/marketplace",
       "path": "skills/dami-randle/ux-audit/SKILL.md",
@@ -660037,7 +661573,7 @@
     },
     {
       "name": "validate-adapter",
-      "description": "Validates adapter files against live platform documentation to detect stale mappings,\nmissing features, and outdated version information. Can optionally apply updates in-place.\n",
+      "description": "Validates adapter files against live platform documentation to detect stale mappings,missing features, and outdated version information",
       "repo": "sequenzia/agent-alchemy",
       "path": "claude/plugin-tools/skills/validate-adapter/SKILL.md",
       "branch": "main",
@@ -663442,6 +664978,18 @@
       "stars": 0,
       "install": "ADLenehan/battery/.claude/skills/vercel-api",
       "source": "github.com/ADLenehan/battery"
+    },
+    {
+      "name": "vercel-automation",
+      "description": "Automate Vercel tasks via Rube MCP (Composio): manage deployments, domains, DNS, env vars, projects, and teams. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/vercel-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/vercel-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "vercel-blob",
@@ -670740,6 +672288,18 @@
       "source": "github.com/enoch-robinson/agent-skill-collection"
     },
     {
+      "name": "vite-flare-starter",
+      "description": "Scaffold a full-stack Cloudflare app from vite-flare-starter — React 19, Hono, D1+Drizzle, better-auth, Tailwind v4+shadcn/ui, TanStack Query, R2, Workers AI. Run setup.sh to clone, configure, and dep",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/vite-flare-starter/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/vite-flare-starter/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "vite-migration",
       "description": "详细记录了大型 Vue 项目从 Webpack 迁移到 Vite 的完整步骤，包括别名配置、环境变量处理和 CommonJS 兼容性问题的解决。",
       "repo": "TencentBlueKing/bk-bcs",
@@ -677722,6 +679282,30 @@
       "source": "github.com/oimiragieo/agent-studio"
     },
     {
+      "name": "web-design-methodology",
+      "description": "Universal web design implementation methodology — BEM, responsive, accessibility, CSS architecture, spacing systems, dark mode. The HOW of building production-grade HTML/CSS.",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/web-design-methodology/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/web-design-methodology/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "web-design-patterns",
+      "description": "Design patterns for website sections — heroes, cards, CTAs, trust signals, testimonials. Principle-based patterns that avoid AI-generated aesthetics. Pair with web-design-methodology for implementatio",
+      "repo": "jezweb/claude-skills",
+      "path": "skills/web-design-patterns/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/skills/web-design-patterns/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "web-design-reviewer",
       "description": "This skill enables visual inspection of websites running locally or remotely to identify and fix design issues. Triggers on requests like \"review website design\", \"check the UI\", \"fix the layout\", \"fi",
       "repo": "HelixDevelopment/HelixAgent",
@@ -682304,6 +683888,18 @@
       "stars": 0,
       "install": "TaylorHuston/local-life-manager/.claude/skills/whats-next/SKILL.md",
       "source": "github.com/TaylorHuston/local-life-manager"
+    },
+    {
+      "name": "whatsapp-automation",
+      "description": "Automate WhatsApp Business tasks via Rube MCP (Composio): send messages, manage templates, upload media, and handle contacts. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/whatsapp-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/whatsapp-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "whatsapp-flows",
@@ -690538,6 +692134,18 @@
       "source": "github.com/openclaw/skills"
     },
     {
+      "name": "wrike-automation",
+      "description": "Automate Wrike project management via Rube MCP (Composio): create tasks/folders, manage projects, assign work, and track progress. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/wrike-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/wrike-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "write-action",
       "description": "Write server actions following the Epic architecture patterns. Use when creating server-side logic for behaviors, including authentication, validation, and model calls. Triggers on \"create an action\",",
       "repo": "coeus-ventures/epic-web",
@@ -695771,6 +697379,18 @@
     },
     {
       "name": "xlsx",
+      "description": "Spreadsheet toolkit (.xlsx/.csv). Create/edit with formulas/formatting, analyze data, visualization, recalculate formulas, for spreadsheet processing and analysis.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/xlsx/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/xlsx/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "xlsx",
       "description": "Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv",
       "repo": "huydepzai121/skill",
       "path": ".claude/skills/xlsx/SKILL.md",
@@ -697138,6 +698758,18 @@
       "source": "github.com/haniakrim21/everything-claude-code"
     },
     {
+      "name": "youtube-automation",
+      "description": "Automate YouTube tasks via Rube MCP (Composio): upload videos, manage playlists, search content, get analytics, and handle comments. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/youtube-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/youtube-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "youtube-catchup",
       "description": "Fetch and summarize latest videos from priority YouTube channels. Creates notes with transcripts summarized as bullet points. Use to catch up on subscriptions without watching everything. Triggers on ",
       "repo": "TaylorHuston/local-life-manager",
@@ -698386,6 +700018,18 @@
       "source": "github.com/Andrejones92/canifi-life-os"
     },
     {
+      "name": "zendesk-automation",
+      "description": "Automate Zendesk tasks via Rube MCP (Composio): tickets, users, organizations, replies. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/zendesk-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/zendesk-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "zenith-ui",
       "description": "Specialized in frontend development with Zenith, Vue 3, and Inertia.js. Trigger this for UI components, page layouts, and styling.",
       "repo": "gravito-framework/gravito",
@@ -699298,6 +700942,18 @@
       "source": "github.com/Andrejones92/canifi-life-os"
     },
     {
+      "name": "zoho-crm-automation",
+      "description": "Automate Zoho CRM tasks via Rube MCP (Composio): create/update records, search contacts, manage leads, and convert leads. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/zoho-crm-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/zoho-crm-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "zola-blog",
       "description": "This skill should be used when publishing Vietnamese Obsidian notes to a Zola blog. It converts Vietnamese content to English, optimizes writing style following strict anti-AI-detection guidelines, an",
       "repo": "nguyendinhquocx/code-ai",
@@ -699332,6 +700988,18 @@
       "stars": 0,
       "install": "YPYT1/All-skills/skills/antigravity-awesome-skills/zoom-automation/SKILL.md",
       "source": "github.com/YPYT1/All-skills"
+    },
+    {
+      "name": "zoom-automation",
+      "description": "Automate Zoom meeting creation, management, recordings, webinars, and participant tracking via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/zoom-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/zoom-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "zotero",

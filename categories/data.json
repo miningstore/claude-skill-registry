@@ -1,7 +1,7 @@
 {
   "category": "data",
-  "count": 9230,
-  "updated_at": "2026-02-18T01:50:04.227243Z",
+  "count": 9228,
+  "updated_at": "2026-02-19T01:49:25.206305Z",
   "skills": [
     {
       "name": "electron-chromium-upgrade-electron-electron",
@@ -28941,18 +28941,6 @@
       "stars": 0,
       "install": "luohaha/oh-my-skills/skills/code-commenter",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "code-coverage",
-      "description": "Multi-language code coverage analysis, reporting, and quality gate enforcement",
-      "repo": "a5c-ai/babysitter",
-      "path": "plugins/babysitter/skills/babysit/process/specializations/qa-testing-automation/skills/code-coverage/SKILL.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/qa-testing-automation/skills/code-coverage/SKILL.md",
-      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "code-debug",
@@ -61323,18 +61311,6 @@
       "stars": 0,
       "install": "nodnarbnitram/claude-code-extensions/.claude/skills/kubernetes-operations/SKILL.md",
       "source": "github.com/nodnarbnitram/claude-code-extensions"
-    },
-    {
-      "name": "kubernetes-ops",
-      "description": "Deep integration with Kubernetes clusters for deployments, debugging, and operations. Execute kubectl commands, analyze pod logs/events/resources, generate and validate manifests, and debug cluster is",
-      "repo": "a5c-ai/babysitter",
-      "path": "plugins/babysitter/skills/babysit/process/specializations/devops-sre-platform/skills/kubernetes-ops/SKILL.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/devops-sre-platform/skills/kubernetes-ops/SKILL.md",
-      "source": "github.com/a5c-ai/babysitter"
     },
     {
       "name": "kumo-assistant",

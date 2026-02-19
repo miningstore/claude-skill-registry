@@ -1,7 +1,7 @@
 {
   "category": "development",
-  "count": 12321,
-  "updated_at": "2026-02-18T01:50:03.998301Z",
+  "count": 12320,
+  "updated_at": "2026-02-19T01:49:25.000455Z",
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -5805,18 +5805,6 @@
       "tags": [],
       "stars": 114,
       "install": "aiskillstore/marketplace/skills/c0ntr0lledcha0s/building-agents/SKILL.md",
-      "source": "github.com/aiskillstore/marketplace"
-    },
-    {
-      "name": "denario-aiskillstore-marketplace",
-      "description": "Multiagent AI system for scientific research assistance that automates research workflows from data analysis to publication. This skill should be used when generating research ideas from datasets, dev",
-      "repo": "aiskillstore/marketplace",
-      "path": "skills/k-dense-ai/denario/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 114,
-      "install": "aiskillstore/marketplace/skills/k-dense-ai/denario/SKILL.md",
       "source": "github.com/aiskillstore/marketplace"
     },
     {
