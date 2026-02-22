@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-02-21T01:43:40.264963Z",
-  "total_count": 93740,
+  "updated_at": "2026-02-22T01:48:44.754292Z",
+  "total_count": 93819,
   "skills": [
     {
       "name": "create-pr-n8n-io-n8n",
@@ -125023,6 +125023,42 @@
       "source": "github.com/dorgonman/kano-agent-backlog-skill-demo"
     },
     {
+      "name": "001-polish-and-publish",
+      "description": "/esper:build is the primary implementation skill but has no recovery path when a session is interrupted mid-implementation. A esper:continue skill dovetails into the same flow starting after branch cr",
+      "repo": "sichengchen/esper",
+      "path": ".esper/plans/archived/001-polish-and-publish/009-esper-continue-skill.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/.esper/plans/archived/001-polish-and-publish/009-esper-continue-skill.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
+      "name": "001-polish-and-publish",
+      "description": "Currently the esper workflow has two commit-related commands:",
+      "repo": "sichengchen/esper",
+      "path": ".esper/plans/archived/001-polish-and-publish/006-esper-done-skill.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/.esper/plans/archived/001-polish-and-publish/006-esper-done-skill.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
+      "name": "001-polish-and-publish",
+      "description": "The current workflow requires manual intervention between each plan: run /esper:build, then /esper:commit, then /esper:ship, then repeat for the next plan. For phases with many small plans, this is re",
+      "repo": "sichengchen/esper",
+      "path": ".esper/plans/archived/001-polish-and-publish/010-esper-yolo-skill.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/.esper/plans/archived/001-polish-and-publish/010-esper-yolo-skill.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
       "name": "00_Meta_Dispatcher",
       "description": "PRD 驱动的任务调度与技能管理专家。接收完整 PRD/需求文档，负责拆解业务、选择技术栈、路由到合适的专业 Skill，并维护从方案到落地的全流程。",
       "repo": "boshi-xixixi/TraeSkill",
@@ -193254,6 +193290,18 @@
       "source": "github.com/aiskillstore/marketplace"
     },
     {
+      "name": "architect",
+      "description": "Analyze system architecture, module structure, API contracts, data models, and code patterns. Use when designing systems, reviewing module boundaries, evaluating API designs, analyzing data models, ch",
+      "repo": "joaquimscosta/arkhe-claude-plugins",
+      "path": "plugins/roadmap/skills/architect/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joaquimscosta/arkhe-claude-plugins/plugins/roadmap/skills/architect/SKILL.md",
+      "source": "github.com/joaquimscosta/arkhe-claude-plugins"
+    },
+    {
       "name": "architect-agent",
       "description": "Coordinates planning, delegation, and evaluation across architect and code agent workspaces. Use when asked to \"write instructions for code agent\", \"initialize architect workspace\", \"grade code agent ",
       "repo": "SpillwaveSolutions/code_agent_context_hooks",
@@ -209853,6 +209901,18 @@
       "source": "github.com/planetaryescape/blah.chat"
     },
     {
+      "name": "auto-run",
+      "description": "Autonomous orchestrator loop - dispatches, reconciles, repeats until all tasks done",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/auto-run/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/auto-run/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
+    },
+    {
       "name": "auto-save-tips",
       "description": "Automatically save session tips when user provides important feedback or corrections",
       "repo": "lambdalisue/dotfiles",
@@ -214147,6 +214207,54 @@
       "stars": 0,
       "install": "HouseGarofalo/claude-code-base/.claude/skills/aws-lambda",
       "source": "github.com/HouseGarofalo/claude-code-base"
+    },
+    {
+      "name": "aws-lambda-java-integration",
+      "description": "Provides AWS Lambda integration patterns for Java with cold start optimization. Use when deploying Java functions to AWS Lambda, choosing between Micronaut and Raw Java approaches, optimizing cold sta",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-java/skills/aws-lambda-java-integration/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-java/skills/aws-lambda-java-integration/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
+      "name": "aws-lambda-php-integration",
+      "description": "Provides AWS Lambda integration patterns for PHP with Symfony using the Bref framework. Use when deploying PHP/Symfony applications to AWS Lambda, optimizing cold starts, configuring API Gateway integ",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-php/skills/aws-lambda-php-integration/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-php/skills/aws-lambda-php-integration/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
+      "name": "aws-lambda-python-integration",
+      "description": "Provides AWS Lambda integration patterns for Python with cold start optimization. Use when deploying Python functions to AWS Lambda, choosing between AWS Chalice and raw Python approaches, optimizing ",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-python/skills/aws-lambda-python-integration/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-python/skills/aws-lambda-python-integration/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
+      "name": "aws-lambda-typescript-integration",
+      "description": "Provides AWS Lambda integration patterns for TypeScript with cold start optimization. Use when deploying TypeScript functions to AWS Lambda, choosing between NestJS framework and raw TypeScript approa",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/aws-lambda-typescript-integration/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/aws-lambda-typescript-integration/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
     },
     {
       "name": "aws-logs-query",
@@ -234641,6 +234749,18 @@
     },
     {
       "name": "better-auth",
+      "description": "Provides Better Auth authentication integration patterns for NestJS backend and Next.js frontend with Drizzle ORM and PostgreSQL. Use when implementing authentication - Setting up Better Auth with Nes",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/better-auth/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/better-auth/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
+      "name": "better-auth",
       "description": "Add authentication with Better Auth (TypeScript). Use for email/password, OAuth providers (Google, GitHub), 2FA/MFA, passkeys/WebAuthn, sessions, RBAC, rate limiting.",
       "repo": "hoanghd218/tranvanhoang.com",
       "path": ".claude/skills/better-auth/SKILL.md",
@@ -243521,6 +243641,54 @@
       "source": "github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-"
     },
     {
+      "name": "bonnard-build-dashboard",
+      "description": "Guide a user through building and deploying a markdown dashboard. Use when user says \"build a dashboard\", \"create a chart\", \"visualize data\", or wants to create a dashboard.",
+      "repo": "meal-inc/bonnard-cli",
+      "path": "src/templates/claude/skills/bonnard-build-dashboard/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "meal-inc/bonnard-cli/src/templates/claude/skills/bonnard-build-dashboard/SKILL.md",
+      "source": "github.com/meal-inc/bonnard-cli"
+    },
+    {
+      "name": "bonnard-design-guide",
+      "description": "Design principles for building semantic layers that work well for AI agents and business users. Use when building views, writing descriptions, or improving agent accuracy.",
+      "repo": "meal-inc/bonnard-cli",
+      "path": "src/templates/claude/skills/bonnard-design-guide/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "meal-inc/bonnard-cli/src/templates/claude/skills/bonnard-design-guide/SKILL.md",
+      "source": "github.com/meal-inc/bonnard-cli"
+    },
+    {
+      "name": "bonnard-get-started",
+      "description": "Guide a user through setting up their first semantic layer after bon init. Use when user says \"get started\", \"what next\", \"help me set up\", or has just run bon init.",
+      "repo": "meal-inc/bonnard-cli",
+      "path": "src/templates/claude/skills/bonnard-get-started/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "meal-inc/bonnard-cli/src/templates/claude/skills/bonnard-get-started/SKILL.md",
+      "source": "github.com/meal-inc/bonnard-cli"
+    },
+    {
+      "name": "bonnard-metabase-migrate",
+      "description": "Guide migration from an existing Metabase instance to a Bonnard semantic layer. Use when user says \"migrate from metabase\", \"import metabase\", \"metabase to semantic layer\", or has Metabase data they w",
+      "repo": "meal-inc/bonnard-cli",
+      "path": "src/templates/claude/skills/bonnard-metabase-migrate/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "meal-inc/bonnard-cli/src/templates/claude/skills/bonnard-metabase-migrate/SKILL.md",
+      "source": "github.com/meal-inc/bonnard-cli"
+    },
+    {
       "name": "boofuzz",
       "description": "Protocol fuzzer script development using boofuzz framework. Use when creating network protocol fuzzers, defining protocol PDUs (Protocol Data Units), writing mutation-based fuzzing scripts, or contrib",
       "repo": "lawless-m/claude-skills",
@@ -245553,6 +245721,18 @@
       "stars": 0,
       "install": "Donchitos/Claude-Code-Game-Studios/.claude/skills/brainstorm/SKILL.md",
       "source": "github.com/Donchitos/Claude-Code-Game-Studios"
+    },
+    {
+      "name": "brainstorm",
+      "description": "Collaborative brainstorming to explore what to build. Interactive Q&A dialogue to refine ideas before planning.",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/brainstorm/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/brainstorm/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
     },
     {
       "name": "brainstorm",
@@ -252594,6 +252774,18 @@
       "stars": 0,
       "install": "duhenri9/wm3_digital/.codex/skills/bug-investigation/SKILL.md",
       "source": "github.com/duhenri9/wm3_digital"
+    },
+    {
+      "name": "bug-killer",
+      "description": "Systematic, hypothesis-driven debugging workflow with triage-based track routing. Use when asked to \"fix this bug\", \"debug this\", \"why is this failing\", \"this is broken\", \"investigate this error\", \"tr",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/dev-tools/skills/bug-killer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/dev-tools/skills/bug-killer/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "bug-new",
@@ -285662,6 +285854,18 @@
       "source": "github.com/gokhanarkan/claude-github-summary"
     },
     {
+      "name": "claude-gladiator",
+      "description": "Continuous learning — hooks observe failures and prompt reflection, sibling synergy deepens analysis with history and tool discovery",
+      "repo": "Vvkmnn/claude-emporium",
+      "path": "plugins/claude-gladiator/skills/claude-gladiator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Vvkmnn/claude-emporium/plugins/claude-gladiator/skills/claude-gladiator/SKILL.md",
+      "source": "github.com/Vvkmnn/claude-emporium"
+    },
+    {
       "name": "claude-guide",
       "description": "Claude Code 설정을 안내합니다. CLAUDE.md, rules, commands, skills, agents 구조와 사용법, \"설정\", \"가이드\", \"헬프\" 요청 시 사용하세요.",
       "repo": "ssiumha/dots",
@@ -285684,6 +285888,18 @@
       "stars": 0,
       "install": "majesticlabs-dev/majestic-marketplace/.claude/skills/claude-headless-mode",
       "source": "github.com/majesticlabs-dev/majestic-marketplace"
+    },
+    {
+      "name": "claude-historian",
+      "description": "Automatic history search — checks past sessions before web research, planning, and debugging, siblings deepen coverage",
+      "repo": "Vvkmnn/claude-emporium",
+      "path": "plugins/claude-historian/skills/claude-historian/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Vvkmnn/claude-emporium/plugins/claude-historian/skills/claude-historian/SKILL.md",
+      "source": "github.com/Vvkmnn/claude-emporium"
     },
     {
       "name": "claude-hook-authoring",
@@ -286576,6 +286792,30 @@
       "source": "github.com/DennisLiuCk/claude-plugin-marketplace"
     },
     {
+      "name": "claude-oracle",
+      "description": "Automatic tool discovery across 17 sources — hooks search before planning and after errors, siblings avoid redundant searches",
+      "repo": "Vvkmnn/claude-emporium",
+      "path": "plugins/claude-oracle/skills/claude-oracle/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Vvkmnn/claude-emporium/plugins/claude-oracle/skills/claude-oracle/SKILL.md",
+      "source": "github.com/Vvkmnn/claude-emporium"
+    },
+    {
+      "name": "claude-orator",
+      "description": "Prompt rhetoric coach — deterministic scoring and restructuring using Anthropic best practices",
+      "repo": "Vvkmnn/claude-emporium",
+      "path": "plugins/claude-orator/skills/claude-orator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Vvkmnn/claude-emporium/plugins/claude-orator/skills/claude-orator/SKILL.md",
+      "source": "github.com/Vvkmnn/claude-emporium"
+    },
+    {
       "name": "claude-permissions",
       "description": "Configure, manage, update and review Claude Code permissions, sandboxing, and tool access. Use when user wants to set up permissions, configure sandboxing, update allowed tools, manage settings.json p",
       "repo": "otrebu/agents",
@@ -286757,6 +286997,18 @@
       "stars": 0,
       "install": "Jamie-BitFlight/claude_skills/plugins/plugin-creator/skills/claude-plugins-reference-2026/SKILL.md",
       "source": "github.com/Jamie-BitFlight/claude_skills"
+    },
+    {
+      "name": "claude-praetorian",
+      "description": "Context preservation with cross-session memory — hooks prompt compaction at high-impact moments, siblings enrich what gets saved",
+      "repo": "Vvkmnn/claude-emporium",
+      "path": "plugins/claude-praetorian/skills/claude-praetorian/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Vvkmnn/claude-emporium/plugins/claude-praetorian/skills/claude-praetorian/SKILL.md",
+      "source": "github.com/Vvkmnn/claude-emporium"
     },
     {
       "name": "claude-product-naming-skill",
@@ -287991,6 +288243,30 @@
       "stars": 0,
       "install": "Anveio/conveaux/.claude/skills/claude-typescript-sdk/SKILL.md",
       "source": "github.com/Anveio/conveaux"
+    },
+    {
+      "name": "claude-usage",
+      "description": "Report ground-truth Claude token consumption and estimated cost by parsing JSONL session files directly. Use when checking API spend, auditing token usage by project/session/model, generating daily/we",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/core-development/claude-usage/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/core-development/claude-usage/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
+    },
+    {
+      "name": "claude-vigil",
+      "description": "File checkpoint and recovery — auto-quicksaves before destructive commands, manual checkpoints for safe rollback",
+      "repo": "Vvkmnn/claude-emporium",
+      "path": "plugins/claude-vigil/skills/claude-vigil/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Vvkmnn/claude-emporium/plugins/claude-vigil/skills/claude-vigil/SKILL.md",
+      "source": "github.com/Vvkmnn/claude-emporium"
     },
     {
       "name": "claude-web",
@@ -301559,6 +301835,18 @@
       "source": "github.com/Andrejones92/canifi-life-os"
     },
     {
+      "name": "coda-automation",
+      "description": "Automate Coda tasks via Rube MCP (Composio): manage docs, pages, tables, rows, formulas, permissions, and publishing. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/coda-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/coda-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "codacy-automation",
       "description": "Automate Codacy tasks via Rube MCP (Composio). Always search tools first for current schemas.",
       "repo": "haniakrim21/everything-claude-code",
@@ -309503,7 +309791,7 @@
     },
     {
       "name": "codebase-analysis",
-      "description": "Execute a structured codebase exploration workflow to gather insights. Use when asked to \"analyze codebase\", \"explore codebase\", \"understand this codebase\", or \"map the codebase\".",
+      "description": "Produce a structured codebase analysis report with architecture overview, critical files, patterns, and actionable recommendations. Use when asked to \"analyze codebase\", \"explore codebase\", \"understan",
       "repo": "sequenzia/agent-alchemy",
       "path": "claude/core-tools/skills/codebase-analysis/SKILL.md",
       "branch": "main",
@@ -312067,6 +312355,18 @@
       "stars": 0,
       "install": "phrazzld/claude-config/skills/codex-coworker/SKILL.md",
       "source": "github.com/phrazzld/claude-config"
+    },
+    {
+      "name": "codex-cto",
+      "description": "Inverted orchestration—Codex CLI acts as CTO (planning and reviewing), Claude Code executes with native tools. Use when a task benefits from external architectural oversight before and after implement",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/integration-automation/codex-cto/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/integration-automation/codex-cto/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
     },
     {
       "name": "codex-debug",
@@ -329017,6 +329317,18 @@
       "source": "github.com/carmandale/agent-config"
     },
     {
+      "name": "compound",
+      "description": "This skill should be used when the user has solved a non-trivial problem and wants to document the solution for future reference. Triggers on phrases like 'that worked', 'fixed it', 'problem solved', ",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/compound/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/compound/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
+    },
+    {
       "name": "compound-apply-spec",
       "description": "Write a CompoundSpec v2 JSON payload and apply it via compound_apply to create/update skills, instincts, and docs.",
       "repo": "z3z1ma/vibe-pipe",
@@ -329111,6 +329423,18 @@
       "stars": 0,
       "install": "Activer007/ordinary-claude-skills/skills_all/compound-docs/SKILL.md",
       "source": "github.com/Activer007/ordinary-claude-skills"
+    },
+    {
+      "name": "compound-docs",
+      "description": "This skill is auto-invoked when working with files in docs/solutions/ to ensure proper formatting and schema compliance. It validates solution documents and helps maintain consistency in the learnings",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/compound-docs/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/compound-docs/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
     },
     {
       "name": "compound-docs",
@@ -366149,6 +366473,18 @@
       "source": "github.com/aj-geddes/useful-ai-prompts"
     },
     {
+      "name": "csrf-protection",
+      "description": "Implements CSRF protection using synchronizer tokens, double-submit cookies, and SameSite attributes. Use when securing web forms, protecting state-changing endpoints, or implementing defense-in-depth",
+      "repo": "secondsky/claude-skills",
+      "path": "plugins/csrf-protection/skills/csrf-protection/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "secondsky/claude-skills/plugins/csrf-protection/skills/csrf-protection/SKILL.md",
+      "source": "github.com/secondsky/claude-skills"
+    },
+    {
       "name": "csrf-protection-validator",
       "description": "Validate csrf protection validator operations. Auto-activating skill for Security Fundamentals.\nTriggers on: csrf protection validator, csrf protection validator\nPart of the Security Fundamentals skil",
       "repo": "Brmbobo/Web2podcast",
@@ -390906,6 +391242,18 @@
       "source": "github.com/synaptiai/agent-capability-standard"
     },
     {
+      "name": "decompose",
+      "description": "Lightweight project decomposition skill. Analyzes project scope through a brief interview and determines whether the project should be treated as a single feature or split into multiple sub-features. ",
+      "repo": "tercel/spec-forge",
+      "path": "skills/decompose/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/spec-forge/skills/decompose/SKILL.md",
+      "source": "github.com/tercel/spec-forge"
+    },
+    {
       "name": "decompose-issue",
       "description": "既存の大きなIssueを適切な粒度のSubtaskに分解します。200行以下・3ファイル以下の粒度で子Issueを作成し、並列実装を可能にします。",
       "repo": "takemo101/compose-workflow",
@@ -392292,6 +392640,18 @@
       "stars": 0,
       "install": "unknown/deepchem-davila7-claude-code-templates",
       "source": "github.com/davila7/claude-code-templates"
+    },
+    {
+      "name": "deepen-plan",
+      "description": "Enhance an existing plan with parallel research, per-section analysis, and updated beads tasks.",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/deepen-plan/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/deepen-plan/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
     },
     {
       "name": "deepeval",
@@ -418147,6 +418507,18 @@
       "source": "github.com/Khamel83/oneshot"
     },
     {
+      "name": "dispatch",
+      "description": "Dispatch parallel Agent Teams teammates for beads tasks",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/dispatch/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/dispatch/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
+    },
+    {
       "name": "dispatch-queue",
       "description": "Dispatch queue pattern for tracking pending tasks across sessions. Use when managing task continuity, understanding pending work, or implementing the /continue workflow.",
       "repo": "nethercore-systems/nethercore-ai-plugins",
@@ -428586,6 +428958,18 @@
       "source": "github.com/TheGoatedDev/Claude-Code-Notes"
     },
     {
+      "name": "document-changes",
+      "description": "Generate a markdown report documenting codebase changes from the current session — files added, modified, deleted, and a summary of what was done. Use when asked to \"document changes\", \"generate chang",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/dev-tools/skills/document-changes/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/dev-tools/skills/document-changes/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
+    },
+    {
       "name": "document-classification-nlp",
       "description": "Automatically classify and extract information from construction documents using NLP. Categorize RFIs, submittals, change orders, specifications, and contracts.",
       "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
@@ -435497,6 +435881,42 @@
     },
     {
       "name": "done",
+      "description": "The current esper workflow goes straight from idea to plan (/esper:plan or /esper:fix). There is no structured way to investigate feasibility, explore trade-offs, or brainstorm approaches before commi",
+      "repo": "sichengchen/esper",
+      "path": ".esper/plans/done/021-explore-skill.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/.esper/plans/done/021-explore-skill.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
+      "name": "done",
+      "description": "esper currently has no skill for reviewing code before shipping. The /esper:ship skill pushes and opens a PR, but there is no structured code review step. An esper:review skill would let users get cod",
+      "repo": "sichengchen/esper",
+      "path": ".esper/plans/done/022-review-skill.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/.esper/plans/done/022-review-skill.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
+      "name": "done",
+      "description": "Plan files, phase files, and fix documents are the backbone of the esper workflow — they define what gets built and how. Currently there is no structured way for a user to give feedback on these docum",
+      "repo": "sichengchen/esper",
+      "path": ".esper/plans/done/023-revise-skill.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/.esper/plans/done/023-revise-skill.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
+      "name": "done",
       "description": "Mark feedback completed or auto-create and complete",
       "repo": "austencloud/flow-arts-wiki",
       "path": ".claude/skills/done/SKILL.md",
@@ -438691,6 +439111,18 @@
       "source": "github.com/partme-ai/full-stack-skills"
     },
     {
+      "name": "drawio-logical-diagrams",
+      "description": "Creates professional logical flow diagrams and logical system architecture diagrams using draw.io XML format (.drawio files). Use when creating: (1) logical flow diagrams showing data/process flow bet",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-core/skills/drawio-logical-diagrams/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-core/skills/drawio-logical-diagrams/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
       "name": "drc",
       "description": "Version: 1.0",
       "repo": "duclm1x1/Dive-Coder",
@@ -439351,6 +439783,18 @@
       "stars": 0,
       "install": "secondsky/claude-skills/plugins/drizzle-orm-d1/skills/drizzle-orm-d1/SKILL.md",
       "source": "github.com/secondsky/claude-skills"
+    },
+    {
+      "name": "drizzle-orm-patterns",
+      "description": "Provides comprehensive Drizzle ORM patterns for schema definition, CRUD operations, relations, queries, transactions, and migrations. Proactively use for any Drizzle ORM development including defining",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/drizzle-orm-patterns/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/drizzle-orm-patterns/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
     },
     {
       "name": "drizzle-orm-rules",
@@ -440199,6 +440643,18 @@
       "tags": [],
       "stars": 0,
       "install": "OmidZamani/dspy-skills/skills/dspy-miprov2-optimizer/SKILL.md",
+      "source": "github.com/OmidZamani/dspy-skills"
+    },
+    {
+      "name": "dspy-optimize-anything",
+      "description": "Universal text artifact optimizer using GEPA's optimize_anything API for code, prompts, agent architectures, configs, and more",
+      "repo": "OmidZamani/dspy-skills",
+      "path": "skills/dspy-optimize-anything/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "OmidZamani/dspy-skills/skills/dspy-optimize-anything/SKILL.md",
       "source": "github.com/OmidZamani/dspy-skills"
     },
     {
@@ -460525,6 +460981,18 @@
       "source": "github.com/sichengchen/esper"
     },
     {
+      "name": "esper-explore",
+      "description": "Explore an idea before committing to a plan. Investigates feasibility, trade-offs, and approaches — codebase-aware or open-ended brainstorming. Saves findings to .esper/explorations/ for future /esper",
+      "repo": "sichengchen/esper",
+      "path": "skills/esper-explore/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/skills/esper-explore/SKILL.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
       "name": "esper-finish",
       "description": "Complete the active plan — run verification, commit any remaining changes, and archive to done/. Run this when implementation is complete.",
       "repo": "sichengchen/esper",
@@ -460582,6 +461050,30 @@
       "tags": [],
       "stars": 0,
       "install": "sichengchen/esper/skills/esper-plan/SKILL.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
+      "name": "esper-review",
+      "description": "Code review on branch or PR diffs. Analyzes code quality — bugs, security, style, complexity — and offers to batch issues into /esper:fix plans.",
+      "repo": "sichengchen/esper",
+      "path": "skills/esper-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/skills/esper-review/SKILL.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
+      "name": "esper-revise",
+      "description": "Revise a plan, phase, or fix document based on your feedback. You comment, the agent edits. Supports multiple rounds of revision.",
+      "repo": "sichengchen/esper",
+      "path": "skills/esper-revise/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/skills/esper-revise/SKILL.md",
       "source": "github.com/sichengchen/esper"
     },
     {
@@ -480574,6 +481066,18 @@
       "source": "github.com/Pjpj42/GridRacer"
     },
     {
+      "name": "feature",
+      "description": "Generates lightweight, implementation-ready feature specifications. A feature spec is the bridge between spec-forge's formal documentation chain (PRD/SRS/Tech Design/Test Plan) and code-forge's implem",
+      "repo": "tercel/spec-forge",
+      "path": "skills/feature/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/spec-forge/skills/feature/SKILL.md",
+      "source": "github.com/tercel/spec-forge"
+    },
+    {
       "name": "feature-arch",
       "description": "React feature-based architecture guidelines for scalable applications (formerly feature-architecture). This skill should be used when writing, reviewing, or refactoring React code to ensure proper fea",
       "repo": "thongdn-it/react-agent-skills",
@@ -490712,6 +491216,18 @@
       "stars": 0,
       "install": "cooper538/eshop-demo/.claude/skills/finish-task",
       "source": "github.com/cooper538/eshop-demo"
+    },
+    {
+      "name": "finish-task",
+      "description": "Complete a beads task - run checks, commit, push, close issue, cleanup worktree, generate session summary",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/finish-task/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/finish-task/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
     },
     {
       "name": "finish-the-day",
@@ -579914,6 +580430,18 @@
       "source": "github.com/sundial-org/awesome-openclaw-skills"
     },
     {
+      "name": "idea",
+      "description": "Interactive brainstorming and demand validation skill for early-stage ideas. Guides users through iterative discovery, research, and critical analysis to crystallize vague ideas into validated require",
+      "repo": "tercel/spec-forge",
+      "path": "skills/idea/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/spec-forge/skills/idea/SKILL.md",
+      "source": "github.com/tercel/spec-forge"
+    },
+    {
       "name": "idea-brainstorm",
       "description": "Facilite des sessions de brainstorming créatif pour explorer et développer des idées. Utiliser quand l'utilisateur a une idée vague, veut explorer des possibilités, dit \"j'ai une idée\", \"brainstorm\", ",
       "repo": "elsolal/Skillz-Claude",
@@ -591926,6 +592454,18 @@
       "name": "inngest-durable-functions",
       "description": "Create and configure Inngest durable functions. Covers triggers (events, cron, invoke), step execution and memoization, idempotency, cancellation, error handling, retries, logging, and observability.",
       "repo": "inngest/inngest-skills",
+      "path": "skills/inngest-durable-functions/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/skills/inngest-durable-functions/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
+      "name": "inngest-durable-functions",
+      "description": "Create and configure Inngest durable functions. Covers triggers (events, cron, invoke), step execution and memoization, idempotency, cancellation, error handling, retries, logging, and observability.",
+      "repo": "inngest/inngest-skills",
       "path": "inngest-durable-functions/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -591944,6 +592484,30 @@
       "tags": [],
       "stars": 0,
       "install": "inngest/inngest-skills/inngest-events/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
+      "name": "inngest-events",
+      "description": "Design and send Inngest events. Covers event schema and payload format, naming conventions, IDs for idempotency, the ts param, fan-out patterns, and system events like inngest/function.failed.",
+      "repo": "inngest/inngest-skills",
+      "path": "skills/inngest-events/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/skills/inngest-events/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
+      "name": "inngest-flow-control",
+      "description": "Configure Inngest flow control for functions. Covers concurrency limits with keys, throttling, rate limiting, debounce, priority, singleton, and event batching.",
+      "repo": "inngest/inngest-skills",
+      "path": "skills/inngest-flow-control/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/skills/inngest-flow-control/SKILL.md",
       "source": "github.com/inngest/inngest-skills"
     },
     {
@@ -591974,12 +592538,36 @@
       "name": "inngest-middleware",
       "description": "Create and use Inngest middleware for cross-cutting concerns. Covers the middleware lifecycle, creating custom middleware, dependency injection with dependencyInjectionMiddleware, encryption via @inng",
       "repo": "inngest/inngest-skills",
+      "path": "skills/inngest-middleware/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/skills/inngest-middleware/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
+      "name": "inngest-middleware",
+      "description": "Create and use Inngest middleware for cross-cutting concerns. Covers the middleware lifecycle, creating custom middleware, dependency injection with dependencyInjectionMiddleware, encryption via @inng",
+      "repo": "inngest/inngest-skills",
       "path": "inngest-middleware/SKILL.md",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "inngest/inngest-skills/inngest-middleware/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
+      "name": "inngest-setup",
+      "description": "Set up Inngest in a TypeScript project. Install the SDK, create a client, configure environment variables, serve endpoints or connect as a worker, and run the local dev server.",
+      "repo": "inngest/inngest-skills",
+      "path": "skills/inngest-setup/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/skills/inngest-setup/SKILL.md",
       "source": "github.com/inngest/inngest-skills"
     },
     {
@@ -592004,6 +592592,18 @@
       "tags": [],
       "stars": 0,
       "install": "inngest/inngest-skills/inngest-steps/SKILL.md",
+      "source": "github.com/inngest/inngest-skills"
+    },
+    {
+      "name": "inngest-steps",
+      "description": "Use Inngest step methods to build durable workflows. Covers step.run, step.sleep, step.waitForEvent, step.waitForSignal, step.sendEvent, step.invoke, step.ai, and patterns for loops and parallel execu",
+      "repo": "inngest/inngest-skills",
+      "path": "skills/inngest-steps/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "inngest/inngest-skills/skills/inngest-steps/SKILL.md",
       "source": "github.com/inngest/inngest-skills"
     },
     {
@@ -606943,6 +607543,18 @@
       "stars": 0,
       "install": "DauQuangThanh/hanoi-rainbow/skills/jcl-migration-analyzer",
       "source": "github.com/DauQuangThanh/hanoi-rainbow"
+    },
+    {
+      "name": "jd-docs",
+      "description": "Scaffold, validate, and maintain Johnny.Decimal documentation structure for software projects. Use when user mentions \"Johnny Decimal\", \"J.D docs\", \"docs structure\", \"organize docs\", \"documentation la",
+      "repo": "joaquimscosta/arkhe-claude-plugins",
+      "path": "plugins/doc/skills/jd-docs/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joaquimscosta/arkhe-claude-plugins/plugins/doc/skills/jd-docs/SKILL.md",
+      "source": "github.com/joaquimscosta/arkhe-claude-plugins"
     },
     {
       "name": "jd-match",
@@ -657344,6 +657956,18 @@
       "stars": 0,
       "install": "johnlindquist/script-kit-next/.opencode/skill/macos-core-frameworks",
       "source": "github.com/johnlindquist/script-kit-next"
+    },
+    {
+      "name": "macos-design",
+      "description": "Design and build native-feeling macOS application UIs. Use this skill whenever the user asks to create a desktop app, macOS app, Mac-style interface, Apple-style UI, system utility, or anything that s",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/macos-design/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/macos-design/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "macos-developer-skill",
@@ -710903,6 +711527,18 @@
       "source": "github.com/haniakrim21/everything-claude-code"
     },
     {
+      "name": "monday-automation",
+      "description": "Automate Monday.com work management including boards, items, columns, groups, subitems, and updates via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/monday-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/monday-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
+    },
+    {
       "name": "monet",
       "description": "Landing page component registry integration for searching, browsing, and pulling pre-built React/TypeScript components from the monet MCP server. Use this skill when users want to (1) search for UI co",
       "repo": "greatSumini/monet-nextjs-template",
@@ -717848,6 +718484,18 @@
       "stars": 0,
       "install": "jackspace/ClaudeSkillz/skills/multi-repository-orchestrator",
       "source": "local"
+    },
+    {
+      "name": "multi-review",
+      "description": "This skill should be used when the user wants a comprehensive code review using multiple specialized reviewers in parallel. Invoked with /multi-review or when user asks for 'thorough review', 'full co",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/multi-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/multi-review/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
     },
     {
       "name": "multi-reviewer-patterns",
@@ -727050,6 +727698,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "nestjs-drizzle-crud-generator",
+      "description": "Generates complete CRUD modules for NestJS applications with Drizzle ORM. Use when building server-side features in NestJS that require database operations, including creating new entities with full C",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/nestjs-drizzle-crud-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/nestjs-drizzle-crud-generator/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
       "name": "nestjs-expert",
       "description": "Nest.js framework expert specializing in module architecture, dependency injection, middleware, guards, interceptors, testing with Jest/Supertest, TypeORM/Mongoose integration, and Passport.js authent",
       "repo": "Nguyenthang2292/Sovereign-IQ",
@@ -731848,6 +732508,18 @@
     },
     {
       "name": "nextjs-app-router",
+      "description": "Provides patterns and code examples for building Next.js 16+ applications with App Router architecture. Use when creating projects with App Router, implementing Server Components and Client Components",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/nextjs-app-router/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/nextjs-app-router/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
+      "name": "nextjs-app-router",
       "description": "Build production Next.js 14+ applications with App Router. Covers server/client components, routing, data fetching, caching, streaming, metadata, and middleware. Use for full-stack React apps, SSR, IS",
       "repo": "HouseGarofalo/claude-code-base",
       "path": ".claude/skills/nextjs-app-router/SKILL.md",
@@ -732113,6 +732785,18 @@
       "stars": 0,
       "install": "JosiahSiegel/claude-plugin-marketplace/plugins/nextjs-master/skills/nextjs-authentication",
       "source": "github.com/JosiahSiegel/claude-plugin-marketplace"
+    },
+    {
+      "name": "nextjs-authentication",
+      "description": "Provides authentication implementation patterns for Next.js 15+ App Router using Auth.js 5 (NextAuth.js). Use when setting up authentication flows, implementing protected routes, managing sessions in ",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/nextjs-authentication/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/nextjs-authentication/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
     },
     {
       "name": "nextjs-best-practices",
@@ -732515,6 +733199,18 @@
       "source": "github.com/JosiahSiegel/claude-plugin-marketplace"
     },
     {
+      "name": "nextjs-data-fetching",
+      "description": "Provides Next.js App Router data fetching patterns including SWR and React Query integration, parallel data fetching, Incremental Static Regeneration (ISR), revalidation strategies, and error boundari",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/nextjs-data-fetching/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/nextjs-data-fetching/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
       "name": "nextjs-data-fetching-and-caching",
       "description": "Use this skill whenever the user wants to design, refactor, or optimize data fetching and caching in a Next.js (App Router) + TypeScript project, including server components, route handlers, server ac",
       "repo": "AgentiveCity/SkillFactory",
@@ -732609,6 +733305,18 @@
       "stars": 0,
       "install": "JosiahSiegel/claude-plugin-marketplace/plugins/nextjs-master/skills/nextjs-deployment",
       "source": "github.com/JosiahSiegel/claude-plugin-marketplace"
+    },
+    {
+      "name": "nextjs-deployment",
+      "description": "Provides comprehensive patterns for deploying Next.js applications to production. Use when configuring Docker containers, setting up GitHub Actions CI/CD pipelines, managing environment variables, imp",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/nextjs-deployment/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/nextjs-deployment/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
     },
     {
       "name": "nextjs-developer",
@@ -733337,6 +734045,18 @@
       "stars": 0,
       "install": "srbhr/Resume-Matcher/.claude/skills/nextjs-performance",
       "source": "github.com/srbhr/Resume-Matcher"
+    },
+    {
+      "name": "nextjs-performance",
+      "description": "Expert Next.js performance optimization skill covering Core Web Vitals, image/font optimization, caching strategies, streaming, bundle optimization, and Server Components best practices. Use when opti",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/nextjs-performance/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/nextjs-performance/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
     },
     {
       "name": "nextjs-performance",
@@ -745105,6 +745825,18 @@
       "source": "github.com/AbdullahMalik17/My_skills"
     },
     {
+      "name": "nx-monorepo",
+      "description": "Provides comprehensive Nx monorepo management guidance for TypeScript/JavaScript projects. Use when creating Nx workspaces, generating apps/libraries/components, running affected commands, setting up ",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/nx-monorepo/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/nx-monorepo/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
+    },
+    {
       "name": "nx-monorepo-generator",
       "description": "Use when adding Jest testing configuration to Nx projects, running `nx g @nx/jest:configuration`, setting up testing infrastructure, or troubleshooting tests that fail after running the Jest generator",
       "repo": "cognoco/nx-monorepo",
@@ -747182,6 +747914,18 @@
       "stars": 0,
       "install": "synaptiai/agent-capability-standard/skills/observe/SKILL.md",
       "source": "github.com/synaptiai/agent-capability-standard"
+    },
+    {
+      "name": "observe",
+      "description": "On-demand codebase health check. Use when \"observe\", \"health check\", \"is the codebase healthy\", \"check for drift\", \"system status\", or before starting a large feature.",
+      "repo": "saadshahd/moo.md",
+      "path": "hope/skills/observe/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "saadshahd/moo.md/hope/skills/observe/SKILL.md",
+      "source": "github.com/saadshahd/moo.md"
     },
     {
       "name": "observe-before-editing",
@@ -752764,6 +753508,18 @@
       "stars": 0,
       "install": "Maduixa/Glasstic/.claude/skills/ondevice-ml/SKILL.md",
       "source": "github.com/Maduixa/Glasstic"
+    },
+    {
+      "name": "one-drive-automation",
+      "description": "Automate OneDrive file management, search, uploads, downloads, sharing, permissions, and folder operations via Rube MCP (Composio). Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/one-drive-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/one-drive-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "one-molt",
@@ -765753,6 +766509,18 @@
       "stars": 0,
       "install": "mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-/Skills/Oncology/Organoid_Drug_Response_Agent/SKILL.md",
       "source": "github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-"
+    },
+    {
+      "name": "orient",
+      "description": "Orient to a project - review structure, docs, and beads tasks to identify parallelizable work",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/orient/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/orient/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
     },
     {
       "name": "original",
@@ -791668,6 +792436,18 @@
     },
     {
       "name": "plan",
+      "description": "Research, design, and decompose a project plan into beads tasks. Integrated planning pipeline from idea to actionable work.",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/plan/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/plan/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
+    },
+    {
+      "name": "plan",
       "description": "Generate technical implementation plan from feature specification. Use after creating spec. Triggers on: create plan, technical plan, implementation design.",
       "repo": "ArvorCo/Relentless",
       "path": ".claude/skills/plan/SKILL.md",
@@ -801812,6 +802592,18 @@
       "stars": 0,
       "install": "anton-abyzov/specweave/plugins/specweave-plugin-dev/skills/plugin-development",
       "source": "github.com/anton-abyzov/specweave"
+    },
+    {
+      "name": "pm",
+      "description": "Analyze features from user perspective and write user stories with acceptance criteria. Use when defining requirements, writing user stories, validating scope against project state, prioritizing featu",
+      "repo": "joaquimscosta/arkhe-claude-plugins",
+      "path": "plugins/roadmap/skills/pm/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joaquimscosta/arkhe-claude-plugins/plugins/roadmap/skills/pm/SKILL.md",
+      "source": "github.com/joaquimscosta/arkhe-claude-plugins"
     },
     {
       "name": "pm-agent",
@@ -815151,6 +815943,18 @@
       "stars": 0,
       "install": "sequenzia/claude-alchemy/claude-tools/prd-tools/skills/prd-generation/SKILL.md",
       "source": "github.com/sequenzia/claude-alchemy"
+    },
+    {
+      "name": "prd-generation",
+      "description": "Generates professional Product Requirements Documents (PRDs) following industry-standard methodologies. This skill activates when the user asks to write PRD, create a product requirements document, dr",
+      "repo": "tercel/spec-forge",
+      "path": "skills/prd-generation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/spec-forge/skills/prd-generation/SKILL.md",
+      "source": "github.com/tercel/spec-forge"
     },
     {
       "name": "prd-generator",
@@ -829012,6 +829816,18 @@
       "stars": 0,
       "install": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/1_DDC_Toolkit/Analytics/project-kpi-dashboard/SKILL.md",
       "source": "github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"
+    },
+    {
+      "name": "project-learnings",
+      "description": "Captures project-specific patterns and anti-patterns into the project's CLAUDE.md. Loaded by other skills (bug-killer, feature-dev, etc.) when they discover project-specific knowledge worth encoding f",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/dev-tools/skills/project-learnings/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/dev-tools/skills/project-learnings/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "project-linking",
@@ -872204,6 +873020,18 @@
       "source": "github.com/howells/fiction"
     },
     {
+      "name": "reconcile-summary",
+      "description": "Review a worker session summary and reconcile beads tasks with implementation reality",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/reconcile-summary/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/reconcile-summary/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
+    },
+    {
       "name": "reconnaissance",
       "description": "Systematic technology and market reconnaissance for extracting actionable intelligence from repositories, papers, and competitive landscapes.",
       "repo": "DNYoussef/context-cascade",
@@ -895538,7 +896366,7 @@
     },
     {
       "name": "review",
-      "description": "Review code quality for a completed feature or entire project — checks code, tests, security, and plan/doc consistency.",
+      "description": "Review code quality for a completed feature or entire project — comprehensive multi-dimension review covering correctness, security, resource management, performance, architecture, testing, observabil",
       "repo": "tercel/code-forge",
       "path": "skills/review/SKILL.md",
       "branch": "main",
@@ -901779,6 +902607,18 @@
       "stars": 0,
       "install": "Meme-Lords/granhackaria-run1/.claude/skills/gsd/commands/roadmap/SKILL.md",
       "source": "github.com/Meme-Lords/granhackaria-run1"
+    },
+    {
+      "name": "roadmap",
+      "description": "Synthesize project documentation and codebase into comprehensive roadmap status, gaps analysis, and blockers. Use when assessing project health, identifying blockers, tracking progress, comparing plan",
+      "repo": "joaquimscosta/arkhe-claude-plugins",
+      "path": "plugins/roadmap/skills/roadmap/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joaquimscosta/arkhe-claude-plugins/plugins/roadmap/skills/roadmap/SKILL.md",
+      "source": "github.com/joaquimscosta/arkhe-claude-plugins"
     },
     {
       "name": "roadmap",
@@ -941071,6 +941911,18 @@
       "stars": 0,
       "install": "haniakrim21/everything-claude-code/skills/sentry-automation/SKILL.md",
       "source": "github.com/haniakrim21/everything-claude-code"
+    },
+    {
+      "name": "sentry-automation",
+      "description": "Automate Sentry tasks via Rube MCP (Composio): manage issues/events, configure alerts, track releases, monitor projects and teams. Always search tools first for current schemas.",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/sentry-automation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "davepoon/buildwithclaude/plugins/all-skills/skills/sentry-automation/SKILL.md",
+      "source": "github.com/davepoon/buildwithclaude"
     },
     {
       "name": "sentry-automation",
@@ -994567,6 +995419,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "srs-generation",
+      "description": "Generates professional Software Requirements Specification (SRS) documents based on IEEE 830, ISO/IEC/IEEE 29148, and Amazon technical specification standards. This skill activates when the user needs",
+      "repo": "tercel/spec-forge",
+      "path": "skills/srs-generation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/spec-forge/skills/srs-generation/SKILL.md",
+      "source": "github.com/tercel/spec-forge"
+    },
+    {
       "name": "srt",
       "description": "Korean SRT (Super Rapid Train) search, reservation, and booking management",
       "repo": "openclaw/skills",
@@ -998042,6 +998906,18 @@
       "stars": 0,
       "install": "sensei-hacker/inav-claude/.claude/skills/start-task",
       "source": "github.com/sensei-hacker/inav-claude"
+    },
+    {
+      "name": "start-task",
+      "description": "Start working on a beads task (claim, gather context, define acceptance criteria)",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/start-task/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/start-task/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
     },
     {
       "name": "start-ticket",
@@ -1010459,6 +1011335,18 @@
       "stars": 0,
       "install": "ebinnion/dotfiles/skills/summarize-session/SKILL.md",
       "source": "github.com/ebinnion/dotfiles"
+    },
+    {
+      "name": "summarize-session",
+      "description": "Generate a detailed session summary for orchestrating agents (standalone, no git/close operations)",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/summarize-session/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/summarize-session/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
     },
     {
       "name": "summarize-skill",
@@ -1024762,6 +1025650,18 @@
     },
     {
       "name": "tailwind-v4-shadcn",
+      "description": "Production-tested setup for Tailwind CSS v4 with shadcn/ui, Vite, and React.\n\nUse when: initializing React projects with Tailwind v4, setting up shadcn/ui,\nimplementing dark mode, debugging CSS variab",
+      "repo": "secondsky/claude-skills",
+      "path": "plugins/tailwind-v4-shadcn/skills/tailwind-v4-shadcn/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "secondsky/claude-skills/plugins/tailwind-v4-shadcn/skills/tailwind-v4-shadcn/SKILL.md",
+      "source": "github.com/secondsky/claude-skills"
+    },
+    {
+      "name": "tailwind-v4-shadcn",
       "description": "Set up Tailwind v4 with shadcn/ui using @theme inline pattern and CSS variable architecture. Four-step pattern: CSS variables, Tailwind mapping, base styles, automatic dark mode. Prevents 8 documented",
       "repo": "VictrixTech/agent-factory-template",
       "path": ".cursor/skills/tailwind-v4-shadcn/SKILL.md",
@@ -1035464,6 +1036364,18 @@
       "stars": 0,
       "install": "aAAaqwq/AGI-Super-Skills/skills/misc/tech-decision/SKILL.md",
       "source": "github.com/aAAaqwq/AGI-Super-Skills"
+    },
+    {
+      "name": "tech-design-generation",
+      "description": "Generates professional Technical Design Documents following industry-standard engineering practices. This skill activates when the user asks to write a technical design, create an architecture design,",
+      "repo": "tercel/spec-forge",
+      "path": "skills/tech-design-generation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/spec-forge/skills/tech-design-generation/SKILL.md",
+      "source": "github.com/tercel/spec-forge"
     },
     {
       "name": "tech-detection",
@@ -1046814,6 +1047726,18 @@
       "stars": 0,
       "install": "HaRu-LLC/ai-pm_system_notebooklmuse/.agent/skills/pm/planning/test-plan/SKILL.md",
       "source": "github.com/HaRu-LLC/ai-pm_system_notebooklmuse"
+    },
+    {
+      "name": "test-plan-generation",
+      "description": "Generates professional Test Plan and Test Cases documents following IEEE 829 test documentation standards, ISTQB testing methodologies, and Google Testing Blog best practices. This skill activates whe",
+      "repo": "tercel/spec-forge",
+      "path": "skills/test-plan-generation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/spec-forge/skills/test-plan-generation/SKILL.md",
+      "source": "github.com/tercel/spec-forge"
     },
     {
       "name": "test-plan-generator",
@@ -1074487,6 +1075411,18 @@
       "stars": 0,
       "install": "haxllo/repolens/.github/skills/turborepo-caching/SKILL.md",
       "source": "github.com/haxllo/repolens"
+    },
+    {
+      "name": "turborepo-monorepo",
+      "description": "Provides comprehensive Turborepo monorepo management guidance for TypeScript/JavaScript projects. Use when creating Turborepo workspaces, configuring turbo.json tasks, setting up Next.js/NestJS apps, ",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/turborepo-monorepo/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/turborepo-monorepo/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit"
     },
     {
       "name": "turborepo-workflow",
@@ -1110553,6 +1111489,18 @@
       "stars": 0,
       "install": "Khanmdaadil/large-repo-testing/.claude/skills/verify",
       "source": "github.com/Khanmdaadil/large-repo-testing"
+    },
+    {
+      "name": "verify",
+      "description": "Fast parallel verification before PR. Use when \"verify\", \"review my changes\", \"is this ready\", \"pre-review\", \"check before PR\", or after loop completes.",
+      "repo": "saadshahd/moo.md",
+      "path": "hope/skills/verify/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "saadshahd/moo.md/hope/skills/verify/SKILL.md",
+      "source": "github.com/saadshahd/moo.md"
     },
     {
       "name": "verify",
