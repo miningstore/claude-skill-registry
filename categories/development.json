@@ -1,7 +1,7 @@
 {
   "category": "development",
-  "count": 10847,
-  "updated_at": "2026-02-22T01:48:45.917345Z",
+  "count": 10841,
+  "updated_at": "2026-02-22T07:51:43.515894Z",
   "skills": [
     {
       "name": "update-docs-vercel-next-js",
@@ -5277,18 +5277,6 @@
       "stars": 116,
       "install": "schpet/linear-cli/skills/linear-cli",
       "source": "SkillsMP Synced Skills"
-    },
-    {
-      "name": "performance-optimizer-einverne-dotfiles",
-      "description": "Performance analysis, profiling techniques, bottleneck identification, and optimization strategies for code and systems. Use when the user needs to improve performance, reduce resource usage, or ident",
-      "repo": "einverne/dotfiles",
-      "path": "claude/skills/performance-optimizer/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 115,
-      "install": "einverne/dotfiles/claude/skills/performance-optimizer/SKILL.md",
-      "source": "github.com/einverne/dotfiles"
     },
     {
       "name": "building-agents-aiskillstore-marketplace",
@@ -26971,18 +26959,6 @@
       "source": "SkillsMP Synced Skills"
     },
     {
-      "name": "feature-implementation-congdon1207-agents-md",
-      "description": "Use when the user asks to implement a new feature, enhancement, add functionality, build something new, or create new capabilities. Triggers on keywords like \"implement\", \"add feature\", \"build\", \"crea",
-      "repo": "CongDon1207/AGENTS.md",
-      "path": ".codex/skills/feature-implementation/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 5,
-      "install": "CongDon1207/AGENTS.md/.codex/skills/feature-implementation/SKILL.md",
-      "source": "github.com/CongDon1207/AGENTS.md"
-    },
-    {
       "name": "framework-detector",
       "description": "Multi-signal framework detection with confidence scoring for 6 major frameworks",
       "repo": "FortiumPartners/ai-mesh",
@@ -27330,18 +27306,6 @@
       "stars": 5,
       "install": "dbmcco/claude-agent-toolkit/skills/orchestrating-tmux-claudes",
       "source": "local"
-    },
-    {
-      "name": "package-upgrade-congdon1207-agents-md",
-      "description": "Use when the user asks to analyze package upgrades, check for outdated dependencies, plan npm/NuGet updates, or assess breaking changes in package updates. Triggers on keywords like \"upgrade packages\"",
-      "repo": "CongDon1207/AGENTS.md",
-      "path": ".codex/skills/package-upgrade/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 5,
-      "install": "CongDon1207/AGENTS.md/.codex/skills/package-upgrade/SKILL.md",
-      "source": "github.com/CongDon1207/AGENTS.md"
     },
     {
       "name": "packages-devtools",
@@ -34183,18 +34147,6 @@
       "stars": 2,
       "install": "akiojin/unity-mcp-server/.claude/skills/mcp-server-development",
       "source": "local"
-    },
-    {
-      "name": "mcp-setup-unamentis-unamentis",
-      "description": "Configure MCP session defaults for different project components",
-      "repo": "UnaMentis/unamentis",
-      "path": ".claude/skills/mcp-setup/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 2,
-      "install": "UnaMentis/unamentis/.claude/skills/mcp-setup/SKILL.md",
-      "source": "github.com/UnaMentis/unamentis"
     },
     {
       "name": "memory-management",
@@ -86101,18 +86053,6 @@
       "source": "local"
     },
     {
-      "name": "global-conventions-dpietersz-pietersz-me",
-      "description": "Follow project-wide development conventions including consistent project structure, clear documentation, version control best practices, environment configuration, and dependency management. Use this ",
-      "repo": "dpietersz/pietersz.me",
-      "path": ".claude/skills/global-conventions/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "dpietersz/pietersz.me/.claude/skills/global-conventions/SKILL.md",
-      "source": "github.com/dpietersz/pietersz.me"
-    },
-    {
       "name": "global-error-handling",
       "description": "Implement proper error handling patterns for n8n nodes using NodeApiError and NodeOperationError classes. Use this skill when writing try-catch blocks in execute methods, handling HTTP errors, validat",
       "repo": "dpietersz/n8n-nodes-pleo",
@@ -93108,18 +93048,6 @@
       "stars": 0,
       "install": "OhMinsSup/jwc-platform/.github/skills/jwc-workspace-validation",
       "source": "SkillsMP + GitHub Raw"
-    },
-    {
-      "name": "jwt-verification",
-      "description": "Verify JWT tokens in backend services and enforce authenticated user context. This skill establishes patterns for token validation, claim extraction, and user context propagation throughout the backen",
-      "repo": "HasnainCodeHub/todo-evaluation",
-      "path": ".claude/skills/jwt-verification/skill.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 0,
-      "install": "HasnainCodeHub/todo-evaluation/.claude/skills/jwt-verification/skill.md",
-      "source": "github.com/HasnainCodeHub/todo-evaluation"
     },
     {
       "name": "k-create-skill",
