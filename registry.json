@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-02-22T07:51:42.253114Z",
-  "total_count": 99037,
+  "updated_at": "2026-02-23T01:48:52.276797Z",
+  "total_count": 99106,
   "skills": [
     {
       "name": "create-pr-n8n-io-n8n",
@@ -125035,6 +125035,42 @@
       "source": "github.com/sichengchen/esper"
     },
     {
+      "name": "004-exploration-and-review-skills",
+      "description": "Plan files, phase files, and fix documents are the backbone of the esper workflow — they define what gets built and how. Currently there is no structured way for a user to give feedback on these docum",
+      "repo": "sichengchen/esper",
+      "path": ".esper/plans/archived/004-exploration-and-review-skills/023-revise-skill.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/.esper/plans/archived/004-exploration-and-review-skills/023-revise-skill.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
+      "name": "004-exploration-and-review-skills",
+      "description": "The current esper workflow goes straight from idea to plan (/esper:plan or /esper:fix). There is no structured way to investigate feasibility, explore trade-offs, or brainstorm approaches before commi",
+      "repo": "sichengchen/esper",
+      "path": ".esper/plans/archived/004-exploration-and-review-skills/021-explore-skill.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/.esper/plans/archived/004-exploration-and-review-skills/021-explore-skill.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
+      "name": "004-exploration-and-review-skills",
+      "description": "esper currently has no skill for reviewing code before shipping. The /esper:ship skill pushes and opens a PR, but there is no structured code review step. An esper:review skill would let users get cod",
+      "repo": "sichengchen/esper",
+      "path": ".esper/plans/archived/004-exploration-and-review-skills/022-review-skill.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sichengchen/esper/.esper/plans/archived/004-exploration-and-review-skills/022-review-skill.md",
+      "source": "github.com/sichengchen/esper"
+    },
+    {
       "name": "00_Meta_Dispatcher",
       "description": "PRD 驱动的任务调度与技能管理专家。接收完整 PRD/需求文档，负责拆解业务、选择技术栈、路由到合适的专业 Skill，并维护从方案到落地的全流程。",
       "repo": "boshi-xixixi/TraeSkill",
@@ -180544,6 +180580,18 @@
     },
     {
       "name": "anndata",
+      "description": "This skill should be used when working with annotated data matrices in Python, particularly for single-cell genomics analysis, managing experimental measurements with metadata, or handling large-scale",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/anndata/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/anndata/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
+    },
+    {
+      "name": "anndata",
       "description": "Data structure for annotated matrices in single-cell analysis. Use when working with .h5ad files or integrating with the scverse ecosystem. This is the data format skill—for analysis workflows use sca",
       "repo": "aiskillstore/marketplace",
       "path": "skills/k-dense-ai/anndata/SKILL.md",
@@ -204681,6 +204729,18 @@
       "source": "github.com/grahama1970/agent-skills"
     },
     {
+      "name": "assess",
+      "description": "This skill should be used when the user asks to determine what tax filings they need, wants to know if they must file a tax return (確定申告), asks about consumption tax obligations (消費税), or needs help u",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/assess/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/assess/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "assess-codebase",
       "description": "Assess a codebase for patterns, anti-patterns, and quality opportunities; use when asked to generate coding rules, standards, or quality guidelines.",
       "repo": "rdfitted/Claude-Code-Setup",
@@ -211895,6 +211955,18 @@
       "source": "github.com/jezweb/claude-skills"
     },
     {
+      "name": "aussie-business-english",
+      "description": "Australian business English writing style for professional communications. Warm, direct, EN-AU spelling. Use when writing emails, chat messages, proposals, client communications, or any business writi",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/writing/skills/aussie-business-english/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/writing/skills/aussie-business-english/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "austn-tools",
       "description": "Generate content using austn.net AI services (TTS, images, etc.)",
       "repo": "frogr/austnomaton",
@@ -214558,7 +214630,7 @@
     },
     {
       "name": "auto-run",
-      "description": "Autonomous orchestrator loop - dispatches, reconciles, repeats until all tasks done",
+      "description": "Use when you need unattended execution across many tasks without manual dispatch cycles",
       "repo": "josephneumann/claude-corps",
       "path": "skills/auto-run/SKILL.md",
       "branch": "main",
@@ -248654,7 +248726,7 @@
     },
     {
       "name": "blue-ocean-strategy",
-      "description": "Blue Ocean Strategy framework based on W. Chan Kim & Renée Mauborgne's book. Use when you need to: (1) create uncontested market space instead of competing head-to-head, (2) analyze competitive landsc",
+      "description": "Create uncontested market space using value innovation instead of competing head-to-head. Use when the user mentions \"blue ocean\", \"red ocean\", \"strategy canvas\", \"ERRC framework\", \"value innovation\",",
       "repo": "wondelai/skills",
       "path": "blue-ocean-strategy/SKILL.md",
       "branch": "main",
@@ -257527,6 +257599,18 @@
       "stars": 0,
       "install": "chengyihua/nanobot-ts/skills/browser/SKILL.md",
       "source": "github.com/chengyihua/nanobot-ts"
+    },
+    {
+      "name": "browser",
+      "description": "Browser automation CLI for AI agents. Use when testing web UIs, filling forms, taking screenshots, visual verification, or extracting page data. Triggers on \"open browser\", \"click button\", \"screenshot",
+      "repo": "saadshahd/moo.md",
+      "path": "kit/skills/browser/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "saadshahd/moo.md/kit/skills/browser/SKILL.md",
+      "source": "github.com/saadshahd/moo.md"
     },
     {
       "name": "browser-agent",
@@ -272326,6 +272410,18 @@
       "stars": 0,
       "install": "unknown/capa-officer",
       "source": "github.com/claude-skills"
+    },
+    {
+      "name": "capabilities",
+      "description": "Display shinkoku's current capabilities, supported personas, and known limitations. Use when the user asks \"what can you do?\", \"what's supported?\", or similar questions.",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/capabilities/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/capabilities/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
     },
     {
       "name": "capability",
@@ -292939,6 +293035,18 @@
       "name": "claude-capabilities",
       "description": "Current Claude AI and Claude Code capabilities, features, and limits. Consult before making claims about what Claude can or cannot do, what features exist, model availability, pricing, or environment ",
       "repo": "jezweb/claude-skills",
+      "path": "plugins/dev-tools/skills/claude-capabilities/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/dev-tools/skills/claude-capabilities/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "claude-capabilities",
+      "description": "Current Claude AI and Claude Code capabilities, features, and limits. Consult before making claims about what Claude can or cannot do, what features exist, model availability, pricing, or environment ",
+      "repo": "jezweb/claude-skills",
       "path": "skills/claude-capabilities/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -309179,6 +309287,18 @@
       "tags": [],
       "stars": 0,
       "install": "jezweb/claude-skills/skills/cloudflare-worker-builder/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "cloudflare-worker-builder",
+      "description": "Scaffold and deploy Cloudflare Workers with Hono routing, Vite plugin, and Static Assets. Workflow: describe project, scaffold structure, configure bindings, deploy. Use when creating Workers projects",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/cloudflare/skills/cloudflare-worker-builder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/cloudflare/skills/cloudflare-worker-builder/SKILL.md",
       "source": "github.com/jezweb/claude-skills"
     },
     {
@@ -327601,6 +327721,18 @@
       "stars": 0,
       "install": "brendadeeznuts1111/tier-1380-omega/skills/color-palette/SKILL.md",
       "source": "github.com/brendadeeznuts1111/tier-1380-omega"
+    },
+    {
+      "name": "color-palette",
+      "description": "Generate complete, accessible colour palettes from a single brand hex. Produces 11-shade scale (50-950), semantic tokens, dark mode variants, and Tailwind v4 CSS output. Includes WCAG contrast checkin",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/design-assets/skills/color-palette/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/design-assets/skills/color-palette/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "color-palette-extractor",
@@ -348256,6 +348388,18 @@
       "source": "github.com/grahama1970/agent-skills"
     },
     {
+      "name": "consumption-tax",
+      "description": "This skill should be used when the user needs to calculate consumption tax (消費税) or determine their tax method (2割特例, 簡易課税, or 本則課税). Trigger phrases include: \"消費税を計算\", \"消費税の申告\", \"消費税申告書\", \"2割特例\", \"簡易",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/consumption-tax/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/consumption-tax/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "contact-center-skills",
       "description": "POST {{baseUrl}}/contactcenter/skills",
       "repo": "sanusinha65/pypeai",
@@ -348365,7 +348509,7 @@
     },
     {
       "name": "contagious",
-      "description": "Word-of-mouth and virality framework based on Jonah Berger's \"Contagious: Why Things Catch On\". Use when you need to: (1) engineer word-of-mouth using the STEPPS framework, (2) design products and fea",
+      "description": "Engineer word-of-mouth and virality using the STEPPS framework (Social Currency, Triggers, Emotion, Public, Practical Value, Stories). Use when the user mentions \"go viral\", \"word of mouth\", \"shareabl",
       "repo": "wondelai/skills",
       "path": "contagious/SKILL.md",
       "branch": "main",
@@ -353301,6 +353445,18 @@
       "stars": 0,
       "install": "Juarezroncalli/ferramentas/.agent/skills/context-manager/SKILL.md",
       "source": "github.com/Juarezroncalli/ferramentas"
+    },
+    {
+      "name": "context-manager",
+      "description": "Audit and manage the full project context landscape: CLAUDE.md memory hierarchy, project documentation, markdown footprint, and content overlap. Detects project type, scores quality, flags stale docs,",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/dev-tools/skills/context-manager/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/dev-tools/skills/context-manager/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "context-manager",
@@ -378301,7 +378457,7 @@
     },
     {
       "name": "cro-methodology",
-      "description": "Customer-centric conversion rate optimization methodology based on Karl Blanks & Ben Jesson's \"Making Websites Win\". Use when you need to: (1) audit landing pages and websites for conversion issues, (",
+      "description": "Audit websites and landing pages for conversion issues and design evidence-based A/B tests. Use when the user mentions \"landing page isn't converting\", \"conversion rate\", \"A/B test\", \"why visitors lea",
       "repo": "wondelai/skills",
       "path": "cro-methodology/SKILL.md",
       "branch": "main",
@@ -379128,7 +379284,7 @@
     },
     {
       "name": "crossing-the-chasm",
-      "description": "Technology adoption and go-to-market strategy based on Geoffrey Moore's \"Crossing the Chasm\". Use when you need to: (1) identify where your product is in the adoption lifecycle, (2) choose a beachhead",
+      "description": "Navigate the technology adoption lifecycle from early adopters to mainstream market. Use when the user mentions \"crossing the chasm\", \"beachhead segment\", \"whole product\", \"early adopters vs. mainstre",
       "repo": "wondelai/skills",
       "path": "crossing-the-chasm/SKILL.md",
       "branch": "main",
@@ -387067,6 +387223,18 @@
       "stars": 0,
       "install": "onurkanbakirci/awesome-skills/public/skills/d0e1f2a3-b4c5-4d5e-8f9a-0b1c2d3e4f5a/SKILL.md",
       "source": "github.com/onurkanbakirci/awesome-skills"
+    },
+    {
+      "name": "d1-drizzle-schema",
+      "description": "Generate Drizzle ORM schemas for Cloudflare D1 databases with correct D1-specific patterns. Produces schema files, migration commands, type exports, and DATABASE_SCHEMA.md documentation. Handles D1 qu",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/cloudflare/skills/d1-drizzle-schema/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/cloudflare/skills/d1-drizzle-schema/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "d1-drizzle-schema",
@@ -402628,6 +402796,18 @@
     },
     {
       "name": "debug",
+      "description": "Use when facing a bug, test failure, or unexpected behavior that isn't immediately obvious",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/debug/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/debug/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
+    },
+    {
+      "name": "debug",
       "description": "Debug systematically with root cause analysis before fixes. Use for bugs, test failures, unexpected behavior, performance issues, call stack tracing, multi-layer validation.",
       "repo": "hoanghd218/landing-page-ai-kientruc-a-Ninh",
       "path": ".opencode/skills/debug/SKILL.md",
@@ -418036,7 +418216,7 @@
     },
     {
       "name": "design-everyday-things",
-      "description": "Fundamental design principles based on Don Norman's \"The Design of Everyday Things\". Use when you need to: (1) design affordances and signifiers into interfaces, (2) analyze why products are confusing",
+      "description": "Apply foundational design principles: affordances, signifiers, constraints, feedback, and conceptual models. Use when the user mentions \"why is this confusing\", \"affordance\", \"error prevention\", \"disc",
       "repo": "wondelai/skills",
       "path": "design-everyday-things/SKILL.md",
       "branch": "main",
@@ -420087,7 +420267,7 @@
     },
     {
       "name": "design-sprint",
-      "description": "Design Sprint methodology based on Jake Knapp's \"Sprint\" (Google Ventures). Use when you need to: (1) validate product ideas in 5 days instead of months, (2) rapidly prototype and test solutions, (3) ",
+      "description": "Run a structured 5-day process to prototype, test, and validate product ideas with real users. Use when the user mentions \"design sprint\", \"validate in a week\", \"rapid prototype\", \"test with users\", o",
       "repo": "wondelai/skills",
       "path": "design-sprint/SKILL.md",
       "branch": "main",
@@ -425201,6 +425381,18 @@
       "tags": [],
       "stars": 0,
       "install": "jezweb/claude-skills/skills/dev-session/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "dev-session",
+      "description": "Manage long development sessions with structured progress tracking. Creates SESSION.md files for multi-session handoff, checkpoints progress with WIP commits, and captures learnings to CLAUDE.md. Trig",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/dev-tools/skills/dev-session/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/dev-tools/skills/dev-session/SKILL.md",
       "source": "github.com/jezweb/claude-skills"
     },
     {
@@ -435620,7 +435812,7 @@
     },
     {
       "name": "dispatch",
-      "description": "Dispatch parallel Agent Teams teammates for beads tasks",
+      "description": "Use when multiple tasks are ready and you want to assign them to parallel workers",
       "repo": "josephneumann/claude-corps",
       "path": "skills/dispatch/SKILL.md",
       "branch": "main",
@@ -457976,7 +458168,7 @@
     },
     {
       "name": "drive-motivation",
-      "description": "Motivation science framework based on Daniel Pink's \"Drive\". Use when you need to: (1) design features that leverage intrinsic motivation, (2) create progress systems that support mastery, (3) craft p",
+      "description": "Design motivation systems using Autonomy, Mastery, and Purpose (AMP) for products and teams. Use when the user mentions \"intrinsic motivation\", \"gamification isn't working\", \"team incentives\", \"autono",
       "repo": "wondelai/skills",
       "path": "drive-motivation/SKILL.md",
       "branch": "main",
@@ -460870,6 +461062,18 @@
       "stars": 0,
       "install": "dylantarre/animation-principles/skills/08-by-industry/e-commerce-retail",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "e-tax",
+      "description": "This skill should be used when the user wants to file their tax return electronically via the 確定申告書等作成コーナー (NTA Tax Return Preparation Corner) using Claude in Chrome, Antigravity Browser Sub-Agent, or",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/e-tax/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/e-tax/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
     },
     {
       "name": "e1f2a3b4-c5d6-4e5f-9a8b-1c2d3e4f5a6b",
@@ -467947,6 +468151,18 @@
       "stars": 0,
       "install": "jackspace/ClaudeSkillz/skills/elevenlabs-agents",
       "source": "github.com/jackspace/ClaudeSkillz"
+    },
+    {
+      "name": "elevenlabs-agents",
+      "description": "Build conversational AI voice agents with ElevenLabs Platform. Workflow: configure agent, add tools and knowledge base, integrate SDK, test, deploy. Supports React, React Native, and Swift SDKs. Use w",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/integrations/skills/elevenlabs-agents/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/integrations/skills/elevenlabs-agents/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "elevenlabs-agents",
@@ -501085,6 +501301,18 @@
     },
     {
       "name": "favicon-gen",
+      "description": "Generate custom favicons from logos, text, or brand colours. Produces all required formats: favicon.svg, favicon.ico, apple-touch-icon.png, icon-192/512.png, and web manifest. Use when initialising we",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/design-assets/skills/favicon-gen/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/design-assets/skills/favicon-gen/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "favicon-gen",
       "description": "Generate custom favicons from logos, text, or brand colors - prevents launching with CMS defaults. Extract icons from logos, create monogram favicons from initials, or use branded shapes. Outputs all ",
       "repo": "brendadeeznuts1111/tier-1380-omega",
       "path": "skills/favicon-gen/SKILL.md",
@@ -512303,7 +512531,7 @@
     },
     {
       "name": "finish-task",
-      "description": "Complete a beads task - run checks, commit, push, close issue, cleanup worktree, generate session summary",
+      "description": "Use when implementation and tests are complete and you're ready to close out a beads task",
       "repo": "josephneumann/claude-corps",
       "path": "skills/finish-task/SKILL.md",
       "branch": "main",
@@ -537997,6 +538225,18 @@
       "source": "github.com/Watson-Personal-Assistant/developer"
     },
     {
+      "name": "furusato",
+      "description": "This skill manages furusato nozei (hometown tax) donations. Use when the user wants to register donation data, read donation receipts, check deduction limits, or manage their furusato nozei records. T",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/furusato/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/furusato/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "fusecore",
       "description": "FuseCore Modular Architecture - Laravel 12 modular monolith with auto-discovery, React integration, and SOLID principles. Use when creating modules, understanding FuseCore structure, or implementing f",
       "repo": "fusengine/agents",
@@ -541559,6 +541799,18 @@
       "stars": 0,
       "install": "melodic-software/claude-code-plugins/plugins/tac/skills/gateway-script-design",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "gather",
+      "description": "This skill should be used when the user needs to know what documents to collect for their tax filing, wants a checklist of required documents, or asks where to obtain specific tax documents. Trigger p",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/gather/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/gather/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
     },
     {
       "name": "gather-session-goals",
@@ -546339,6 +546591,18 @@
       "tags": [],
       "stars": 0,
       "install": "jezweb/claude-skills/skills/gemini-peer-review/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "gemini-peer-review",
+      "description": "Get a second opinion from Gemini on code, architecture, debugging, or security. Uses gemini-coach CLI with AI-to-AI prompting for clear, actionable analysis. Trigger with 'ask gemini', 'gemini review'",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/dev-tools/skills/gemini-peer-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/dev-tools/skills/gemini-peer-review/SKILL.md",
       "source": "github.com/jezweb/claude-skills"
     },
     {
@@ -553004,6 +553268,18 @@
       "stars": 0,
       "install": "YPYT1/All-skills/skills/claude-scientific-skills/gget/SKILL.md",
       "source": "github.com/YPYT1/All-skills"
+    },
+    {
+      "name": "gget",
+      "description": "Fast CLI/Python queries to 20+ bioinformatics databases. Use for quick lookups: gene info, BLAST searches, AlphaFold structures, enrichment analysis. Best for interactive exploration, simple queries. ",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/gget/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/gget/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace"
     },
     {
       "name": "gget",
@@ -567725,6 +568001,18 @@
       "source": "github.com/jezweb/claude-skills"
     },
     {
+      "name": "github-release",
+      "description": "Prepare and publish GitHub releases. Sanitizes code for public release (secrets scan, personal artifacts, LICENSE/README validation), creates version tags, and publishes via gh CLI. Trigger with 'rele",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/dev-tools/skills/github-release/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/dev-tools/skills/github-release/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "github-release-best-practices",
       "description": "Systematic approach to GitHub release preparation following 2025 best practices for Rust workspace projects",
       "repo": "d-o-hub/rust-self-learning-memory",
@@ -577767,6 +578055,18 @@
       "name": "google-apps-script",
       "description": "Build Google Apps Script automation for Sheets and Workspace apps. Produces scripts with custom menus, triggers, dialogs, email automation, PDF export, and external API integration.",
       "repo": "jezweb/claude-skills",
+      "path": "plugins/integrations/skills/google-apps-script/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/integrations/skills/google-apps-script/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "google-apps-script",
+      "description": "Build Google Apps Script automation for Sheets and Workspace apps. Produces scripts with custom menus, triggers, dialogs, email automation, PDF export, and external API integration.",
+      "repo": "jezweb/claude-skills",
       "path": "skills/google-apps-script/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -577978,6 +578278,18 @@
       "stars": 0,
       "install": "brendadeeznuts1111/tier-1380-omega/skills/google-chat-api/SKILL.md",
       "source": "github.com/brendadeeznuts1111/tier-1380-omega"
+    },
+    {
+      "name": "google-chat-messages",
+      "description": "Send Google Chat messages via webhook — text, rich cards (cardsV2), threaded replies. Includes TypeScript types, card builder utility, and widget reference.",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/integrations/skills/google-chat-messages/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/integrations/skills/google-chat-messages/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "google-chat-messages",
@@ -597669,6 +597981,18 @@
       "name": "hono-api-scaffolder",
       "description": "Scaffold Hono API routes for Cloudflare Workers. Produces route files, middleware, typed bindings, Zod validation, error handling, and API_ENDPOINTS.md documentation. Use after a project is set up wit",
       "repo": "jezweb/claude-skills",
+      "path": "plugins/cloudflare/skills/hono-api-scaffolder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/cloudflare/skills/hono-api-scaffolder/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "hono-api-scaffolder",
+      "description": "Scaffold Hono API routes for Cloudflare Workers. Produces route files, middleware, typed bindings, Zod validation, error handling, and API_ENDPOINTS.md documentation. Use after a project is set up wit",
+      "repo": "jezweb/claude-skills",
       "path": "skills/hono-api-scaffolder/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -598787,7 +599111,7 @@
     },
     {
       "name": "hooked-ux",
-      "description": "Hook Model framework for building habit-forming products based on Nir Eyal's \"Hooked\". Use when you need to: (1) increase user engagement and retention, (2) design habit loops in your product, (3) aud",
+      "description": "Design habit-forming product loops using the Hook Model (Trigger, Action, Variable Reward, Investment). Use when the user mentions \"users aren't coming back\", \"engagement loops\", \"habit formation\", \"p",
       "repo": "wondelai/skills",
       "path": "hooked-ux/SKILL.md",
       "branch": "main",
@@ -603022,6 +603346,18 @@
     },
     {
       "name": "humanizer",
+      "description": "Identify and remove AI writing patterns to make text sound natural and human. Use when the user wants to 'humanize' text, remove AI-isms, or make writing sound less like ChatGPT.",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/humanizer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/humanizer/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
+    },
+    {
+      "name": "humanizer",
       "description": "Remove signs of AI-generated writing from text. Use when editing or reviewing\ntext to make it sound more natural and human-written. Based on Wikipedia's\ncomprehensive \"Signs of AI writing\" guide. Dete",
       "repo": "expeor/aws-automation",
       "path": ".claude/skills/humanizer/SKILL.md",
@@ -603157,7 +603493,7 @@
     },
     {
       "name": "hundred-million-offers",
-      "description": "Grand Slam Offer creation framework based on Alex Hormozi's \"$100M Offers\". Use when you need to: (1) create irresistible offers using the Value Equation, (2) design Grand Slam Offers with bonuses, gu",
+      "description": "Create irresistible offers using the Value Equation, bonus stacking, risk-reversing guarantees, and ethical scarcity. Use when the user mentions \"pricing strategy\", \"irresistible offer\", \"bonuses and ",
       "repo": "wondelai/skills",
       "path": "hundred-million-offers/SKILL.md",
       "branch": "main",
@@ -606767,6 +607103,18 @@
       "name": "icon-set-generator",
       "description": "Generate cohesive, project-specific SVG icon sets for websites and applications. Use this skill whenever the user needs custom icons, an icon set for a website or app, icons for a client project, or m",
       "repo": "jezweb/claude-skills",
+      "path": "plugins/design-assets/skills/icon-set-generator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/design-assets/skills/icon-set-generator/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "icon-set-generator",
+      "description": "Generate cohesive, project-specific SVG icon sets for websites and applications. Use this skill whenever the user needs custom icons, an icon set for a website or app, icons for a client project, or m",
+      "repo": "jezweb/claude-skills",
       "path": "skills/icon-set-generator/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -609477,6 +609825,18 @@
       "stars": 0,
       "install": "dkyazzentwatwa/chatgpt-skills/image-filter-lab/SKILL.md",
       "source": "github.com/dkyazzentwatwa/chatgpt-skills"
+    },
+    {
+      "name": "image-forge",
+      "description": "Precision image editing using ImageMagick 7, sips, rembg, and Pillow with intelligent routing to AI semantic editing (Gemini/nano-banana-pro) for content-aware operations. This skill should be used wh",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/design-media/image-forge/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/design-media/image-forge/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
     },
     {
       "name": "image-gen",
@@ -614687,7 +615047,7 @@
     },
     {
       "name": "improve-retention",
-      "description": "Behavior design framework based on BJ Fogg's \"Tiny Habits\". Use when you need to: (1) diagnose why users aren't completing key actions, (2) reduce friction using the Ability Chain, (3) design effectiv",
+      "description": "Diagnose and fix retention problems using behavior design (B=MAP). Use when the user mentions \"users drop off\", \"activation rate\", \"onboarding friction\", \"retention metrics\", or \"why users don't compl",
       "repo": "wondelai/skills",
       "path": "improve-retention/SKILL.md",
       "branch": "main",
@@ -616224,6 +616584,18 @@
       "source": "github.com/reggiechan74/vp-real-estate"
     },
     {
+      "name": "income-tax",
+      "description": "This skill should be used when the user needs to calculate their income tax (所得税), compute deductions, or import withholding slips. Trigger phrases include: \"所得税を計算\", \"確定申告書を作成\", \"控除を計算\", \"源泉徴収票を取り込む\"",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/income-tax/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/income-tax/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "incorporate-learnings",
       "description": "Takes investigated issues and incorporates the learnings into the LearningAgent's knowledge base by updating core-knowledge.md, topics, or learnings files.",
       "repo": "Unsupervisedcom/deepwork",
@@ -616234,6 +616606,18 @@
       "stars": 0,
       "install": "Unsupervisedcom/deepwork/learning_agents/skills/incorporate-learnings/SKILL.md",
       "source": "github.com/Unsupervisedcom/deepwork"
+    },
+    {
+      "name": "incorporation",
+      "description": "法人成り（個人事業主から法人への移行）に関する相談。税額比較シミュレーション、 法人形態の選択、設立手続き、役員報酬戦略、社会保険の比較を支援する。 Trigger: \"法人成り\", \"会社設立\", \"法人化\", \"株式会社にしたい\", \"合同会社\", \"法人税と所得税の比較\", \"役員報酬\", \"法人成りのタイミング\", \"マイクロ法人\", \"1人法人\"",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/incorporation/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/incorporation/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
     },
     {
       "name": "increment",
@@ -617162,7 +617546,7 @@
     },
     {
       "name": "influence-psychology",
-      "description": "Persuasion science framework based on Robert Cialdini's \"Influence: The Psychology of Persuasion\". Use when you need to: (1) design features that leverage social proof, (2) write persuasive copy and m",
+      "description": "Apply the six principles of ethical persuasion (reciprocity, commitment, social proof, authority, liking, scarcity) to product design, copy, and sales. Use when the user mentions \"social proof\", \"pers",
       "repo": "wondelai/skills",
       "path": "influence-psychology/SKILL.md",
       "branch": "main",
@@ -627963,6 +628347,18 @@
       "source": "SkillsMP + GitHub Raw"
     },
     {
+      "name": "invoice-system",
+      "description": "This skill should be used when the user asks about the invoice system (インボイス制度), qualified invoices (適格請求書), registration numbers (登録番号), input tax credits (仕入税額控除), the 20% special measure (2割特例), th",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/invoice-system/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/invoice-system/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "invoice-ui-components",
       "description": "Componentes de UI para faturas seguindo o padrão de components do Easy Budget.",
       "repo": "JoseApRJunior/easy-budget-laravel",
@@ -628824,7 +629220,7 @@
     },
     {
       "name": "ios-hig-design",
-      "description": "Native iOS app design framework based on Apple's Human Interface Guidelines. Use when you need to: (1) design iPhone/iPad interfaces following Apple conventions, (2) build SwiftUI/UIKit components tha",
+      "description": "Design native iOS interfaces following Apple Human Interface Guidelines. Use when the user mentions \"iPhone app\", \"iPad layout\", \"SwiftUI\", \"UIKit\", \"Dynamic Island\", \"safe areas\", or \"HIG compliance\"",
       "repo": "wondelai/skills",
       "path": "ios-hig-design/SKILL.md",
       "branch": "main",
@@ -638429,7 +638825,7 @@
     },
     {
       "name": "jobs-to-be-done",
-      "description": "Strategic framework for discovering and designing product innovations based on Clayton Christensen's Jobs to Be Done (JTBD) theory from \"Competing Against Luck\". Use when you need to: (1) understand c",
+      "description": "Discover what customers truly need by analyzing the \"job\" they hire your product to do. Use when the user mentions \"customer discovery\", \"why customers churn\", \"what job does this solve\", \"competing a",
       "repo": "wondelai/skills",
       "path": "jobs-to-be-done/SKILL.md",
       "branch": "main",
@@ -638738,6 +639134,18 @@
       "stars": 0,
       "install": "davekilleen/Dex/.claude/skills/journal/SKILL.md",
       "source": "github.com/davekilleen/Dex"
+    },
+    {
+      "name": "journal",
+      "description": "This skill should be used when the user wants to record bookkeeping entries (仕訳), import transaction data from CSV files, receipts, or invoices, or manage their general ledger. Trigger phrases include",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/journal/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/journal/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
     },
     {
       "name": "journal",
@@ -662469,7 +662877,7 @@
     },
     {
       "name": "lean-startup",
-      "description": "Lean Startup methodology based on Eric Ries' \"The Lean Startup\". Use when you need to: (1) design MVP scope for new product ideas, (2) define validated learning experiments, (3) create innovation acco",
+      "description": "Design MVPs, validated learning experiments, and pivot-or-persevere decisions using Build-Measure-Learn. Use when the user mentions \"MVP scope\", \"validated learning\", \"pivot or persevere\", \"vanity met",
       "repo": "wondelai/skills",
       "path": "lean-startup/SKILL.md",
       "branch": "main",
@@ -688648,7 +689056,7 @@
     },
     {
       "name": "made-to-stick",
-      "description": "Sticky messaging framework based on Chip & Dan Heath's \"Made to Stick\". Use when you need to: (1) make product messaging more memorable, (2) write sticky taglines and value propositions, (3) create co",
+      "description": "Craft messages that are understood, remembered, and drive action using the SUCCESs checklist (Simple, Unexpected, Concrete, Credible, Emotional, Stories). Use when the user mentions \"make it memorable",
       "repo": "wondelai/skills",
       "path": "made-to-stick/SKILL.md",
       "branch": "main",
@@ -704067,6 +704475,18 @@
       "stars": 0,
       "install": "hoanghd218/learn-revit-api-vibe-coding-2026-english/.claude/skills/mcp-builder/SKILL.md",
       "source": "github.com/hoanghd218/learn-revit-api-vibe-coding-2026-english"
+    },
+    {
+      "name": "mcp-builder",
+      "description": "Build MCP servers in Python with FastMCP. Workflow: define tools and resources, build server, test locally, deploy to FastMCP Cloud or Docker. Use when creating MCP servers, exposing tools/resources/p",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/integrations/skills/mcp-builder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/integrations/skills/mcp-builder/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "mcp-builder",
@@ -723724,7 +724144,7 @@
     },
     {
       "name": "mix-engineer",
-      "description": "Polishes raw Suno audio by processing per-stem WAVs (vocals, drums, bass, other) with targeted cleanup, EQ, and compression, then remixing into a polished stereo WAV ready for mastering. Use after aud",
+      "description": "Polishes raw Suno audio by processing per-stem WAVs (vocals, backing_vocals, drums, bass, guitar, keyboard, strings, brass, woodwinds, percussion, synth, other) with targeted cleanup, EQ, and compress",
       "repo": "bitwize-music-studio/claude-ai-music-skills",
       "path": "skills/mix-engineer/SKILL.md",
       "branch": "main",
@@ -759931,7 +760351,7 @@
     },
     {
       "name": "negotiation",
-      "description": "Tactical negotiation framework based on Chris Voss's \"Never Split the Difference\". Use when you need to: (1) prepare for salary, contract, or business negotiations, (2) handle objections and difficult",
+      "description": "Prepare and execute negotiations using tactical empathy, calibrated questions, and the Ackerman method. Use when the user mentions \"salary negotiation\", \"contract terms\", \"handling objections\", \"mirro",
       "repo": "wondelai/skills",
       "path": "negotiation/SKILL.md",
       "branch": "main",
@@ -784889,7 +785309,7 @@
     },
     {
       "name": "obviously-awesome",
-      "description": "Product positioning framework based on April Dunford's \"Obviously Awesome\". Use when you need to: (1) define competitive alternatives your customers actually consider, (2) identify unique attributes t",
+      "description": "Define product positioning by mapping competitive alternatives, unique attributes, and best-fit customers to the right market category. Use when the user mentions \"positioning\", \"competitive alternati",
       "repo": "wondelai/skills",
       "path": "obviously-awesome/SKILL.md",
       "branch": "main",
@@ -788575,7 +788995,7 @@
     },
     {
       "name": "one-page-marketing",
-      "description": "End-to-end marketing plan framework based on Allan Dib's \"The 1-Page Marketing Plan\". Use when you need to: (1) define your target market using the PVP Index, (2) craft a compelling message and USP, (",
+      "description": "Build a complete marketing plan covering the full customer journey from stranger to raving fan. Use when the user mentions \"marketing plan\", \"target market\", \"USP\", \"lead nurture\", \"customer lifetime ",
       "repo": "wondelai/skills",
       "path": "one-page-marketing/SKILL.md",
       "branch": "main",
@@ -803124,7 +803544,7 @@
     },
     {
       "name": "orient",
-      "description": "Orient to a project - review structure, docs, and beads tasks to identify parallelizable work",
+      "description": "Use at the start of an orchestrator session to understand project state and find available work",
       "repo": "josephneumann/claude-corps",
       "path": "skills/orient/SKILL.md",
       "branch": "main",
@@ -846499,6 +846919,18 @@
       "source": "github.com/ncrmro/deepwork-permanent-portfolio"
     },
     {
+      "name": "portless",
+      "description": "Stable named .localhost URLs for local dev servers. Use when running dev servers, port conflicts, needing stable URLs, or CORS issues with localhost. Triggers on \"port\", \"localhost\", \"dev server\", \"lo",
+      "repo": "saadshahd/moo.md",
+      "path": "kit/skills/portless/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "saadshahd/moo.md/kit/skills/portless/SKILL.md",
+      "source": "github.com/saadshahd/moo.md"
+    },
+    {
       "name": "portman",
       "description": "Port management for local development with git worktrees. Use when setting up local development environments, booking ports for services to avoid collisions between parallel worktrees, or configuring ",
       "repo": "jpoutrin/product-forge",
@@ -858522,7 +858954,7 @@
     },
     {
       "name": "predictable-revenue",
-      "description": "Outbound sales methodology based on Aaron Ross' \"Predictable Revenue\". Use when you need to: (1) build a scalable outbound sales process, (2) implement Cold Calling 2.0, (3) structure sales team roles",
+      "description": "Build a scalable outbound B2B sales process with specialized roles (SDR, AE, CSM). Use when the user mentions \"outbound sales\", \"Cold Calling 2.0\", \"prospecting emails\", \"sales pipeline\", \"SDR process",
       "repo": "wondelai/skills",
       "path": "predictable-revenue/SKILL.md",
       "branch": "main",
@@ -908113,6 +908545,18 @@
       "source": "local"
     },
     {
+      "name": "react-doctor",
+      "description": "Run after making React changes to catch issues early. Use when reviewing code, finishing a feature, or fixing bugs in a React project.",
+      "repo": "yunusemrgrl/claudedash",
+      "path": "dashboard/.agents/react-doctor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "yunusemrgrl/claudedash/dashboard/.agents/react-doctor/SKILL.md",
+      "source": "github.com/yunusemrgrl/claudedash"
+    },
+    {
       "name": "react-effects",
       "description": "Guidelines for when to use (and avoid) useEffect in React components",
       "repo": "coder/mux",
@@ -912650,6 +913094,18 @@
       "source": "github.com/OpenHands/skills"
     },
     {
+      "name": "reading-deduction-cert",
+      "description": "控除証明書（生命保険料・地震保険料等）の画像を読み取り構造化データを返す。 他のスキルから呼び出されるほか、直接ユーザーが呼び出すことも可能。",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/reading-deduction-cert/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/reading-deduction-cert/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "reading-dss-boundary-data",
       "description": "Reads HEC-DSS files (V6 and V7) for boundary condition extraction using\nRasDss class. Handles JVM configuration, HEC Monolith download, catalog\nreading, and time series extraction. Use when working wi",
       "repo": "gpt-cmdr/ras-commander",
@@ -912696,6 +913152,18 @@
       "stars": 0,
       "install": "nikitaCodeSave/claude-memory-skills/.claude/skills/reading-gmail",
       "source": "github.com/nikitaCodeSave/claude-memory-skills"
+    },
+    {
+      "name": "reading-invoice",
+      "description": "請求書の画像を読み取り構造化データを返す。 他のスキルから呼び出されるほか、直接ユーザーが呼び出すことも可能。",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/reading-invoice/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/reading-invoice/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
     },
     {
       "name": "reading-list-manager",
@@ -912758,6 +913226,18 @@
       "source": "github.com/SanctifiedOps/solana-skills"
     },
     {
+      "name": "reading-payment-statement",
+      "description": "支払調書の画像を読み取り構造化データを返す。 他のスキルから呼び出されるほか、直接ユーザーが呼び出すことも可能。",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/reading-payment-statement/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/reading-payment-statement/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "reading-plan-designer",
       "description": "Design and implement Bible reading plans for the KR92 Bible Voice project.\n\nUse when:\n- Creating new reading plans (7-day, 30-day, yearly)\n- Adding daily readings to existing plans\n- Generating readin",
       "repo": "Spectaculous-Code/raamattu-nyt",
@@ -912794,6 +913274,18 @@
       "source": "github.com/willsigmon/sigstack-site"
     },
     {
+      "name": "reading-receipt",
+      "description": "レシート・領収書・ふるさと納税受領証明書の画像を読み取り構造化データを返す。 他のスキルから呼び出されるほか、直接ユーザーが呼び出すことも可能。",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/reading-receipt/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/reading-receipt/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "reading-sms-messages",
       "description": "Read SMS and iMessage from macOS Messages app. Use when getting 2FA codes, checking recent texts, or searching message history.",
       "repo": "tomcounsell/ai",
@@ -912828,6 +913320,18 @@
       "stars": 0,
       "install": "jumski/dotfiles/claude/skills/reading-websites",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "reading-withholding",
+      "description": "源泉徴収票の画像を読み取り構造化データを返す。 他のスキルから呼び出されるほか、直接ユーザーが呼び出すことも可能。",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/reading-withholding/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/reading-withholding/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
     },
     {
       "name": "readme",
@@ -920482,7 +920986,7 @@
     },
     {
       "name": "refactoring-ui",
-      "description": "Practical UI design system based on Adam Wathan & Steve Schoger's \"Refactoring UI\". Use when you need to: (1) fix visual hierarchy problems, (2) choose consistent spacing and typography scales, (3) bu",
+      "description": "Audit and fix visual hierarchy, spacing, color, and depth in web UIs. Use when the user mentions \"my UI looks off\", \"fix the design\", \"Tailwind styling\", \"color palette\", or \"visual hierarchy\". Covers",
       "repo": "wondelai/skills",
       "path": "refactoring-ui/SKILL.md",
       "branch": "main",
@@ -973354,7 +973858,7 @@
     },
     {
       "name": "scorecard-marketing",
-      "description": "Lead generation framework using quiz/assessment funnels based on Daniel Priestley's \"Scorecard Marketing\". Use when you need to: (1) create lead magnets that convert 30-50% vs traditional 3-10%, (2) b",
+      "description": "Build quiz and assessment funnels that generate qualified leads at 30-50% conversion. Use when the user mentions \"lead magnet\", \"quiz funnel\", \"assessment tool\", \"lead generation\", or \"score-based seg",
       "repo": "wondelai/skills",
       "path": "scorecard-marketing/SKILL.md",
       "branch": "main",
@@ -991761,6 +992265,18 @@
       "name": "seo-local-business",
       "description": "Generate complete SEO setup for local business websites — HTML head tags, JSON-LD LocalBusiness schema, robots.txt, sitemap.xml. Australian-optimised with +61 phone, ABN, suburb patterns.",
       "repo": "jezweb/claude-skills",
+      "path": "plugins/web-design/skills/seo-local-business/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/web-design/skills/seo-local-business/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "seo-local-business",
+      "description": "Generate complete SEO setup for local business websites — HTML head tags, JSON-LD LocalBusiness schema, robots.txt, sitemap.xml. Australian-optimised with +61 phone, ABN, suburb patterns.",
+      "repo": "jezweb/claude-skills",
       "path": "skills/seo-local-business/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -998025,6 +998541,18 @@
       "source": "github.com/shiiman/claude-code-plugins"
     },
     {
+      "name": "settlement",
+      "description": "This skill should be used when the user needs to perform year-end closing adjustments (決算整理), review financial statements (決算書), compute depreciation, or review their trial balance. Trigger phrases in",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/settlement/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/settlement/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "settlement-analysis-expert",
       "description": "Settlement vs. hearing decision analysis with probability-weighted outcomes. Compares settlement offers against hearing expected value using BATNA, assesses owner holdout risk, litigation probability,",
       "repo": "reggiechan74/vp-real-estate",
@@ -998167,6 +998695,18 @@
       "stars": 0,
       "install": "fcakyon/claude-codex-settings/plugins/statusline-tools/skills/setup/SKILL.md",
       "source": "github.com/fcakyon/claude-codex-settings"
+    },
+    {
+      "name": "setup",
+      "description": "This skill should be used when the user wants to set up shinkoku for the first time, initialize their configuration, or update their existing settings. Trigger phrases include: \"セットアップ\", \"初期設定\", \"設定ファ",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/setup/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/setup/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
     },
     {
       "name": "setup",
@@ -1000931,6 +1001471,18 @@
       "stars": 0,
       "install": "HouseGarofalo/claude-code-base/.claude/skills/shadcn-ui/SKILL.md",
       "source": "github.com/HouseGarofalo/claude-code-base"
+    },
+    {
+      "name": "shadcn-ui",
+      "description": "Install and configure shadcn/ui components for React projects. Guides component selection, installation order, dependency management, customisation with semantic tokens, and common UI recipes (forms, ",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/frontend/skills/shadcn-ui/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/frontend/skills/shadcn-ui/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "shadcn-ui",
@@ -1005746,6 +1006298,18 @@
       "source": "github.com/toilahuongg/Shopify-Agents-Kit"
     },
     {
+      "name": "shopify-content",
+      "description": "Create and manage Shopify pages, blog posts, navigation, and SEO metadata. Workflow: determine content type, generate content, create via API or browser, verify. Use when creating pages, writing blog ",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/shopify/skills/shopify-content/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/shopify/skills/shopify-content/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "shopify-debugging",
       "description": "Complete debugging and troubleshooting guide for Shopify including Liquid errors, theme preview debugging, API error handling, JavaScript console debugging, network request inspection, cart issues, ch",
       "repo": "henkisdabro/wookstar-claude-code-plugins",
@@ -1006034,6 +1006598,18 @@
       "source": "github.com/toilahuongg/Shopify-Agents-Kit"
     },
     {
+      "name": "shopify-products",
+      "description": "Create and manage Shopify products via the Admin API. Workflow: gather product data, choose method (API or CSV), execute, verify. Use when adding products, bulk importing, updating variants, managing ",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/shopify/skills/shopify-products/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/shopify/skills/shopify-products/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "shopify-remix-template",
       "description": "Guide for developing Shopify apps using the official Shopify Remix Template. Covers structure, authentication, API usage, and deployment.",
       "repo": "toilahuongg/Shopify-Agents-Kit",
@@ -1006068,6 +1006644,18 @@
       "stars": 0,
       "install": "sarojpunde/shopify-dev-toolkit-claude-plugins/shopify-theme-development/skills/shopify-section-patterns",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "shopify-setup",
+      "description": "Set up Shopify CLI auth and Admin API access for a store. Workflow: install CLI, authenticate, create custom app, store access token, verify. Use when connecting to a Shopify store, setting up API acc",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/shopify/skills/shopify-setup/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/shopify/skills/shopify-setup/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "shopify-snippet-library",
@@ -1014623,6 +1015211,18 @@
     },
     {
       "name": "skill-creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workfl",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/dev-tools/skills/skill-creator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/dev-tools/skills/skill-creator/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "skill-creator",
       "description": "Meta-skill for creating well-structured skills with proper progressive\ndisclosure. When user wants to create a new skill, guide them through\nthe process: purpose, triggers, instructions, guardrails, e",
       "repo": "ElliotJLT/Claude-Skill-Potions",
       "path": "skills/skill-creator/SKILL.md",
@@ -1020281,6 +1020881,18 @@
       "stars": 0,
       "install": "benbrastmckie/ModelChecker/.claude_OLD/skills/skill-theory-implementation/SKILL.md",
       "source": "github.com/benbrastmckie/ModelChecker"
+    },
+    {
+      "name": "skill-toggle",
+      "description": "Enable, disable, and manage Claude Code skills. Use when the user asks to enable/disable/toggle/manage skills, check skill status, list skills, manage skill collections, or clean up the skills directo",
+      "repo": "tdimino/claude-code-minoan",
+      "path": "skills/planning-productivity/skill-toggle/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tdimino/claude-code-minoan/skills/planning-productivity/skill-toggle/SKILL.md",
+      "source": "github.com/tdimino/claude-code-minoan"
     },
     {
       "name": "skill-tuning",
@@ -1036355,6 +1036967,18 @@
       "stars": 0,
       "install": "coakenfold/p-100226/.claude/skills/spec/SKILL.md",
       "source": "github.com/coakenfold/p-100226"
+    },
+    {
+      "name": "spec",
+      "description": "Use when you have an idea, goal, or feature description and need to turn it into an actionable plan with tasks",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/spec/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/spec/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
     },
     {
       "name": "spec-and-plan-generation",
@@ -1056054,7 +1056678,7 @@
     },
     {
       "name": "storybrand-messaging",
-      "description": "StoryBrand messaging framework based on Donald Miller's \"Building a StoryBrand\". Use when you need to: (1) clarify your brand message so customers understand it, (2) create website copy that converts,",
+      "description": "Clarify brand messaging using narrative structure that positions the customer as hero. Use when the user mentions \"brand message\", \"website copy\", \"elevator pitch\", \"one-liner\", \"messaging isn't reson",
       "repo": "wondelai/skills",
       "path": "storybrand-messaging/SKILL.md",
       "branch": "main",
@@ -1062556,6 +1063180,18 @@
       "source": "github.com/oimiragieo/agent-studio"
     },
     {
+      "name": "submit",
+      "description": "This skill should be used when the user is ready to submit their tax return, needs a final review checklist, wants to know how to submit (e-Tax, mail, or in-person), or asks about common mistakes befo",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/submit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/submit/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "submit-to-extension-index",
       "description": "Complete workflow for submitting an extension to the 3D Slicer Extension Index",
       "repo": "benzwick/SlicerMouseMaster",
@@ -1063826,7 +1064462,7 @@
     },
     {
       "name": "summarize-session",
-      "description": "Generate a detailed session summary for orchestrating agents (standalone, no git/close operations)",
+      "description": "Use for a read-only progress snapshot without committing, pushing, or closing anything",
       "repo": "josephneumann/claude-corps",
       "path": "skills/summarize-session/SKILL.md",
       "branch": "main",
@@ -1078512,6 +1079148,18 @@
       "name": "tailwind-theme-builder",
       "description": "Set up Tailwind v4 with shadcn/ui themed UI. Workflow: install dependencies, configure CSS variables with @theme inline, set up dark mode, verify. Use when initialising React projects with Tailwind v4",
       "repo": "jezweb/claude-skills",
+      "path": "plugins/frontend/skills/tailwind-theme-builder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/frontend/skills/tailwind-theme-builder/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "tailwind-theme-builder",
+      "description": "Set up Tailwind v4 with shadcn/ui themed UI. Workflow: install dependencies, configure CSS variables with @theme inline, set up dark mode, verify. Use when initialising React projects with Tailwind v4",
+      "repo": "jezweb/claude-skills",
       "path": "skills/tailwind-theme-builder/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -1085180,6 +1085828,18 @@
       "source": "github.com/XPRNetwork/xpr-agents"
     },
     {
+      "name": "tax-advisor",
+      "description": "This skill should be used when the user asks tax-related questions, wants advice on deductions or tax savings, or needs expert guidance equivalent to a tax accountant (税理士) or life planner. Trigger ph",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/tax-advisor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/tax-advisor/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku"
+    },
+    {
       "name": "tax-strategist",
       "description": "Optimize tax strategies for individuals and businesses with entity planning, deduction maximization, and compliance guidance",
       "repo": "eddiebe147/claude-settings",
@@ -1091795,6 +1092455,18 @@
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills/planned-skills/generated/18-visual-content/technical-diagram-analyzer",
       "source": "SkillsMP + GitHub Raw"
+    },
+    {
+      "name": "technical-diagrams",
+      "description": "Provides Mermaid diagram syntax, best practices, and styling rules for technical visualizations. Use when creating diagrams, flowcharts, sequence diagrams, class diagrams, state diagrams, ER diagrams,",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/core-tools/skills/technical-diagrams/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/core-tools/skills/technical-diagrams/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy"
     },
     {
       "name": "technical-discovery",
@@ -1121829,7 +1122501,7 @@
     },
     {
       "name": "top-design",
-      "description": "Award-winning web design framework inspired by elite agencies (Locomotive, Studio Freight, AREA 17). Use when you need to: (1) build premium portfolio sites and brand websites, (2) create immersive we",
+      "description": "Create award-winning, immersive web experiences at the level of Awwwards-featured agencies. Use when the user mentions \"premium website\", \"portfolio site\", \"scroll animations\", \"Awwwards quality\", or ",
       "repo": "wondelai/skills",
       "path": "top-design/SKILL.md",
       "branch": "main",
@@ -1124146,7 +1124818,7 @@
     },
     {
       "name": "traction-eos",
-      "description": "Entrepreneurial Operating System (EOS) based on Gino Wickman's \"Traction\". Use when you need to: (1) implement a complete business operating system, (2) create Vision/Traction Organizer (V/TO), (3) se",
+      "description": "Implement the Entrepreneurial Operating System (EOS) to align vision and execution across a company. Use when the user mentions \"EOS\", \"V/TO\", \"quarterly rocks\", \"Level 10 meetings\", \"accountability c",
       "repo": "wondelai/skills",
       "path": "traction-eos/SKILL.md",
       "branch": "main",
@@ -1148276,6 +1148948,18 @@
     },
     {
       "name": "update",
+      "description": "Update NanoClaw from upstream. Fetches latest changes, merges with your customizations and skills, runs migrations. Triggers on \"update\", \"pull upstream\", \"sync with upstream\", \"get latest changes\".",
+      "repo": "qwibitai/nanoclaw",
+      "path": ".claude/skills/update/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "qwibitai/nanoclaw/.claude/skills/update/SKILL.md",
+      "source": "github.com/qwibitai/nanoclaw"
+    },
+    {
+      "name": "update",
       "description": "Quick context checkpoint without ending session. Use when user types /update. Saves progress to session log and updates state if needed.\n",
       "repo": "SterlingChin/marvin-template",
       "path": "skills/update/SKILL.md",
@@ -1158715,6 +1159399,18 @@
       "name": "ux-audit",
       "description": "Run UX walkthroughs and QA sweeps on live web apps using browser automation. Walks through apps as a real user, flags friction points and usability issues, tests CRUD operations, and produces ranked a",
       "repo": "jezweb/claude-skills",
+      "path": "plugins/dev-tools/skills/ux-audit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/dev-tools/skills/ux-audit/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "ux-audit",
+      "description": "Run UX walkthroughs and QA sweeps on live web apps using browser automation. Walks through apps as a real user, flags friction points and usability issues, tests CRUD operations, and produces ranked a",
+      "repo": "jezweb/claude-skills",
       "path": "skills/ux-audit/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -1159357,7 +1160053,7 @@
     },
     {
       "name": "ux-heuristics",
-      "description": "Usability heuristics and principles based on Steve Krug's \"Don't Make Me Think\" and Jakob Nielsen's 10 heuristics. Use when you need to: (1) audit a UI for usability problems, (2) identify why users a",
+      "description": "Evaluate and improve interface usability using heuristic analysis. Use when the user mentions \"usability audit\", \"UX review\", \"users are confused\", \"heuristic evaluation\", \"form usability\", or \"naviga",
       "repo": "wondelai/skills",
       "path": "ux-heuristics/SKILL.md",
       "branch": "main",
@@ -1160321,6 +1161017,18 @@
     {
       "name": "v3-cli-modernization",
       "description": "CLI modernization and hooks system enhancement for claude-flow v3. Implements interactive prompts, command decomposition, enhanced hooks integration, and intelligent workflow automation.",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/v3-cli-modernization/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/v3-cli-modernization/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
+    },
+    {
+      "name": "v3-cli-modernization",
+      "description": "CLI modernization and hooks system enhancement for claude-flow v3. Implements interactive prompts, command decomposition, enhanced hooks integration, and intelligent workflow automation.",
       "repo": "eysenfalk/git-review",
       "path": ".claude/skills/v3-cli-modernization/SKILL.md",
       "branch": "main",
@@ -1160581,6 +1161289,18 @@
       "stars": 0,
       "install": "Geralt1983/Thanos/.claude/skills/v3-integration-deep/SKILL.md",
       "source": "github.com/Geralt1983/Thanos"
+    },
+    {
+      "name": "v3-integration-deep",
+      "description": "Deep agentic-flow@alpha integration implementing ADR-001. Eliminates 10,000+ duplicate lines by building claude-flow as specialized extension rather than parallel implementation.",
+      "repo": "ruvnet/claude-flow",
+      "path": ".agents/skills/v3-integration-deep/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ruvnet/claude-flow/.agents/skills/v3-integration-deep/SKILL.md",
+      "source": "github.com/ruvnet/claude-flow"
     },
     {
       "name": "v3-mcp-optimization",
@@ -1170376,6 +1171096,18 @@
     },
     {
       "name": "verify",
+      "description": "Use when making any completion claim, reviewing findings, or processing agent reports",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/verify/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/verify/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
+    },
+    {
+      "name": "verify",
       "description": "Verify game mechanics match the design document",
       "repo": "Pjpj42/GridRacer",
       "path": ".claude/skills/verify/SKILL.md",
@@ -1178270,6 +1179002,18 @@
       "name": "vite-flare-starter",
       "description": "Scaffold a full-stack Cloudflare app from vite-flare-starter — React 19, Hono, D1+Drizzle, better-auth, Tailwind v4+shadcn/ui, TanStack Query, R2, Workers AI. Run setup.sh to clone, configure, and dep",
       "repo": "jezweb/claude-skills",
+      "path": "plugins/cloudflare/skills/vite-flare-starter/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/cloudflare/skills/vite-flare-starter/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "vite-flare-starter",
+      "description": "Scaffold a full-stack Cloudflare app from vite-flare-starter — React 19, Hono, D1+Drizzle, better-auth, Tailwind v4+shadcn/ui, TanStack Query, R2, Workers AI. Run setup.sh to clone, configure, and dep",
+      "repo": "jezweb/claude-skills",
       "path": "skills/vite-flare-starter/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -1185060,6 +1185804,18 @@
     },
     {
       "name": "watch",
+      "description": "Monitored development with dev3000 (d3k). Use when debugging web apps, needing full-stack visibility, reading error context, or capturing browser + server logs. Triggers on \"watch\", \"d3k\", \"dev3000\", ",
+      "repo": "saadshahd/moo.md",
+      "path": "kit/skills/watch/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "saadshahd/moo.md/kit/skills/watch/SKILL.md",
+      "source": "github.com/saadshahd/moo.md"
+    },
+    {
+      "name": "watch",
       "description": "Launch the Karkinos TUI to monitor worker progress in a new terminal window.",
       "repo": "schmug/karkinos",
       "path": "karkinos-plugin/skills/watch",
@@ -1189400,6 +1190156,18 @@
       "source": "github.com/jezweb/claude-skills"
     },
     {
+      "name": "web-design-methodology",
+      "description": "Universal web design implementation methodology — BEM, responsive, accessibility, CSS architecture, spacing systems, dark mode. The HOW of building production-grade HTML/CSS.",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/web-design/skills/web-design-methodology/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/web-design/skills/web-design-methodology/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "web-design-patterns",
       "description": "Design patterns for website sections — heroes, cards, CTAs, trust signals, testimonials. Principle-based patterns that avoid AI-generated aesthetics. Pair with web-design-methodology for implementatio",
       "repo": "jezweb/claude-skills",
@@ -1189409,6 +1190177,18 @@
       "tags": [],
       "stars": 0,
       "install": "jezweb/claude-skills/skills/web-design-patterns/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
+      "name": "web-design-patterns",
+      "description": "Design patterns for website sections — heroes, cards, CTAs, trust signals, testimonials. Principle-based patterns that avoid AI-generated aesthetics. Pair with web-design-methodology for implementatio",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/web-design/skills/web-design-patterns/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/web-design/skills/web-design-patterns/SKILL.md",
       "source": "github.com/jezweb/claude-skills"
     },
     {
@@ -1191938,7 +1192718,7 @@
     },
     {
       "name": "web-typography",
-      "description": "Web typography framework based on Jason Santa Maria's \"On Web Typography\". Use when you need to: (1) select typefaces for body text, headlines, and UI, (2) evaluate typeface quality for screen readabi",
+      "description": "Select, pair, and implement typefaces for web projects. Use when the user mentions \"font pairing\", \"which typeface\", \"line height\", \"responsive typography\", \"web font loading\", or \"type hierarchy\". Co",
       "repo": "wondelai/skills",
       "path": "web-typography/SKILL.md",
       "branch": "main",
@@ -1202757,6 +1203537,18 @@
       "source": "local"
     },
     {
+      "name": "wordpress-content",
+      "description": "Create and manage WordPress posts, pages, media, categories, and menus. Workflow: determine content type, choose method (WP-CLI or REST API), execute, verify. Use when creating blog posts, updating pa",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/wordpress/skills/wordpress-content/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/wordpress/skills/wordpress-content/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
+    },
+    {
       "name": "wordpress-content-manager",
       "description": "WordPress content management via REST API for listing, searching, viewing, creating, updating, and deleting posts (including draft/scheduled/published) with tags and categories. Use when managing Word",
       "repo": "jakenuts/agent-skills",
@@ -1202844,6 +1203636,18 @@
       "stars": 0,
       "install": "gaupoit/wordpress-development-skill",
       "source": "local"
+    },
+    {
+      "name": "wordpress-elementor",
+      "description": "Edit Elementor pages and manage templates on WordPress sites. Workflow: identify page, choose editing method (browser or WP-CLI), execute, verify. Use when editing Elementor pages, updating text in El",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/wordpress/skills/wordpress-elementor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/wordpress/skills/wordpress-elementor/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "wordpress-fse-generator",
@@ -1203276,6 +1204080,18 @@
       "stars": 0,
       "install": "dglowacki/mega-agent-v2/.claude/skills/wordpress-seo",
       "source": "github.com/dglowacki/mega-agent-v2"
+    },
+    {
+      "name": "wordpress-setup",
+      "description": "Connect to a WordPress site via WP-CLI over SSH or REST API. Workflow: check CLI, test SSH connection, set up auth, verify access, save config. Use when connecting to a WordPress site, setting up WP-C",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/wordpress/skills/wordpress-setup/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/wordpress/skills/wordpress-setup/SKILL.md",
+      "source": "github.com/jezweb/claude-skills"
     },
     {
       "name": "wordpress-site-speed-auditor",
@@ -1215551,6 +1216367,18 @@
       "stars": 0,
       "install": "NickCrew/claude-cortex/skills/writing-skills/SKILL.md",
       "source": "github.com/NickCrew/claude-cortex"
+    },
+    {
+      "name": "writing-skills",
+      "description": "Use when creating or substantially revising a skill definition",
+      "repo": "josephneumann/claude-corps",
+      "path": "skills/writing-skills/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "josephneumann/claude-corps/skills/writing-skills/SKILL.md",
+      "source": "github.com/josephneumann/claude-corps"
     },
     {
       "name": "writing-skills",
