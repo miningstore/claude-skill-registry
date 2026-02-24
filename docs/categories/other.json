@@ -1,8 +1,8 @@
 {
   "category": "other",
   "code": "oth",
-  "count": 78621,
-  "updated_at": "2026-02-23T01:49:55.454219Z",
+  "count": 78624,
+  "updated_at": "2026-02-24T01:48:05.420931Z",
   "skills": [
     {
       "name": "agent-memory",
@@ -308021,6 +308021,18 @@
       "source": "https://github.com/mrgoonie/claudekit-skills"
     },
     {
+      "name": "jira-pm",
+      "description": "Jira project management and issue tracking integration",
+      "repo": "oimiragieo/agent-studio",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "oimiragieo/agent-studio",
+      "source": "github.com/oimiragieo/agent-studio"
+    },
+    {
       "name": "ux-color-system",
       "description": "Fantasy-themed color tokens and semantic color usage. Use when applying colors, creating themes, or ensuring color accessibility. Covers surface/text relationships, state colors, and dark theme pat...",
       "repo": "matthewharwood/fantasy-phonics",
@@ -567125,6 +567137,18 @@
       "source": "github.com/Andrejones92/canifi-life-os"
     },
     {
+      "name": "linear-pm",
+      "description": "Linear project management - issues, projects, cycles, and roadmaps. Use for Linear-related tasks like managing issues, tracking sprints, and organizing projects.",
+      "repo": "oimiragieo/agent-studio",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "oimiragieo/agent-studio",
+      "source": "github.com/oimiragieo/agent-studio"
+    },
+    {
       "name": "exa-multi-env-setup",
       "description": "Configure Exa across development, staging, and production environments. Use when setting up multi-environment deployments, configuring per-environment secrets, or implementing environment-specific ...",
       "repo": "vasic-digital/SuperAgent",
@@ -619803,6 +619827,18 @@
       "stars": 0,
       "install": "yebot/rad-cc-plugins/plugins/documentation-tools/skills/memory-hierarchy",
       "source": "github.com/yebot/rad-cc-plugins"
+    },
+    {
+      "name": "java-core",
+      "description": "Core Java development patterns including code organization, modern features, performance patterns, and implementation verification",
+      "repo": "cuioss/plan-marshall",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "cuioss/plan-marshall",
+      "source": "github.com/cuioss/plan-marshall"
     },
     {
       "name": "tarot-mode",
