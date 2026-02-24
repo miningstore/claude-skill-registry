@@ -2,7 +2,7 @@
   "category": "data",
   "code": "dat",
   "count": 46561,
-  "updated_at": "2026-02-24T01:48:04.484527Z",
+  "updated_at": "2026-02-24T07:26:39.562616Z",
   "skills": [
     {
       "name": "electron-chromium-upgrade",
@@ -95695,7 +95695,7 @@
       "name": "azure-env-builder",
       "description": "エンタープライズ Azure 環境構築スキル。AVM 活用、VM アプリ初期化、App Service/AKS/Container Apps へのアプリデプロイ、サービス間設定連携、CI/CD 生成をサポート。Hub-Spoke, AKS, AI Foundry 等の複合アーキテクチャに対応。Bicep MCP と Microsoft Learn Docs MCP で最新スキーマを取得。",
       "repo": "aktsmm/Agent-Skills",
-      "path": "",
+      "path": "azure-env-builder",
       "branch": "main",
       "category": "data",
       "tags": [
@@ -95704,7 +95704,7 @@
         "builder"
       ],
       "stars": 0,
-      "install": "aktsmm/Agent-Skills",
+      "install": "aktsmm/Agent-Skills/azure-env-builder",
       "source": "SkillsMP Synced Skills"
     },
     {
@@ -446114,7 +446114,7 @@
       "name": "skill-finder",
       "description": "Full-featured Agent Skills management: Search 35+ skills, install locally, star favorites, update from sources. Supports tag search (#azure #bicep), category filtering, and similar skill recommendatio",
       "repo": "aktsmm/Agent-Skills",
-      "path": "",
+      "path": "skill-finder",
       "branch": "main",
       "category": "data",
       "tags": [
@@ -446122,7 +446122,7 @@
         "finder"
       ],
       "stars": 0,
-      "install": "aktsmm/Agent-Skills",
+      "install": "aktsmm/Agent-Skills/skill-finder",
       "source": "local"
     },
     {
