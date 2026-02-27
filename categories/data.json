@@ -1,7 +1,7 @@
 {
   "category": "data",
-  "count": 8901,
-  "updated_at": "2026-02-26T01:46:45.872301Z",
+  "count": 8900,
+  "updated_at": "2026-02-27T01:46:16.351896Z",
   "skills": [
     {
       "name": "electron-chromium-upgrade-electron-electron",
@@ -18157,23 +18157,6 @@
       "stars": 0,
       "install": "maneeshanif/todo-spec-driven/.claude/skills/aiops-gordon/SKILL.md",
       "source": "github.com/maneeshanif/todo-spec-driven",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
-    },
-    {
-      "name": "aippt",
-      "description": "AIPPT - 基于模板定制化生成 PPT。垫图约束风格 → 提示词替换内容 → AI 生图 → 打包 PPTX。",
-      "repo": "aiskillstore/marketplace",
-      "path": "skills/ceeon/aippt/SKILL.md",
-      "branch": "main",
-      "category": "data",
-      "tags": [],
-      "stars": 0,
-      "install": "aiskillstore/marketplace/skills/ceeon/aippt/SKILL.md",
-      "source": "github.com/aiskillstore/marketplace",
       "author": "",
       "source_url": "",
       "license": "",

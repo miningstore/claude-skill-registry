@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-02-26T01:46:44.050689Z",
-  "total_count": 99286,
+  "updated_at": "2026-02-27T01:46:14.550079Z",
+  "total_count": 99363,
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -16352,23 +16352,6 @@
       "stars": 114,
       "install": "aiskillstore/marketplace/skills/k-dense-ai/paper-2-web",
       "source": "",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
-    },
-    {
-      "name": "pdf-aiskillstore-marketplace",
-      "description": "PDF manipulation toolkit. Extract text/tables, create PDFs, merge/split, fill forms, for programmatic document processing and analysis.",
-      "repo": "aiskillstore/marketplace",
-      "path": "skills/k-dense-ai/pdf/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 114,
-      "install": "aiskillstore/marketplace/skills/k-dense-ai/pdf/SKILL.md",
-      "source": "github.com/aiskillstore/marketplace",
       "author": "",
       "source_url": "",
       "license": "",
@@ -170267,6 +170250,23 @@
       "name": "110-java-maven-best-practices",
       "description": "Use when you need to improve your Maven pom.xml using best practices",
       "repo": "jabrena/cursor-rules-java",
+      "path": "skills/110-java-maven-best-practices/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/110-java-maven-best-practices/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/110-java-maven-best-practices/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "110-java-maven-best-practices",
+      "description": "Use when you need to improve your Maven pom.xml using best practices",
+      "repo": "jabrena/cursor-rules-java",
       "path": ".agents/skills/110-java-maven-best-practices/SKILL.md",
       "branch": "main",
       "category": "other",
@@ -170293,6 +170293,23 @@
       "source": "github.com/jabrena/cursor-rules-java",
       "author": "jabrena",
       "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/.agents/skills/111-java-maven-dependencies/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "111-java-maven-dependencies",
+      "description": "Use when you need to add Maven dependencies to your project",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/111-java-maven-dependencies/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/111-java-maven-dependencies/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/111-java-maven-dependencies/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -191423,6 +191440,23 @@
       "permission_note": ""
     },
     {
+      "name": "add-slack",
+      "description": "Add Slack as a channel. Can replace WhatsApp entirely or run alongside it. Uses Socket Mode (no public URL needed).",
+      "repo": "qwibitai/nanoclaw",
+      "path": ".claude/skills/add-slack/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "qwibitai/nanoclaw/.claude/skills/add-slack/SKILL.md",
+      "source": "github.com/qwibitai/nanoclaw",
+      "author": "qwibitai",
+      "source_url": "https://github.com/qwibitai/nanoclaw/blob/main/.claude/skills/add-slack/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "add-social-media-header",
       "description": "Add professional social media headers to README files and documentation to enhance engagement and visibility across LinkedIn, YouTube, GitHub, and X (Twitter). Use when you need to add or update socia",
       "repo": "0GiS0/ghcp-agent-skills",
@@ -191476,6 +191510,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "add-sub",
+      "description": "Subscribe to a skill event. Adds a subscription that injects context before or after a skill runs. Supports optional conditions at both insert-level (inherited by all subscriptions) and subscription-l",
+      "repo": "ComposioHQ/awesome-claude-plugins",
+      "path": "skill-bus/skills/add-sub/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ComposioHQ/awesome-claude-plugins/skill-bus/skills/add-sub/SKILL.md",
+      "source": "github.com/ComposioHQ/awesome-claude-plugins",
+      "author": "ComposioHQ",
+      "source_url": "https://github.com/ComposioHQ/awesome-claude-plugins/blob/master/skill-bus/skills/add-sub/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "add-subtitles",
@@ -198843,11 +198894,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-adaptive-coordinator/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-adaptive-coordinator/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-add-rule",
@@ -198945,11 +198996,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-analyze-code-quality/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-analyze-code-quality/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-angular-architect",
@@ -199013,11 +199064,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-app-store/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-app-store/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-arch-system-design",
@@ -199030,11 +199081,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-arch-system-design/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-arch-system-design/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-architecture",
@@ -201607,11 +201658,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-coordinator-swarm-init/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-coordinator-swarm-init/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-cost-optimizer",
@@ -203633,11 +203684,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-github-pr-manager/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-github-pr-manager/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-goal-planner",
@@ -207997,11 +208048,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-performance-monitor/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-performance-monitor/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-performance-optimizer",
@@ -208014,11 +208065,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-performance-optimizer/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-performance-optimizer/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-permissions",
@@ -208561,11 +208612,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-raft-manager/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-raft-manager/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-rails-expert",
@@ -208680,11 +208731,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-release-manager/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-release-manager/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-release-swarm",
@@ -208697,11 +208748,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-release-swarm/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-release-swarm/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-repair",
@@ -208731,11 +208782,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-repo-architect/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-repo-architect/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-research-analyst",
@@ -208782,11 +208833,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-resource-allocator/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-resource-allocator/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-resources-vision",
@@ -209054,11 +209105,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-safla-neural/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-safla-neural/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-sales-engineer",
@@ -209343,11 +209394,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-security-manager/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-security-manager/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-security-review",
@@ -210163,11 +210214,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-swarm-issue/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-swarm-issue/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-swarm-memory-manager",
@@ -210707,11 +210758,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agent-trading-predictor/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-trading-predictor/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agent-trend-analyst",
@@ -211710,11 +211761,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.claude/skills/agentdb-learning/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/agentdb-learning/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agentdb-learning",
@@ -212067,11 +212118,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/agentdb-optimization/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agentdb-optimization/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agentdb-optimization",
@@ -212458,11 +212509,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.claude/skills/agentdb-vector-search/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/agentdb-vector-search/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "agentdb-vector-search",
@@ -228452,6 +228503,23 @@
       "permission_note": ""
     },
     {
+      "name": "ai-ml",
+      "description": "AI and machine learning workflow covering LLM application development, RAG implementation, agent architecture, ML pipelines, and AI-powered features.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/ai-ml/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/ai-ml/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/ai-ml/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "ai-ml-data-science",
       "description": "End-to-end data science patterns (modern best practices): problem framing -> data -> EDA -> feature engineering (with feature stores) -> modelling -> evaluation -> reporting, plus SQL transformation (",
       "repo": "vasilyu1983/AI-Agents-public",
@@ -233033,16 +233101,16 @@
       "repo": "aiskillstore/marketplace",
       "path": "skills/ceeon/aippt/SKILL.md",
       "branch": "main",
-      "category": "data",
+      "category": "other",
       "tags": [],
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/ceeon/aippt/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/ceeon/aippt/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "aiproofing-text",
@@ -245568,6 +245636,23 @@
       "permission_note": ""
     },
     {
+      "name": "angular",
+      "description": "Modern Angular (v20+) expert with deep knowledge of Signals, Standalone Components, Zoneless applications, SSR/Hydration, and reactive patterns. Use PROACTIVELY for Angular development, component arch",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/angular/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/angular/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/angular/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "angular-architect",
       "description": "Use when building Angular 17+ applications with standalone components or signals. Invoke for enterprise apps, RxJS patterns, NgRx state management, performance optimization, advanced routing.",
       "repo": "Jeffallan/claude-skills",
@@ -257451,6 +257536,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "api-designer",
+      "description": "This skill should be used when the user mentions \"API design\", \"TypeScript API\", \"type-safe API\", \"endpoint design\", \"API validation\", \"Zod\", discusses creating APIs, type safety, error handling, or A",
+      "repo": "JasonWarrenUK/claude-code-config",
+      "path": "skills/api-designer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "JasonWarrenUK/claude-code-config/skills/api-designer/SKILL.md",
+      "source": "github.com/JasonWarrenUK/claude-code-config",
+      "author": "JasonWarrenUK",
+      "source_url": "https://github.com/JasonWarrenUK/claude-code-config/blob/main/skills/api-designer/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "api-designer",
@@ -300565,6 +300667,23 @@
       "permission_note": ""
     },
     {
+      "name": "aws-cli-beast",
+      "description": "Provides comprehensive AWS CLI mastery cloud for advanced engineers. Use for complex AWS resource management, bulk operations, automation scripts, cross-service workflows, security hardening, and high",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-aws/skills/aws/aws-cli-beast/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-aws/skills/aws/aws-cli-beast/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-aws/skills/aws/aws-cli-beast/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "aws-cloud",
       "description": "Provides comprehensive AWS (Amazon Web Services) guidance including EC2, S3, RDS, Lambda, ECS/EKS, CloudFormation, API Gateway, CloudFront, cloud migration from on-premise/GCP/Azure, security configur",
       "repo": "DauQuangThanh/hanoi-rainbow",
@@ -301345,6 +301464,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "aws-cost-optimization",
+      "description": "Provides structured AWS cost optimization guidance using five pillars (right-sizing, elasticity, pricing models, storage optimization, monitoring) and twelve actionable best practices. Use when optimi",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-aws/skills/aws/aws-cost-optimization/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-aws/skills/aws/aws-cost-optimization/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-aws/skills/aws/aws-cost-optimization/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "aws-cost-optimizer",
@@ -341629,6 +341765,23 @@
     {
       "name": "blockrun",
       "description": "Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests external models (\"blockrun\", \"use grok\", \"use gpt\", \"dall-e\", \"deepseek\")",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/blockrun/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/blockrun/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/blockrun/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "blockrun",
+      "description": "Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests external models (\"blockrun\", \"use grok\", \"use gpt\", \"dall-e\", \"deepseek\")",
       "repo": "claudiodearaujo/Sistema-de-narra-o-de-livro-front",
       "path": ".cursor/skills/blockrun/SKILL.md",
       "branch": "main",
@@ -370267,6 +370420,23 @@
     {
       "name": "c4-code",
       "description": "Expert C4 Code-level documentation specialist. Analyzes code directories to create comprehensive C4 code-level documentation including function signatures, arguments, dependencies, and code structure.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/c4-code/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/c4-code/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/c4-code/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "c4-code",
+      "description": "Expert C4 Code-level documentation specialist. Analyzes code directories to create comprehensive C4 code-level documentation including function signatures, arguments, dependencies, and code structure.",
       "repo": "AristidesAI/VisionEmoji",
       "path": ".claude/skills/c4-code/SKILL.md",
       "branch": "main",
@@ -372279,6 +372449,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "calc",
+      "description": "Spreadsheet creation, format conversion (ODS/XLSX/CSV), formulas, data automation with LibreOffice Calc.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/calc/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/calc/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/calc/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "calc_bode",
@@ -407336,6 +407523,40 @@
       "permission_note": ""
     },
     {
+      "name": "claude-code-tasks",
+      "description": "Reference for Claude Code Tasks — tool parameters, status lifecycle, dependency management, and conventions",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/claude-tools/skills/claude-code-tasks/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/claude-tools/skills/claude-code-tasks/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy",
+      "author": "sequenzia",
+      "source_url": "https://github.com/sequenzia/agent-alchemy/blob/main/claude/claude-tools/skills/claude-code-tasks/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "claude-code-teams",
+      "description": "Reference for Claude Code Agent Teams — lifecycle, messaging, spawning, orchestration, and hooks",
+      "repo": "sequenzia/agent-alchemy",
+      "path": "claude/claude-tools/skills/claude-code-teams/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sequenzia/agent-alchemy/claude/claude-tools/skills/claude-code-teams/SKILL.md",
+      "source": "github.com/sequenzia/agent-alchemy",
+      "author": "sequenzia",
+      "source_url": "https://github.com/sequenzia/agent-alchemy/blob/main/claude/claude-tools/skills/claude-code-teams/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "claude-code-telemetry-enable",
       "description": "Enable and configure Claude Code OTEL telemetry for local or Railway observability stacks. Use when setting up Claude Code to send metrics, logs, and traces to observability backends.",
       "repo": "adaptationio/Skrillz",
@@ -425342,6 +425563,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "cloud-service-agreement",
+      "description": "Draft and fill SaaS agreement templates — cloud contract, MSA, order form, software license, pilot agreement, design partner agreement. Includes variants with SLAs and AI terms. Produces signable DOCX",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/cloud-service-agreement/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/cloud-service-agreement/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements",
+      "author": "open-agreements",
+      "source_url": "https://github.com/open-agreements/open-agreements/blob/main/skills/cloud-service-agreement/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "cloud-setup",
@@ -516930,6 +517168,23 @@
     },
     {
       "name": "create-pr",
+      "description": "Create pull requests following Sentry conventions. Use when opening PRs, writing PR descriptions, or preparing changes for review. Follows Sentry's code review guidelines.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/create-pr/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/create-pr/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/create-pr/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "create-pr",
       "description": "Create a GitHub PR with verification and Codex review. Runs verify.sh and code/doc review before PR creation.",
       "repo": "benjaminshoemaker/ai_coding_project_base",
       "path": ".claude/skills/create-pr/SKILL.md",
@@ -525139,6 +525394,23 @@
     {
       "name": "crewai",
       "description": "Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. Covers agent design with roles and goals, task definition, crew orchestration, process types (sequ",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/crewai/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/crewai/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/crewai/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "crewai",
+      "description": "Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. Covers agent design with roles and goals, task definition, crew orchestration, process types (sequ",
       "repo": "claudiodearaujo/Sistema-de-narra-o-de-livro-front",
       "path": ".cursor/skills/crewai/SKILL.md",
       "branch": "main",
@@ -530941,6 +531213,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "ct-alpha",
+      "description": "Crypto Twitter intelligence and alpha research. Search X/Twitter for real-time crypto narratives, trending tokens, yield strategies, smart money signals, and protocol research. Features TweetRank (Pag",
+      "repo": "sendaifun/skills",
+      "path": "skills/ct-alpha/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sendaifun/skills/skills/ct-alpha/SKILL.md",
+      "source": "github.com/sendaifun/skills",
+      "author": "sendaifun",
+      "source_url": "https://github.com/sendaifun/skills/blob/main/skills/ct-alpha/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "cta-optimizer",
@@ -538342,6 +538631,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "cypher-linguist",
+      "description": "This skill should be used when the user mentions \"Neo4j\", \"Cypher\", \"graph database\", \"graph query\", discusses graph relationships, traversals, path finding, or needs help with Cypher syntax. Addresse",
+      "repo": "JasonWarrenUK/claude-code-config",
+      "path": "skills/cypher-linguist/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "JasonWarrenUK/claude-code-config/skills/cypher-linguist/SKILL.md",
+      "source": "github.com/JasonWarrenUK/claude-code-config",
+      "author": "JasonWarrenUK",
+      "source_url": "https://github.com/JasonWarrenUK/claude-code-config/blob/main/skills/cypher-linguist/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "cypher-queries",
@@ -546524,6 +546830,23 @@
       "permission_note": ""
     },
     {
+      "name": "data-ontologist",
+      "description": "This skill should be used when the user mentions \"database design\", \"schema design\", \"graph database\", \"document database\", \"polyglot persistence\", \"data modeling\", \"Neo4j\", \"Supabase\", \"PostgreSQL\", ",
+      "repo": "JasonWarrenUK/claude-code-config",
+      "path": "skills/data-ontologist/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "JasonWarrenUK/claude-code-config/skills/data-ontologist/SKILL.md",
+      "source": "github.com/JasonWarrenUK/claude-code-config",
+      "author": "JasonWarrenUK",
+      "source_url": "https://github.com/JasonWarrenUK/claude-code-config/blob/main/skills/data-ontologist/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "data-operations-skill",
       "description": "Generic CRUD operations for in-memory storage using a list of dictionaries with auto-generated IDs.",
       "repo": "Osama-Raza/todo-cli-phase-1",
@@ -547015,6 +547338,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "data-privacy-agreement",
+      "description": "Draft and fill data privacy agreement templates — DPA, data processing agreement, GDPR, HIPAA BAA, business associate agreement, AI addendum. Produces signable DOCX files from Common Paper standard fo",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/data-privacy-agreement/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/data-privacy-agreement/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements",
+      "author": "open-agreements",
+      "source_url": "https://github.com/open-agreements/open-agreements/blob/main/skills/data-privacy-agreement/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "data-privacy-compliance",
@@ -560852,6 +561192,23 @@
     },
     {
       "name": "debug",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior — enforces root cause investigation before fixes. Prevents symptom-fixing, masking bugs, and \"just try this\" approaches. For code-fo",
+      "repo": "tercel/code-forge",
+      "path": "skills/debug/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/code-forge/skills/debug/SKILL.md",
+      "source": "github.com/tercel/code-forge",
+      "author": "tercel",
+      "source_url": "https://github.com/tercel/code-forge/blob/main/skills/debug/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "debug",
       "description": "Debug container agent issues. Use when things aren't working, container fails, authentication problems, or to understand how the container system works. Covers logs, environment variables, mounts, and",
       "repo": "gavrielc/nanoclaw",
       "path": ".claude/skills/debug/SKILL.md",
@@ -566135,6 +566492,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "deck-review",
+      "description": "This skill should be used when the user asks to \"review my deck\", \"pitch deck feedback\", \"check my slides\", \"is my deck ready\", \"review this pitch deck\", \"deck critique\", \"improve my pitch deck\", \"wha",
+      "repo": "lool-ventures/founder-skills",
+      "path": "founder-skills/skills/deck-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "lool-ventures/founder-skills/founder-skills/skills/deck-review/SKILL.md",
+      "source": "github.com/lool-ventures/founder-skills",
+      "author": "lool-ventures",
+      "source_url": "https://github.com/lool-ventures/founder-skills/blob/main/founder-skills/skills/deck-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "deckmate",
@@ -571814,6 +572188,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "delaware-franchise-tax",
+      "description": "File your Delaware annual franchise tax and annual report. Guides you through tax calculation (Authorized Shares and Assumed Par Value Capital methods), the eCorp portal filing process, and payment. F",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/delaware-franchise-tax/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/delaware-franchise-tax/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements",
+      "author": "open-agreements",
+      "source_url": "https://github.com/open-agreements/open-agreements/blob/main/skills/delaware-franchise-tax/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "delayed-command",
@@ -583926,6 +584317,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "design-md",
+      "description": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/design-md/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/design-md/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/design-md/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "design-md",
@@ -656914,11 +657322,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/embeddings/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/embeddings/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "embeddings",
@@ -657451,6 +657859,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "employment-contract",
+      "description": "Draft and fill employment agreement templates — offer letter, IP assignment, PIIA, confidentiality acknowledgement. Produces signable DOCX files from OpenAgreements standard forms for hiring employees",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/employment-contract/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/employment-contract/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements",
+      "author": "open-agreements",
+      "source_url": "https://github.com/open-agreements/open-agreements/blob/main/skills/employment-contract/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "employment-contract-templates",
@@ -694857,6 +695282,23 @@
     {
       "name": "fal-audio",
       "description": "Text-to-speech and speech-to-text using fal.ai audio models",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/fal-audio/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/fal-audio/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/fal-audio/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "fal-audio",
+      "description": "Text-to-speech and speech-to-text using fal.ai audio models",
       "repo": "ledger101/apt",
       "path": ".agent/skills/skills/fal-audio/SKILL.md",
       "branch": "main",
@@ -713441,6 +713883,23 @@
     {
       "name": "find-bugs",
       "description": "Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked to review changes, find bugs, security review, or audit code on the current branch.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/find-bugs/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/find-bugs/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/find-bugs/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "find-bugs",
+      "description": "Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked to review changes, find bugs, security review, or audit code on the current branch.",
       "repo": "JFEspanolito/Template_FrontEnd_Astro_JF",
       "path": ".claude/skills/find-bugs/SKILL.md",
       "branch": "main",
@@ -714873,6 +715332,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "finish",
+      "description": "Use when implementation is complete and you need to merge, create a PR, or clean up — verifies tests pass, presents 4 structured integration options, executes chosen workflow, and cleans up worktrees.",
+      "repo": "tercel/code-forge",
+      "path": "skills/finish/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/code-forge/skills/finish/SKILL.md",
+      "source": "github.com/tercel/code-forge",
+      "author": "tercel",
+      "source_url": "https://github.com/tercel/code-forge/blob/main/skills/finish/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "finish-branch",
@@ -716462,6 +716938,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "firebase",
+      "description": "Firebase gives you a complete backend in minutes - auth, database, storage, functions, hosting. But the ease of setup hides real complexity. Security rules are your last line of defense, and they're o",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/firebase/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/firebase/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/firebase/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "firebase",
@@ -723770,11 +724263,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.claude/skills/flow-nexus-neural/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/flow-nexus-neural/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "flow-nexus-neural",
@@ -723974,11 +724467,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.claude/skills/flow-nexus-platform/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/flow-nexus-platform/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "flow-nexus-platform",
@@ -746599,6 +747092,23 @@
       "permission_note": ""
     },
     {
+      "name": "frontend-styler",
+      "description": "This skill should be used when the user mentions \"layout issues\", \"styling problems\", \"CSS fixes\", \"style consistency\", \"unify styles\", \"visual bugs\", discusses frontend styling, works on UI component",
+      "repo": "JasonWarrenUK/claude-code-config",
+      "path": "skills/frontend-styler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "JasonWarrenUK/claude-code-config/skills/frontend-styler/SKILL.md",
+      "source": "github.com/JasonWarrenUK/claude-code-config",
+      "author": "JasonWarrenUK",
+      "source_url": "https://github.com/JasonWarrenUK/claude-code-config/blob/main/skills/frontend-styler/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "frontend-svelte",
       "description": "Technical knowledge for SvelteKit 5 development. Build reactive applications with Svelte's compile-time magic. Expert in SvelteKit, stores, and reactive patterns. Activate for Svelte development, perf",
       "repo": "shredbx/demo-3d-model",
@@ -762987,6 +763497,23 @@
       "permission_note": ""
     },
     {
+      "name": "gemini-image-gen",
+      "description": "Generate images using Google's Gemini API — hero backgrounds, OG images, placeholder photos, textures, and style-matched variants. Uses free-tier models for drafts, paid for finals. No dependencies be",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/design-assets/skills/gemini-image-gen/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/design-assets/skills/gemini-image-gen/SKILL.md",
+      "source": "github.com/jezweb/claude-skills",
+      "author": "jezweb",
+      "source_url": "https://github.com/jezweb/claude-skills/blob/main/plugins/design-assets/skills/gemini-image-gen/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "gemini-image-generator",
       "description": "Generate images using Google Gemini Nano Banana (gemini-2.5-flash-image) model. Use when asked to create images, generate visuals, design graphics, or produce artwork for marketing materials like Five",
       "repo": "yonggao/claude-plugins",
@@ -763485,7 +764012,7 @@
     },
     {
       "name": "gemini-peer-review",
-      "description": "Get a second opinion from Gemini on code, architecture, debugging, or security. Uses gemini-coach CLI with AI-to-AI prompting for clear, actionable analysis. Trigger with 'ask gemini', 'gemini review'",
+      "description": "Get a second opinion from Gemini on code, architecture, debugging, or security. Uses direct Gemini API calls — no CLI dependencies. Trigger with 'ask gemini', 'gemini review', 'second opinion', 'peer ",
       "repo": "jezweb/claude-skills",
       "path": "plugins/dev-tools/skills/gemini-peer-review/SKILL.md",
       "branch": "main",
@@ -770180,6 +770707,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "genpage",
+      "description": "Creates, updates, and deploys Power Apps generative pages for model-driven apps using React v17, TypeScript, and Fluent UI V9. Completes workflow from requirements to deployment. Uses PAC CLI to deplo",
+      "repo": "microsoft/power-platform-skills",
+      "path": "plugins/model-apps/skills/genpage/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "microsoft/power-platform-skills/plugins/model-apps/skills/genpage/SKILL.md",
+      "source": "github.com/microsoft/power-platform-skills",
+      "author": "microsoft",
+      "source_url": "https://github.com/microsoft/power-platform-skills/blob/main/plugins/model-apps/skills/genpage/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "genre-conventions",
       "description": "Diagnose genre problems and generate genre-specific elements. Use when genre promise is unclear, when elements feel misplaced, when secondary genres compete with primary, or when you need genre-specif",
       "repo": "jwynia/the-kepler-testimonies",
@@ -772909,11 +773453,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/davila7/gget/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/davila7/gget/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "gget",
@@ -780285,11 +780829,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/github/git-commit/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/github/git-commit/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "git-commit",
@@ -782756,6 +783300,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "git-manager",
+      "description": "This skill should be used when the user mentions \"git\", \"branch\", \"commit\", \"merge\", \"pull request\", \"PR\", \"version control\", discusses branching strategy, commit conventions, collaboration workflows,",
+      "repo": "JasonWarrenUK/claude-code-config",
+      "path": "skills/git-manager/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "JasonWarrenUK/claude-code-config/skills/git-manager/SKILL.md",
+      "source": "github.com/JasonWarrenUK/claude-code-config",
+      "author": "JasonWarrenUK",
+      "source_url": "https://github.com/JasonWarrenUK/claude-code-config/blob/main/skills/git-manager/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "git-master",
@@ -789775,11 +790336,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.claude/skills/github-code-review/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/github-code-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "github-code-review",
@@ -795421,11 +795982,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.claude/skills/github-workflow-automation/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/github-workflow-automation/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "github-workflow-automation",
@@ -823872,7 +824433,7 @@
     },
     {
       "name": "ham",
-      "description": "Set up Hierarchical Agent Memory (HAM) — scoped CLAUDE.md files per directory that reduce token spend. Trigger on \"go ham\", \"set up HAM\", \"ham route\", \"HAM savings\", \"HAM stats\", \"HAM dashboard\", or \"",
+      "description": "Set up Hierarchical Agent Memory (HAM) — scoped CLAUDE.md files per directory that reduce token spend. Trigger on \"go ham\", \"set up HAM\", \"HAM savings\", \"HAM stats\", \"HAM dashboard\", \"HAM sandwich\", \"",
       "repo": "kromahlusenii-ops/ham",
       "path": "SKILL.md",
       "branch": "main",
@@ -830774,6 +831335,23 @@
     },
     {
       "name": "help",
+      "description": "Show skill-bus overview, status, and available commands. Quick reference for all skill-bus features.",
+      "repo": "ComposioHQ/awesome-claude-plugins",
+      "path": "skill-bus/skills/help/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ComposioHQ/awesome-claude-plugins/skill-bus/skills/help/SKILL.md",
+      "source": "github.com/ComposioHQ/awesome-claude-plugins",
+      "author": "ComposioHQ",
+      "source_url": "https://github.com/ComposioHQ/awesome-claude-plugins/blob/master/skill-bus/skills/help/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "help",
       "description": "Contextual guidance and command discovery. Three modes — narrative (first-time), contextual (mid-task), compact (quick reference). Shows available commands, active skills, and intelligent suggestions ",
       "repo": "LopeWale/dev_ignition",
       "path": ".claude/skills/help/SKILL.md",
@@ -834407,11 +834985,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/hive-mind/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/hive-mind/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "hive-mind-advanced",
@@ -848882,6 +849460,23 @@
       "permission_note": ""
     },
     {
+      "name": "ic-sim",
+      "description": "This skill should be used when the user asks to \"simulate an IC\", \"how would VCs discuss this\", \"IC meeting simulation\", \"investment committee practice\", \"prepare for IC\", \"VC partner discussion\", \"wh",
+      "repo": "lool-ventures/founder-skills",
+      "path": "founder-skills/skills/ic-sim/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "lool-ventures/founder-skills/founder-skills/skills/ic-sim/SKILL.md",
+      "source": "github.com/lool-ventures/founder-skills",
+      "author": "lool-ventures",
+      "source_url": "https://github.com/lool-ventures/founder-skills/blob/main/founder-skills/skills/ic-sim/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "ic-test",
       "description": "Test IC10 code for correctness and logic bugs. Use when user wants to verify IC10 code works through test cases or simulation analysis.",
       "repo": "smileynet/stationeers-companion",
@@ -849888,7 +850483,7 @@
     },
     {
       "name": "idea",
-      "description": "Interactive brainstorming and demand validation skill for early-stage ideas. Guides users through iterative discovery, research, and critical analysis to crystallize vague ideas into validated require",
+      "description": "Use when exploring a new idea before writing formal specifications. Guides users through iterative discovery, research, and critical analysis to crystallize vague ideas into validated requirement draf",
       "repo": "tercel/spec-forge",
       "path": "skills/idea/SKILL.md",
       "branch": "main",
@@ -853913,6 +854508,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "image-processing",
+      "description": "Process images for web development — resize, crop, trim whitespace, convert formats (PNG/WebP/JPG), optimise file size, generate thumbnails, create OG card images. Uses Pillow (Python) — no ImageMagic",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/design-assets/skills/image-processing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/design-assets/skills/image-processing/SKILL.md",
+      "source": "github.com/jezweb/claude-skills",
+      "author": "jezweb",
+      "source_url": "https://github.com/jezweb/claude-skills/blob/main/plugins/design-assets/skills/image-processing/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "image-processor",
@@ -860206,6 +860818,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "impress",
+      "description": "Presentation creation, format conversion (ODP/PPTX/PDF), slide automation with LibreOffice Impress.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/impress/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/impress/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/impress/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "improve-conversation",
@@ -867796,6 +868425,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "inngest",
+      "description": "Inngest expert for serverless-first background jobs, event-driven workflows, and durable execution without managing queues or workers. Use when: inngest, serverless background job, event-driven workfl",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/inngest/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/inngest/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/inngest/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "inngest",
@@ -903010,6 +903656,23 @@
     {
       "name": "kaizen",
       "description": "Guide for continuous improvement, error proofing, and standardization. Use this skill when the user wants to improve code quality, refactor, or discuss process improvements.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/kaizen/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/kaizen/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/kaizen/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "kaizen",
+      "description": "Guide for continuous improvement, error proofing, and standardization. Use this skill when the user wants to improve code quality, refactor, or discuss process improvements.",
       "repo": "criptogus/liquid-ai",
       "path": ".agent/skills/kaizen/SKILL.md",
       "branch": "main",
@@ -919776,6 +920439,23 @@
     {
       "name": "langfuse",
       "description": "Expert in Langfuse - the open-source LLM observability platform. Covers tracing, prompt management, evaluation, datasets, and integration with LangChain, LlamaIndex, and OpenAI. Essential for debuggin",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/langfuse/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/langfuse/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/langfuse/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "langfuse",
+      "description": "Expert in Langfuse - the open-source LLM observability platform. Covers tracing, prompt management, evaluation, datasets, and integration with LangChain, LlamaIndex, and OpenAI. Essential for debuggin",
       "repo": "Dokhacgiakhoa/antigravity-ide",
       "path": ".agent/skills/langfuse/SKILL.md",
       "branch": "main",
@@ -920268,6 +920948,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "langgraph",
+      "description": "Expert in LangGraph - the production-grade framework for building stateful, multi-actor AI applications. Covers graph construction, state management, cycles and branches, persistence with checkpointer",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/langgraph/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/langgraph/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/langgraph/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "langgraph",
@@ -928275,11 +928972,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/0xrdan/learn/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/0xrdan/learn/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "learn",
@@ -945004,6 +945701,23 @@
       "permission_note": ""
     },
     {
+      "name": "list-subs",
+      "description": "List all active skill-bus subscriptions across global and project scopes, showing merge status, insert-level and subscription-level conditions, effective condition stacking, and what would fire for ea",
+      "repo": "ComposioHQ/awesome-claude-plugins",
+      "path": "skill-bus/skills/list-subs/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ComposioHQ/awesome-claude-plugins/skill-bus/skills/list-subs/SKILL.md",
+      "source": "github.com/ComposioHQ/awesome-claude-plugins",
+      "author": "ComposioHQ",
+      "source_url": "https://github.com/ComposioHQ/awesome-claude-plugins/blob/master/skill-bus/skills/list-subs/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "list-tech-specs",
       "description": "Category: Technical Architecture",
       "repo": "jpoutrin/product-forge",
@@ -952160,6 +952874,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "ln-645-open-source-replacer",
+      "description": "L3 Worker. Goal-based open-source replacement auditor: discovers custom modules (>100 LOC), analyzes PURPOSE via code reading, searches OSS alternatives via MCP Research (WebSearch, Context7, Ref), ev",
+      "repo": "levnikolaevich/claude-code-skills",
+      "path": "ln-645-open-source-replacer/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "levnikolaevich/claude-code-skills/ln-645-open-source-replacer/SKILL.md",
+      "source": "github.com/levnikolaevich/claude-code-skills",
+      "author": "levnikolaevich",
+      "source_url": "https://github.com/levnikolaevich/claude-code-skills/blob/master/ln-645-open-source-replacer/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "ln-650-persistence-performance-auditor",
       "description": "Coordinates 3 specialized audit workers (query efficiency, transaction correctness, runtime performance). Researches DB/ORM/async best practices, delegates parallel audits, aggregates results into sin",
       "repo": "levnikolaevich/claude-code-skills",
@@ -958841,6 +959572,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "loki-mode",
+      "description": "Multi-agent autonomous startup system for Claude Code. Triggers on \"Loki Mode\". Orchestrates 100+ specialized agents across engineering, QA, DevOps, security, data/ML, business operations, marketing, ",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/loki-mode/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/loki-mode/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/loki-mode/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "loki-mode",
@@ -972514,6 +973262,23 @@
       "permission_note": ""
     },
     {
+      "name": "manifest",
+      "description": "Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring API keys, or troubleshooting the plugin.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/manifest/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/manifest/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/manifest/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "manifest-generator",
       "description": "Auto-generate capability manifests from skill/MCP descriptions using Codex-powered semantic analysis and structured extraction.",
       "repo": "daffy0208/ai-dev-standards",
@@ -977153,6 +977918,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "market-sizing",
+      "description": "This skill should be used when the user asks to \"size this market\", \"what's the TAM\", \"analyze this market\", \"validate these market numbers\", \"review the market sizing slide\", \"is this market big enou",
+      "repo": "lool-ventures/founder-skills",
+      "path": "founder-skills/skills/market-sizing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "lool-ventures/founder-skills/founder-skills/skills/market-sizing/SKILL.md",
+      "source": "github.com/lool-ventures/founder-skills",
+      "author": "lool-ventures",
+      "source_url": "https://github.com/lool-ventures/founder-skills/blob/main/founder-skills/skills/market-sizing/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "market-sizing-analysis",
@@ -999428,11 +1000210,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/memory-management/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/memory-management/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "memory-management",
@@ -1037365,6 +1038147,23 @@
       "permission_note": ""
     },
     {
+      "name": "model",
+      "description": "Model selection strategy and routing. Use when choosing between models for different task types, subagent configurations, or optimizing token cost vs quality tradeoffs.",
+      "repo": "xiaobei930/cc-best",
+      "path": "skills/model/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "xiaobei930/cc-best/skills/model/SKILL.md",
+      "source": "github.com/xiaobei930/cc-best",
+      "author": "xiaobei930",
+      "source_url": "https://github.com/xiaobei930/cc-best/blob/main/skills/model/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "model-architecture-nanogpt",
       "description": "Educational GPT implementation in ~300 lines. Reproduces GPT-2 (124M) on OpenWebText. Clean, hackable code for learning transformers. By Andrej Karpathy. Perfect for understanding GPT architecture fro",
       "repo": "davila7/claude-code-templates",
@@ -1064223,6 +1065022,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "nda",
+      "description": "Draft and fill NDA templates — mutual NDA, one-way NDA, confidentiality agreement. Produces signable DOCX files from Common Paper and Bonterms standard forms.",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/nda/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/nda/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements",
+      "author": "open-agreements",
+      "source_url": "https://github.com/open-agreements/open-agreements/blob/main/skills/nda/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "nda-generator",
@@ -1097563,7 +1098379,7 @@
     },
     {
       "name": "obsidian",
-      "description": "Comprehensive guidelines for Obsidian.md plugin development including all 27 ESLint rules, TypeScript best practices, memory management, API usage (requestUrl vs fetch), UI/UX standards, and submissio",
+      "description": "Comprehensive guidelines for Obsidian.md plugin development including all 27 ESLint rules from eslint-plugin-obsidianmd v0.1.9, TypeScript best practices, memory management, API usage (requestUrl vs f",
       "repo": "gapmiss/obsidian-plugin-skill",
       "path": ".claude/skills/obsidian/SKILL.md",
       "branch": "main",
@@ -1106400,7 +1107216,7 @@
     },
     {
       "name": "open-agreements",
-      "description": "Fill standard legal agreement templates (NDAs, cloud service agreements, SAFEs) and produce signable DOCX files. Supports Common Paper, Bonterms, and Y Combinator templates. Use when the user needs to",
+      "description": "Fill standard legal agreement templates (NDAs, cloud service agreements, SAFEs, employment contracts, NVCA docs) and produce signable DOCX files. Supports 41 templates from Common Paper, Bonterms, Y C",
       "repo": "open-agreements/open-agreements",
       "path": "skills/open-agreements/SKILL.md",
       "branch": "main",
@@ -1115261,11 +1116077,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/opentargets-database/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/opentargets-database/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "opentargets-database",
@@ -1133217,11 +1134033,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/pair-programming/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/pair-programming/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "pair-programming",
@@ -1135413,6 +1136229,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "parallel",
+      "description": "Use when facing 2+ independent problems that can be solved concurrently — dispatches one sub-agent per problem domain for parallel investigation and fixing. For parallel task execution within a featur",
+      "repo": "tercel/code-forge",
+      "path": "skills/parallel/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/code-forge/skills/parallel/SKILL.md",
+      "source": "github.com/tercel/code-forge",
+      "author": "tercel",
+      "source_url": "https://github.com/tercel/code-forge/blob/main/skills/parallel/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "parallel",
@@ -1140774,6 +1141607,23 @@
       "permission_note": ""
     },
     {
+      "name": "pause-subs",
+      "description": "Temporarily disable the skill bus. Quick toggle to stop all subscriptions from firing without removing them.",
+      "repo": "ComposioHQ/awesome-claude-plugins",
+      "path": "skill-bus/skills/pause-subs/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ComposioHQ/awesome-claude-plugins/skill-bus/skills/pause-subs/SKILL.md",
+      "source": "github.com/ComposioHQ/awesome-claude-plugins",
+      "author": "ComposioHQ",
+      "source_url": "https://github.com/ComposioHQ/awesome-claude-plugins/blob/master/skill-bus/skills/pause-subs/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "pause-work",
       "description": "Pause current work",
       "repo": "Meme-Lords/granhackaria-run1",
@@ -1146032,6 +1146882,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "pdf",
+      "description": "PDF manipulation toolkit. Extract text/tables, create PDFs, merge/split, fill forms, for programmatic document processing and analysis.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/pdf/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/pdf/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/k-dense-ai/pdf/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "pdf",
@@ -1179278,6 +1180145,23 @@
     {
       "name": "plugin-structure",
       "description": "This skill should be used when the user asks to \"create a plugin\", \"scaffold a plugin\", \"understand plugin structure\", \"organize plugin components\", \"set up plugin.json\", \"use ${CLAUDE_PLUGIN_ROOT}\", ",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/plugin-structure/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/plugin-structure/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/plugin-structure/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "plugin-structure",
+      "description": "This skill should be used when the user asks to \"create a plugin\", \"scaffold a plugin\", \"understand plugin structure\", \"organize plugin components\", \"set up plugin.json\", \"use ${CLAUDE_PLUGIN_ROOT}\", ",
       "repo": "Dicklesworthstone/pi_agent_rust",
       "path": "tests/ext_conformance/artifacts/plugins-official/plugin-dev/skills/plugin-structure/SKILL.md",
       "branch": "main",
@@ -1194713,6 +1195597,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "pptx",
+      "description": "Presentation toolkit (.pptx). Create/edit slides, layouts, content, speaker notes, comments, for programmatic presentation creation and modification.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/pptx/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/pptx/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/k-dense-ai/pptx/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "pptx",
@@ -1240215,11 +1241116,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/davila7/pyhealth/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/davila7/pyhealth/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "pyhealth",
@@ -1241099,11 +1242000,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pymoo/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/pymoo/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "pymoo",
@@ -1254317,11 +1255218,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/davila7/qiskit/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/davila7/qiskit/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "qiskit",
@@ -1260957,6 +1261858,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "quicknode",
+      "description": "Quicknode blockchain infrastructure for Solana — RPC endpoints, DAS API (Digital Asset Standard) for NFTs and compressed assets, Yellowstone gRPC streaming, Priority Fee API, Streams (real-time data p",
+      "repo": "sendaifun/skills",
+      "path": "skills/quicknode/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "sendaifun/skills/skills/quicknode/SKILL.md",
+      "source": "github.com/sendaifun/skills",
+      "author": "sendaifun",
+      "source_url": "https://github.com/sendaifun/skills/blob/main/skills/quicknode/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "quicksave",
@@ -1293814,6 +1294732,23 @@
       "permission_note": ""
     },
     {
+      "name": "reflecting-on-sessions",
+      "description": "Use when completing a plan, finishing a development branch, wrapping up a session, or at any natural transition between work phases — reviews skill-bus telemetry to identify subscription gaps and sugg",
+      "repo": "ComposioHQ/awesome-claude-plugins",
+      "path": "skill-bus/skills/reflecting-on-sessions/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ComposioHQ/awesome-claude-plugins/skill-bus/skills/reflecting-on-sessions/SKILL.md",
+      "source": "github.com/ComposioHQ/awesome-claude-plugins",
+      "author": "ComposioHQ",
+      "source_url": "https://github.com/ComposioHQ/awesome-claude-plugins/blob/master/skill-bus/skills/reflecting-on-sessions/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "reflection",
       "description": "Self-improving meta-skill that learns from user corrections and updates the TARGET PROJECT's skill files. Only runs when user explicitly says \"reflect\". Commits all skill updates to Git.",
       "repo": "richardhowes/self-improvement-code-quality-plugin",
@@ -1298785,6 +1299720,23 @@
     },
     {
       "name": "remember",
+      "description": "This skill should be used when the user says \"remember\", \"note this\", \"add to CLAUDE.md\", \"don't forget\", \"keep in mind\", or asks to store a preference, convention, or project-specific instruction. St",
+      "repo": "JasonWarrenUK/claude-code-config",
+      "path": "skills/remember/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "JasonWarrenUK/claude-code-config/skills/remember/SKILL.md",
+      "source": "github.com/JasonWarrenUK/claude-code-config",
+      "author": "JasonWarrenUK",
+      "source_url": "https://github.com/JasonWarrenUK/claude-code-config/blob/main/skills/remember/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "remember",
       "description": "Save the current work session to persistent memory for future context. Summarizes accomplishments, tracks files modified, and stores learnings for cross-session continuity.",
       "repo": "iagocavalcante/claude-turbo-search",
       "path": "skills/remember/SKILL.md",
@@ -1300311,6 +1301263,23 @@
     {
       "name": "remotion-best-practices",
       "description": "Best practices for Remotion - Video creation in React",
+      "repo": "Ark0N/Codeman",
+      "path": ".agents/skills/remotion-best-practices/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Ark0N/Codeman/.agents/skills/remotion-best-practices/SKILL.md",
+      "source": "github.com/Ark0N/Codeman",
+      "author": "Ark0N",
+      "source_url": "https://github.com/Ark0N/Codeman/blob/master/.agents/skills/remotion-best-practices/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "remotion-best-practices",
+      "description": "Best practices for Remotion - Video creation in React",
       "repo": "Dwsy/agent",
       "path": "skills/remotion-best-practices/SKILL.md",
       "branch": "main",
@@ -1300817,6 +1301786,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "remove-sub",
+      "description": "Unsubscribe from a skill event. Removes or disables subscriptions with scope-aware options.",
+      "repo": "ComposioHQ/awesome-claude-plugins",
+      "path": "skill-bus/skills/remove-sub/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ComposioHQ/awesome-claude-plugins/skill-bus/skills/remove-sub/SKILL.md",
+      "source": "github.com/ComposioHQ/awesome-claude-plugins",
+      "author": "ComposioHQ",
+      "source_url": "https://github.com/ComposioHQ/awesome-claude-plugins/blob/master/skill-bus/skills/remove-sub/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "REMOVE_SKILL",
@@ -1321825,7 +1322811,7 @@
     },
     {
       "name": "review",
-      "description": "Review code quality for a completed feature or entire project — comprehensive multi-dimension review covering correctness, security, resource management, performance, architecture, testing, observabil",
+      "description": "Use when reviewing code, handling review feedback, or posting a review to a GitHub PR — 14-dimension quality analysis for features or entire projects (generate mode), structured evaluation and respons",
       "repo": "tercel/code-forge",
       "path": "skills/review/SKILL.md",
       "branch": "main",
@@ -1338730,6 +1339716,23 @@
     {
       "name": "ruby-pro",
       "description": "Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testing frameworks. Use PROACTIVELY for Ruby refactorin",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/ruby-pro/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/ruby-pro/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/ruby-pro/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "ruby-pro",
+      "description": "Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testing frameworks. Use PROACTIVELY for Ruby refactorin",
       "repo": "ledger101/apt",
       "path": ".agent/skills/skills/ruby-pro/SKILL.md",
       "branch": "main",
@@ -1348230,6 +1349233,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "safe",
+      "description": "Draft and fill Y Combinator SAFE templates — valuation cap, discount, MFN, pro rata side letter. Standard startup fundraising documents for convertible equity. Produces signable DOCX files.",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/safe/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/safe/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements",
+      "author": "open-agreements",
+      "source_url": "https://github.com/open-agreements/open-agreements/blob/main/skills/safe/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "safe-agent-comprehensive",
@@ -1373119,11 +1374139,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/seaborn/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/seaborn/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "seaborn",
@@ -1397669,6 +1398689,23 @@
       "permission_note": ""
     },
     {
+      "name": "services-agreement",
+      "description": "Draft and fill services agreement templates — consulting contract, contractor agreement, SOW, statement of work, professional services agreement. Produces signable DOCX files from Common Paper and Bon",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/services-agreement/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/services-agreement/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements",
+      "author": "open-agreements",
+      "source_url": "https://github.com/open-agreements/open-agreements/blob/main/skills/services-agreement/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "services-layer",
       "description": "Service layer patterns with createTaggedError, namespace exports, and Result types. Use when creating new services, defining domain-specific errors, or understanding the service architecture.",
       "repo": "EpicenterHQ/epicenter",
@@ -1407049,11 +1408086,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/davila7/shap/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/davila7/shap/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "shap",
@@ -1434853,11 +1435890,11 @@
       "stars": 0,
       "install": "solanabr/solana-claude-config/.claude/skills/SKILL.md",
       "source": "github.com/solanabr/solana-claude-config",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "solanabr",
+      "source_url": "https://github.com/solanabr/solana-claude-config/blob/main/.claude/skills/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "skills",
@@ -1442807,6 +1443844,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "smart-explore",
+      "description": "Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a codebase efficiently.",
+      "repo": "thedotmack/claude-mem",
+      "path": "plugin/skills/smart-explore/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "thedotmack/claude-mem/plugin/skills/smart-explore/SKILL.md",
+      "source": "github.com/thedotmack/claude-mem",
+      "author": "thedotmack",
+      "source_url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/smart-explore/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "smart-fork",
@@ -1485597,11 +1486651,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.claude/skills/stream-chain/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/stream-chain/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "stream-chain",
@@ -1501387,6 +1502441,23 @@
       "permission_note": ""
     },
     {
+      "name": "svelte-ninja",
+      "description": "This skill should be used when the user mentions \"Svelte\", \"SvelteKit\", \"runes\", \"$state\", \"$derived\", \"$effect\", \"$props\", discusses component patterns, reactive state, routing, load functions, form ",
+      "repo": "JasonWarrenUK/claude-code-config",
+      "path": "skills/svelte-ninja/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "JasonWarrenUK/claude-code-config/skills/svelte-ninja/SKILL.md",
+      "source": "github.com/JasonWarrenUK/claude-code-config",
+      "author": "JasonWarrenUK",
+      "source_url": "https://github.com/JasonWarrenUK/claude-code-config/blob/main/skills/svelte-ninja/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "svelte-patterns",
       "description": "Use when building Svelte 5 or SvelteKit applications. Covers runes, SvelteKit routing and SSR, component patterns, stores, transitions, and migration from Svelte 4.",
       "repo": "jlaws/dotfiles",
@@ -1502916,11 +1503987,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/swarm-advanced/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/swarm-advanced/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "swarm-advanced",
@@ -1507153,11 +1508224,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/k-dense-ai/sympy/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/k-dense-ai/sympy/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "sympy",
@@ -1510889,6 +1511960,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "systematic-debugger",
+      "description": "This skill should be used when the user mentions \"debugging\", \"troubleshooting\", \"bug\", \"error\", \"issue\", \"not working\", \"broken\", discusses investigating problems, asks about debugging techniques, De",
+      "repo": "JasonWarrenUK/claude-code-config",
+      "path": "skills/systematic-debugger/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "JasonWarrenUK/claude-code-config/skills/systematic-debugger/SKILL.md",
+      "source": "github.com/JasonWarrenUK/claude-code-config",
+      "author": "JasonWarrenUK",
+      "source_url": "https://github.com/JasonWarrenUK/claude-code-config/blob/main/skills/systematic-debugger/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "systematic-debugging",
@@ -1514987,6 +1516075,23 @@
     },
     {
       "name": "tailwind-design-system",
+      "description": "Skill for creating and managing a Design System using Tailwind CSS and shadcn/ui. Use when defining design tokens, setting up theming with CSS variables, building a consistent UI component library, in",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/tailwind-design-system/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/tailwind-design-system/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-typescript/skills/tailwind-design-system/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "tailwind-design-system",
       "description": "Build production-ready component libraries with Tailwind CSS using CVA, compound components, design tokens, and theming.",
       "repo": "wpank/ai",
       "path": "skills/frontend/tailwind-design-system/SKILL.md",
@@ -1518394,6 +1519499,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "tanstack-start",
+      "description": "Build a full-stack TanStack Start app on Cloudflare Workers from scratch — SSR, file-based routing, server functions, D1+Drizzle, better-auth, Tailwind v4+shadcn/ui. No template repo — Claude generate",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/cloudflare/skills/tanstack-start/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/cloudflare/skills/tanstack-start/SKILL.md",
+      "source": "github.com/jezweb/claude-skills",
+      "author": "jezweb",
+      "source_url": "https://github.com/jezweb/claude-skills/blob/main/plugins/cloudflare/skills/tanstack-start/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "tanstack-start",
@@ -1526638,6 +1527760,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "tdd",
+      "description": "Use when implementing any feature or fix outside code-forge workflow — enforces Red-Green-Refactor cycle with mandatory test-first discipline. For ad-hoc development, quick fixes, or any code change t",
+      "repo": "tercel/code-forge",
+      "path": "skills/tdd/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/code-forge/skills/tdd/SKILL.md",
+      "source": "github.com/tercel/code-forge",
+      "author": "tercel",
+      "source_url": "https://github.com/tercel/code-forge/blob/main/skills/tdd/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "tdd",
@@ -1543436,6 +1544575,23 @@
       "permission_note": ""
     },
     {
+      "name": "terrashark",
+      "description": "Prevent Terraform/OpenTofu hallucinations by diagnosing and fixing failure modes: identity churn, secret exposure, blast-radius mistakes, CI drift, and compliance gate gaps. Use when generating, revie",
+      "repo": "LukasNiessen/terrashark",
+      "path": "SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "LukasNiessen/terrashark/SKILL.md",
+      "source": "github.com/LukasNiessen/terrashark",
+      "author": "LukasNiessen",
+      "source_url": "https://github.com/LukasNiessen/terrashark/blob/main/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "territory-mapper",
       "description": "Use when asked to visualize sales territories, coverage areas, service regions, or geographic boundaries on interactive maps.",
       "repo": "dkyazzentwatwa/chatgpt-skills",
@@ -1556149,6 +1557305,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "testing-obsessive",
+      "description": "This skill should be used when the user mentions \"write tests\", \"test coverage\", \"testing strategy\", \"unit tests\", \"integration tests\", \"e2e tests\", \"vitest\", \"jest\", discusses testing approaches, ask",
+      "repo": "JasonWarrenUK/claude-code-config",
+      "path": "skills/testing-obsessive/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "JasonWarrenUK/claude-code-config/skills/testing-obsessive/SKILL.md",
+      "source": "github.com/JasonWarrenUK/claude-code-config",
+      "author": "JasonWarrenUK",
+      "source_url": "https://github.com/JasonWarrenUK/claude-code-config/blob/main/skills/testing-obsessive/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "testing-patterns",
@@ -1601472,6 +1602645,23 @@
     {
       "name": "ui-skills",
       "description": "Opinionated, evolving constraints to guide agents when building interfaces",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/ui-skills/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/ui-skills/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/ui-skills/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "ui-skills",
+      "description": "Opinionated, evolving constraints to guide agents when building interfaces",
       "repo": "IsKenKenYa/Open1PanelApp",
       "path": ".cursor/skills/ui-skills/SKILL.md",
       "branch": "main",
@@ -1612989,6 +1614179,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "unpause-subs",
+      "description": "Re-enable the skill bus after pausing. Restores subscription processing.",
+      "repo": "ComposioHQ/awesome-claude-plugins",
+      "path": "skill-bus/skills/unpause-subs/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "ComposioHQ/awesome-claude-plugins/skill-bus/skills/unpause-subs/SKILL.md",
+      "source": "github.com/ComposioHQ/awesome-claude-plugins",
+      "author": "ComposioHQ",
+      "source_url": "https://github.com/ComposioHQ/awesome-claude-plugins/blob/master/skill-bus/skills/unpause-subs/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "unraid",
@@ -1631776,11 +1632983,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/v3-core-implementation/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/v3-core-implementation/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "v3-core-implementation",
@@ -1631793,11 +1633000,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.claude/skills/v3-core-implementation/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/v3-core-implementation/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "v3-core-implementation",
@@ -1632422,11 +1633629,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.claude/skills/v3-performance-optimization/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/v3-performance-optimization/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "v3-performance-optimization",
@@ -1632660,11 +1633867,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/v3-security-overhaul/SKILL.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/v3-security-overhaul/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "v3-security-overhaul",
@@ -1640264,6 +1641471,23 @@
       "permission_note": ""
     },
     {
+      "name": "venture-financing",
+      "description": "Draft and fill NVCA model documents — stock purchase agreement, certificate of incorporation, investors rights agreement, voting agreement, ROFR, co-sale, indemnification, management rights letter. Se",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/venture-financing/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/venture-financing/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements",
+      "author": "open-agreements",
+      "source_url": "https://github.com/open-agreements/open-agreements/blob/main/skills/venture-financing/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "venue-templates",
       "description": "Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publication venues (Nature, Science, PLOS, IEEE, ACM), academic conferences (NeurIPS, ICML",
       "repo": "oimiragieo/agent-studio",
@@ -1646027,6 +1647251,23 @@
     },
     {
       "name": "verify",
+      "description": "Use before claiming work is done, fixed, or passing — requires running verification commands and confirming output before any success claim. Prevents false completion claims, unverified assertions, an",
+      "repo": "tercel/code-forge",
+      "path": "skills/verify/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/code-forge/skills/verify/SKILL.md",
+      "source": "github.com/tercel/code-forge",
+      "author": "tercel",
+      "source_url": "https://github.com/tercel/code-forge/blob/main/skills/verify/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "verify",
       "description": "Use after implementation is complete to verify that code matches specifications.\nEnsures every Requirement is implemented and every Scenario has a corresponding test.",
       "repo": "HankLiu447/SuperSpec",
       "path": "skills/verify/SKILL.md",
@@ -1648597,6 +1649838,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "vexor",
+      "description": "Vector-powered CLI for semantic file search with a Claude/Codex skill",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/vexor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/vexor/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/vexor/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "vexor",
@@ -1691756,6 +1693014,23 @@
       "permission_note": ""
     },
     {
+      "name": "wordpress",
+      "description": "Complete WordPress development workflow covering theme development, plugin creation, WooCommerce integration, performance optimization, and security hardening.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/wordpress/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/wordpress/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/wordpress/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "wordpress-ability-api",
       "description": "This skill should be used when helping users create, edit, or register WordPress Abilities (both server-side PHP and client-side JavaScript), register ability categories, or set up the WordPress Abili",
       "repo": "emdashcodes/wp-ability-toolkit",
@@ -1694284,11 +1695559,11 @@
       "stars": 0,
       "install": "ruvnet/claude-flow/.agents/skills/worker-integration/skill.md",
       "source": "github.com/ruvnet/claude-flow",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "ruvnet",
+      "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/worker-integration/skill.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "worker-integration",
@@ -1700174,6 +1701449,23 @@
     },
     {
       "name": "worktree",
+      "description": "Use when starting feature work that needs workspace isolation — creates git worktree with automatic project setup and baseline test verification. Ensures worktree directory is git-ignored and safe. In",
+      "repo": "tercel/code-forge",
+      "path": "skills/worktree/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "tercel/code-forge/skills/worktree/SKILL.md",
+      "source": "github.com/tercel/code-forge",
+      "author": "tercel",
+      "source_url": "https://github.com/tercel/code-forge/blob/main/skills/worktree/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "worktree",
       "description": "Git worktree 생성, 제거, 목록 확인",
       "repo": "Piece-Puzzly/Piece-iOS",
       "path": ".claude/skills/worktree/SKILL.md",
@@ -1705247,6 +1706539,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "writer",
+      "description": "Document creation, format conversion (ODT/DOCX/PDF), mail merge, and automation with LibreOffice Writer.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/writer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/writer/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/writer/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "writer-agent",

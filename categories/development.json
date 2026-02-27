@@ -1,7 +1,7 @@
 {
   "category": "development",
-  "count": 12314,
-  "updated_at": "2026-02-26T01:46:45.599639Z",
+  "count": 12313,
+  "updated_at": "2026-02-27T01:46:16.085696Z",
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -7930,23 +7930,6 @@
       "tags": [],
       "stars": 114,
       "install": "aiskillstore/marketplace/skills/claudecode-npc/emergency-distress-signal/SKILL.md",
-      "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
-    },
-    {
-      "name": "pdf-aiskillstore-marketplace",
-      "description": "PDF manipulation toolkit. Extract text/tables, create PDFs, merge/split, fill forms, for programmatic document processing and analysis.",
-      "repo": "aiskillstore/marketplace",
-      "path": "skills/k-dense-ai/pdf/SKILL.md",
-      "branch": "main",
-      "category": "development",
-      "tags": [],
-      "stars": 114,
-      "install": "aiskillstore/marketplace/skills/k-dense-ai/pdf/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
       "author": "",
       "source_url": "",
