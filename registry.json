@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-02-28T01:40:03.071158Z",
-  "total_count": 99501,
+  "updated_at": "2026-03-01T01:54:38.026118Z",
+  "total_count": 99520,
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -424743,11 +424743,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/clojure-write/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/clojure-write/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "clojure-write",
@@ -549931,11 +549931,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/data-sourcing/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/data-sourcing/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "data-specialist",
@@ -551805,6 +551805,23 @@
     },
     {
       "name": "database",
+      "description": "Database development and operations workflow covering SQL, NoSQL, database design, migrations, optimization, and data engineering.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/database/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/database/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/database/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "database",
       "description": "Universal database operations skill for modern applications. Expert in SQLModel/SQLAlchemy patterns, async database operations, connection pooling, migrations, performance optimization, and multi-data",
       "repo": "aiskillstore/marketplace",
       "path": "skills/azeem-2/database/SKILL.md",
@@ -553172,17 +553189,17 @@
       "description": "Database integration patterns for Java services using jOOQ and Flyway. Covers code generation, read/write splitting, migration guidelines, and version compatibility. Use when setting up or maintaining",
       "repo": "bitsoex/bitso-java",
       "path": ".claude/skills/database-integration",
-      "branch": "main",
+      "branch": "master",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "bitsoex/bitso-java/.claude/skills/database-integration",
       "source": "github.com/bitsoex/bitso-java",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "bitsoex",
+      "source_url": "https://github.com/bitsoex/bitso-java/blob/master/.claude/skills/database-integration/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "database-integration",
@@ -571202,11 +571219,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/deeptools/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/deeptools/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "deeptools",
@@ -587027,11 +587044,11 @@
       "stars": 0,
       "install": "duc01226/EasyPlatform/.claude/skills/design-spec",
       "source": "github.com/duc01226/EasyPlatform",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "duc01226",
+      "source_url": "https://github.com/duc01226/EasyPlatform/blob/main/.claude/skills/design-spec/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "design-spec",
@@ -604793,11 +604810,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/diffdock/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/diffdock/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "diffdock",
@@ -615845,11 +615862,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/doc-sync/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/doc-sync/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "doc-sync",
@@ -644491,6 +644508,23 @@
       "permission_note": ""
     },
     {
+      "name": "e-bookkeeping-compliance",
+      "description": "優良な電子帳簿の要件チェック・コンプライアンス診断を実行する。 「優良な電子帳簿」「電帳法対応」「電子帳簿の要件確認」 「税務調査の準備」「75万円控除の条件」「帳簿の要件を満たしているか」 「e-bookkeeping compliance」で起動。",
+      "repo": "kazukinagata/shinkoku",
+      "path": "skills/e-bookkeeping-compliance/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "kazukinagata/shinkoku/skills/e-bookkeeping-compliance/SKILL.md",
+      "source": "github.com/kazukinagata/shinkoku",
+      "author": "kazukinagata",
+      "source_url": "https://github.com/kazukinagata/shinkoku/blob/main/skills/e-bookkeeping-compliance/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "e-commerce",
       "description": "E-commerce platforms, payment processing, and shopping cart patterns",
       "repo": "miles990/claude-software-skills",
@@ -649210,6 +649244,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "edit-docx-agreement",
+      "description": "Make bespoke edits to a DOCX agreement generated by OpenAgreements (or any existing DOCX), using Safe Docx MCP tools for surgical, formatting-preserving edits and tracked-changes outputs.",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/edit-docx-agreement/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/edit-docx-agreement/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements",
+      "author": "open-agreements",
+      "source_url": "https://github.com/open-agreements/open-agreements/blob/main/skills/edit-docx-agreement/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "edit-dotfile",
@@ -659401,11 +659452,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/ena-database/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/ena-database/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "ena-database",
@@ -755067,6 +755118,23 @@
     {
       "name": "game-art",
       "description": "Game art principles. Visual style selection, asset pipeline, animation workflow.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/game-art/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/game-art/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/game-art/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "game-art",
+      "description": "Game art principles. Visual style selection, asset pipeline, animation workflow.",
       "repo": "GrupoUS/gpus",
       "path": ".claude/skills/game-development/game-art/SKILL.md",
       "branch": "main",
@@ -762855,11 +762923,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/gemini/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/gemini/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "gemini",
@@ -776796,6 +776864,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "gh-fix-ci",
+      "description": "Inspect GitHub PR checks with gh, pull failing GitHub Actions logs, summarize failure context, then create a fix plan and implement after user approval. Use when a user asks to debug or fix failing PR",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/davila7/gh-fix-ci/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/davila7/gh-fix-ci/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/davila7/gh-fix-ci/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "gh-fix-ci",
@@ -793447,6 +793532,23 @@
     },
     {
       "name": "github-issue-workflow",
+      "description": "Implements a complete workflow for resolving GitHub issues directly from Claude Code. Guides through the full lifecycle from fetching issue details, analyzing requirements, implementing the solution, ",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-core/skills/github-issue-workflow/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-core/skills/github-issue-workflow/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-core/skills/github-issue-workflow/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "github-issue-workflow",
       "description": "Issue-first GitHub development workflow. Use when working on any GitHub repository task, feature, or bug fix. Enforces a disciplined workflow that starts with a GitHub issue, creates a linked feature ",
       "repo": "robinmordasiewicz/terraform-provider-f5xc",
       "path": ".claude/skills/github-issue-workflow",
@@ -794629,11 +794731,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/bind/github-pr/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/bind/github-pr/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "github-pr",
@@ -814967,6 +815069,23 @@
       "permission_note": ""
     },
     {
+      "name": "graalvm-native-image",
+      "description": "Provides expert guidance for building GraalVM Native Image executables from Java applications. Use when converting JVM applications to native binaries, optimizing cold start times, reducing memory foo",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-java/skills/graalvm-native-image/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-java/skills/graalvm-native-image/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-java/skills/graalvm-native-image/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "grab",
       "description": "Download and archive content from URLs (tweets, X articles, Reddit, YouTube). Saves media, text, transcripts, and AI summaries into organized folders.",
       "repo": "YPYT1/All-skills",
@@ -817527,6 +817646,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "graphql",
+      "description": "GraphQL gives clients exactly the data they need - no more, no less. One endpoint, typed schema, introspection. But the flexibility that makes it powerful also makes it dangerous. Without proper contr",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/graphql/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/graphql/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/graphql/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "graphql",
@@ -835951,11 +836087,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/histolab/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/histolab/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "histolab",
@@ -890911,29 +891047,29 @@
       "name": "java-standards",
       "description": "Java service standards for Bitso projects. Covers tech stack requirements, project organization, code review guidelines, MapStruct usage, and build verification practices. Use when creating new Java s",
       "repo": "bitsoex/bitso-java",
+      "path": ".claude/skills/java-standards",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "bitsoex/bitso-java/.claude/skills/java-standards",
+      "source": "github.com/bitsoex/bitso-java",
+      "author": "bitsoex",
+      "source_url": "https://github.com/bitsoex/bitso-java/blob/master/.claude/skills/java-standards/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "java-standards",
+      "description": "Java service standards for Bitso projects. Covers tech stack requirements, project organization, code review guidelines, MapStruct usage, and build verification practices. Use when creating new Java s",
+      "repo": "bitsoex/bitso-java",
       "path": ".claude/skills/java-standards/SKILL.md",
       "branch": "main",
       "category": "other",
       "tags": [],
       "stars": 0,
       "install": "bitsoex/bitso-java/.claude/skills/java-standards/SKILL.md",
-      "source": "github.com/bitsoex/bitso-java",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
-    },
-    {
-      "name": "java-standards",
-      "description": "Java service standards for Bitso projects. Covers tech stack requirements, project organization, code review guidelines, MapStruct usage, and build verification practices. Use when creating new Java s",
-      "repo": "bitsoex/bitso-java",
-      "path": ".claude/skills/java-standards",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "bitsoex/bitso-java/.claude/skills/java-standards",
       "source": "github.com/bitsoex/bitso-java",
       "author": "",
       "source_url": "",
@@ -954523,6 +954659,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "ln-646-project-structure-auditor",
+      "description": "L3 Worker. Audits project physical structure: file hygiene, ignore file quality, framework convention compliance, domain/layer organization, naming conventions. Stack-adaptive via auto-detection.",
+      "repo": "levnikolaevich/claude-code-skills",
+      "path": "ln-646-project-structure-auditor/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "levnikolaevich/claude-code-skills/ln-646-project-structure-auditor/SKILL.md",
+      "source": "github.com/levnikolaevich/claude-code-skills",
+      "author": "levnikolaevich",
+      "source_url": "https://github.com/levnikolaevich/claude-code-skills/blob/master/ln-646-project-structure-auditor/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "ln-650-persistence-performance-auditor",
       "description": "Coordinates 3 specialized audit workers (query efficiency, transaction correctness, runtime performance). Researches DB/ORM/async best practices, delegates parallel audits, aggregates results into sin",
       "repo": "levnikolaevich/claude-code-skills",
@@ -977501,6 +977654,23 @@
     },
     {
       "name": "markdown-novel-viewer",
+      "description": "Background HTTP server rendering markdown files with calm, book-like reading experience. Use when viewing markdown files or directories in browser.",
+      "repo": "duc01226/EasyPlatform",
+      "path": ".claude/skills/markdown-novel-viewer",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "duc01226/EasyPlatform/.claude/skills/markdown-novel-viewer",
+      "source": "github.com/duc01226/EasyPlatform",
+      "author": "duc01226",
+      "source_url": "https://github.com/duc01226/EasyPlatform/blob/main/.claude/skills/markdown-novel-viewer/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "markdown-novel-viewer",
       "description": "Background HTTP server rendering markdown files with calm, book-like reading experience.",
       "repo": "Knguyen-data/Right-IELTS-information-system",
       "path": ".claude/skills/markdown-novel-viewer",
@@ -977527,23 +977697,6 @@
       "stars": 0,
       "install": "hotriluan/alkana-dashboard/.claude/skills/markdown-novel-viewer",
       "source": "github.com/hotriluan/alkana-dashboard",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
-    },
-    {
-      "name": "markdown-novel-viewer",
-      "description": "Background HTTP server rendering markdown files with calm, book-like reading experience. Use when viewing markdown files or directories in browser.",
-      "repo": "duc01226/EasyPlatform",
-      "path": ".claude/skills/markdown-novel-viewer",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "duc01226/EasyPlatform/.claude/skills/markdown-novel-viewer",
-      "source": "github.com/duc01226/EasyPlatform",
       "author": "",
       "source_url": "",
       "license": "",
@@ -999338,6 +999491,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "meeting-prep",
+      "description": "Generate a pre-meeting prep brief in Claude Code. Researches participants, pulls vault context, builds agenda, surfaces sharp questions. Use when user says \"prep for this meeting,\" \"I have a call with",
+      "repo": "BrianRWagner/ai-marketing-claude-code-skills",
+      "path": "meeting-prep/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "BrianRWagner/ai-marketing-claude-code-skills/meeting-prep/SKILL.md",
+      "source": "github.com/BrianRWagner/ai-marketing-claude-code-skills",
+      "author": "BrianRWagner",
+      "source_url": "https://github.com/BrianRWagner/ai-marketing-claude-code-skills/blob/main/meeting-prep/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "meeting-product",
@@ -1069607,6 +1069777,40 @@
       "permission_note": ""
     },
     {
+      "name": "nestjs-best-practices",
+      "description": "Provides comprehensive NestJS best practices including modular architecture, dependency injection scoping, exception filters, DTO validation with class-validator, and Drizzle ORM integration. Use when",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/nestjs-best-practices/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/nestjs-best-practices/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-typescript/skills/nestjs-best-practices/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "nestjs-code-review",
+      "description": "Provides comprehensive code review capability for NestJS applications, analyzing controllers, services, modules, guards, interceptors, pipes, dependency injection, and database integration patterns. U",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/nestjs-code-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/nestjs-code-review/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-typescript/skills/nestjs-code-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "nestjs-conventions",
       "description": "Park Golf Platform NestJS 코딩 컨벤션. 모듈 구조, 서비스/컨트롤러 작성 규칙, DTO/Entity 패턴, 의존성 주입 방법 안내. \"NestJS\", \"컨벤션\", \"코딩 스타일\", \"모듈\", \"서비스\" 관련 질문 시 사용합니다.",
       "repo": "uniyous/parkgolf-platform",
@@ -1072071,11 +1072275,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/networkx/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/networkx/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "networkx",
@@ -1077761,6 +1077965,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "nextjs-code-review",
+      "description": "Provides comprehensive code review capability for Next.js applications, validates Server Components, Client Components, Server Actions, caching strategies, metadata, API routes, middleware, and perfor",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/nextjs-code-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/nextjs-code-review/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-typescript/skills/nextjs-code-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "nextjs-configuration",
@@ -1088595,6 +1088816,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "notebooklm",
+      "description": "Enables interaction with Google NotebookLM for advanced RAG (Retrieval-Augmented Generation) capabilities via the notebooklm-mcp-cli tool. Use when querying project documentation stored in NotebookLM,",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-tools/skills/notebooklm/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-tools/skills/notebooklm/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-tools/skills/notebooklm/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "notebooklm",
@@ -1126195,6 +1126433,23 @@
       "permission_note": ""
     },
     {
+      "name": "orchestrating-skills",
+      "description": "Skill-aware orchestration with context routing. Decomposes complex tasks into skill-typed subtasks, extracts targeted context subsets, executes subagents in parallel, and synthesizes results. Self-ans",
+      "repo": "oaustegard/claude-skills",
+      "path": "orchestrating-skills/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "oaustegard/claude-skills/orchestrating-skills/SKILL.md",
+      "source": "github.com/oaustegard/claude-skills",
+      "author": "oaustegard",
+      "source_url": "https://github.com/oaustegard/claude-skills/blob/main/orchestrating-skills/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "orchestrating-swarms",
       "description": "Master multi-agent orchestration using Claude Code's TeammateTool and Task system. Use when coordinating multiple agents, running parallel code reviews, creating pipeline workflows with dependencies, ",
       "repo": "Jamie-BitFlight/claude_skills",
@@ -1143810,11 +1144065,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/payload/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/payload/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "payload",
@@ -1244764,11 +1245019,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pytdc/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/pytdc/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "pytdc",
@@ -1255976,11 +1256231,11 @@
       "stars": 0,
       "install": "duc01226/EasyPlatform/.claude/skills/qc-specialist",
       "source": "github.com/duc01226/EasyPlatform",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "duc01226",
+      "source_url": "https://github.com/duc01226/EasyPlatform/blob/main/.claude/skills/qc-specialist/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "qcsd-ideation-swarm",
@@ -1276179,6 +1276434,23 @@
       "permission_note": ""
     },
     {
+      "name": "react-code-review",
+      "description": "Provides comprehensive code review capability for React applications, validates component architecture, hooks usage, React 19 patterns, state management, performance optimization, accessibility compli",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/react-code-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/react-code-review/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-typescript/skills/react-code-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "react-code-review-patterns",
       "description": "Review checklists and patterns for React/TypeScript frontend code reviews. Use when: (1) reviewing React components, (2) checking TypeScript type safety, (3) validating hooks usage, (4) checking acces",
       "repo": "thapaliyabikendra/ai-artifacts",
@@ -1295900,23 +1296172,6 @@
     },
     {
       "name": "refine",
-      "description": "Transform ideas into Product Backlog Items using BA best practices, hypothesis validation, and domain research. Use when converting ideas to PBIs, validating problem hypotheses, adding acceptance crit",
-      "repo": "duc01226/EasyPlatform",
-      "path": ".claude/skills/refine/SKILL.md",
-      "branch": "main",
-      "category": "other",
-      "tags": [],
-      "stars": 0,
-      "install": "duc01226/EasyPlatform/.claude/skills/refine/SKILL.md",
-      "source": "github.com/duc01226/EasyPlatform",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
-    },
-    {
-      "name": "refine",
       "description": "Transform ideas into Product Backlog Items with acceptance criteria. Use when converting ideas to PBIs, adding acceptance criteria, or refining requirements. Triggers on keywords like \"create pbi\", \"r",
       "repo": "duc01226/EasyPlatform",
       "path": ".claude/skills/refine",
@@ -1295925,6 +1296180,23 @@
       "tags": [],
       "stars": 0,
       "install": "duc01226/EasyPlatform/.claude/skills/refine",
+      "source": "github.com/duc01226/EasyPlatform",
+      "author": "duc01226",
+      "source_url": "https://github.com/duc01226/EasyPlatform/blob/main/.claude/skills/refine/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "refine",
+      "description": "Transform ideas into Product Backlog Items using BA best practices, hypothesis validation, and domain research. Use when converting ideas to PBIs, validating problem hypotheses, adding acceptance crit",
+      "repo": "duc01226/EasyPlatform",
+      "path": ".claude/skills/refine/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "duc01226/EasyPlatform/.claude/skills/refine/SKILL.md",
       "source": "github.com/duc01226/EasyPlatform",
       "author": "",
       "source_url": "",
@@ -1312934,11 +1313206,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/research/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/research/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "research",
@@ -1374417,11 +1374689,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/scvi-tools/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/scvi-tools/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "scvitools",
@@ -1468945,6 +1469217,23 @@
       "permission_note": ""
     },
     {
+      "name": "spring-boot-project-creator",
+      "description": "Creates and scaffolds a new Spring Boot project (3.x or 4.x) by downloading from Spring Initializr, generating package structure (DDD or Layered architecture), configuring JPA, SpringDoc OpenAPI, and ",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-java/skills/spring-boot-project-creator/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-java/skills/spring-boot-project-creator/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-java/skills/spring-boot-project-creator/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "spring-boot-project-structure",
       "description": "Guide for creating proper Spring Boot project structure following domain-driven design. Use this when creating new features, modules, or refactoring existing code.",
       "repo": "ductringuyen0186/salon-hub-api",
@@ -1485609,11 +1485898,11 @@
       "stars": 0,
       "install": "duc01226/EasyPlatform/.claude/skills/story",
       "source": "github.com/duc01226/EasyPlatform",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "duc01226",
+      "source_url": "https://github.com/duc01226/EasyPlatform/blob/main/.claude/skills/story/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "story-analysis",
@@ -1534410,11 +1534699,11 @@
       "stars": 0,
       "install": "duc01226/EasyPlatform/.claude/skills/team-sync",
       "source": "github.com/duc01226/EasyPlatform",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "duc01226",
+      "source_url": "https://github.com/duc01226/EasyPlatform/blob/main/.claude/skills/team-sync/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "team-sync",
@@ -1554483,11 +1554772,11 @@
       "stars": 0,
       "install": "duc01226/EasyPlatform/.claude/skills/test-spec",
       "source": "github.com/duc01226/EasyPlatform",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "duc01226",
+      "source_url": "https://github.com/duc01226/EasyPlatform/blob/main/.claude/skills/test-spec/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "test-spec",
@@ -1572650,11 +1572939,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/timesfm-forecasting/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/timesfm-forecasting/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "timestamp",
@@ -1600072,6 +1600361,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "typescript-security-review",
+      "description": "Provides comprehensive security review capability for TypeScript and Node.js applications, validates code against XSS, injection, CSRF, JWT/OAuth2 flaws, dependency CVEs, and secrets exposure. Use whe",
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "path": "plugins/developer-kit-typescript/skills/typescript-security-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "giuseppe-trisciuoglio/developer-kit/plugins/developer-kit-typescript/skills/typescript-security-review/SKILL.md",
+      "source": "github.com/giuseppe-trisciuoglio/developer-kit",
+      "author": "giuseppe-trisciuoglio",
+      "source_url": "https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-typescript/skills/typescript-security-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "typescript-shims",
@@ -1717145,6 +1717451,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "xiaohongshu-skill",
+      "description": "当用户想要与小红书（xiaohongshu/rednote）交互时使用此 Skill。包括搜索笔记、获取帖子详情、查看用户主页、二维码扫码登录、发布笔记（图文/视频/长文/Markdown）、评论互动（发表/回复/通知页回复）、点赞收藏、浏览推荐流、写作模板生成、运营策略管理、SOP 编排等。当用户提到 xiaohongshu、小红书、rednote，或需要浏览/抓取/发布/互动中国社交媒体内容时",
+      "repo": "DeliciousBuding/xiaohongshu-skill",
+      "path": "SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "DeliciousBuding/xiaohongshu-skill/SKILL.md",
+      "source": "github.com/DeliciousBuding/xiaohongshu-skill",
+      "author": "DeliciousBuding",
+      "source_url": "https://github.com/DeliciousBuding/xiaohongshu-skill/blob/main/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "xiaohongshu-skills",
