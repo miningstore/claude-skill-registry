@@ -1,7 +1,7 @@
 {
   "category": "other",
-  "count": 71886,
-  "updated_at": "2026-03-02T01:47:15.078397Z",
+  "count": 71898,
+  "updated_at": "2026-03-02T14:33:51.648216Z",
   "skills": [
     {
       "name": "agent-memory-yamadashy-repomix",
@@ -36972,11 +36972,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/adaptyv/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/adaptyv/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "adb",
@@ -79355,11 +79355,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/alpha-vantage/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/alpha-vantage/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "alphaear-logic-visualizer",
@@ -107932,11 +107932,11 @@
       "stars": 0,
       "install": "wshobson/agents/plugins/backend-development/skills/architecture-patterns/SKILL.md",
       "source": "github.com/wshobson/agents",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "wshobson",
+      "source_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/architecture-patterns/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "architecture-patterns",
@@ -232824,6 +232824,23 @@
     },
     {
       "name": "code-review",
+      "description": "Conduct comprehensive code reviews using the Pragmatic Quality framework with confidence-based filtering, hierarchical analysis (architecture, security, maintainability, testing, performance), and PR-",
+      "repo": "joaquimscosta/arkhe-claude-plugins",
+      "path": "plugins/review/skills/code-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joaquimscosta/arkhe-claude-plugins/plugins/review/skills/code-review/SKILL.md",
+      "source": "github.com/joaquimscosta/arkhe-claude-plugins",
+      "author": "joaquimscosta",
+      "source_url": "https://github.com/joaquimscosta/arkhe-claude-plugins/blob/main/plugins/review/skills/code-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "code-review",
       "description": "Perform comprehensive code reviews covering bugs, style, performance, security, and best practices. Use this skill when the user mentions: review my code, check this code, code review, find bugs, impr",
       "repo": "KarmaloopAI/Jiva",
       "path": "examples/personas/code-reviewer/skills/code-review/SKILL.md",
@@ -271034,6 +271051,23 @@
       "source": "github.com/Juarezroncalli/ferramentas",
       "author": "Juarezroncalli",
       "source_url": "https://github.com/Juarezroncalli/ferramentas/blob/main/.agent/skills/context-driven-development/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "context-driven-development",
+      "description": "Creates and maintains project context artifacts (product.md, tech-stack.md, workflow.md, tracks.md) in a `conductor/` directory. Scaffolds new projects from scratch, extracts context from existing cod",
+      "repo": "wshobson/agents",
+      "path": "plugins/conductor/skills/context-driven-development/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wshobson/agents/plugins/conductor/skills/context-driven-development/SKILL.md",
+      "source": "github.com/wshobson/agents",
+      "author": "wshobson",
+      "source_url": "https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/context-driven-development/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -345572,6 +345606,23 @@
     },
     {
       "name": "design-review",
+      "description": "Comprehensive UI/UX design review with live environment testing, responsive validation, accessibility compliance (WCAG 2.1 AA), and visual consistency analysis using Playwright. Use when user runs /de",
+      "repo": "joaquimscosta/arkhe-claude-plugins",
+      "path": "plugins/review/skills/design-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joaquimscosta/arkhe-claude-plugins/plugins/review/skills/design-review/SKILL.md",
+      "source": "github.com/joaquimscosta/arkhe-claude-plugins",
+      "author": "joaquimscosta",
+      "source_url": "https://github.com/joaquimscosta/arkhe-claude-plugins/blob/main/plugins/review/skills/design-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "design-review",
       "description": "Prepare for or document design review",
       "repo": "davekilleen/Dex",
       "path": ".claude/skills/_available/design/design-review/SKILL.md",
@@ -407720,11 +407771,11 @@
       "stars": 0,
       "install": "wshobson/agents/plugins/developer-essentials/skills/error-handling-patterns/SKILL.md",
       "source": "github.com/wshobson/agents",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "wshobson",
+      "source_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/error-handling-patterns/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "error-handling-patterns",
@@ -410576,11 +410627,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/etetoolkit/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/etetoolkit/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "ethereal-persona",
@@ -482511,7 +482562,7 @@
     },
     {
       "name": "generate-image",
-      "description": "Generate or edit images using AI models (FLUX, Gemini). Use for general-purpose image generation including photos, illustrations, artwork, visual assets, concept art, and any image that is not a techn",
+      "description": "Generate or edit images using AI models (FLUX, Nano Banana 2). Use for general-purpose image generation including photos, illustrations, artwork, visual assets, concept art, and any image that is not ",
       "repo": "K-Dense-AI/claude-scientific-skills",
       "path": "scientific-skills/generate-image/SKILL.md",
       "branch": "main",
@@ -482520,11 +482571,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/generate-image/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/generate-image/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "generate-image",
@@ -485752,6 +485803,23 @@
       "source": "github.com/SteadfastAsArt/geoscience-skills",
       "author": "SteadfastAsArt",
       "source_url": "https://github.com/SteadfastAsArt/geoscience-skills/blob/main/workflows/geological-modelling/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "geomaster",
+      "description": "Comprehensive geospatial science skill covering remote sensing, GIS, spatial analysis, machine learning for earth observation, and 30+ scientific domains. Supports satellite imagery processing (Sentin",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/geomaster/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/geomaster/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills",
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/geomaster/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -545340,6 +545408,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "icon-forge",
+      "description": "Generate brand icons as SVG and produce all platform assets including favicon package (ICO, SVG with dark mode, apple-touch-icon), PWA manifest icons, and mobile app icons. Use when user runs /icon-fo",
+      "repo": "joaquimscosta/arkhe-claude-plugins",
+      "path": "plugins/design-intent/skills/icon-forge/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joaquimscosta/arkhe-claude-plugins/plugins/design-intent/skills/icon-forge/SKILL.md",
+      "source": "github.com/joaquimscosta/arkhe-claude-plugins",
+      "author": "joaquimscosta",
+      "source_url": "https://github.com/joaquimscosta/arkhe-claude-plugins/blob/main/plugins/design-intent/skills/icon-forge/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "icon-generator",
@@ -612693,11 +612778,11 @@
       "stars": 0,
       "install": "wshobson/agents/plugins/cloud-infrastructure/skills/linkerd-patterns/SKILL.md",
       "source": "github.com/wshobson/agents",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "wshobson",
+      "source_url": "https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/linkerd-patterns/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "linkhub-wrap",
@@ -615634,11 +615719,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/literature-review/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/literature-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "literature-review-ppt-builder",
@@ -741819,6 +741904,23 @@
       "permission_note": ""
     },
     {
+      "name": "open-notebook",
+      "description": "Self-hosted, open-source alternative to Google NotebookLM for AI-powered research and document analysis. Use when organizing research materials into notebooks, ingesting diverse content sources (PDFs,",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/open-notebook/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/open-notebook/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills",
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/open-notebook/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "open-pr",
       "description": "Write a PR description using conversation context and open PR creation in browser.",
       "repo": "raine/workmux",
@@ -801805,11 +801907,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/polars/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/polars/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "polars",
@@ -845448,11 +845550,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pymatgen/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/pymatgen/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "pymatgen",
@@ -941560,6 +941662,23 @@
       "permission_note": ""
     },
     {
+      "name": "scientific-visualization",
+      "description": "Meta-skill for publication-ready figures. Use when creating journal submission figures requiring multi-panel layouts, significance annotations, error bars, colorblind-safe palettes, and specific journ",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/scientific-visualization/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/scientific-visualization/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills",
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/scientific-visualization/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "scientific-writing",
       "description": "Core skill for the deep research and writing tool. Write scientific manuscripts in full paragraphs (never bullet points). Use two-stage process: (1) create section outlines with key points using resea",
       "repo": "K-Dense-AI/claude-scientific-writer",
@@ -954378,6 +954497,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "security-review",
+      "description": "Security-focused code review identifying high-confidence exploitable vulnerabilities with two-axis severity/confidence scoring, OWASP 2025 alignment, and false positive filtering. Use when user runs /",
+      "repo": "joaquimscosta/arkhe-claude-plugins",
+      "path": "plugins/review/skills/security-review/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joaquimscosta/arkhe-claude-plugins/plugins/review/skills/security-review/SKILL.md",
+      "source": "github.com/joaquimscosta/arkhe-claude-plugins",
+      "author": "joaquimscosta",
+      "source_url": "https://github.com/joaquimscosta/arkhe-claude-plugins/blob/main/plugins/review/skills/security-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "security-review-audit",
       "description": "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and ",
       "repo": "chaitin/MonkeyCodeOfficialPlugins",
@@ -961790,6 +961926,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "seo-audit",
+      "description": "Run a full SEO audit on a website. Crawls the site, analyses technical SEO issues, compares with previous crawls, and generates an actionable report. Trigger with 'seo audit', 'audit seo', 'check seo'",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/seo/skills/seo-audit/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/seo/skills/seo-audit/SKILL.md",
+      "source": "github.com/jezweb/claude-skills",
+      "author": "jezweb",
+      "source_url": "https://github.com/jezweb/claude-skills/blob/main/plugins/seo/skills/seo-audit/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "seo-audit-skill",
       "description": "Audit websites for SEO, technical, content, and security issues using SEOmator CLI. Returns LLM-optimized reports with health scores, broken links, meta tag analysis, and actionable recommendations. U",
       "repo": "seo-skills/seo-audit-skill",
@@ -963065,6 +963218,23 @@
       "permission_note": ""
     },
     {
+      "name": "seo-monitor",
+      "description": "Batch monitor SEO health across all active client sites. Checks for regressions, starts fresh crawls for stale data, and generates a summary report. Trigger with 'seo monitor', 'check all seo', 'seo b",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/seo/skills/seo-monitor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/seo/skills/seo-monitor/SKILL.md",
+      "source": "github.com/jezweb/claude-skills",
+      "author": "jezweb",
+      "source_url": "https://github.com/jezweb/claude-skills/blob/main/plugins/seo/skills/seo-monitor/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "seo-optimization",
       "description": "SEO最適化の専門スキル。Next.js Metadata APIを活用した検索エンジン対策、ソーシャルメディア最適化、構造化データマークアップを提供する。\n\nAnchors:\n• Google SEO Starter Guide / 適用: メタデータ設定と構造化データ / 目的: 検索可視性向上\n• Web Vitals Guide / 適用: パフォーマンス最適化 / 目的: ユーザー体験向",
       "repo": "daishiman/AIWorkflowOrchestrator",
@@ -963318,6 +963488,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "seo-report",
+      "description": "Generate a client-facing SEO report from the latest crawl data. Produces a professional HTML report with executive summary, key metrics, top issues, and comparison charts. Trigger with 'seo report', '",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/seo/skills/seo-report/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/seo/skills/seo-report/SKILL.md",
+      "source": "github.com/jezweb/claude-skills",
+      "author": "jezweb",
+      "source_url": "https://github.com/jezweb/claude-skills/blob/main/plugins/seo/skills/seo-report/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "seo-review",
@@ -1159737,6 +1159924,23 @@
       "source": "github.com/BIGSHOL/ijw-Calander",
       "author": "BIGSHOL",
       "source_url": "https://github.com/BIGSHOL/ijw-Calander/blob/main/.claude/skills/verify-error-boundaries/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "verify-findings",
+      "description": "Verify code-review or security-review findings for false positives using deep codebase tracing, framework-aware analysis, and web research. Produces a .verified.md report alongside the original. Use w",
+      "repo": "joaquimscosta/arkhe-claude-plugins",
+      "path": "plugins/review/skills/verify-findings/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "joaquimscosta/arkhe-claude-plugins/plugins/review/skills/verify-findings/SKILL.md",
+      "source": "github.com/joaquimscosta/arkhe-claude-plugins",
+      "author": "joaquimscosta",
+      "source_url": "https://github.com/joaquimscosta/arkhe-claude-plugins/blob/main/plugins/review/skills/verify-findings/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
