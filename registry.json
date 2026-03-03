@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-03-02T14:33:49.295730Z",
-  "total_count": 106511,
+  "updated_at": "2026-03-03T01:49:25.472621Z",
+  "total_count": 106522,
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -194389,6 +194389,23 @@
       "permission_note": ""
     },
     {
+      "name": "add-whatsapp",
+      "description": "Add WhatsApp as a channel. Can replace other channels entirely or run alongside them. Uses QR code or pairing code for authentication.",
+      "repo": "qwibitai/nanoclaw",
+      "path": ".claude/skills/add-whatsapp/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "qwibitai/nanoclaw/.claude/skills/add-whatsapp/SKILL.md",
+      "source": "github.com/qwibitai/nanoclaw",
+      "author": "qwibitai",
+      "source_url": "https://github.com/qwibitai/nanoclaw/blob/main/.claude/skills/add-whatsapp/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "add-workflow",
       "description": "Guide for adding a new RolloutWorkflow to AReaL. Use when user wants to create a new workflow.",
       "repo": "inclusionAI/AReaL",
@@ -245251,11 +245268,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/alphafold-database/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/alphafold-database/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "alphafold-database",
@@ -256474,11 +256491,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/anndata/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/anndata/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "anndata",
@@ -394788,6 +394805,23 @@
     {
       "name": "canvas-design",
       "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
+      "repo": "Microck/ordinary-claude-skills",
+      "path": "skills_all/canvas-design/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Microck/ordinary-claude-skills/skills_all/canvas-design/SKILL.md",
+      "source": "github.com/Microck/ordinary-claude-skills",
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/canvas-design/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "canvas-design",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
       "repo": "POWERFULMOVES/PMOVES-BoTZ",
       "path": "features/skills/library/canvas-design/SKILL.md",
       "branch": "main",
@@ -460569,6 +460603,23 @@
     },
     {
       "name": "code-review",
+      "description": "Analyze local git changes (or a PR) against the project's coding guidelines, using up to 6 parallel review agents for comprehensive coverage. High-signal findings only: bugs, logic errors, security is",
+      "repo": "oprogramadorreal/optimus-claude",
+      "path": "skills/code-review/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "oprogramadorreal/optimus-claude/skills/code-review/SKILL.md",
+      "source": "github.com/oprogramadorreal/optimus-claude",
+      "author": "oprogramadorreal",
+      "source_url": "https://github.com/oprogramadorreal/optimus-claude/blob/master/skills/code-review/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "code-review",
       "description": "Systematic code review with security, performance, and architecture analysis. Provides actionable fix suggestions and GitHub PR integration. Use when reviewing PRs, validating code changes, or checkin",
       "repo": "1ambda/dataops-platform",
       "path": ".claude/skills/code-review/SKILL.md",
@@ -484000,6 +484051,23 @@
       "source": "github.com/ahgraber/skills",
       "author": "ahgraber",
       "source_url": "https://github.com/ahgraber/skills/blob/main/skills/commit-message/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "commit-message",
+      "description": "This skill suggests conventional commit messages by analyzing staged, unstaged, and untracked git changes — read-only, never commits.",
+      "repo": "oprogramadorreal/optimus-claude",
+      "path": "skills/commit-message/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "oprogramadorreal/optimus-claude/skills/commit-message/SKILL.md",
+      "source": "github.com/oprogramadorreal/optimus-claude",
+      "author": "oprogramadorreal",
+      "source_url": "https://github.com/oprogramadorreal/optimus-claude/blob/master/skills/commit-message/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -534771,11 +534839,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/cosmic-database/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/cosmic-database/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "cosmic-database",
@@ -544867,11 +544935,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/create-plan/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/create-plan/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "create-plan",
@@ -767940,11 +768008,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/flowio/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/flowio/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "flowio",
@@ -825156,6 +825224,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "ginkgo-cloud-lab",
+      "description": "Submit and manage protocols on Ginkgo Bioworks Cloud Lab (cloud.ginkgo.bio), a web-based interface for autonomous lab execution on Reconfigurable Automation Carts (RACs). Use when the user wants to ru",
+      "repo": "K-Dense-AI/claude-scientific-skills",
+      "path": "scientific-skills/ginkgo-cloud-lab/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/ginkgo-cloud-lab/SKILL.md",
+      "source": "github.com/K-Dense-AI/claude-scientific-skills",
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/ginkgo-cloud-lab/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "ginx-skill",
@@ -920083,6 +920168,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "init",
+      "description": "This skill prepares a project for Claude Code — generates CLAUDE.md with progressive disclosure docs, auto-format hooks, and code-quality agents. Replaces /init. Supports monorepos.",
+      "repo": "oprogramadorreal/optimus-claude",
+      "path": "skills/init/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "oprogramadorreal/optimus-claude/skills/init/SKILL.md",
+      "source": "github.com/oprogramadorreal/optimus-claude",
+      "author": "oprogramadorreal",
+      "source_url": "https://github.com/oprogramadorreal/optimus-claude/blob/master/skills/init/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "init",
@@ -1219153,6 +1219255,23 @@
     {
       "name": "pc-games",
       "description": "PC and console game development principles. Engine selection, platform features, optimization strategies.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/sickn33/pc-games/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/sickn33/pc-games/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/sickn33/pc-games/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "pc-games",
+      "description": "PC and console game development principles. Engine selection, platform features, optimization strategies.",
       "repo": "darthlinuxer/Agentic-Skills",
       "path": ".cursor/skills/pc-games/SKILL.md",
       "branch": "main",
@@ -1232151,6 +1232270,23 @@
       "source": "github.com/alsk1992/CloddsBot",
       "author": "alsk1992",
       "source_url": "https://github.com/alsk1992/CloddsBot/blob/main/src/skills/bundled/permissions/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "permissions",
+      "description": "This skill configures Claude Code permissions for safe agent autonomy. Creates settings.json with allow/deny rules and a path-restriction hook.",
+      "repo": "oprogramadorreal/optimus-claude",
+      "path": "skills/permissions/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "oprogramadorreal/optimus-claude/skills/permissions/SKILL.md",
+      "source": "github.com/oprogramadorreal/optimus-claude",
+      "author": "oprogramadorreal",
+      "source_url": "https://github.com/oprogramadorreal/optimus-claude/blob/master/skills/permissions/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -1277851,6 +1277987,23 @@
       "source": "github.com/ahrav/Gossip-rs",
       "author": "ahrav",
       "source_url": "https://github.com/ahrav/Gossip-rs/blob/main/.codex/skills/pr-comment-response/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "pr-comment-workflow",
+      "description": "This skill should be used when the user asks to \"address PR comments\", \"resolve PR feedback\", \"respond to review\", \"write PR comment\", \"review PR comments\", or needs guidance on PR comment style, resp",
+      "repo": "fcakyon/claude-codex-settings",
+      "path": "plugins/github-dev/skills/pr-comment-workflow/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "fcakyon/claude-codex-settings/plugins/github-dev/skills/pr-comment-workflow/SKILL.md",
+      "source": "github.com/fcakyon/claude-codex-settings",
+      "author": "fcakyon",
+      "source_url": "https://github.com/fcakyon/claude-codex-settings/blob/main/plugins/github-dev/skills/pr-comment-workflow/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -1324722,11 +1324875,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/pyhealth/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/pyhealth/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "pyhealth",
@@ -1497822,7 +1497975,7 @@
     },
     {
       "name": "setup",
-      "description": "Run initial NanoClaw setup. Use when user wants to install dependencies, authenticate WhatsApp, register their main channel, or start the background services. Triggers on \"setup\", \"install\", \"configur",
+      "description": "Run initial NanoClaw setup. Use when user wants to install dependencies, authenticate messaging channels, register their main channel, or start the background services. Triggers on \"setup\", \"install\",",
       "repo": "qwibitai/nanoclaw",
       "path": ".claude/skills/setup/SKILL.md",
       "branch": "main",
@@ -1513632,6 +1513785,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "simplify",
+      "description": "This skill analyzes the codebase against project coding guidelines as on-demand code review — run after /optimus:init, when code quality drifts, or for periodic cleanup. Surfaces issues that span mult",
+      "repo": "oprogramadorreal/optimus-claude",
+      "path": "skills/simplify/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "oprogramadorreal/optimus-claude/skills/simplify/SKILL.md",
+      "source": "github.com/oprogramadorreal/optimus-claude",
+      "author": "oprogramadorreal",
+      "source_url": "https://github.com/oprogramadorreal/optimus-claude/blob/master/skills/simplify/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "simplify",
@@ -1574718,11 +1574888,11 @@
       "stars": 0,
       "install": "K-Dense-AI/claude-scientific-skills/scientific-skills/stable-baselines3/SKILL.md",
       "source": "github.com/K-Dense-AI/claude-scientific-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "K-Dense-AI",
+      "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/stable-baselines3/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "stable-baselines3",
@@ -1721531,6 +1721701,23 @@
     },
     {
       "name": "unit-test",
+      "description": "Improve unit test coverage for existing code. Conservative by design — only adds new test files, never refactors or restructures existing source code. If code is untestable as-is, it flags it rather t",
+      "repo": "oprogramadorreal/optimus-claude",
+      "path": "skills/unit-test/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "oprogramadorreal/optimus-claude/skills/unit-test/SKILL.md",
+      "source": "github.com/oprogramadorreal/optimus-claude",
+      "author": "oprogramadorreal",
+      "source_url": "https://github.com/oprogramadorreal/optimus-claude/blob/master/skills/unit-test/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "unit-test",
       "description": "単体テストの設計と実装を担当します。",
       "repo": "infinith4/dev-ai-driven-development",
       "path": ".claude/skills/unit-test/SKILL.md",
@@ -1793709,11 +1793896,11 @@
       "stars": 0,
       "install": "Microck/ordinary-claude-skills/skills_all/web-research/SKILL.md",
       "source": "github.com/Microck/ordinary-claude-skills",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "Microck",
+      "source_url": "https://github.com/Microck/ordinary-claude-skills/blob/main/skills_all/web-research/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "web-research",
