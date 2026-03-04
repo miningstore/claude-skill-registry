@@ -1,8 +1,8 @@
 {
   "category": "other",
   "code": "oth",
-  "count": 78639,
-  "updated_at": "2026-03-03T01:50:31.764960Z",
+  "count": 78682,
+  "updated_at": "2026-03-04T01:47:00.521911Z",
   "skills": [
     {
       "name": "agent-memory",
@@ -21375,6 +21375,18 @@
       "stars": 0,
       "install": "partme-ai/full-stack-skills",
       "source": "github.com/partme-ai/full-stack-skills"
+    },
+    {
+      "name": "kubernetes-mcp",
+      "description": "Query Kubernetes resources for diagnostics, verification, and infrastructure validation.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "product-description-writer",
@@ -57149,6 +57161,18 @@
       "source": "github.com/u9401066/pubmed-search-mcp"
     },
     {
+      "name": "expo-deployment",
+      "description": "Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and CI/CD workflows with EAS",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "ci-cd",
       "description": "Designs and implements CI/CD pipelines for automated testing, building, deployment, and security scanning across multiple platforms. Covers pipeline optimization, test integration, artifact managem...",
       "repo": "cosmix/loom",
@@ -59991,6 +60015,18 @@
       "stars": 0,
       "install": "tyrchen/geektime-bootcamp-ai/.claude/skills/pg-data",
       "source": "github.com/tyrchen/geektime-bootcamp-ai"
+    },
+    {
+      "name": "storage-operators",
+      "description": "Mayastor block storage and SeaweedFS object storage patterns for Kubernetes persistent data.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "ai-unified-proxy",
@@ -63999,6 +64035,18 @@
       "stars": 0,
       "install": "cdeistopened/skill-stack",
       "source": "github.com/cdeistopened/skill-stack"
+    },
+    {
+      "name": "elysia",
+      "description": "ElysiaJS framework for building type-safe, high-performance backend servers with Bun",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "remove-comments",
@@ -77607,6 +77655,18 @@
       "stars": 0,
       "install": "RefoundAI/lenny-skills/skills/career-transitions",
       "source": "github.com/RefoundAI/lenny-skills"
+    },
+    {
+      "name": "ai-ml-infra",
+      "description": "KubeAI, GPU operators, and model serving patterns for AI/ML infrastructure on Kubernetes.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "docker-compose-setup",
@@ -91755,6 +91815,18 @@
       "stars": 0,
       "install": "TaylorHuston/local-life-manager/.claude/skills/projects-quick",
       "source": "github.com/TaylorHuston/local-life-manager"
+    },
+    {
+      "name": "anime-js",
+      "description": "Anime.js animation patterns for web interfaces including timelines, staggering, and motion design.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "taiyo-analyzer",
@@ -120425,6 +120497,18 @@
       "source": "github.com/plurigrid/asi"
     },
     {
+      "name": "better-auth-expo",
+      "description": "Better Auth integration for Expo/React Native with SecureStore, deep linking, and native provider SDKs",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "claude-code-telemetry-enable",
       "description": "Enable and configure Claude Code OTEL telemetry for local or Railway observability stacks. Use when setting up Claude Code to send metrics, logs, and traces to observability backends.",
       "repo": "adaptationio/Skrillz",
@@ -121407,6 +121491,18 @@
       "stars": 0,
       "install": "Dknight203/AesopIDE/.cursor/skills/Writing Hookify Rules",
       "source": ""
+    },
+    {
+      "name": "vercel",
+      "description": "Fetch LLM-optimized documentation for Vercel, the frontend cloud platform.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "playwright-mcp",
@@ -137477,6 +137573,18 @@
       "source": "github.com/jayteealao/gitt-gaff"
     },
     {
+      "name": "effect-patterns",
+      "description": "Effect TypeScript patterns including services, layers, schema validation, and Elysia integration.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "vue-expert-skill",
       "description": "Expert Vue.js developer specializing in Vue 3 Composition API, Pinia state management, and Nuxt.js framework. This agent excels at building reactive, performant web applications with modern Vue pat...",
       "repo": "404kidwiz/claude-supercode-skills",
@@ -153051,6 +153159,18 @@
       "stars": 0,
       "install": "ADLenehan/battery",
       "source": "github.com/ADLenehan/battery"
+    },
+    {
+      "name": "observability",
+      "description": "Query Prometheus metrics, Loki logs, and Grafana dashboards for diagnostics and incident response.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "baoyu-post-to-x",
@@ -201449,6 +201569,18 @@
       "source": "github.com/hamzashakoor119/Build-ToDo-App-Using-Claude-and-SpecKitPlus"
     },
     {
+      "name": "mcp-development",
+      "description": "Guide for creating MCP (Model Context Protocol) servers that enable LLMs to interact with external services. Use when building MCP servers, integrating external APIs, implementing tool servers, or cre",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "mailman",
       "description": "Guidance for setting up and configuring mailing list servers with Postfix and Mailman3. This skill should be used when tasks involve configuring email servers, mailing list management, LMTP integra...",
       "repo": "letta-ai/skills",
@@ -208839,6 +208971,18 @@
       "stars": 0,
       "install": "tikazyq/agentic-spec-forge",
       "source": "github.com/tikazyq/agentic-spec-forge"
+    },
+    {
+      "name": "expo-app-design",
+      "description": "Official Expo UI guidelines - build beautiful apps with Expo Router, NativeTabs, SF Symbols, animations, and Apple HIG patterns",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "api-typescript-generator",
@@ -220683,6 +220827,18 @@
       "stars": 0,
       "install": "dadbodgeoff/drift",
       "source": "github.com/dadbodgeoff/drift"
+    },
+    {
+      "name": "firecrawl",
+      "description": "Web scraping, content extraction, and autonomous research agent for deep web investigation.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "ordercli",
@@ -271613,6 +271769,18 @@
       "source": "github.com/boisenoise/skills-collections"
     },
     {
+      "name": "frontend-stack-selection",
+      "description": "Decision framework for choosing between shadcn (SSR/SEO) and TanStack (real-time/client-first) frontend stacks",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "technical-seo",
       "description": "Use when diagnosing crawl/index issues, performance regressions, or structured data gaps.",
       "repo": "gtmagents/gtm-agents",
@@ -279831,6 +279999,18 @@
       "stars": 0,
       "install": "maneeshanif/todo-spec-driven/.claude/skills/kubernetes-deployment",
       "source": "github.com/maneeshanif/todo-spec-driven"
+    },
+    {
+      "name": "tanstack-stack",
+      "description": "TanStack ecosystem for client-first, real-time applications with type-safe routing and reactive data",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "retrospective-facilitator",
@@ -299489,6 +299669,18 @@
       "source": "github.com/Aqsagull99/hackathon-2-todo-app"
     },
     {
+      "name": "prd-analysis",
+      "description": "PRD parsing and task decomposition patterns for intake workflows.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "unified-research",
       "description": "複数のリサーチAPI（Tavily/SerpAPI/Brave/NewsAPI/Perplexity）を統合した情報収集。 Use when: (1) user says「リサーチして」「調べて」「情報を集めて」「深掘りして」, (2) user wants multi-source research, (3) user mentions「ファクトチェック」「情報収集」. Do NOT us...",
       "repo": "taiyousan15/taisun_agent",
@@ -301467,6 +301659,18 @@
       "stars": 0,
       "install": "verrio1/vaughn-pai/skills/Documents/Pptx",
       "source": "github.com/verrio1/vaughn-pai"
+    },
+    {
+      "name": "supabase",
+      "description": "Fetch LLM-optimized documentation for Supabase, the open-source Firebase alternative.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "creating-pds-issues",
@@ -312701,6 +312905,18 @@
       "source": "github.com/travisjneuman/.claude"
     },
     {
+      "name": "openmemory",
+      "description": "Persistent long-term agent memory for storing and querying past work, patterns, and learnings.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "github-repository-architect",
       "description": "Complete GitHub repository setup with production-grade standards including community health files, CI/CD workflows, issue templates, documentation site, badges, CODEOWNERS, and release management. ...",
       "repo": "hummbl-dev/HUMMBL-Unified-Tier-Framework",
@@ -317319,6 +317535,18 @@
       "stars": 0,
       "install": "jeremylongshore/claude-code-plugins-plus-skills",
       "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills"
+    },
+    {
+      "name": "expo-patterns",
+      "description": "Comprehensive Expo/React Native patterns - NativeTabs, SF Symbols, Apple HIG, EAS builds, animations, and SDK patterns",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "antigravity-bash-linux",
@@ -344943,6 +345171,18 @@
       "stars": 0,
       "install": "plurigrid/asi/skills/scum-resource",
       "source": "github.com/plurigrid/asi"
+    },
+    {
+      "name": "effect-frontend-patterns",
+      "description": "Effect TypeScript patterns for frontend development including Schema validation, TanStack Query integration, forms, and WebSocket streams.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "smart-context",
@@ -381305,6 +381545,18 @@
       "source": "github.com/bybren-llc/safe-agentic-workflow"
     },
     {
+      "name": "argocd-gitops",
+      "description": "ArgoCD GitOps patterns including sync waves, app-of-apps, multi-source applications, and Helm value overlays.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "typescript-configuration",
       "description": "TypeScript configuration standards and tsconfig.json patterns",
       "repo": "zerobias-org/module",
@@ -383235,6 +383487,18 @@
       "stars": 0,
       "install": "proflead/codex-skills-library/skills/data/db-migration-reviewer",
       "source": "github.com/proflead/codex-skills-library"
+    },
+    {
+      "name": "security-analysis",
+      "description": "Security audit patterns including OWASP Top 10, secret scanning, and language-specific vulnerabilities.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "quality-audit",
@@ -407837,6 +408101,18 @@
       "source": "github.com/weholt/script-cast"
     },
     {
+      "name": "healer",
+      "description": "Healer monitoring expertise - detection patterns, API endpoints, dual-model architecture, and remediation workflows. Use when monitoring Play workflows or debugging agent failures.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "story",
       "description": "Break PBIs into user stories using vertical slicing and INVEST criteria. Use when creating user stories from PBIs, slicing features, or breaking down requirements. Triggers on keywords like \"user stor",
       "repo": "duc01226/EasyPlatform",
@@ -413931,6 +414207,18 @@
       "stars": 0,
       "install": "a5c-ai/babysitter",
       "source": "github.com/a5c-ai/babysitter"
+    },
+    {
+      "name": "ralph-technique",
+      "description": "The Ralph Wiggum technique for minimal, declarative prompts that enable loop-based autonomous execution.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "enhancing-notes",
@@ -423977,6 +424265,18 @@
       "source": "github.com/GPTomics/bioSkills"
     },
     {
+      "name": "go-patterns",
+      "description": "Go backend patterns including chi router, gRPC, pgx, context handling, and concurrency.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "moai-library-nextra",
       "description": "Enterprise Nextra documentation framework with Next.js. Use when building documentation sites, knowledge bases, or API reference documentation.",
       "repo": "zellycloud/zyflow",
@@ -425619,6 +425919,18 @@
       "stars": 0,
       "install": "feliperyba/ralph-orchestra",
       "source": "github.com/feliperyba/ralph-orchestra"
+    },
+    {
+      "name": "rust-patterns",
+      "description": "Rust backend patterns including Axum, Tokio, error handling with anyhow/thiserror, and tracing.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "bulk-deg-analysis",
@@ -492821,6 +493133,18 @@
       "source": "github.com/emraher/eerskills"
     },
     {
+      "name": "shadcn-stack",
+      "description": "Next.js 15 + shadcn/ui + Server Components patterns for server-rendered React applications",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "newsletter",
       "description": "Build recurring audience touchpoints with compelling newsletters. Use when building audience loyalty, establishing authority, or creating regular engagement with your subscribers.",
       "repo": "sanky369/vibe-building-skills",
@@ -501641,6 +501965,18 @@
       "source": "github.com/vamseeachanta/workspace-hub"
     },
     {
+      "name": "llm-docs",
+      "description": "Fetch LLM-optimized documentation from llms.txt endpoints for up-to-date API references",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "diataxis-documentation",
       "description": "Applies the Diataxis framework to create or improve technical documentation. Use when being asked to write high quality tutorials, how-to guides, reference docs, or explanations, when reviewing doc...",
       "repo": "sammcj/agentic-coding",
@@ -502395,6 +502731,18 @@
       "stars": 0,
       "install": "b33eep/claude-code-setup",
       "source": "github.com/b33eep/claude-code-setup"
+    },
+    {
+      "name": "expo",
+      "description": "Fetch Expo documentation via llms.txt for up-to-date React Native development references",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "debugging",
@@ -694133,6 +694481,18 @@
       "source": "github.com/plurigrid/asi"
     },
     {
+      "name": "expo-upgrading",
+      "description": "Guidelines for upgrading Expo SDK versions, fixing dependency issues, and migrating to new architecture",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "bootstrap-vue3",
       "description": "Provides comprehensive guidance for Bootstrap Vue 3 component library including Bootstrap components, grid system, utilities, and Vue 3 integration. Use when the user asks about Bootstrap Vue 3, ne...",
       "repo": "partme-ai/full-stack-skills",
@@ -728921,6 +729281,18 @@
       "source": "github.com/vasilyu1983/AI-Agents-public"
     },
     {
+      "name": "electron-patterns",
+      "description": "Electron desktop patterns including IPC, security, auto-update, and native integrations.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "sharp-edges",
       "description": "Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. Use when reviewing API designs, configuration schemas, cryptographic library ergonomics, or...",
       "repo": "trailofbits/skills",
@@ -729963,6 +730335,18 @@
       "stars": 0,
       "install": "gsmlg-app/flutter-app-template",
       "source": "github.com/gsmlg-app/flutter-app-template"
+    },
+    {
+      "name": "context7",
+      "description": "Query up-to-date library documentation and code examples before implementing features.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "building-langgraph-agents",
@@ -742301,6 +742685,18 @@
       "source": "github.com/softaworks/agent-toolkit"
     },
     {
+      "name": "kubernetes-operators",
+      "description": "Kubernetes infrastructure patterns including operators, Helm, GitOps, and component provisioning.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "growth-consultant",
       "description": "> 专注「轻运营、重转化」型应用的增长操盘手 —— 2个月见效，6个月翻倍，1年3倍+",
       "repo": "muzhicaomingwang/ai-ideas",
@@ -745107,6 +745503,18 @@
       "stars": 0,
       "install": "epieczko/betty/skills/hook.register",
       "source": "github.com/epieczko/betty"
+    },
+    {
+      "name": "telemetry",
+      "description": "CTO observability stack expertise - Prometheus metrics, Loki logs, Grafana dashboards. Use when querying logs, metrics, or debugging via telemetry.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "shadcn-ui-components",
@@ -796205,6 +796613,18 @@
       "source": "github.com/harborgrid-justin/lexiflow-premium"
     },
     {
+      "name": "skill-authoring",
+      "description": "Meta-skill for creating and improving agent skills. Use when designing new skills, refining existing skills, or understanding skill architecture patterns. Provides progressive disclosure, context effi",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "todo",
       "description": "Manage and track all TODOs from code comments and todo files. Provides quick reports of open tasks, scans for untracked TODOs, and integrates with GitHub Issues. Triggered by \"/todo\", \"show todos\",...",
       "repo": "boaznahum/cubesolve",
@@ -810461,6 +810881,18 @@
       "source": "github.com/erichowens/some_claude_skills"
     },
     {
+      "name": "compound-engineering",
+      "description": "Compound Engineering methodology - Plan→Work→Review→Compound loop where each unit of work makes subsequent work easier. Use when implementing features, fixing bugs, or any development work.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "ctx",
       "description": "Use when starting a session on a project, returning after time away, or before making significant changes. Essential for building comprehensive understanding of project state through total recall a...",
       "repo": "Cygnusfear/claude-stuff",
@@ -819293,6 +819725,18 @@
       "source": "github.com/johnnymo87/workstation"
     },
     {
+      "name": "better-auth-electron",
+      "description": "Better Auth integration for Electron desktop apps with secure IPC, context isolation, and encrypted session storage",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "aks-automatic-2025",
       "description": "Azure Kubernetes Service Automatic mode GA 2025 features including Karpenter, auto-scaling, and zero operational overhead",
       "repo": "JosiahSiegel/claude-plugin-marketplace",
@@ -819387,6 +819831,18 @@
       "stars": 0,
       "install": "AgentiveCity/SkillFactory",
       "source": "github.com/AgentiveCity/SkillFactory"
+    },
+    {
+      "name": "git-integration",
+      "description": "Git and GitHub integration patterns including branching, conflict resolution, and GitHub Actions.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "gcp-snapshot",
@@ -880349,6 +880805,18 @@
       "source": "github.com/deancochran/gradientpeak"
     },
     {
+      "name": "linear-agent-api",
+      "description": "Linear Agent API expertise - sessions, activities, signals, and best practices. Use when working with Linear agent integration, verifying dialogue population, or implementing two-way communication.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "mobile-ui",
       "description": "Mobile UI patterns, gestures, animations, and platform-specific design.",
       "repo": "timequity/vibe-coder",
@@ -900723,6 +901191,18 @@
       "stars": 0,
       "install": "personamanagmentlayer/pcl/stdlib/languages/elixir-expert",
       "source": "github.com/personamanagmentlayer/pcl"
+    },
+    {
+      "name": "github-mcp",
+      "description": "GitHub operations for creating PRs, pushing files, and managing branches.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "node-dev",
@@ -931145,6 +931625,18 @@
       "source": "github.com/agentuity/sdk-explorer"
     },
     {
+      "name": "octocode",
+      "description": "Semantic code research across GitHub repositories for finding implementations, patterns, and conducting PR/security reviews.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "stream-chain.backup_dir",
       "description": "Stream-JSON chaining for multi-agent pipelines, data transformation, and sequential workflows",
       "repo": "zellycloud/zyflow",
@@ -939161,6 +939653,18 @@
       "source": "github.com/JosiahSiegel/claude-plugin-marketplace"
     },
     {
+      "name": "frontend-excellence",
+      "description": "Create distinctive, production-grade frontend interfaces that avoid generic AI aesthetics. Use when building web UIs, React components, landing pages, dashboards, or styling any web interface. Provide",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
+    },
+    {
       "name": "component-wrapper-architecture",
       "description": "Best practices for wrapping shadcn/ui components. Apply when creating 8-bit styled variants of existing shadcn/ui components.",
       "repo": "TheOrcDev/8bitcn-ui",
@@ -943467,6 +943971,18 @@
       "stars": 0,
       "install": "plurigrid/asi",
       "source": "github.com/plurigrid/asi"
+    },
+    {
+      "name": "cto-platform",
+      "description": "CTO Platform lifecycle expertise - Play workflow orchestration, intake processing, MCP tools, and agent sequencing. Use when managing the full development lifecycle from PRD to deployed code.",
+      "repo": "5dlabs/cto",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "5dlabs/cto",
+      "source": "github.com/5dlabs/cto"
     },
     {
       "name": "geckoterminal-api",
