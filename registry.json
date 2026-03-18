@@ -1,8 +1,8 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-03-17T14:52:40.403007Z",
-  "total_count": 107802,
-  "collection_count": 1,
+  "updated_at": "2026-03-18T01:54:14.272201Z",
+  "total_count": 107888,
+  "collection_count": 3,
   "skills": [
     {
       "name": "fix-facebook-react",
@@ -169191,6 +169191,23 @@
       "permission_note": ""
     },
     {
+      "name": "014-agile-create-user-story",
+      "description": "Guides the creation of agile user stories and Gherkin feature files. Use when the user wants to create a user story, write acceptance criteria, define Gherkin scenarios, or author BDD feature files. P",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/014-agile-create-user-story/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/014-agile-create-user-story/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/014-agile-create-user-story/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "014-agile-user-story",
       "description": "Guides the creation of agile user stories and Gherkin feature files. Use when the user wants to create a user story, write acceptance criteria, define Gherkin scenarios, or author BDD feature files. P",
       "repo": "jabrena/cursor-rules-java",
@@ -169322,6 +169339,23 @@
       "source": "github.com/jabrena/cursor-rules-java",
       "author": "jabrena",
       "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/020-architecture-functional-requirements-cli/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "020-planning-enhance-ai-plan-mode",
+      "description": "Use when creating a plan using Plan model and enhancing structured design plans in Cursor Plan mode for Java implementations. Use when the user wants to create a plan, design an implementation, struct",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/020-planning-enhance-ai-plan-mode/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/020-planning-enhance-ai-plan-mode/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/020-planning-enhance-ai-plan-mode/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -169531,6 +169565,23 @@
       "permission_note": ""
     },
     {
+      "name": "030-architecture-adr-general",
+      "description": "Use when you need to generate Architecture Decision Records (ADRs) for a Java project through an interactive, conversational process that systematically gathers context, stakeholders, options, and out",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/030-architecture-adr-general/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/030-architecture-adr-general/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/030-architecture-adr-general/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "030-architecture-non-functional-requirements",
       "description": "Facilitates conversational discovery to create Architectural Decision Records (ADRs) for non-functional requirements using the ISO/IEC 25010:2023 quality model. Use when the user wants to document qua",
       "repo": "jabrena/cursor-rules-java",
@@ -169543,6 +169594,74 @@
       "source": "github.com/jabrena/cursor-rules-java",
       "author": "jabrena",
       "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/030-architecture-non-functional-requirements/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "031-architecture-adr-functional-requirements-cli",
+      "description": "Facilitates conversational discovery to create Architectural Decision Records (ADRs) for CLI development. Use when the user wants to document CLI architecture, capture functional requirements for a co",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/031-architecture-adr-functional-requirements-cli/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/031-architecture-adr-functional-requirements-cli/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/031-architecture-adr-functional-requirements-cli/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "032-architecture-adr-functional-requirements-rest",
+      "description": "Facilitates conversational discovery to create Architectural Decision Records (ADRs) for REST API development. Use when the user wants to document REST API architecture, capture functional requirement",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/032-architecture-adr-functional-requirements-rest/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/032-architecture-adr-functional-requirements-rest/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/032-architecture-adr-functional-requirements-rest/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "033-architecture-adr-non-functional-requirements",
+      "description": "Facilitates conversational discovery to create Architectural Decision Records (ADRs) for non-functional requirements using the ISO/IEC 25010:2023 quality model. Use when the user wants to document qua",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/033-architecture-adr-non-functional-requirements/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/033-architecture-adr-non-functional-requirements/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/033-architecture-adr-non-functional-requirements/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "034-architecture-diagrams",
+      "description": "Use when you need to generate Java project diagrams — including UML sequence diagrams, UML class diagrams, C4 model diagrams, UML state machine diagrams, and ER (Entity Relationship) diagrams — throug",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/034-architecture-diagrams/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/034-architecture-diagrams/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/034-architecture-diagrams/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -171098,6 +171217,91 @@
       "permission_note": ""
     },
     {
+      "name": "151-java-performance-jmeter",
+      "description": "Use when you need to set up JMeter performance testing for a Java project — including creating the run-jmeter.sh script from the exact template, configuring load tests with loops, threads, and ramp-up",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/151-java-performance-jmeter/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/151-java-performance-jmeter/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/151-java-performance-jmeter/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "161-java-profiling-detect",
+      "description": "Use when you need to set up Java application profiling to detect and measure performance issues — including automated async-profiler v4.0 setup, problem-driven profiling (CPU, memory, threading, GC, I",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/161-java-profiling-detect/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/161-java-profiling-detect/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/161-java-profiling-detect/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "162-java-profiling-analyze",
+      "description": "Use when you need to analyze Java profiling data collected during the detection phase — including interpreting flamegraphs, memory allocation patterns, CPU hotspots, threading issues, systematic probl",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/162-java-profiling-analyze/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/162-java-profiling-analyze/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/162-java-profiling-analyze/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "163-java-profiling-refactor",
+      "description": "Use when you need to refactor Java code based on profiling analysis findings — including reviewing docs/profiling-problem-analysis and docs/profiling-solutions, identifying specific performance bottle",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/163-java-profiling-refactor/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/163-java-profiling-refactor/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/163-java-profiling-refactor/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "164-java-profiling-verify",
+      "description": "Use when you need to verify Java performance optimizations by comparing profiling results before and after refactoring — including baseline validation, post-refactoring report generation, quantitative",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/164-java-profiling-verify/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/164-java-profiling-verify/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/164-java-profiling-verify/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "16_toolBased.hic-normalization",
       "description": "Automatically detect and normalize Hi-C data. Only .cool or .mcool file is supported. All .mcool files are then checked for existing normalization (supports bins/weight only) and balanced if none of t",
       "repo": "BIsnake2001/ChromSkills",
@@ -171232,6 +171436,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "180-java-observability-logging",
+      "description": "Use when you need to implement or improve Java logging and observability — including selecting SLF4J with Logback/Log4j2, applying proper log levels (ERROR, WARN, INFO, DEBUG, TRACE), parameterized lo",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/180-java-observability-logging/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/180-java-observability-logging/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/180-java-observability-logging/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "18_toolBased.hic-tad-calling",
@@ -172727,6 +172948,23 @@
       "permission_note": ""
     },
     {
+      "name": "200-agents-md",
+      "description": "Use when you need to generate an AGENTS.md file for a Java repository — covering project conventions, tech stack, file structure, commands, Git workflow, and contributor boundaries — through a modular",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/200-agents-md/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/200-agents-md/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/200-agents-md/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "2000s-visualization-expert",
       "description": "Expert in 2000s-era music visualization (Milkdrop, AVS, Geiss) and modern WebGL implementations. Specializes in Butterchurn integration, Web Audio API AnalyserNode FFT data, GLSL shaders for audio-rea",
       "repo": "erichowens/some_claude_skills",
@@ -174102,6 +174340,23 @@
       "source": "github.com/jabrena/cursor-rules-java",
       "author": "jabrena",
       "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/303-frameworks-spring-data-jdbc/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "304-frameworks-spring-data-jdbc",
+      "description": "Use when you need to use Spring Data JDBC with Java records — including entity design with records, repository pattern, immutable updates, aggregate relationships, custom queries, transaction manageme",
+      "repo": "jabrena/cursor-rules-java",
+      "path": "skills/304-frameworks-spring-data-jdbc/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jabrena/cursor-rules-java/skills/304-frameworks-spring-data-jdbc/SKILL.md",
+      "source": "github.com/jabrena/cursor-rules-java",
+      "author": "jabrena",
+      "source_url": "https://github.com/jabrena/cursor-rules-java/blob/main/skills/304-frameworks-spring-data-jdbc/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -182773,6 +183028,23 @@
       "permission_note": ""
     },
     {
+      "name": "academic-writing",
+      "description": "Academic writing, research methodology, and scholarly communication workflows. Use when writing papers, literature reviews, grant proposals, conducting research, managing citations, or preparing for p",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "academic-writing/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/academic-writing/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/academic-writing/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "acc-adr-knowledge",
       "description": "Action-Domain-Responder pattern knowledge base. Provides patterns, antipatterns, and PHP-specific guidelines for ADR (web-specific MVC alternative) audits.",
       "repo": "dykyi-roman/awesome-claude-code",
@@ -185542,6 +185814,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "accessibility-compliance",
+      "description": "Web accessibility patterns for news sites, journalism tools, and academic platforms. Use when building accessible interfaces, auditing existing sites for WCAG compliance, writing alt text for news ima",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "accessibility-compliance/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/accessibility-compliance/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/accessibility-compliance/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "accessibility-compliance",
@@ -218995,6 +219284,23 @@
       "permission_note": ""
     },
     {
+      "name": "agenthub",
+      "description": "Multi-agent collaboration plugin that spawns N parallel subagents competing on the same task via git worktree isolation. Agents work independently, results are evaluated by metric or LLM judge, and th",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "engineering/agenthub/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/engineering/agenthub/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills",
+      "author": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "agentic-chat",
       "description": "AI assistant for creating clear, actionable task descriptions for GitHub Copilot agents",
       "repo": "githubnext/gh-aw",
@@ -239937,6 +240243,23 @@
       "permission_note": ""
     },
     {
+      "name": "ai-writing-detox",
+      "description": "Eliminate AI-generated writing patterns that erode reader trust. Activate when writing articles, documentation, press releases, or any content where AI patterns would undermine credibility. Essential ",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "ai-writing-detox/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/ai-writing-detox/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/ai-writing-detox/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "ai4curation-configuration",
       "description": "Skill to assist with how a GitHub repository is configured with GitHub integrations, including instructions for agents in markdown (AGENTS and CLAUDE), github actions for invoking agents, and specific",
       "repo": "ai4curation/curation-skills",
@@ -256605,6 +256928,23 @@
       "permission_note": ""
     },
     {
+      "name": "animated-sprite-gen",
+      "description": "Use when generating animated game sprites, creating sprite sheets, building character animations for 2D games, or needing consistent multi-frame pixel art from AI image generation models",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "animated-sprite-gen/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/animated-sprite-gen/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/animated-sprite-gen/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "animating-advanced",
       "description": "Creates Awwwards-level, high-performance animations using industry-standard tools like GSAP, Three.js/R3F, and Lenis. Specializes in \"Hero Sections\", 3D interactions, and scroll-linked storytelling.",
       "repo": "TheeCoderAhmed/Skills-Master",
@@ -270483,6 +270823,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "api-hardening",
+      "description": "API security hardening patterns. Use when implementing rate limiting, input validation, CORS configuration, API key management, request throttling, or protecting endpoints from abuse. Covers defense-i",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "api-hardening/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/api-hardening/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/api-hardening/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "api-health-checker",
@@ -353892,6 +354249,23 @@
     {
       "name": "biomni",
       "description": "Autonomous biomedical AI agent framework for executing complex research tasks across genomics, drug discovery, molecular biology, and clinical analysis. Use this skill when conducting multi-step biome",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/k-dense-ai/biomni/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/k-dense-ai/biomni/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/k-dense-ai/biomni/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "biomni",
+      "description": "Autonomous biomedical AI agent framework for executing complex research tasks across genomics, drug discovery, molecular biology, and clinical analysis. Use this skill when conducting multi-step biome",
       "repo": "",
       "path": "",
       "branch": "main",
@@ -362768,6 +363142,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "board-prep",
+      "description": "/em -board-prep — Board Meeting Preparation",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "c-level-advisor/executive-mentor/skills/board-prep/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/c-level-advisor/executive-mentor/skills/board-prep/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills",
+      "author": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/board-prep/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "board-readiness-kit",
@@ -379865,6 +380256,23 @@
     },
     {
       "name": "build-agent",
+      "description": "Builds new Claude Code agents with consistent structure, enforced standards, and project-aware configuration. Use when creating a new agent, when the user describes a specialised role they want delega",
+      "repo": "LukeRenton/explore-claude-code",
+      "path": ".claude/skills/build-agent/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "LukeRenton/explore-claude-code/.claude/skills/build-agent/SKILL.md",
+      "source": "github.com/LukeRenton/explore-claude-code",
+      "author": "LukeRenton",
+      "source_url": "https://github.com/LukeRenton/explore-claude-code/blob/main/.claude/skills/build-agent/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "build-agent",
       "description": "Generates code, firmware, HDL, or other technical artifacts strictly derived from approved requirements. Language-agnostic. Use when synthesizing artifacts from Logic Gatekeeper-approved requirements.",
       "repo": "Agile-V/agile_v_skills",
       "path": "build-agent/SKILL.md",
@@ -381526,6 +381934,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "build-skill",
+      "description": "Builds new Claude Code skills with consistent structure, enforced standards, and project-aware configuration. Use when creating a new skill, when the user describes a workflow they want automated, or ",
+      "repo": "LukeRenton/explore-claude-code",
+      "path": ".claude/skills/build-skill/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "LukeRenton/explore-claude-code/.claude/skills/build-skill/SKILL.md",
+      "source": "github.com/LukeRenton/explore-claude-code",
+      "author": "LukeRenton",
+      "source_url": "https://github.com/LukeRenton/explore-claude-code/blob/main/.claude/skills/build-skill/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "build-smart-contracts",
@@ -409355,6 +409780,23 @@
       "permission_note": ""
     },
     {
+      "name": "challenge",
+      "description": "/em -challenge — Pre-Mortem Plan Analysis",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "c-level-advisor/executive-mentor/skills/challenge/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/c-level-advisor/executive-mentor/skills/challenge/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills",
+      "author": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/challenge/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "challenger-sale",
       "description": "Stop being a relationship builder. Learn the research-backed methodology that top performers use to teach, tailor, and take control of sales conversations. Use when: **Complex B2B sales** where buyers",
       "repo": "guia-matthieu/clawfu-skills",
@@ -422616,11 +423058,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/chachamaru127/ci/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/chachamaru127/ci/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "ci",
@@ -444496,6 +444938,23 @@
       "source": "github.com/Yarmoluk/cognify-skills",
       "author": "Yarmoluk",
       "source_url": "https://github.com/Yarmoluk/cognify-skills/blob/main/.github/skills/client-discovery-interview/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "client-email",
+      "description": "Draft client-facing emails for legal services — cover notes for contract deliverables, redline summaries, deal status updates, and follow-ups. Use when composing or revising outbound emails to clients",
+      "repo": "open-agreements/open-agreements",
+      "path": "skills/client-email/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "open-agreements/open-agreements/skills/client-email/SKILL.md",
+      "source": "github.com/open-agreements/open-agreements",
+      "author": "open-agreements",
+      "source_url": "https://github.com/open-agreements/open-agreements/blob/main/skills/client-email/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -469864,6 +470323,23 @@
       "permission_note": ""
     },
     {
+      "name": "code-to-prd",
+      "description": "Reverse-engineer any codebase into a complete Product Requirements Document (PRD).\nAnalyzes routes, components, state management, API integrations, and user interactions to produce\nbusiness-readable d",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "product-team/code-to-prd/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/product-team/code-to-prd/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills",
+      "author": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/blob/main/product-team/code-to-prd/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "code-transfer",
       "description": "Transfer code between files with line-based precision. Use when users request copying code from one location to another, moving functions or classes between files, extracting code blocks, or inserting",
       "repo": "mhattingpete/claude-skills-marketplace",
@@ -472576,11 +473052,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/0xsero/coder/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/0xsero/coder/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "coder-convex",
@@ -487315,7 +487791,7 @@
     },
     {
       "name": "commit",
-      "description": "This skill stages, commits, and optionally pushes local changes with a conventional commit message — analyzes diffs, generates the message, confirms with the user, and commits. On protected branches, ",
+      "description": "Stages, commits, and optionally pushes local changes with a conventional commit message — analyzes diffs, generates the message, confirms with the user, and commits. On protected branches, offers to c",
       "repo": "oprogramadorreal/optimus-claude",
       "path": "skills/commit/SKILL.md",
       "branch": "master",
@@ -488270,7 +488746,7 @@
     },
     {
       "name": "commit-message",
-      "description": "This skill suggests conventional commit messages by analyzing staged, unstaged, and untracked git changes — read-only, never commits.",
+      "description": "Suggests conventional commit messages by analyzing staged, unstaged, and untracked git changes — read-only, never commits.",
       "repo": "oprogramadorreal/optimus-claude",
       "path": "skills/commit-message/SKILL.md",
       "branch": "master",
@@ -514462,6 +514938,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "content-access",
+      "description": "Legal methods for accessing paywalled and geo-blocked content. Use when researching behind paywalls, accessing academic papers, bypassing geographic restrictions, or finding open access alternatives. ",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "content-access/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/content-access/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/content-access/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "content-agent",
       "description": "Generates personalized marketing content for Unite-Hub. Creates followup emails, proposals, and case studies based on contact data and interaction history. Uses Claude AI for high-quality, contextual ",
       "repo": "CleanExpo/Unite-Hub",
@@ -524782,6 +525275,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "contract-and-proposal-writer",
+      "description": "Contract & Proposal Writer",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "business-growth/contract-and-proposal-writer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/business-growth/contract-and-proposal-writer/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills",
+      "author": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/contract-and-proposal-writer/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "contract-calling",
@@ -537949,6 +538459,23 @@
       "permission_note": ""
     },
     {
+      "name": "core-brainstorm",
+      "description": "Collaborative brainstorming mode for thinking through problems, ideas, and features before planning. Use when the user wants to discuss, explore ideas, or think through a problem without writing code.",
+      "repo": "LukeRenton/explore-claude-code",
+      "path": ".claude/skills/core-brainstorm/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "LukeRenton/explore-claude-code/.claude/skills/core-brainstorm/SKILL.md",
+      "source": "github.com/LukeRenton/explore-claude-code",
+      "author": "LukeRenton",
+      "source_url": "https://github.com/LukeRenton/explore-claude-code/blob/main/.claude/skills/core-brainstorm/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "core-coder",
       "description": "Implementation specialist for writing clean, efficient code following best practices and design patterns",
       "repo": "vamseeachanta/workspace-hub",
@@ -539960,6 +540487,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "cosmos-policy",
+      "description": "Evaluates NVIDIA Cosmos Policy on LIBERO and RoboCasa simulation environments. Use when setting up cosmos-policy for robot manipulation evaluation, running headless GPU evaluations with EGL rendering,",
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "path": "18-multimodal/cosmos-policy/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Orchestra-Research/AI-Research-SKILLs/18-multimodal/cosmos-policy/SKILL.md",
+      "source": "github.com/Orchestra-Research/AI-Research-SKILLs",
+      "author": "Orchestra-Research",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/18-multimodal/cosmos-policy/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "cosmos-scanner",
       "description": "Use when the user wants to audit Cosmos SDK modules or CosmWasm smart contracts, scan IBC protocol interactions for relay, channel, or packet vulnerabilities, review Cosmos Go modules for state machin",
       "repo": "0x-Shashi/WEB3-AUDIT-SKILLS",
@@ -540539,7 +541083,7 @@
     },
     {
       "name": "cost-optimization",
-      "description": "Optimize cloud costs through resource rightsizing, tagging strategies, reserved instances, and spending analysis. Use when reducing cloud expenses, analyzing infrastructure costs, or implementing cost",
+      "description": "Optimize cloud costs across AWS, Azure, GCP, and OCI through resource rightsizing, tagging strategies, reserved instances, and spending analysis. Use when reducing cloud expenses, analyzing infrastruc",
       "repo": "wshobson/agents",
       "path": "plugins/cloud-infrastructure/skills/cost-optimization/SKILL.md",
       "branch": "main",
@@ -559812,6 +560356,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "crisis-communications",
+      "description": "Crisis communication and rapid response workflows for journalists and communications professionals. Use when covering breaking news events, managing organizational communications during crises, coordi",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "crisis-communications/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/crisis-communications/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/crisis-communications/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "crisis-detection-intervention-ai",
@@ -581830,6 +582391,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "data-journalism",
+      "description": "Data journalism workflows for analysis, visualization, and storytelling. Use when analyzing datasets, creating charts and maps, cleaning messy data, calculating statistics or building data-driven stor",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "data-journalism/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/data-journalism/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/data-journalism/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "data-lake-architect",
@@ -644877,6 +645455,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "digital-archive",
+      "description": "Digital archiving workflows with AI enrichment, entity extraction, and knowledge graph construction. Use when building content archives, implementing AI-powered categorization, extracting entities and",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "digital-archive/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/digital-archive/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/digital-archive/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "digital-brain-skill",
       "description": "This skill should be used when the user asks to \"write a post\", \"check my voice\", \"look up contact\", \"prepare for meeting\", \"weekly review\", \"track goals\", or mentions personal brand, content creation",
       "repo": "yeeehaooo/agent-kit",
@@ -666276,6 +666871,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "document-design",
+      "description": "This skill should be used when the user asks to \"create a proposal\", \"design a report\", \"make a one-pager\", \"build a PDF\", \"create a newsletter\", \"design slides\", \"make event materials\", \"design a fly",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "pdf-playground/skills/document-design/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/pdf-playground/skills/document-design/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/pdf-playground/skills/document-design/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "document-docx",
@@ -692384,7 +692996,7 @@
     },
     {
       "name": "edit-docx-agreement",
-      "description": "Make bespoke edits to a DOCX agreement generated by OpenAgreements (or any existing DOCX), using Safe Docx MCP tools for surgical, formatting-preserving edits and tracked-changes outputs.",
+      "description": "Make bespoke edits to a DOCX agreement generated by OpenAgreements (or any existing DOCX), using Safe Docx MCP tools for surgical, formatting-preserving edits and tracked-changes outputs. Use when use",
       "repo": "open-agreements/open-agreements",
       "path": "skills/edit-docx-agreement/SKILL.md",
       "branch": "main",
@@ -692869,6 +693481,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "editorial-workflow",
+      "description": "Manage editorial workflows for newsrooms and publications. Use when tracking story assignments, managing deadlines, coordinating editorial calendars, or establishing handoff protocols between reporter",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "editorial-workflow/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/editorial-workflow/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/editorial-workflow/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "edmund-bogen-newsletter",
@@ -697208,6 +697837,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "electron-dev",
+      "description": "Electron desktop application development with React, TypeScript, and Vite. Use when building desktop apps, implementing IPC communication, managing windows/tray, handling PTY terminals, integrating We",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "electron-dev/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/electron-dev/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/electron-dev/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "electron-distribution",
@@ -731211,6 +731857,23 @@
       "permission_note": ""
     },
     {
+      "name": "experiment-bridge",
+      "description": "Workflow 1.5: Bridge between idea discovery and auto review. Reads EXPERIMENT_PLAN.md, implements experiment code, deploys to GPU, collects initial results. Use when user says \"实现实验\", \"implement exper",
+      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "path": "skills/experiment-bridge/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wanshuiyin/Auto-claude-code-research-in-sleep/skills/experiment-bridge/SKILL.md",
+      "source": "github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "author": "wanshuiyin",
+      "source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/experiment-bridge/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "experiment-configuration-with-hydra-yaml",
       "description": "You are a coding standards expert specializing in experiment configuration with hydra yaml.",
       "repo": "oimiragieo/agent-studio",
@@ -739429,6 +740092,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "fact-check-workflow",
+      "description": "Structured workflow for fact-checking claims in journalism. Use when verifying statements for publication, rating claims for fact-check articles, or building pre-publication verification processes. In",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "fact-check-workflow/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/fact-check-workflow/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/fact-check-workflow/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "fact-checker",
@@ -769522,6 +770202,23 @@
     },
     {
       "name": "fix",
+      "description": "Fix failing or flaky Playwright tests. Use when user says \"fix test\", \"flaky test\", \"test failing\", \"debug test\", \"test broken\", \"test passes sometimes\", or \"intermittent failure\".",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "engineering-team/playwright-pro/skills/fix/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/engineering-team/playwright-pro/skills/fix/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills",
+      "author": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/fix/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "fix",
       "description": "ALWAYS activate this skill before fixing ANY bug, error, test failure, CI/CD issue, type error, lint, log error, UI issue, code problem.",
       "repo": "hotriluan/alkana_kpi",
       "path": ".opencode/skills/fix/SKILL.md",
@@ -779908,6 +780605,23 @@
       "permission_note": ""
     },
     {
+      "name": "foia-requests",
+      "description": "Freedom of Information Act (FOIA) and public records request workflows. Use when drafting records requests, tracking submissions, understanding exemptions, appealing denials, or managing large documen",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "foia-requests/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/foia-requests/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/foia-requests/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "fokker-planck-analyzer",
       "description": " Layer 5: Convergence to Equilibrium Analysis",
       "repo": "plurigrid/asi",
@@ -787350,6 +788064,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "free-apis-catalog",
+      "description": "Use when suggesting APIs for a project, looking for free data sources, building weekend projects that need external data, or when the user needs weather, news, finance, sports, ML, or entertainment da",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "free-apis-catalog/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/free-apis-catalog/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/free-apis-catalog/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "free-geocoding-and-maps",
@@ -906768,6 +907499,23 @@
     {
       "name": "hybrid-cloud-networking",
       "description": "Configure secure, high-performance connectivity between on-premises infrastructure and cloud platforms using VPN and dedicated connections. Use when building hybrid cloud architectures, connecting dat",
+      "repo": "wshobson/agents",
+      "path": "plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wshobson/agents/plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md",
+      "source": "github.com/wshobson/agents",
+      "author": "wshobson",
+      "source_url": "https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "hybrid-cloud-networking",
+      "description": "Configure secure, high-performance connectivity between on-premises infrastructure and cloud platforms using VPN and dedicated connections. Use when building hybrid cloud architectures, connecting dat",
       "repo": "Dokhacgiakhoa/antigravity-ide",
       "path": ".agent/skills/hybrid-cloud-networking/SKILL.md",
       "branch": "main",
@@ -918708,6 +919456,23 @@
       "permission_note": ""
     },
     {
+      "name": "implement-change",
+      "description": "Execute code changes from an implementation plan. Use when someone says \"implement this\", \"build this\", \"code this\", \"start building\", \"let's implement\", \"execute the plan\", \"make the changes\", \"do th",
+      "repo": "teambrilliant/dev-skills",
+      "path": "skills/implement-change/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "teambrilliant/dev-skills/skills/implement-change/SKILL.md",
+      "source": "github.com/teambrilliant/dev-skills",
+      "author": "teambrilliant",
+      "source_url": "https://github.com/teambrilliant/dev-skills/blob/main/skills/implement-change/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "implement-choreography",
       "description": "Step-by-step guide for implementing choreography patterns with event bus, idempotent consumers, correlation ID propagation, and query views.",
       "repo": "mariotoffia/gobridge",
@@ -920966,6 +921731,23 @@
       "source": "github.com/forgivesam168/ai-dev-workflow",
       "author": "forgivesam168",
       "source_url": "https://github.com/forgivesam168/ai-dev-workflow/blob/main/skills/implementation-planning/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "implementation-planning",
+      "description": "Create technical implementation plans and architecture designs. Use when someone needs a detailed technical approach before coding begins — \"create a plan\", \"plan this ticket\", \"how should we implemen",
+      "repo": "teambrilliant/dev-skills",
+      "path": "skills/implementation-planning/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "teambrilliant/dev-skills/skills/implementation-planning/SKILL.md",
+      "source": "github.com/teambrilliant/dev-skills",
+      "author": "teambrilliant",
+      "source_url": "https://github.com/teambrilliant/dev-skills/blob/main/skills/implementation-planning/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -929971,7 +930753,7 @@
     },
     {
       "name": "init",
-      "description": "This skill prepares a project for Claude Code — generates CLAUDE.md with progressive disclosure docs, auto-format hooks, and code-quality agents (code-simplifier, test-guardian). Detects empty directo",
+      "description": "Prepares a project for Claude Code — generates CLAUDE.md with progressive disclosure docs, auto-format hooks, and code-quality agents (code-simplifier, test-guardian). Detects empty directories and of",
       "repo": "oprogramadorreal/optimus-claude",
       "path": "skills/init/SKILL.md",
       "branch": "master",
@@ -941322,6 +942104,23 @@
       "permission_note": ""
     },
     {
+      "name": "interview-prep",
+      "description": "Prepare for journalism interviews with research checklists, question frameworks, and attribution guidelines. Use when preparing to interview sources, planning follow-up questions, or managing intervie",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "interview-prep/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/interview-prep/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/interview-prep/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "interview-preparation",
       "description": "Prepare for job interviews across formats—behavioral, technical, portfolio reviews, and negotiations. STAR/CAR frameworks for stories, common question patterns, research strategies, and follow-up temp",
       "repo": "4444J99/a-i--skills",
@@ -941681,6 +942480,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "interview-transcription",
+      "description": "Interview management, transcription workflows, and source note-taking for journalists. Use when preparing for interviews, managing recordings, transcribing audio/video, organizing source notes, creati",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "interview-transcription/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/interview-transcription/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/interview-transcription/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "interview-writer",
@@ -947742,7 +948558,7 @@
     },
     {
       "name": "isms-audit-expert",
-      "description": "Information Security Management System auditing for ISO 27001 compliance, security control assessment, and certification support",
+      "description": "Information Security Management System (ISMS) audit expert for ISO 27001 compliance verification, security control assessment, and certification support. Use when the user mentions ISO 27001, ISMS aud",
       "repo": "alirezarezvani/claude-skills",
       "path": "ra-qm-team/isms-audit-expert/SKILL.md",
       "branch": "main",
@@ -947861,7 +948677,7 @@
     },
     {
       "name": "iso-27001-evidence-collection",
-      "description": "Collect, organize, and validate evidence for ISO 27001 and SOC 2 audits. API-first approach with CLI commands for major cloud platforms. Produces timestamped, auditor-ready evidence packages.",
+      "description": "Collect, organize, and validate evidence for ISO 27001 and SOC 2 audits. API-first approach with CLI commands for major cloud platforms. Produces timestamped, auditor-ready evidence packages. Use when",
       "repo": "open-agreements/open-agreements",
       "path": "skills/iso-27001-evidence-collection/SKILL.md",
       "branch": "main",
@@ -1048406,11 +1049222,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/46ki75/markdown/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/46ki75/markdown/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "markdown",
@@ -1077981,6 +1078797,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "merge",
+      "description": "Merge the winning agent's branch into base, archive losers, and clean up worktrees.",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "engineering/agenthub/skills/merge/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/engineering/agenthub/skills/merge/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills",
+      "author": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/merge/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "merge",
@@ -1113128,6 +1113961,23 @@
     },
     {
       "name": "mobile-debugging",
+      "description": "Remote JavaScript console access and debugging on mobile devices. Use when debugging web pages on phones/tablets, accessing console errors without desktop DevTools, testing responsive designs on real ",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "mobile-debugging/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/mobile-debugging/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/mobile-debugging/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "mobile-debugging",
       "description": "Expert in debugging React Native and Expo mobile applications. Covers React DevTools, Flipper, Chrome DevTools, network debugging, crash analysis, error boundaries, debugging native modules, remote de",
       "repo": "anton-abyzov/specweave",
       "path": "plugins/specweave-mobile/skills/mobile-debugging",
@@ -1143162,6 +1144012,23 @@
       "permission_note": ""
     },
     {
+      "name": "nano-banana-image-gen",
+      "description": "Use when generating images with Gemini models, choosing between Nano Banana 1/2/Pro, optimizing image generation costs, writing image prompts, or needing visual grounding with real-world reference ima",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "nano-banana-image-gen/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/nano-banana-image-gen/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/nano-banana-image-gen/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "nano-banana-image-generation",
       "description": "Generate and edit images using Google Gemini image models. Use this skill when the user asks to create, generate, make, or edit images with AI. Supports text-to-image, image editing, style transfer, a",
       "repo": "The-Focus-AI/nano-banana-cli",
@@ -1147120,7 +1147987,7 @@
     },
     {
       "name": "nda",
-      "description": "Draft and fill NDA templates — mutual NDA, one-way NDA, confidentiality agreement. Produces signable DOCX files from Common Paper and Bonterms standard forms.",
+      "description": "Draft and fill NDA templates — mutual NDA, one-way NDA, confidentiality agreement. Produces signable DOCX files from Common Paper and Bonterms standard forms. Use when user says \"NDA,\" \"non-disclosure",
       "repo": "open-agreements/open-agreements",
       "path": "skills/nda/SKILL.md",
       "branch": "main",
@@ -1156004,6 +1156871,23 @@
       "permission_note": ""
     },
     {
+      "name": "newsletter-publishing",
+      "description": "Email newsletter workflows for journalists and researchers. Use when creating, managing, or optimizing email newsletters, building subscriber lists, designing email templates, analyzing engagement met",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "newsletter-publishing/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/newsletter-publishing/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/newsletter-publishing/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "newsletter-signal-scanner",
       "description": "Subscribe to and scan industry newsletters for buying signals, competitor mentions, ICP pain-point language, and market shifts. Parses incoming newsletter emails via AgentMail, matches against keyword",
       "repo": "athina-ai/goose-skills",
@@ -1156070,6 +1156954,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "newsroom-style",
+      "description": "Enforce AP Style and newsroom conventions for journalism writing. Use when writing news articles, editing drafts, creating headlines, or converting notes into publishable copy. Ensures professional st",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "newsroom-style/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/newsroom-style/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/newsroom-style/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "newsvendor-problem",
@@ -1181794,6 +1182695,23 @@
       "permission_note": ""
     },
     {
+      "name": "observability-designer",
+      "description": "Observability Designer (POWERFUL)",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "engineering/observability-designer/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/engineering/observability-designer/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills",
+      "author": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering/observability-designer/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "observability-engineer",
       "description": "Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observability strategies, SLI/SLO management, and incident response workflows. Use PROACTIVELY for monitoring ",
       "repo": "Dokhacgiakhoa/antigravity-ide",
@@ -1191977,6 +1192895,23 @@
       "permission_note": ""
     },
     {
+      "name": "one-way-door",
+      "description": "Use this skill when creating new files that represent architectural decisions — data models, infrastructure configs, auth boundaries, API contracts, CI/CD pipelines, or event systems. Flags irreversib",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "one-way-door/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/one-way-door/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/one-way-door/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "oneauth-oauth2",
       "description": "Integrate client applications with OneAuth for OAuth2/OIDC authentication. Use when implementing user login/logout, token management, or identity integration via OneAuth (based on Ory Kratos + Ory Hyd",
       "repo": "H2OSLabs/SynnovatorZero",
@@ -1198948,6 +1199883,23 @@
       "permission_note": ""
     },
     {
+      "name": "openpi",
+      "description": "Fine-tune and serve Physical Intelligence OpenPI models (pi0, pi0-fast, pi0.5) using JAX or PyTorch backends for robot policy inference across ALOHA, DROID, and LIBERO environments. Use when adapting ",
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "path": "18-multimodal/openpi/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Orchestra-Research/AI-Research-SKILLs/18-multimodal/openpi/SKILL.md",
+      "source": "github.com/Orchestra-Research/AI-Research-SKILLs",
+      "author": "Orchestra-Research",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/18-multimodal/openpi/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "openpyxl",
       "description": "Create and manipulate Microsoft Excel workbooks programmatically. Build spreadsheets with formulas, charts, conditional formatting, and pivot tables. Handle large datasets efficiently with streaming m",
       "repo": "vamseeachanta/workspace-hub",
@@ -1203808,6 +1204760,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "openvla-oft",
+      "description": "Fine-tunes and evaluates OpenVLA-OFT and OpenVLA-OFT+ policies for robot action generation with continuous action heads, LoRA adaptation, and FiLM conditioning on LIBERO simulation and ALOHA real-worl",
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "path": "18-multimodal/openvla-oft/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Orchestra-Research/AI-Research-SKILLs/18-multimodal/openvla-oft/SKILL.md",
+      "source": "github.com/Orchestra-Research/AI-Research-SKILLs",
+      "author": "Orchestra-Research",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/18-multimodal/openvla-oft/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "openwebf-app-debugging-devtools",
       "description": "Debug WebF app runtime issues with Chrome DevTools (console/network/elements) and JS-side troubleshooting. Use when the user mentions DevTools console, network tab, stack traces, blank screen, layout ",
       "repo": "archview-ai/webf-plugin",
@@ -1206928,6 +1207897,23 @@
       "source": "github.com/mxyhi/ok-skills",
       "author": "mxyhi",
       "source_url": "https://github.com/mxyhi/ok-skills/blob/main/impeccable/optimize/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "optimize",
+      "description": "Improve interface performance across loading speed, rendering, animations, images, and bundle size. Makes experiences faster and smoother.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/pbakaus/optimize/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/pbakaus/optimize/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/pbakaus/optimize/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -1221377,6 +1222363,23 @@
       "permission_note": ""
     },
     {
+      "name": "page-monitoring",
+      "description": "Web page monitoring, change detection, and availability tracking. Use when tracking content changes, detecting when pages go down, monitoring for updates, preserving content before deletion, or genera",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "page-monitoring/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/page-monitoring/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/page-monitoring/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "page-new",
       "description": "Create a new Next.js page with App Router best practices",
       "repo": "gpaura/claude_plugins",
@@ -1224368,6 +1225371,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "paper-illustration",
+      "description": "Generate publication-quality AI illustrations for academic papers using Gemini image generation. Creates architecture diagrams, method illustrations with Claude-supervised iterative refinement loop. U",
+      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "path": "skills/paper-illustration/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "wanshuiyin/Auto-claude-code-research-in-sleep/skills/paper-illustration/SKILL.md",
+      "source": "github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "author": "wanshuiyin",
+      "source_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-illustration/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "paper-lab",
       "description": "Self-improving documentation convergence loop. Computes quality deltas between review rounds, identifies recurring issues, applies targeted fixes, and converges on quality thresholds. Uses /review-pap",
       "repo": "grahama1970/agent-skills",
@@ -1227105,6 +1228125,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "parcel-tracking",
+      "description": "Track parcels and check delivery status for Australian and international couriers. Searches Gmail for dispatch/shipping emails and provides tracking links for all major Australian couriers including A",
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/integrations/skills/parcel-tracking/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jezweb/claude-skills/plugins/integrations/skills/parcel-tracking/SKILL.md",
+      "source": "github.com/jezweb/claude-skills",
+      "author": "jezweb",
+      "source_url": "https://github.com/jezweb/claude-skills/blob/main/plugins/integrations/skills/parcel-tracking/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "paren-debug",
@@ -1236956,6 +1237993,23 @@
     },
     {
       "name": "pdf-design",
+      "description": "Design and edit professional PDF reports and proposals with live preview",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "pdf-design/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/pdf-design/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/pdf-design/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "pdf-design",
       "description": "Instructions and code examples for creating, editing, and designing PDFs programmatically. Use this skill to generate reports, fill forms, or design custom layouts.",
       "repo": "DegrassiAaron/influencerai-monorepo",
       "path": "",
@@ -1244208,6 +1245262,23 @@
       "permission_note": ""
     },
     {
+      "name": "performance-profiler",
+      "description": "Performance Profiler",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "engineering/performance-profiler/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/engineering/performance-profiler/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills",
+      "author": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering/performance-profiler/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "performance-profiler-tools",
       "description": "Python tools for analyzing Instruments traces and performance data",
       "repo": "paleoterra/PaleoRose",
@@ -1245963,7 +1247034,7 @@
     },
     {
       "name": "permissions",
-      "description": "This skill configures Claude Code permissions for safe agent autonomy. Creates settings.json with allow/deny rules and a path-restriction hook.",
+      "description": "Configures Claude Code permissions for safe agent autonomy. Creates settings.json with allow/deny rules and a path-restriction hook.",
       "repo": "oprogramadorreal/optimus-claude",
       "path": "skills/permissions/SKILL.md",
       "branch": "master",
@@ -1312464,6 +1313535,23 @@
       "permission_note": ""
     },
     {
+      "name": "product-primitives",
+      "description": "Break down complex products, features, or systems into fundamental primitives and building blocks from a software creator's perspective. Use when starting a new application, designing a large feature,",
+      "repo": "teambrilliant/dev-skills",
+      "path": "skills/product-primitives/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "teambrilliant/dev-skills/skills/product-primitives/SKILL.md",
+      "source": "github.com/teambrilliant/dev-skills",
+      "author": "teambrilliant",
+      "source_url": "https://github.com/teambrilliant/dev-skills/blob/main/skills/product-primitives/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "product-recall-manager",
       "description": "Manages a complete product recall workflow in WooCommerce. Identifies products by model/metadata, deactivates them (draft/private/hidden), creates a Google Forms recall form, finds affected customers ",
       "repo": "zjunlp/SkillNet",
@@ -1312986,6 +1314074,23 @@
       "source": "github.com/RefoundAI/lenny-skills",
       "author": "RefoundAI",
       "source_url": "https://github.com/RefoundAI/lenny-skills/blob/main/skills/product-taste-intuition/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "product-thinker",
+      "description": "Use for product decisions, user behavior analysis, and UX evaluation. Trigger when the user wants to: evaluate whether to build a feature or buy a solution, analyze why users drop off or don't convert",
+      "repo": "teambrilliant/dev-skills",
+      "path": "skills/product-thinker/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "teambrilliant/dev-skills/skills/product-thinker/SKILL.md",
+      "source": "github.com/teambrilliant/dev-skills",
+      "author": "teambrilliant",
+      "source_url": "https://github.com/teambrilliant/dev-skills/blob/main/skills/product-thinker/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -1320347,6 +1321452,23 @@
     },
     {
       "name": "project-memory",
+      "description": "Generate CLAUDE.md project memory files that transfer institutional knowledge, not obvious information. Use when setting up new journalism projects, onboarding collaborators, or documenting project-sp",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "project-memory/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/project-memory/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/project-memory/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "project-memory",
       "description": "Armazena e consulta memória persistente de projetos em banco PostgreSQL.Use quando: (1) tomar decisões técnicas importantes, (2) identificar TODOs/melhorias,(3) documentar contexto do projeto, (4) con",
       "repo": "sioux1to1/sioux-project-memory-claude",
       "path": "",
@@ -1321704,6 +1322826,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "project-retrospective",
+      "description": "Generate LESSONS.md retrospective files that capture institutional knowledge, especially failures. Use when closing out journalism projects, investigations, events, or publications. Includes templates",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "project-retrospective/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/project-retrospective/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/project-retrospective/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "project-roadmap",
@@ -1342191,11 +1343330,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/bossjones/pytest/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/bossjones/pytest/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "pytest",
@@ -1347762,6 +1348901,23 @@
       "permission_note": ""
     },
     {
+      "name": "python-pipeline",
+      "description": "Python data processing pipelines with modular architecture. Use when building content processing workflows, implementing dispatcher patterns, integrating Google Sheets/Drive APIs, or creating batch pr",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "python-pipeline/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/python-pipeline/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/python-pipeline/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "python-plan-optimization",
       "description": "6-phase read-only analysis workflow for Python code in markdown documents.Detects design principle violations, code smells, and suggests modern Python improvements.Applies project-type-aware threshold",
       "repo": "it-bens/claude-code-plugins",
@@ -1353128,6 +1354284,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "qa-test",
+      "description": "Browser-based QA verification after any implementation. Use when someone says \"QA this\", \"test this in browser\", \"verify the feature\", \"qa test\", \"browser test\", or after completing an /implement-chan",
+      "repo": "teambrilliant/dev-skills",
+      "path": "skills/qa-test/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "teambrilliant/dev-skills/skills/qa-test/SKILL.md",
+      "source": "github.com/teambrilliant/dev-skills",
+      "author": "teambrilliant",
+      "source_url": "https://github.com/teambrilliant/dev-skills/blob/main/skills/qa-test/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "qa-test-management",
@@ -1428240,7 +1429413,7 @@
     },
     {
       "name": "revenue-operations",
-      "description": "Analyzes pipeline coverage, tracks forecast accuracy with MAPE, and calculates GTM efficiency metrics for SaaS revenue optimization",
+      "description": "Analyzes sales pipeline health, revenue forecasting accuracy, and go-to-market efficiency metrics for SaaS revenue optimization. Use when analyzing sales pipeline coverage, forecasting revenue, evalua",
       "repo": "alirezarezvani/claude-skills",
       "path": "business-growth/revenue-operations/SKILL.md",
       "branch": "main",
@@ -1457899,6 +1459072,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "saas-scaffolder",
+      "description": "Generates complete, production-ready SaaS project boilerplate including authentication, database schemas, billing integration, API routes, and a working dashboard using Next.js 14+ App Router, TypeScr",
+      "repo": "alirezarezvani/claude-skills",
+      "path": "product-team/saas-scaffolder/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "alirezarezvani/claude-skills/product-team/saas-scaffolder/SKILL.md",
+      "source": "github.com/alirezarezvani/claude-skills",
+      "author": "alirezarezvani",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/blob/main/product-team/saas-scaffolder/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "sabnzbd",
       "description": "Manage Usenet downloads with SABnzbd. Use when the user asks to \"check SABnzbd\", \"list NZB queue\", \"add NZB\", \"pause downloads\", \"resume downloads\", \"SABnzbd status\", \"Usenet queue\", \"NZB history\", or",
       "repo": "moltbot/skills",
@@ -1458121,7 +1459311,7 @@
     },
     {
       "name": "safe",
-      "description": "Draft and fill Y Combinator SAFE templates — valuation cap, discount, MFN, pro rata side letter. Standard startup fundraising documents for convertible equity. Produces signable DOCX files.",
+      "description": "Draft and fill Y Combinator SAFE templates — valuation cap, discount, MFN, pro rata side letter. Standard startup fundraising documents for convertible equity. Produces signable DOCX files. Use when u",
       "repo": "open-agreements/open-agreements",
       "path": "skills/safe/SKILL.md",
       "branch": "main",
@@ -1487841,6 +1489031,23 @@
       "permission_note": ""
     },
     {
+      "name": "secure-auth",
+      "description": "Secure authentication implementation patterns. Use when implementing user login, registration, password reset, session management, JWT authentication, or OAuth integration. Provides production-ready p",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "secure-auth/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/secure-auth/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/secure-auth/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "secure-by-design-questions",
       "description": "Skill from tolgaio/neo",
       "repo": "tolgaio/neo",
@@ -1490816,6 +1492023,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "security-checklist",
+      "description": "Pre-deployment security audit for web applications. Use when reviewing code before shipping, auditing an existing application, or when users mention \"security review,\" \"ready to deploy,\" \"going to pro",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "security-checklist/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/security-checklist/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/security-checklist/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "security-checklist",
@@ -1521686,6 +1522910,23 @@
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
+      "name": "shaping-work",
+      "description": "Shape rough ideas into clear, actionable work definitions. Use this skill whenever someone has an unstructured idea that needs to become a concrete work definition — feature requests, bug reports, PRD",
+      "repo": "teambrilliant/dev-skills",
+      "path": "skills/shaping-work/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "teambrilliant/dev-skills/skills/shaping-work/SKILL.md",
+      "source": "github.com/teambrilliant/dev-skills",
+      "author": "teambrilliant",
+      "source_url": "https://github.com/teambrilliant/dev-skills/blob/main/skills/shaping-work/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "shard-document",
       "description": "Break large documents into smaller, manageable shards with maintained relationships and navigation, improving document usability and maintenance for PRDs, specs, and technical documentation. Use when ",
       "repo": "adolfoaranaes12/BMAD-ENHANCED",
@@ -1531940,7 +1533181,7 @@
     },
     {
       "name": "simplify",
-      "description": "This skill analyzes the codebase against project coding guidelines as on-demand code simplification — run after /optimus:init, when code quality drifts, or for periodic cleanup. Surfaces issues that s",
+      "description": "Analyzes the codebase against project coding guidelines as on-demand code simplification — run after /optimus:init, when code quality drifts, or for periodic cleanup. Surfaces issues that span multipl",
       "repo": "oprogramadorreal/optimus-claude",
       "path": "skills/simplify/SKILL.md",
       "branch": "master",
@@ -1566798,6 +1568039,23 @@
       "permission_note": ""
     },
     {
+      "name": "social-media-intelligence",
+      "description": "Social media monitoring, narrative tracking, and open-source intelligence for journalists. Use when tracking viral content spread, analyzing coordinated campaigns, monitoring breaking news on social p",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "social-media-intelligence/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/social-media-intelligence/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/social-media-intelligence/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "social-media-management",
       "description": "Cross-platform social media operations and analytics",
       "repo": "a5c-ai/babysitter",
@@ -1573950,6 +1575208,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "source-verification",
+      "description": "Journalism source verification and fact-checking workflows. Use when verifying claims, checking source credibility, investigating social media accounts, reverse image searching, or building verificati",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "source-verification/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/source-verification/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/source-verification/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "source-verifier",
@@ -1605655,6 +1606930,23 @@
       "permission_note": ""
     },
     {
+      "name": "story-pitch",
+      "description": "Craft effective story pitches for different publication types and formats. Use when pitching to editors, preparing query letters, or developing story angles. Includes templates for daily news, feature",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "story-pitch/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/story-pitch/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/story-pitch/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "story-quality",
       "description": "Review user stories for quality, proper sizing, sequencing, and acceptance criteria. Use before converting to prd.json. Triggers on: review stories, check user stories, story quality, validate stories",
       "repo": "rohunj/claude-build-workflow",
@@ -1626490,6 +1627782,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "swanlab",
+      "description": "Provides guidance for experiment tracking with SwanLab. Use when you need open-source run tracking, local or self-hosted dashboards, and lightweight media logging for ML workflows.",
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "path": "13-mlops/swanlab/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "Orchestra-Research/AI-Research-SKILLs/13-mlops/swanlab/SKILL.md",
+      "source": "github.com/Orchestra-Research/AI-Research-SKILLs",
+      "author": "Orchestra-Research",
+      "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/13-mlops/swanlab/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "swap-analyzer",
@@ -1653253,7 +1654562,7 @@
     },
     {
       "name": "tdd",
-      "description": "This skill guides test-driven development — decompose a feature or bug fix into behaviors, then cycle through Red (failing test) → Green (minimal implementation) → Refactor for each one. Requires /opt",
+      "description": "Guides test-driven development — decompose a feature or bug fix into behaviors, then cycle through Red (failing test) → Green (minimal implementation) → Refactor for each one. Requires /optimus:init a",
       "repo": "oprogramadorreal/optimus-claude",
       "path": "skills/tdd/SKILL.md",
       "branch": "master",
@@ -1654182,7 +1655491,7 @@
     },
     {
       "name": "tdd-guide",
-      "description": "Test-driven development workflow with test generation, coverage analysis, and multi-framework support",
+      "description": "Test-driven development skill for writing unit tests, generating test fixtures and mocks, analyzing coverage gaps, and guiding red-green-refactor workflows across Jest, Pytest, JUnit, Vitest, and Moch",
       "repo": "alirezarezvani/claude-skills",
       "path": "engineering-team/tdd-guide/SKILL.md",
       "branch": "main",
@@ -1665490,6 +1666799,23 @@
     },
     {
       "name": "template-selector",
+      "description": "Choose the correct CLAUDE.md or LESSONS.md template for journalism projects. Use when starting a new project, setting up documentation, or unsure which template category fits best. Provides decision t",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "template-selector/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/template-selector/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/template-selector/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "template-selector",
       "description": "Automatically selects and applies correct templates from /templates based on artifact type.",
       "repo": "UBAIDRAZA1/UBAIDRAZA1-Todo-Web-Application",
       "path": ".gemini/skills/template-selector",
@@ -1675955,6 +1677281,23 @@
       "source": "github.com/claude-world/director-mode-lite",
       "author": "claude-world",
       "source_url": "https://github.com/claude-world/director-mode-lite/blob/main/skills/test-first/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "test-first-bugs",
+      "description": "This skill should be used when the user reports a bug, describes unexpected behavior, says something is \"broken\", \"not working\", \"failing\", mentions an \"error\", \"issue\", or \"problem\" in code, or asks ",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "test-first-bugs/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/test-first-bugs/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/test-first-bugs/SKILL.md",
       "license": "NOASSERTION",
       "distribution": "restricted",
       "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
@@ -1698226,11 +1699569,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/0xbigboss/tilt/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/0xbigboss/tilt/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "tilt",
@@ -1743074,7 +1744417,7 @@
     },
     {
       "name": "unit-test-philosophy",
-      "description": "Risk-based unit testing and Allure-readable behavioral spec style for open-agreements. Use when adding/updating tests, expanding coverage, or reviewing test quality across src, integration-tests, and ",
+      "description": "Risk-based unit testing and Allure-readable behavioral spec style for open-agreements. Use when user says \"add tests,\" \"test quality,\" \"coverage expansion,\" \"unit test style,\" or \"Allure test spec.\" A",
       "repo": "open-agreements/open-agreements",
       "path": "skills/unit-test-philosophy/SKILL.md",
       "branch": "main",
@@ -1753841,6 +1755184,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "use-dom",
+      "description": "Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally.",
+      "repo": "aiskillstore/marketplace",
+      "path": "skills/expo/use-dom/SKILL.md",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "aiskillstore/marketplace/skills/expo/use-dom/SKILL.md",
+      "source": "github.com/aiskillstore/marketplace",
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/expo/use-dom/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "use-dom",
@@ -1783022,7 +1784382,7 @@
     },
     {
       "name": "verify",
-      "description": "This skill verifies a feature branch in an isolated sandbox — extracts the test plan from the PR, generates verification items from the branch diff, creates a git worktree sandbox, runs automated chec",
+      "description": "Verifies a feature branch in an isolated sandbox — extracts the test plan from the PR, generates verification items from the branch diff, creates a git worktree sandbox, runs automated checks, launche",
       "repo": "oprogramadorreal/optimus-claude",
       "path": "skills/verify/SKILL.md",
       "branch": "master",
@@ -1786599,6 +1787959,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "vibe-coding",
+      "description": "Methodology for effective AI-assisted software development. Use when helping users build software with AI coding assistants, debugging AI-generated code, planning features for AI implementation, manag",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "vibe-coding/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/vibe-coding/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/vibe-coding/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "vibe-coding",
@@ -1793431,6 +1794808,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "visual-explainer",
+      "description": "Generate self-contained HTML pages that visually explain systems, data stories, investigations, editorial workflows, and code changes. Use when the user asks for diagrams, architecture views, visual d",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "visual-explainer/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/visual-explainer/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/visual-explainer/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "visual-hierarchy-refactoring",
@@ -1808885,6 +1810279,23 @@
       "permission_note": ""
     },
     {
+      "name": "web-archiving",
+      "description": "Web page archiving and retrieval from cached/deleted sources. Use when accessing unavailable pages, preserving web content, creating legal evidence archives, or building redundant archival workflows. ",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "web-archiving/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/web-archiving/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/web-archiving/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "web-artifacts-builder",
       "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state manag",
       "repo": "monkey1sai/openai-cli",
@@ -1815331,6 +1816742,23 @@
     {
       "name": "web-scraping",
       "description": "Web scraping with anti-bot bypass, content extraction, undocumented APIs and poison pill detection. Use when extracting content from websites, handling paywalls, implementing scraping cascades or proc",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "web-scraping/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/web-scraping/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/web-scraping/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
+      "name": "web-scraping",
+      "description": "Web scraping with anti-bot bypass, content extraction, undocumented APIs and poison pill detection. Use when extracting content from websites, handling paywalls, implementing scraping cascades or proc",
       "repo": "MaxMiksa/Auto-Company",
       "path": ".claude/skills/web-scraping/SKILL.md",
       "branch": "main",
@@ -1815580,11 +1817008,11 @@
       "stars": 0,
       "install": "aiskillstore/marketplace/skills/cain96/web-search/SKILL.md",
       "source": "github.com/aiskillstore/marketplace",
-      "author": "",
-      "source_url": "",
-      "license": "",
-      "distribution": "",
-      "permission_note": ""
+      "author": "aiskillstore",
+      "source_url": "https://github.com/aiskillstore/marketplace/blob/main/skills/cain96/web-search/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "web-search",
@@ -1817036,6 +1818464,23 @@
       "license": "",
       "distribution": "",
       "permission_note": ""
+    },
+    {
+      "name": "web-ui-best-practices",
+      "description": "Signs of taste in web UI. Use when building or reviewing any user-facing web interface — dashboards, SaaS apps, marketing sites, internal tools. Covers interaction speed, navigation depth, visual rest",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "web-ui-best-practices/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/web-ui-best-practices/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/web-ui-best-practices/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
     },
     {
       "name": "web-ui-design",
@@ -1865953,6 +1867398,23 @@
       "permission_note": ""
     },
     {
+      "name": "zero-build-frontend",
+      "description": "Zero-build frontend development with CDN-loaded React, Tailwind CSS, and vanilla JavaScript. Use when building static web apps without bundlers, creating Leaflet maps, integrating Google Sheets as dat",
+      "repo": "jamditis/claude-skills-journalism",
+      "path": "zero-build-frontend/SKILL.md",
+      "branch": "master",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "jamditis/claude-skills-journalism/zero-build-frontend/SKILL.md",
+      "source": "github.com/jamditis/claude-skills-journalism",
+      "author": "jamditis",
+      "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/zero-build-frontend/SKILL.md",
+      "license": "NOASSERTION",
+      "distribution": "restricted",
+      "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse."
+    },
+    {
       "name": "zero-bundle-size-rsc",
       "description": "Minimizing client bundles through aggressive use of Server Components and streaming protocols.",
       "repo": "harborgrid-justin/lexiflow-premium",
@@ -1871165,6 +1872627,84 @@
         "notification"
       ],
       "source_url": "https://github.com/ahmedkhaledmohamed/PM-AI-Partner-Framework",
+      "license": "MIT"
+    },
+    {
+      "name": "claude-flow",
+      "description": "Agent orchestration platform for Claude — multi-agent swarms, autonomous workflows, RAG integration",
+      "repo": "ruvnet/claude-flow",
+      "category": "development",
+      "tags": [
+        "agent",
+        "multi-agent",
+        "swarm",
+        "orchestration",
+        "claude-code",
+        "mcp"
+      ],
+      "install": "npx @claude-flow/hooks@latest",
+      "homepage": "https://Cognitum.One",
+      "author": "ruvnet",
+      "skills": [
+        "agent-adaptive-coordinator",
+        "agent-agent",
+        "agent-agentic-payments",
+        "agent-analyze-code-quality",
+        "agent-app-store",
+        "agent-arch-system-design",
+        "agent-spawning",
+        "agent-coordination",
+        "worker-integration",
+        "agentdb-memory-patterns"
+      ],
+      "commands": [
+        "/agent-capabilities",
+        "/agent-coordination",
+        "/agent-spawning",
+        "/agent-types",
+        "/swarm-management",
+        "/worker-benchmarks"
+      ],
+      "hooks": [
+        "hooks.json",
+        "bash-hook.sh",
+        "file-hook.sh",
+        "git-commit-hook.sh",
+        "session-start.sh",
+        "pre-tool-use.sh"
+      ],
+      "source_url": "https://github.com/ruvnet/claude-flow",
+      "license": "MIT"
+    },
+    {
+      "name": "slope",
+      "description": "Sprint Lifecycle & Operational Performance Engine — golf-metaphor sprint scoring for engineering teams",
+      "repo": "srbryers/slope",
+      "category": "productivity",
+      "tags": [
+        "sprint",
+        "engineering",
+        "performance",
+        "metrics",
+        "workflow"
+      ],
+      "install": "npx @slope-dev/slope@latest",
+      "author": "srbryers",
+      "skills": [
+        "slope-performance-analysis",
+        "slope-sprint-workflow",
+        "slope-loop-guide"
+      ],
+      "commands": [
+        "/post-sprint",
+        "/review-pr",
+        "/start-sprint"
+      ],
+      "hooks": [
+        "pre-merge-check.sh",
+        "slope-guard.sh"
+      ],
+      "source_url": "https://github.com/srbryers/slope",
       "license": "MIT"
     }
   ]
