@@ -1,8 +1,8 @@
 {
   "category": "other",
   "code": "oth",
-  "count": 78694,
-  "updated_at": "2026-03-19T01:53:58.983931Z",
+  "count": 78697,
+  "updated_at": "2026-03-20T01:50:10.991988Z",
   "skills": [
     {
       "name": "agent-memory",
@@ -211155,6 +211155,18 @@
       "stars": 0,
       "install": "andrueandersoncs/claude-skill-effect-ts",
       "source": "github.com/andrueandersoncs/claude-skill-effect-ts"
+    },
+    {
+      "name": "dev-tdd",
+      "description": "This skill should be used when the user asks to \"implement using TDD\", \"test-driven development\", \"RED-GREEN-REFACTOR\", or \"write failing test first\". Enforces test-first approach with RED-GREEN-REFAC",
+      "repo": "edwinhu/workflows",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "edwinhu/workflows",
+      "source": "github.com/edwinhu/workflows"
     },
     {
       "name": "extract_physical_ai_formulas",
@@ -634181,6 +634193,18 @@
       "source": "github.com/vamseeachanta/digitalmodel"
     },
     {
+      "name": "dev-test-linux",
+      "description": "This skill should be used when the user asks to \"test Linux desktop apps\", \"automate GTK/Qt applications\", \"test with ydotool\", \"test with xdotool\", \"verify Linux UI interactions\", \"capture screenshot",
+      "repo": "edwinhu/workflows",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "edwinhu/workflows",
+      "source": "github.com/edwinhu/workflows"
+    },
+    {
       "name": "azure-emulators-2025",
       "description": "Azure service emulators for local development including Azurite, Cosmos DB, and Event Hub Docker containers",
       "repo": "JosiahSiegel/claude-plugin-marketplace",
@@ -732819,6 +732843,18 @@
       "stars": 0,
       "install": "gwpjp/Web3-Claude/.claude/skills/react-specialist",
       "source": "github.com/gwpjp/Web3-Claude"
+    },
+    {
+      "name": "dev-test-hammerspoon",
+      "description": "This skill should be used when the user asks to \"debug macOS app\", \"test native app\", \"automate macOS workflow\", \"test native macOS application\", or needs desktop automation for testing macOS applicat",
+      "repo": "edwinhu/workflows",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "edwinhu/workflows",
+      "source": "github.com/edwinhu/workflows"
     },
     {
       "name": "remember",
