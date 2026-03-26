@@ -1,8 +1,8 @@
 {
   "category": "other",
   "code": "oth",
-  "count": 78697,
-  "updated_at": "2026-03-25T01:53:29.973835Z",
+  "count": 78700,
+  "updated_at": "2026-03-26T02:00:31.486531Z",
   "skills": [
     {
       "name": "agent-memory",
@@ -122129,6 +122129,18 @@
       "source": "github.com/feliperyba/ralph-orchestra"
     },
     {
+      "name": "waves",
+      "description": "Orchestrate Docker container execution across parallel agent waves with memory-aware spawning",
+      "repo": "masharratt/claude-flow-novice",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "masharratt/claude-flow-novice",
+      "source": "github.com/masharratt/claude-flow-novice"
+    },
+    {
       "name": "institutional-flow-tracker",
       "description": "Use this skill to track institutional investor ownership changes and portfolio flows using 13F filings data. Analyzes hedge funds, mutual funds, and other institutional holders to identify stocks with",
       "repo": "nicepkg/ai-workflow",
@@ -151419,6 +151431,18 @@
       "stars": 0,
       "install": "sfc-gh-dflippo/snowflake-dbt-demo",
       "source": "github.com/sfc-gh-dflippo/snowflake-dbt-demo"
+    },
+    {
+      "name": "selection",
+      "description": "Agent selection based on task classification with fallback support",
+      "repo": "masharratt/claude-flow-novice",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "masharratt/claude-flow-novice",
+      "source": "github.com/masharratt/claude-flow-novice"
     },
     {
       "name": "pallet-loading",
@@ -187491,6 +187515,18 @@
       "stars": 0,
       "install": "ntaksh42/agents",
       "source": "github.com/ntaksh42/agents"
+    },
+    {
+      "name": "spawning",
+      "description": "Agent process spawning with provider configuration and execution",
+      "repo": "masharratt/claude-flow-novice",
+      "path": "",
+      "branch": "main",
+      "category": "other",
+      "tags": [],
+      "stars": 0,
+      "install": "masharratt/claude-flow-novice",
+      "source": "github.com/masharratt/claude-flow-novice"
     },
     {
       "name": "treesitter",
